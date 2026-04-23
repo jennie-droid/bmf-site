@@ -1,0 +1,95 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import NewsCard from '../../components/NewsCard.astro';
+import { getCollection } from 'astro:content';
+
+const all = (await getCollection('news')).sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
+const featured = all.find((n) => n.data.featured) ?? all[0];
+const rest = all.filter((n) => n.id !== featured?.id);
+
+const categories = ['all', 'ma', 'product', 'partnership', 'global', 'investment', 'press'];
+const catLabel: Record<string, string> = {
+  all: 'All', ma: 'M&A', product: 'Product', partnership: 'Partnership',
+  global: 'Global', investment: 'Investment', press: 'Press',
+};
+---
+
+<BaseLayout title="Newsroom — bemyfriends" active="newsroom">
+  <section class="page-hero">
+    <div class="page-hero-bg" style="background-image:url('/uploads/hero/bmf-shot003.jpg')"></div>
+    <div class="page-hero-content container">
+      <div class="breadcrumb"><a href="/">Home</a><span>/</span><span>Newsroom</span></div>
+      <h1>Newsroom</h1>
+      <p class="sub">비마이프렌즈의 최신 소식과 보도자료.</p>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="container">
+      <div class="filter-bar">
+        {categories.map((c) => (
+          <button class={`filter-chip ${c === 'all' ? 'active' : ''}`} data-cat={c}>{catLabel[c]}</button>
+        ))}
+      </div>
+
+      {featured && (
+        <NewsCard
+          title={featured.data.title}
+          date={featured.data.date}
+          category={featured.data.category}
+          excerpt={featured.data.excerpt}
+          image={featured.data.image}
+          href={`/newsroom/${featured.id}`}
+          featured
+        />
+      )}
+
+      <div class="news-grid">
+        {rest.map((n) => (
+          <div class="news-cell" data-cat={n.data.category}>
+            <NewsCard
+              title={n.data.title}
+              date={n.data.date}
+              category={n.data.category}
+              excerpt={n.data.excerpt}
+              image={n.data.image}
+              href={`/newsroom/${n.id}`}
+            />
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .page-hero{position:relative;min-height:420px;padding:180px 0 80px;display:flex;align-items:flex-end;overflow:hidden}
+  .page-hero-bg{position:absolute;inset:0;z-index:0;background-size:cover;background-position:center}
+  .page-hero-bg::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(19,19,19,.5),rgba(19,19,19,.98))}
+  .page-hero-content{position:relative;z-index:2;width:100%}
+  .breadcrumb{font-family:var(--font-display);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--secondary);margin-bottom:24px;display:flex;gap:12px;opacity:.85}
+  .breadcrumb a{color:inherit;text-decoration:none;opacity:.6}
+  .page-hero h1{font-family:var(--font-display);font-size:clamp(56px,8vw,120px);font-weight:700;letter-spacing:-.045em;line-height:.92;margin:0}
+  .sub{color:var(--secondary);font-size:18px;margin-top:24px;max-width:56ch;line-height:1.55}
+  .sec{padding:120px 0}
+  .container{max-width:1320px;margin:0 auto;padding:0 40px}
+  .filter-bar{display:flex;gap:10px;margin-bottom:48px;flex-wrap:wrap}
+  .filter-chip{background:var(--surf-high);border:0;padding:12px 20px;font-family:var(--font-display);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);cursor:pointer;font-weight:500;transition:background .24s ease, color .24s ease}
+  .filter-chip.active,.filter-chip:hover{background:var(--primary);color:var(--on-primary)}
+  .news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px}
+  @media(max-width:1024px){.news-grid{grid-template-columns:1fr}}
+</style>
+
+<script>
+  const chips = document.querySelectorAll('.filter-chip');
+  const cells = document.querySelectorAll('.news-cell');
+  chips.forEach((c) => c.addEventListener('click', () => {
+    chips.forEach((x) => x.classList.remove('active'));
+    c.classList.add('active');
+    const cat = c.getAttribute('data-cat');
+    cells.forEach((cell) => {
+      const cellCat = cell.getAttribute('data-cat');
+      (cell as HTMLElement).style.display = (cat === 'all' || cat === cellCat) ? '' : 'none';
+    });
+  }));
+</script>

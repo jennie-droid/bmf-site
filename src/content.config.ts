@@ -1,0 +1,197 @@
+import { defineCollection, z } from 'astro:content';
+import { glob } from 'astro/loaders';
+
+const localizedString = z.object({
+  ko: z.string().optional(),
+  en: z.string().optional(),
+  ja: z.string().optional(),
+  zh: z.string().optional(),
+}).partial();
+
+const brands = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/brands' }),
+  schema: z.object({
+    name: z.string(),
+    nameKo: z.string(),
+    tier: z.enum(['platform', 'business', 'affiliate']),
+    tag: z.string(),
+    description: z.string(),
+    launchYear: z.number().optional(),
+    image: z.string().optional(),
+    link: z.string().optional(),
+    stats: z.array(z.object({ label: z.string(), value: z.string() })).default([]),
+    order: z.number().default(100),
+    i18n: z.object({
+      description: localizedString,
+      tag: localizedString,
+    }).partial().optional(),
+  }),
+});
+
+const leaders = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/leaders' }),
+  schema: z.object({
+    nameKo: z.string(),
+    nameEn: z.string(),
+    roleKo: z.string(),
+    roleEn: z.string(),
+    image: z.string().optional(),
+    quote: z.string().optional(),
+    isCeo: z.boolean().default(false),
+    order: z.number().default(100),
+  }),
+});
+
+const offices = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/offices' }),
+  schema: z.object({
+    city: z.string(),
+    region: z.string(),
+    establishedYear: z.number(),
+    image: z.string().optional(),
+    description: z.string(),
+    meta: z.array(z.object({ label: z.string(), value: z.string() })).default([]),
+    order: z.number().default(100),
+  }),
+});
+
+const partners = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/partners' }),
+  schema: z.object({
+    name: z.string(),
+    category: z.enum(['kpop', 'jpop', 'sports', 'actor', 'creator', 'brand']),
+    logo: z.string().optional(),
+    image: z.string().optional(),
+    isSpotlight: z.boolean().default(false),
+    description: z.string().optional(),
+    order: z.number().default(100),
+  }),
+});
+
+const news = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/news' }),
+  schema: z.object({
+    title: z.string(),
+    date: z.coerce.date(),
+    category: z.enum(['ma', 'product', 'partnership', 'global', 'investment', 'press', 'etc']),
+    excerpt: z.string(),
+    image: z.string().optional(),
+    featured: z.boolean().default(false),
+    link: z.string().optional(),
+  }),
+});
+
+const jobs = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/jobs' }),
+  schema: z.object({
+    title: z.string(),
+    team: z.enum(['product', 'engineering', 'ai', 'business', 'design', 'global', 'ops']),
+    location: z.enum(['seoul', 'tokyo', 'la', 'remote']),
+    type: z.enum(['fulltime', 'contract', 'intern']).default('fulltime'),
+    link: z.string().optional(),
+    postedAt: z.coerce.date().optional(),
+    isActive: z.boolean().default(true),
+  }),
+});
+
+const investors = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/investors' }),
+  schema: z.object({
+    name: z.string(),
+    role: z.enum(['growth', 'strategic', 'early']),
+    logo: z.string().optional(),
+    order: z.number().default(100),
+  }),
+});
+
+const fundingRounds = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/funding-rounds' }),
+  schema: z.object({
+    year: z.number(),
+    roundName: z.string(),
+    amount: z.string(),
+    description: z.string().optional(),
+    status: z.enum(['closed', 'active']).default('closed'),
+    order: z.number().default(100),
+  }),
+});
+
+const irDocuments = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/ir-documents' }),
+  schema: z.object({
+    title: z.string(),
+    date: z.coerce.date(),
+    type: z.enum(['deck', 'press', 'financial', 'factbook']),
+    format: z.enum(['pdf', 'pptx', 'xlsx', 'docx']).default('pdf'),
+    file: z.string().optional(),
+  }),
+});
+
+const platforms = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/platforms' }),
+  schema: z.object({
+    name: z.string(),
+    slug: z.string(),
+    tagline: z.string(),
+    heroImage: z.string().optional(),
+    heroHeadline: z.string().optional(),
+    features: z.array(z.object({ title: z.string(), description: z.string() })).default([]),
+    stats: z.array(z.object({ value: z.string(), label: z.string() })).default([]),
+    ctaLabel: z.string().optional(),
+    ctaLink: z.string().optional(),
+    order: z.number().default(100),
+  }),
+});
+
+const businessUnits = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/business-units' }),
+  schema: z.object({
+    name: z.string(),
+    slug: z.string(),
+    tagline: z.string(),
+    heroImage: z.string().optional(),
+    features: z.array(z.object({ title: z.string(), description: z.string() })).default([]),
+    stats: z.array(z.object({ value: z.string(), label: z.string() })).default([]),
+    ctaLabel: z.string().optional(),
+    ctaLink: z.string().optional(),
+    order: z.number().default(100),
+  }),
+});
+
+const metrics = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/metrics' }),
+  schema: z.object({
+    key: z.string(),
+    value: z.string(),
+    label: z.string(),
+    yoyChange: z.number().optional(),
+    updatedAt: z.coerce.date().optional(),
+  }),
+});
+
+const pages = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/pages' }),
+  schema: z.object({
+    slug: z.string(),
+    title: z.string(),
+    heroImage: z.string().optional(),
+    heroHeadline: z.string().optional(),
+    sections: z.array(z.any()).default([]),
+  }),
+});
+
+export const collections = {
+  brands,
+  leaders,
+  offices,
+  partners,
+  news,
+  jobs,
+  investors,
+  'funding-rounds': fundingRounds,
+  'ir-documents': irDocuments,
+  platforms,
+  'business-units': businessUnits,
+  metrics,
+  pages,
+};

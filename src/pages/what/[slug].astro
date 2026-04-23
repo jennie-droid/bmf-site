@@ -1,0 +1,104 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCollection } from 'astro:content';
+
+export async function getStaticPaths() {
+  const platforms = await getCollection('platforms');
+  const business = await getCollection('business-units');
+  return [...platforms, ...business].map((entry) => ({
+    params: { slug: entry.data.slug },
+    props: { entry, kind: platforms.includes(entry as any) ? 'platform' : 'business' },
+  }));
+}
+
+const { entry, kind } = Astro.props;
+const d = entry.data;
+---
+
+<BaseLayout title={`${d.name} — bemyfriends`} active={d.slug}>
+  <section class="page-hero">
+    {d.heroImage && <div class="page-hero-bg" style={`background-image:url('${d.heroImage}')`}></div>}
+    <div class="page-hero-content container">
+      <div class="breadcrumb">
+        <a href="/">Home</a><span>/</span>
+        <span>{kind === 'platform' ? 'Platform' : 'Business'}</span><span>/</span>
+        <span>{d.name}</span>
+      </div>
+      <div class="page-tag">{d.tagline}</div>
+      <h1>{d.heroHeadline ?? d.name}</h1>
+    </div>
+  </section>
+
+  {d.stats.length > 0 && (
+    <section class="sec stats-sec">
+      <div class="container">
+        <div class="stats-row">
+          {d.stats.map((s: any) => (
+            <div class="stat-cell">
+              <div class="sv">{s.value}</div>
+              <div class="sl">{s.label}</div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  )}
+
+  {d.features.length > 0 && (
+    <section class="sec low">
+      <div class="container">
+        <div class="sec-head">
+          <span class="kicker">Capabilities</span>
+          <h2>What we offer.</h2>
+        </div>
+        <div class="feat-grid">
+          {d.features.map((f: any) => (
+            <div class="feat-card">
+              <h3>{f.title}</h3>
+              <p>{f.description}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  )}
+
+  {d.ctaLabel && (
+    <section class="sec">
+      <div class="container" style="text-align:center">
+        <h2 class="cta-h">Ready to <em>{d.name}</em>?</h2>
+        <a href={d.ctaLink ?? '/contact'} class="btn-primary" style="margin-top:40px;display:inline-flex">{d.ctaLabel}</a>
+      </div>
+    </section>
+  )}
+</BaseLayout>
+
+<style>
+  .page-hero{position:relative;min-height:520px;padding:180px 0 100px;display:flex;align-items:flex-end;overflow:hidden}
+  .page-hero-bg{position:absolute;inset:0;z-index:0;background-size:cover;background-position:center}
+  .page-hero-bg::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(19,19,19,.35),rgba(19,19,19,.98))}
+  .page-hero-content{position:relative;z-index:2;width:100%}
+  .breadcrumb{font-family:var(--font-display);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--secondary);margin-bottom:24px;display:flex;gap:12px;flex-wrap:wrap}
+  .breadcrumb a{color:inherit;text-decoration:none;opacity:.6}
+  .page-tag{font-family:var(--font-display);font-size:12px;letter-spacing:.28em;color:var(--accent);text-transform:uppercase;font-weight:600;margin-bottom:16px}
+  .page-hero h1{font-family:var(--font-display);font-size:clamp(56px,8vw,130px);font-weight:700;letter-spacing:-.045em;line-height:.92;margin:0;text-wrap:balance}
+  .sec{padding:120px 0}
+  .sec.low{background:var(--surf-low)}
+  .container{max-width:1320px;margin:0 auto;padding:0 40px}
+  .stats-sec{padding-top:80px;padding-bottom:80px}
+  .stats-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:40px;background:var(--surf-low);padding:60px 40px}
+  .stat-cell{text-align:center}
+  .sv{font-family:var(--font-display);font-size:clamp(40px,4.6vw,64px);font-weight:700;letter-spacing:-.035em;margin-bottom:12px;font-variant-numeric:tabular-nums}
+  .sl{font-family:var(--font-display);font-size:11px;letter-spacing:.22em;color:var(--muted);text-transform:uppercase;font-weight:500}
+  .sec-head{margin-bottom:56px}
+  .sec-head .kicker{display:inline-block;font-family:var(--font-display);font-size:11px;letter-spacing:.32em;font-weight:500;text-transform:uppercase;color:var(--muted);margin-bottom:16px}
+  .sec-head h2{font-family:var(--font-display);font-size:clamp(40px,5vw,72px);font-weight:700;letter-spacing:-.04em;line-height:.95;margin:0}
+  .feat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+  .feat-card{background:var(--surf-high);padding:36px 32px;transition:background .24s ease}
+  .feat-card:hover{background:var(--surf-highest)}
+  .feat-card h3{font-family:var(--font-display);font-size:20px;font-weight:700;letter-spacing:-.02em;margin:0 0 14px}
+  .feat-card p{font-size:14px;color:var(--muted);line-height:1.65;margin:0}
+  .cta-h{font-family:var(--font-display);font-size:clamp(44px,6vw,88px);font-weight:700;letter-spacing:-.04em;line-height:.95;margin:0;text-wrap:balance}
+  .cta-h em{font-style:normal;font-weight:300;color:var(--secondary)}
+  @media(max-width:1024px){.feat-grid{grid-template-columns:1fr}}
+</style>

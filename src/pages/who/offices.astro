@@ -1,0 +1,71 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCollection } from 'astro:content';
+
+const offices = (await getCollection('offices')).sort((a, b) => a.data.order - b.data.order);
+---
+
+<BaseLayout title="Global Offices — bemyfriends" active="offices">
+  <section class="page-hero">
+    <div class="page-hero-bg" style="background-image:url('/uploads/hero/bmf-shot004.jpg')"></div>
+    <div class="page-hero-content container">
+      <div class="breadcrumb"><a href="/">Home</a><span>/</span><a href="/who/about">Who we are</a><span>/</span><span>Global Offices</span></div>
+      <h1>Global Offices.</h1>
+      <p class="sub">서울 · 도쿄 · 로스앤젤레스 — 230개국 팬덤을 잇는 거점.</p>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="container">
+      <div class="office-grid">
+        {offices.map((o) => (
+          <div class="office-card">
+            {o.data.image && <div class="office-img" style={`background-image:url('${o.data.image}')`}></div>}
+            <div class="office-body">
+              <div class="office-region">{o.data.region}</div>
+              <h3>{o.data.city}</h3>
+              <div class="office-year">Est. {o.data.establishedYear}</div>
+              <p>{o.data.description}</p>
+              {o.data.meta.length > 0 && (
+                <dl class="office-meta">
+                  {o.data.meta.map((m) => (
+                    <>
+                      <dt>{m.label}</dt>
+                      <dd>{m.value}</dd>
+                    </>
+                  ))}
+                </dl>
+              )}
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .page-hero{position:relative;min-height:480px;padding:180px 0 80px;display:flex;align-items:flex-end;overflow:hidden}
+  .page-hero-bg{position:absolute;inset:0;z-index:0;background-size:cover;background-position:center}
+  .page-hero-bg::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(19,19,19,.5),rgba(19,19,19,.98))}
+  .page-hero-content{position:relative;z-index:2;width:100%}
+  .breadcrumb{font-family:var(--font-display);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--secondary);margin-bottom:24px;display:flex;gap:12px;flex-wrap:wrap}
+  .breadcrumb a{color:inherit;text-decoration:none;opacity:.6}
+  .page-hero h1{font-family:var(--font-display);font-size:clamp(56px,8vw,120px);font-weight:700;letter-spacing:-.045em;line-height:.92;margin:0}
+  .sub{color:var(--secondary);font-size:18px;margin-top:24px;max-width:56ch;line-height:1.55}
+  .sec{padding:120px 0}
+  .container{max-width:1320px;margin:0 auto;padding:0 40px}
+  .office-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+  .office-card{background:var(--surf-high);overflow:hidden;display:flex;flex-direction:column;transition:background .24s ease}
+  .office-card:hover{background:var(--surf-highest)}
+  .office-img{aspect-ratio:4/3;background:var(--surf-base);background-size:cover;background-position:center}
+  .office-body{padding:36px}
+  .office-region{font-family:var(--font-display);font-size:10px;letter-spacing:.32em;color:var(--muted);text-transform:uppercase;font-weight:600;margin-bottom:14px}
+  .office-card h3{font-family:var(--font-display);font-size:44px;font-weight:700;letter-spacing:-.035em;line-height:1;margin:0 0 8px}
+  .office-year{font-family:var(--font-display);font-size:12px;letter-spacing:.18em;color:var(--accent);text-transform:uppercase;font-weight:600;margin-bottom:20px}
+  .office-card p{color:var(--secondary);font-size:14px;line-height:1.65;margin-bottom:24px}
+  .office-meta{display:grid;grid-template-columns:auto 1fr;gap:10px 20px;margin:0;font-size:13px;padding-top:24px;border-top:1px solid var(--line)}
+  .office-meta dt{font-family:var(--font-display);font-size:10px;letter-spacing:.22em;color:var(--muted);text-transform:uppercase;font-weight:600}
+  .office-meta dd{color:var(--secondary);margin:0;line-height:1.5}
+  @media(max-width:1024px){.office-grid{grid-template-columns:1fr}}
+</style>

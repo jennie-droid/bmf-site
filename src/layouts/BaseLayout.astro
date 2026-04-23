@@ -1,0 +1,196 @@
+---
+interface Props {
+  title: string;
+  description?: string;
+  active?: string;
+  lang?: 'ko' | 'en' | 'ja' | 'zh';
+}
+
+const {
+  title,
+  description = '비마이프렌즈 — 글로벌 팬덤 비즈니스 그룹. b.stage · BBD · Commerce · Ads · AI.',
+  active = '',
+  lang = 'ko',
+} = Astro.props;
+
+const P = lang === 'ko' ? '/' : `/${lang}/`;
+
+const isActive = (groups: string[]) => groups.includes(active) ? 'active' : '';
+
+const navWho = [
+  { href: `${P}who/about`, label: 'About us' },
+  { href: `${P}who/leadership`, label: 'Leadership' },
+  { href: `${P}who/brands`, label: 'Brand Portfolio ★', hot: true },
+  { href: `${P}who/offices`, label: 'Global Offices' },
+  { href: `${P}who/dreamus`, label: 'Dreamus Story' },
+];
+
+const navWhat = [
+  { href: `${P}what/bstage`, label: 'b.stage', group: 'Platform' },
+  { href: `${P}what/bstage-plus`, label: 'b.stage+' },
+  { href: `${P}what/bstage-fan`, label: 'bstage.fan' },
+  { href: `${P}what/bbd`, label: 'IP Business · BBD ★', group: 'Business', hot: true },
+  { href: `${P}what/commerce`, label: 'Commerce & Fulfillment' },
+  { href: `${P}what/ads`, label: 'Ads Business' },
+  { href: `${P}what/ai`, label: 'AI / BCB', group: 'Technology' },
+];
+---
+
+<!DOCTYPE html>
+<html lang={lang}>
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>{title}</title>
+<meta name="description" content={description} />
+<link rel="stylesheet" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+<link rel="stylesheet" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css" />
+<link rel="stylesheet" href="/assets/styles.css" />
+</head>
+<body>
+
+<header>
+  <nav class="nav">
+    <a class="logo" href={P} aria-label="bemyfriends">
+      <span class="logo-slider">
+        <span class="logo-word">Be My Friends</span>
+        <span class="logo-word">BMF</span>
+        <span class="logo-word">Be My Friends</span>
+      </span>
+    </a>
+    <div class="nav-menu">
+      <div class={`nav-item has-drop ${isActive(['about','leadership','brands','offices','dreamus'])}`}>
+        <a href={`${P}who/about`} class="nav-parent">Who we are</a>
+        <div class="drop">
+          <div class="group-label">Overview</div>
+          {navWho.map((item) => (
+            <a href={item.href} class={item.hot ? 'hot' : ''}>{item.label}</a>
+          ))}
+        </div>
+      </div>
+      <div class={`nav-item has-drop ${isActive(['bstage','bstage-plus','bstage-fan','bbd','commerce','ads','ai'])}`}>
+        <a href={`${P}what/bstage`} class="nav-parent">What we do</a>
+        <div class="drop">
+          {navWhat.map((item) => (
+            <>
+              {item.group && <div class="group-label">{item.group}</div>}
+              <a href={item.href} class={item.hot ? 'hot' : ''}>{item.label}</a>
+            </>
+          ))}
+        </div>
+      </div>
+      <a href={`${P}investors`} class={isActive(['investors'])}>Investors</a>
+      <a href={`${P}partners`} class={isActive(['partners'])}>Partners</a>
+      <a href={`${P}newsroom`} class={isActive(['newsroom'])}>Newsroom</a>
+      <a href={`${P}ir-room`} class={isActive(['ir-room'])}>IR Room</a>
+      <a href={`${P}careers`} class={isActive(['careers'])}>Careers</a>
+      <a href={`${P}contact`} class={isActive(['contact'])}>Contact</a>
+    </div>
+    <div class="lang">
+      <a href="/" class={lang === 'ko' ? 'active' : ''}>KO</a>
+      <a href="/en/" class={lang === 'en' ? 'active' : ''}>EN</a>
+      <a href="/ja/" class={lang === 'ja' ? 'active' : ''}>JA</a>
+      <a href="/zh/" class={lang === 'zh' ? 'active' : ''}>ZH</a>
+    </div>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+</header>
+
+<div class="mobile-panel" aria-hidden="true">
+  <div class="mobile-panel-inner">
+    <div class="mp-group">
+      <div class="mp-label">Who we are</div>
+      {navWho.map((item) => <a href={item.href}>{item.label.replace(' ★', '')}</a>)}
+    </div>
+    <div class="mp-group">
+      <div class="mp-label">What we do</div>
+      {navWhat.map((item) => <a href={item.href}>{item.label.replace(' ★', '')}</a>)}
+    </div>
+    <div class="mp-group">
+      <div class="mp-label">Company</div>
+      <a href={`${P}investors`}>Investors</a>
+      <a href={`${P}partners`}>Partners</a>
+      <a href={`${P}newsroom`}>Newsroom</a>
+      <a href={`${P}ir-room`}>IR Room</a>
+      <a href={`${P}careers`}>Careers</a>
+      <a href={`${P}contact`}>Contact</a>
+    </div>
+  </div>
+</div>
+
+<main>
+  <slot />
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-col">
+        <h5>bemyfriends</h5>
+        <p style="color:var(--muted);font-size:13px;line-height:1.7;max-width:360px">
+          Global Fandom Business Group.<br/>
+          b.stage · BBD · Commerce · Ads · AI · Dreamus.
+        </p>
+      </div>
+      <div class="foot-col">
+        <h5>Who we are</h5>
+        <ul>
+          {navWho.map((item) => <li><a href={item.href}>{item.label.replace(' ★', '')}</a></li>)}
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h5>What we do</h5>
+        <ul>
+          {navWhat.map((item) => <li><a href={item.href}>{item.label.replace(' ★', '')}</a></li>)}
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h5>Company</h5>
+        <ul>
+          <li><a href={`${P}investors`}>Investors</a></li>
+          <li><a href={`${P}partners`}>Partners</a></li>
+          <li><a href={`${P}newsroom`}>Newsroom</a></li>
+          <li><a href={`${P}ir-room`}>IR Room</a></li>
+          <li><a href={`${P}careers`}>Careers</a></li>
+          <li><a href={`${P}contact`}>Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bot-row">
+      <div>© 2026 bemyfriends Inc.</div>
+      <div>KO · EN · JA · ZH</div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Mobile panel toggle
+  const toggle = document.querySelector('.nav-toggle');
+  const panel = document.querySelector('.mobile-panel');
+  toggle?.addEventListener('click', () => {
+    const isOpen = toggle.classList.toggle('open');
+    panel?.classList.toggle('open', isOpen);
+    toggle.setAttribute('aria-expanded', String(isOpen));
+    panel?.setAttribute('aria-hidden', String(!isOpen));
+    document.body.style.overflow = isOpen ? 'hidden' : '';
+  });
+  panel?.querySelectorAll('a').forEach((a) =>
+    a.addEventListener('click', () => {
+      toggle?.classList.remove('open');
+      panel?.classList.remove('open');
+      document.body.style.overflow = '';
+    })
+  );
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && panel?.classList.contains('open')) {
+      toggle?.classList.remove('open');
+      panel?.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+  });
+</script>
+<script src="/assets/scroll.js" defer></script>
+</body>
+</html>

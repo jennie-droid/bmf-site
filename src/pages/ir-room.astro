@@ -1,0 +1,113 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import KpiBand from '../components/KpiBand.astro';
+import { getCollection } from 'astro:content';
+
+const metrics = await getCollection('metrics');
+const docs = (await getCollection('ir-documents')).sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
+
+const kpiMetrics = [
+  metrics.find((m) => m.data.key === 'cumulative-users')?.data,
+  metrics.find((m) => m.data.key === 'paid-subs')?.data,
+  metrics.find((m) => m.data.key === 'annual-gmv')?.data,
+  metrics.find((m) => m.data.key === 'total-ips')?.data,
+].filter(Boolean);
+
+const typeLabel: Record<string, string> = { deck: 'IR Deck', press: 'Press Release', financial: 'Financial', factbook: 'Fact Book' };
+const typeFilter = ['all', 'deck', 'press', 'financial', 'factbook'];
+---
+
+<BaseLayout title="IR Room — bemyfriends" active="ir-room">
+  <section class="page-hero">
+    <div class="page-hero-bg" style="background-image:url('/uploads/hero/bmf-shot002.jpg')"></div>
+    <div class="page-hero-content container">
+      <div class="breadcrumb"><a href="/">Home</a><span>/</span><span>IR Room</span></div>
+      <h1>IR Room.</h1>
+      <p class="sub">분기·연간 실적, IR 자료, 재무 공시 문서 아카이브.</p>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Key Metrics</span>
+        <h2>Q1 2026 Performance.</h2>
+      </div>
+      <KpiBand metrics={kpiMetrics as any} />
+    </div>
+  </section>
+
+  <section class="sec low">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Document Library</span>
+        <h2>IR Materials.</h2>
+      </div>
+      <div class="filter-bar">
+        {typeFilter.map((t) => (
+          <button class={`filter-chip ${t === 'all' ? 'active' : ''}`} data-type={t}>
+            {t === 'all' ? 'All' : typeLabel[t]}
+          </button>
+        ))}
+      </div>
+      <div class="doc-list">
+        {docs.map((d) => (
+          <div class="doc-row" data-type={d.data.type}>
+            <div class="doc-date">{new Intl.DateTimeFormat('en-US', { year: 'numeric', month: 'short', day: '2-digit' }).format(d.data.date)}</div>
+            <div class="doc-title">{d.data.title}</div>
+            <div class="doc-type"><span class={`doc-badge ${d.data.type}`}>{typeLabel[d.data.type]}</span></div>
+            <div class="doc-format">{d.data.format.toUpperCase()}</div>
+            <div class="doc-action">
+              {d.data.file ? <a href={d.data.file} download>↓ Download</a> : <span style="color:var(--muted);font-size:12px">Request access</span>}
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .page-hero{position:relative;min-height:480px;padding:180px 0 80px;display:flex;align-items:flex-end;overflow:hidden}
+  .page-hero-bg{position:absolute;inset:0;z-index:0;background-size:cover;background-position:center}
+  .page-hero-bg::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(19,19,19,.5),rgba(19,19,19,.98))}
+  .page-hero-content{position:relative;z-index:2;width:100%}
+  .breadcrumb{font-family:var(--font-display);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--secondary);margin-bottom:24px;display:flex;gap:12px}
+  .breadcrumb a{color:inherit;text-decoration:none;opacity:.6}
+  .page-hero h1{font-family:var(--font-display);font-size:clamp(56px,8vw,120px);font-weight:700;letter-spacing:-.045em;line-height:.92;margin:0}
+  .sub{color:var(--secondary);font-size:18px;margin-top:24px;max-width:56ch;line-height:1.55}
+  .sec{padding:120px 0}
+  .sec.low{background:var(--surf-low)}
+  .container{max-width:1320px;margin:0 auto;padding:0 40px}
+  .sec-head{margin-bottom:48px}
+  .sec-head .kicker{margin-bottom:16px}
+  .sec-head h2{font-family:var(--font-display);font-size:clamp(40px,5vw,72px);font-weight:700;letter-spacing:-.04em;line-height:.95;margin:0}
+  .filter-bar{display:flex;gap:10px;margin-bottom:32px;flex-wrap:wrap}
+  .filter-chip{background:var(--surf-high);border:0;padding:10px 18px;font-family:var(--font-display);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);cursor:pointer;font-weight:500;transition:background .24s ease,color .24s ease}
+  .filter-chip.active,.filter-chip:hover{background:var(--primary);color:var(--on-primary)}
+  .doc-list{display:flex;flex-direction:column;background:var(--surf-high)}
+  .doc-row{display:grid;grid-template-columns:140px 2fr 180px 80px 140px;gap:20px;padding:22px 28px;border-bottom:1px solid var(--line);align-items:center}
+  .doc-date{font-family:var(--font-display);font-size:12px;letter-spacing:.15em;color:var(--muted);text-transform:uppercase}
+  .doc-title{font-family:var(--font-display);font-size:16px;font-weight:500;letter-spacing:-.01em}
+  .doc-badge{font-family:var(--font-display);font-size:10px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;padding:5px 10px;background:var(--surf-highest);color:var(--secondary)}
+  .doc-badge.deck{background:rgba(255,0,0,.1);color:var(--accent)}
+  .doc-format{font-family:var(--font-display);font-size:11px;letter-spacing:.15em;color:var(--muted);font-weight:500}
+  .doc-action a{font-family:var(--font-display);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--primary);font-weight:600;text-decoration:none}
+  @media(max-width:1024px){
+    .doc-row{grid-template-columns:1fr;gap:6px;padding:20px}
+  }
+</style>
+
+<script>
+  const chips = document.querySelectorAll('.filter-chip');
+  const rows = document.querySelectorAll('.doc-row');
+  chips.forEach((c) => c.addEventListener('click', () => {
+    chips.forEach((x) => x.classList.remove('active'));
+    c.classList.add('active');
+    const t = c.getAttribute('data-type');
+    rows.forEach((r) => {
+      const rt = r.getAttribute('data-type');
+      (r as HTMLElement).style.display = (t === 'all' || t === rt) ? '' : 'none';
+    });
+  }));
+</script>

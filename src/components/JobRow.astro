@@ -1,0 +1,37 @@
+---
+interface Props {
+  title: string;
+  team: string;
+  location: string;
+  type: string;
+  href?: string;
+}
+const { title, team, location, type, href = '/careers' } = Astro.props;
+const teamLabel: Record<string, string> = {
+  product: 'Product', engineering: 'Engineering', ai: 'AI',
+  business: 'Business', design: 'Design', global: 'Global', ops: 'Operations',
+};
+const locLabel: Record<string, string> = { seoul: 'Seoul', tokyo: 'Tokyo', la: 'Los Angeles', remote: 'Remote' };
+const typeLabel: Record<string, string> = { fulltime: 'Full-time', contract: 'Contract', intern: 'Intern' };
+---
+
+<a class="job-row" href={href}>
+  <div class="j-title">{title}</div>
+  <div class="j-meta">{teamLabel[team] ?? team}</div>
+  <div class="j-meta">{locLabel[location] ?? location}</div>
+  <div class="j-meta">{typeLabel[type] ?? type}</div>
+  <div class="j-arrow">→</div>
+</a>
+
+<style>
+  .job-row{display:grid;grid-template-columns:2.2fr 1fr 1fr 1fr 40px;gap:20px;padding:26px 20px;border-bottom:1px solid var(--line);transition:background .24s ease;text-decoration:none;color:inherit;align-items:center}
+  .job-row:hover{background:var(--surf-high)}
+  .j-title{font-family:var(--font-display);font-size:20px;font-weight:600;letter-spacing:-.015em}
+  .j-meta{font-family:var(--font-display);font-size:12px;letter-spacing:.15em;color:var(--muted);text-transform:uppercase;font-weight:500}
+  .j-arrow{text-align:right;font-size:18px;color:var(--muted);transition:transform .24s ease}
+  .job-row:hover .j-arrow{transform:translateX(6px);color:var(--primary)}
+  @media(max-width:1024px){
+    .job-row{grid-template-columns:1fr;gap:8px;padding:20px 0}
+    .j-arrow{display:none}
+  }
+</style>

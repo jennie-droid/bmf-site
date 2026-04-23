@@ -1,0 +1,28 @@
+---
+interface Props {
+  name: string;
+  role?: string;
+  logo?: string;
+  href?: string;
+}
+const { name, role, logo, href } = Astro.props;
+const roleLabel: Record<string, string> = {
+  growth: 'Growth Partner',
+  strategic: 'Strategic Investor',
+  early: 'Early Investor',
+};
+const Tag = href ? 'a' : 'div';
+---
+
+<Tag class="inv-chip" href={href}>
+  {logo ? <img src={logo} alt={name} /> : <span class="inv-name">{name}</span>}
+  {role && <span class="inv-role">{roleLabel[role] ?? role}</span>}
+</Tag>
+
+<style>
+  .inv-chip{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;background:var(--surf-high);padding:32px 20px;aspect-ratio:16/9;transition:background .24s ease, transform .24s ease;text-decoration:none;color:inherit}
+  .inv-chip:hover{background:var(--surf-highest);transform:translateY(-2px)}
+  .inv-name{font-family:var(--font-display);font-size:17px;font-weight:600;letter-spacing:-.01em;color:var(--primary)}
+  .inv-role{font-family:var(--font-display);font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);font-weight:500}
+  .inv-chip img{max-width:140px;max-height:40px;filter:brightness(0) invert(1);opacity:.85}
+</style>

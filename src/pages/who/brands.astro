@@ -1,0 +1,70 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import BrandCard from '../../components/BrandCard.astro';
+import { getCollection } from 'astro:content';
+
+const all = (await getCollection('brands')).sort((a, b) => a.data.order - b.data.order);
+const platforms = all.filter((b) => b.data.tier === 'platform');
+const business = all.filter((b) => b.data.tier === 'business');
+const affiliates = all.filter((b) => b.data.tier === 'affiliate');
+
+const section = (title: string, brands: typeof all, kicker: string) => ({ title, brands, kicker });
+const sections = [
+  section('Platform', platforms, 'Tier 1'),
+  section('Business', business, 'Tier 2'),
+  section('Affiliates', affiliates, 'Tier 3'),
+];
+---
+
+<BaseLayout title="Brand Portfolio — bemyfriends" active="brands">
+  <section class="page-hero">
+    <div class="page-hero-bg" style="background-image:url('/uploads/hero/bmf-shot003.jpg')"></div>
+    <div class="page-hero-content container">
+      <div class="breadcrumb"><a href="/">Home</a><span>/</span><a href="/who/about">Who we are</a><span>/</span><span>Brand Portfolio</span></div>
+      <h1>Brand Portfolio.</h1>
+      <p class="sub">하나의 비전, 여러 개의 브랜드 — 팬덤 비즈니스의 전 영역을 전문 브랜드로 운영합니다.</p>
+    </div>
+  </section>
+
+  {sections.map((s, idx) => (
+    <section class={`sec ${idx % 2 === 1 ? 'low' : ''}`}>
+      <div class="container">
+        <div class="sec-head">
+          <span class="kicker">{s.kicker}</span>
+          <h2>{s.title}</h2>
+        </div>
+        <div class="brands-stack">
+          {s.brands.map((b, i) => (
+            <BrandCard
+              name={b.data.name}
+              nameKo={b.data.nameKo}
+              tag={b.data.tag}
+              description={b.data.description}
+              image={b.data.image}
+              link={b.data.link}
+              stats={b.data.stats}
+              reverse={i % 2 === 1}
+            />
+          ))}
+        </div>
+      </div>
+    </section>
+  ))}
+</BaseLayout>
+
+<style>
+  .page-hero{position:relative;min-height:480px;padding:180px 0 80px;display:flex;align-items:flex-end;overflow:hidden}
+  .page-hero-bg{position:absolute;inset:0;z-index:0;background-size:cover;background-position:center}
+  .page-hero-bg::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(19,19,19,.5),rgba(19,19,19,.98))}
+  .page-hero-content{position:relative;z-index:2;width:100%}
+  .breadcrumb{font-family:var(--font-display);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--secondary);margin-bottom:24px;display:flex;gap:12px;flex-wrap:wrap}
+  .breadcrumb a{color:inherit;text-decoration:none;opacity:.6}
+  .page-hero h1{font-family:var(--font-display);font-size:clamp(56px,8vw,120px);font-weight:700;letter-spacing:-.045em;line-height:.92;margin:0}
+  .sub{color:var(--secondary);font-size:18px;margin-top:24px;max-width:56ch;line-height:1.55}
+  .sec{padding:120px 0}
+  .sec.low{background:var(--surf-low)}
+  .container{max-width:1320px;margin:0 auto;padding:0 40px}
+  .sec-head{margin-bottom:56px}
+  .sec-head .kicker{margin-bottom:16px}
+  .sec-head h2{font-family:var(--font-display);font-size:clamp(40px,5vw,72px);font-weight:700;letter-spacing:-.04em;line-height:.95;margin:0}
+</style>

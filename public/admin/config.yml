@@ -1,0 +1,360 @@
+# bemyfriends CMS — Sveltia/Decap Configuration
+# Docs: https://decapcms.org/docs/configuration-options/
+
+backend:
+  name: github
+  repo: bemyfriends/bmf-site               # ← GitHub repo path. UPDATE AFTER PUSHING
+  branch: main
+  base_url: https://bmf-preview.vercel.app
+  auth_endpoint: api/auth/github
+  commit_messages:
+    create: 'content: create {{collection}} "{{slug}}"'
+    update: 'content: update {{collection}} "{{slug}}"'
+    delete: 'content: delete {{collection}} "{{slug}}"'
+    uploadMedia: 'content: upload media "{{path}}"'
+    deleteMedia: 'content: delete media "{{path}}"'
+
+# Local dev mode — connects to decap-server on port 8081
+local_backend:
+  url: http://localhost:8081/api/v1
+  allowed_hosts: ['127.0.0.1', 'localhost', '0.0.0.0']
+
+publish_mode: simple
+media_folder: public/uploads
+public_folder: /uploads
+
+site_url: https://bmf-preview.vercel.app
+display_url: https://bmf-preview.vercel.app
+logo_url: /assets/bmf-emblem.png
+
+# ── Global i18n defaults ─────────────────────────────────────────────
+i18n:
+  structure: single_file
+  locales: [ko, en, ja, zh]
+  default_locale: ko
+
+collections:
+  # ─── Newsroom ──────────────────────────────────────────────────────
+  - name: news
+    label: '📰 Newsroom'
+    label_singular: 'Article'
+    folder: src/content/news
+    create: true
+    delete: true
+    slug: '{{year}}-{{slug}}'
+    identifier_field: title
+    summary: '{{title}} · {{date | date("YYYY-MM-DD")}}'
+    sortable_fields: [date, title]
+    view_groups:
+      - { label: Category, field: category }
+    fields:
+      - { name: title, label: 'Title', widget: string }
+      - { name: date, label: 'Publish Date', widget: datetime }
+      - name: category
+        label: 'Category'
+        widget: select
+        options:
+          - { label: 'M&A', value: ma }
+          - { label: 'Product', value: product }
+          - { label: 'Partnership', value: partnership }
+          - { label: 'Global', value: global }
+          - { label: 'Investment', value: investment }
+          - { label: 'Press', value: press }
+          - { label: 'Etc', value: etc }
+      - { name: excerpt, label: 'Excerpt', widget: text }
+      - { name: image, label: 'Cover Image', widget: image, required: false }
+      - { name: featured, label: 'Featured', widget: boolean, default: false }
+      - { name: link, label: 'External Link', widget: string, required: false }
+      - { name: body, label: 'Body', widget: markdown, required: false }
+
+  # ─── Jobs ───────────────────────────────────────────────────────────
+  - name: jobs
+    label: '💼 Jobs'
+    label_singular: 'Job'
+    folder: src/content/jobs
+    create: true
+    delete: true
+    slug: '{{slug}}'
+    identifier_field: title
+    summary: '{{title}} · {{location}}'
+    fields:
+      - { name: title, label: 'Job Title', widget: string }
+      - name: team
+        label: 'Team'
+        widget: select
+        options: [product, engineering, ai, business, design, global, ops]
+      - name: location
+        label: 'Location'
+        widget: select
+        options: [seoul, tokyo, la, remote]
+      - name: type
+        label: 'Type'
+        widget: select
+        options: [fulltime, contract, intern]
+        default: fulltime
+      - { name: link, label: 'Application URL', widget: string, required: false }
+      - { name: postedAt, label: 'Posted At', widget: datetime, required: false }
+      - { name: isActive, label: 'Active', widget: boolean, default: true }
+      - { name: body, label: 'Job Description', widget: markdown, required: false }
+
+  # ─── Partners ───────────────────────────────────────────────────────
+  - name: partners
+    label: '🤝 Partners / IPs'
+    label_singular: 'Partner'
+    folder: src/content/partners
+    create: true
+    delete: true
+    slug: '{{slug}}'
+    identifier_field: name
+    summary: '{{name}} · {{category}}'
+    view_groups:
+      - { label: Category, field: category }
+    fields:
+      - { name: name, label: 'Name', widget: string }
+      - name: category
+        label: 'Category'
+        widget: select
+        options: [kpop, jpop, sports, actor, creator, brand]
+      - { name: logo, label: 'Logo', widget: image, required: false }
+      - { name: image, label: 'Cover Image', widget: image, required: false }
+      - { name: isSpotlight, label: 'Spotlight', widget: boolean, default: false }
+      - { name: description, label: 'Description', widget: text, required: false }
+      - { name: order, label: 'Order', widget: number, default: 100 }
+
+  # ─── Brands ─────────────────────────────────────────────────────────
+  - name: brands
+    label: '🏷️ Brand Portfolio'
+    label_singular: 'Brand'
+    folder: src/content/brands
+    create: true
+    delete: true
+    slug: '{{slug}}'
+    identifier_field: name
+    summary: '{{name}} · {{tier}}'
+    fields:
+      - { name: name, label: 'English Name', widget: string }
+      - { name: nameKo, label: 'Korean Name', widget: string }
+      - name: tier
+        label: 'Tier'
+        widget: select
+        options: [platform, business, affiliate]
+      - { name: tag, label: 'Tag / Subtitle', widget: string }
+      - { name: description, label: 'Description', widget: text }
+      - { name: launchYear, label: 'Launch Year', widget: number, required: false }
+      - { name: image, label: 'Cover Image', widget: image, required: false }
+      - { name: link, label: 'Detail Page Link', widget: string, required: false }
+      - name: stats
+        label: 'Stats'
+        widget: list
+        required: false
+        fields:
+          - { name: label, label: 'Label', widget: string }
+          - { name: value, label: 'Value', widget: string }
+      - { name: order, label: 'Order', widget: number, default: 100 }
+
+  # ─── Leaders ────────────────────────────────────────────────────────
+  - name: leaders
+    label: '👤 Leadership'
+    label_singular: 'Leader'
+    folder: src/content/leaders
+    create: true
+    delete: true
+    slug: '{{slug}}'
+    identifier_field: nameEn
+    summary: '{{nameKo}} ({{nameEn}}) · {{roleKo}}'
+    fields:
+      - { name: nameKo, label: 'Name (Korean)', widget: string }
+      - { name: nameEn, label: 'Name (English)', widget: string }
+      - { name: roleKo, label: 'Role (Korean)', widget: string }
+      - { name: roleEn, label: 'Role (English)', widget: string }
+      - { name: image, label: 'Portrait', widget: image, required: false }
+      - { name: quote, label: 'Quote', widget: string, required: false }
+      - { name: isCeo, label: 'CEO Feature', widget: boolean, default: false }
+      - { name: order, label: 'Order', widget: number, default: 100 }
+      - { name: body, label: 'Bio', widget: markdown, required: false }
+
+  # ─── Offices ────────────────────────────────────────────────────────
+  - name: offices
+    label: '🌍 Global Offices'
+    label_singular: 'Office'
+    folder: src/content/offices
+    create: true
+    delete: true
+    slug: '{{slug}}'
+    identifier_field: city
+    fields:
+      - { name: city, label: 'City', widget: string }
+      - { name: region, label: 'Region / Office Name', widget: string }
+      - { name: establishedYear, label: 'Established Year', widget: number }
+      - { name: image, label: 'Cover Image', widget: image, required: false }
+      - { name: description, label: 'Description', widget: text }
+      - name: meta
+        label: 'Meta Grid'
+        widget: list
+        fields:
+          - { name: label, label: 'Label', widget: string }
+          - { name: value, label: 'Value', widget: string }
+      - { name: order, label: 'Order', widget: number, default: 100 }
+
+  # ─── Investors ──────────────────────────────────────────────────────
+  - name: investors
+    label: '💰 Investors'
+    label_singular: 'Investor'
+    folder: src/content/investors
+    create: true
+    delete: true
+    slug: '{{slug}}'
+    identifier_field: name
+    fields:
+      - { name: name, label: 'Name', widget: string }
+      - name: role
+        label: 'Role'
+        widget: select
+        options:
+          - { label: 'Growth Partner', value: growth }
+          - { label: 'Strategic Investor', value: strategic }
+          - { label: 'Early Investor', value: early }
+      - { name: logo, label: 'Logo', widget: image, required: false }
+      - { name: order, label: 'Order', widget: number, default: 100 }
+
+  # ─── Funding Rounds ─────────────────────────────────────────────────
+  - name: funding-rounds
+    label: '💵 Funding Rounds'
+    label_singular: 'Round'
+    folder: src/content/funding-rounds
+    create: true
+    delete: true
+    slug: '{{slug}}'
+    identifier_field: roundName
+    fields:
+      - { name: year, label: 'Year', widget: number }
+      - { name: roundName, label: 'Round Name', widget: string }
+      - { name: amount, label: 'Amount', widget: string }
+      - { name: description, label: 'Description', widget: text, required: false }
+      - name: status
+        label: 'Status'
+        widget: select
+        options: [closed, active]
+        default: closed
+      - { name: order, label: 'Order', widget: number, default: 100 }
+
+  # ─── IR Documents ───────────────────────────────────────────────────
+  - name: ir-documents
+    label: '📄 IR Documents'
+    label_singular: 'Document'
+    folder: src/content/ir-documents
+    create: true
+    delete: true
+    slug: '{{slug}}'
+    identifier_field: title
+    fields:
+      - { name: title, label: 'Title', widget: string }
+      - { name: date, label: 'Publish Date', widget: datetime }
+      - name: type
+        label: 'Type'
+        widget: select
+        options: [deck, press, financial, factbook]
+      - name: format
+        label: 'Format'
+        widget: select
+        options: [pdf, pptx, xlsx, docx]
+        default: pdf
+      - { name: file, label: 'File', widget: file, required: false }
+
+  # ─── Platforms (b.stage / b.stage+ / bstage.fan) ────────────────────
+  - name: platforms
+    label: '📱 Platforms'
+    label_singular: 'Platform'
+    folder: src/content/platforms
+    create: true
+    delete: false
+    slug: '{{slug}}'
+    identifier_field: name
+    fields:
+      - { name: name, label: 'Name', widget: string }
+      - { name: slug, label: 'URL Slug', widget: string }
+      - { name: tagline, label: 'Tagline', widget: string }
+      - { name: heroImage, label: 'Hero Image', widget: image, required: false }
+      - { name: heroHeadline, label: 'Hero Headline', widget: string, required: false }
+      - name: features
+        label: 'Features'
+        widget: list
+        required: false
+        fields:
+          - { name: title, label: 'Title', widget: string }
+          - { name: description, label: 'Description', widget: text }
+      - name: stats
+        label: 'Stats'
+        widget: list
+        required: false
+        fields:
+          - { name: value, label: 'Value', widget: string }
+          - { name: label, label: 'Label', widget: string }
+      - { name: ctaLabel, label: 'CTA Label', widget: string, required: false }
+      - { name: ctaLink, label: 'CTA Link', widget: string, required: false }
+      - { name: order, label: 'Order', widget: number, default: 100 }
+
+  # ─── Business Units (BBD / Commerce / Ads / AI) ─────────────────────
+  - name: business-units
+    label: '🏢 Business Units'
+    label_singular: 'Unit'
+    folder: src/content/business-units
+    create: true
+    delete: false
+    slug: '{{slug}}'
+    identifier_field: name
+    fields:
+      - { name: name, label: 'Name', widget: string }
+      - { name: slug, label: 'URL Slug', widget: string }
+      - { name: tagline, label: 'Tagline', widget: string }
+      - { name: heroImage, label: 'Hero Image', widget: image, required: false }
+      - name: features
+        label: 'Features'
+        widget: list
+        required: false
+        fields:
+          - { name: title, label: 'Title', widget: string }
+          - { name: description, label: 'Description', widget: text }
+      - name: stats
+        label: 'Stats'
+        widget: list
+        required: false
+        fields:
+          - { name: value, label: 'Value', widget: string }
+          - { name: label, label: 'Label', widget: string }
+      - { name: ctaLabel, label: 'CTA Label', widget: string, required: false }
+      - { name: ctaLink, label: 'CTA Link', widget: string, required: false }
+      - { name: order, label: 'Order', widget: number, default: 100 }
+
+  # ─── Metrics / KPI Singleton ────────────────────────────────────────
+  - name: metrics
+    label: '📊 Metrics / KPI'
+    label_singular: 'Metric'
+    folder: src/content/metrics
+    create: true
+    delete: true
+    slug: '{{key}}'
+    identifier_field: key
+    summary: '{{label}} · {{value}}'
+    fields:
+      - { name: key, label: 'Key (slug)', widget: string, hint: 'e.g. total-ips, annual-gmv' }
+      - { name: value, label: 'Value', widget: string, hint: 'Display string, e.g. "350+", "800억"' }
+      - { name: label, label: 'Label', widget: string }
+      - { name: yoyChange, label: 'YoY Change (%)', widget: number, required: false }
+      - { name: updatedAt, label: 'Updated At', widget: datetime, required: false }
+
+  # ─── Pages (Long-form) ──────────────────────────────────────────────
+  - name: pages
+    label: '📝 Pages'
+    label_singular: 'Page'
+    folder: src/content/pages
+    create: true
+    delete: false
+    slug: '{{slug}}'
+    identifier_field: title
+    fields:
+      - { name: slug, label: 'URL Slug', widget: string }
+      - { name: title, label: 'Title', widget: string }
+      - { name: heroImage, label: 'Hero Image', widget: image, required: false }
+      - { name: heroHeadline, label: 'Hero Headline', widget: string, required: false }
+      - { name: body, label: 'Body', widget: markdown }

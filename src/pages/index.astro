@@ -1,0 +1,175 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Hero from '../components/Hero.astro';
+import Marquee from '../components/Marquee.astro';
+import BrandCard from '../components/BrandCard.astro';
+import NewsCard from '../components/NewsCard.astro';
+import InvestorChip from '../components/InvestorChip.astro';
+import { getCollection } from 'astro:content';
+
+const brands = (await getCollection('brands')).sort((a, b) => a.data.order - b.data.order);
+const platformBrands = brands.filter((b) => b.data.tier === 'platform');
+const businessBrands = brands.filter((b) => b.data.tier === 'business');
+const affiliateBrands = brands.filter((b) => b.data.tier === 'affiliate');
+
+const news = (await getCollection('news'))
+  .sort((a, b) => b.data.date.getTime() - a.data.date.getTime())
+  .slice(0, 4);
+
+const investors = (await getCollection('investors')).sort((a, b) => a.data.order - b.data.order);
+
+const metrics = await getCollection('metrics');
+const kpi = Object.fromEntries(metrics.map((m) => [m.data.key, m.data]));
+---
+
+<BaseLayout title="bemyfriends — Global Fandom Business Group" active="home">
+  <Hero />
+  <Marquee />
+
+  <!-- Who we are -->
+  <section class="sec">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Who we are</span>
+        <h2>팬이 있는 곳에<br/><em>비즈니스가 있습니다.</em></h2>
+      </div>
+      <div class="numbers">
+        <div class="num"><div class="v">{kpi['total-ips']?.value ?? '—'}</div><div class="l">Global IPs</div></div>
+        <div class="num"><div class="v">1,050<sub>+</sub></div><div class="l">Artists</div></div>
+        <div class="num"><div class="v">{kpi['total-countries']?.value ?? '—'}<sub>개국</sub></div><div class="l">Countries Served</div></div>
+        <div class="num"><div class="v">{kpi['annual-gmv']?.value ?? '—'}<sub>+</sub></div><div class="l">Annual GMV</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Brand Architecture -->
+  <section class="sec low">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Brand Architecture</span>
+        <h2>하나의 비전,<br/><em>여러 개의 브랜드.</em></h2>
+        <p>팬덤 비즈니스의 전 영역을 전문 브랜드로 운영합니다.</p>
+      </div>
+      <div class="arch-col-grid">
+        <div class="arch-col">
+          <div class="col-head">Platform</div>
+          <div class="col-body">
+            {platformBrands.map((b) => (
+              <div class="arch-brand"><a href={b.data.link}><span class="name">{b.data.name}</span><span class="tag">{b.data.tag}</span></a></div>
+            ))}
+          </div>
+        </div>
+        <div class="arch-col">
+          <div class="col-head">Business</div>
+          <div class="col-body">
+            {businessBrands.map((b) => (
+              <div class={`arch-brand ${b.id.includes('bbd') ? 'bbd' : ''}`}><a href={b.data.link}><span class="name">{b.data.name}</span><span class="tag">{b.data.tag}</span></a></div>
+            ))}
+          </div>
+        </div>
+        <div class="arch-col">
+          <div class="col-head">Affiliates</div>
+          <div class="col-body">
+            {affiliateBrands.map((b) => (
+              <div class="arch-brand flag"><a href={b.data.link}><span class="name">{b.data.name}</span><span class="tag">{b.data.tag}</span></a></div>
+            ))}
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsroom teaser -->
+  <section class="sec">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Newsroom</span>
+        <h2>최신 소식.</h2>
+      </div>
+      <div class="news-grid">
+        {news.map((n) => (
+          <NewsCard
+            title={n.data.title}
+            date={n.data.date}
+            category={n.data.category}
+            excerpt={n.data.excerpt}
+            image={n.data.image}
+            href={`/newsroom/${n.id}`}
+            featured={n.data.featured}
+          />
+        ))}
+      </div>
+      <div style="text-align:center;margin-top:72px"><a class="btn-outline" href="/newsroom">모든 소식 보기</a></div>
+    </div>
+  </section>
+
+  <!-- Finale -->
+  <section class="sec low finale-section">
+    <div class="container">
+      <div class="sec-head" style="text-align:center;margin:0 auto 64px">
+        <span class="kicker">Our Investors</span>
+        <h2 style="margin:24px auto 0">함께 만들어가는 <em>파트너.</em></h2>
+      </div>
+      <div class="inv-grid">
+        {investors.map((inv) => (
+          <InvestorChip name={inv.data.name} role={inv.data.role} logo={inv.data.logo} />
+        ))}
+        <a href="/investors" class="inv-chip all" style="text-decoration:none">View all →</a>
+      </div>
+      <div class="cta-final">
+        <h2>Want to partner <em>with us?</em></h2>
+        <div class="cta-grid">
+          <a class="cta-btn primary" href="/contact"><div class="label">Launch a<br/>b.stage</div></a>
+          <a class="cta-btn" href="/partners"><div class="label">Partnership</div></a>
+          <a class="cta-btn" href="/newsroom"><div class="label">Press<br/>Inquiry</div></a>
+          <a class="cta-btn" href="/ir-room"><div class="label">Investor<br/>Relations</div></a>
+          <a class="cta-btn" href="/contact"><div class="label">Other<br/>Inquiry</div></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .sec{padding:120px 0;position:relative;overflow:hidden}
+  .sec.low{background:var(--surf-low)}
+  .container{max-width:1320px;margin:0 auto;padding:0 40px}
+  .sec-head{max-width:1100px;margin-bottom:72px}
+  .sec-head .kicker{margin-bottom:24px}
+  .sec-head h2{font-family:var(--font-display);font-size:clamp(44px,6vw,96px);font-weight:700;line-height:.94;letter-spacing:-.04em;max-width:900px;text-wrap:balance}
+  .sec-head h2 em{font-style:normal;font-weight:300;color:var(--secondary)}
+  .sec-head p{color:var(--muted);font-size:17px;margin-top:28px;max-width:56ch;line-height:1.65}
+  .numbers{display:grid;grid-template-columns:repeat(4,1fr);background:var(--surf-low)}
+  .num{padding:48px 32px}
+  .num .v{font-family:var(--font-display);font-size:clamp(44px,4.8vw,72px);font-weight:700;letter-spacing:-.04em;line-height:1;margin-bottom:12px;font-variant-numeric:tabular-nums}
+  .num .v sub{font-size:.4em;vertical-align:super;font-weight:500;color:var(--muted);margin-left:4px;letter-spacing:0}
+  .num .l{font-family:var(--font-display);font-size:11px;color:var(--muted);letter-spacing:.22em;text-transform:uppercase;font-weight:500}
+  .arch-col-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;align-items:stretch}
+  .arch-col{display:flex;flex-direction:column}
+  .col-head{font-family:var(--font-display);font-size:10px;letter-spacing:.32em;color:var(--muted);text-transform:uppercase;font-weight:500;margin-bottom:18px}
+  .col-body{background:var(--surf-high);padding:32px;flex:1}
+  .arch-brand{padding:14px 0;font-size:15px}
+  .arch-brand a{display:flex;justify-content:space-between;width:100%;align-items:center;color:inherit;text-decoration:none}
+  .arch-brand .name{font-weight:500;letter-spacing:-.01em}
+  .arch-brand .tag{font-family:var(--font-display);font-size:10px;color:var(--muted);letter-spacing:.2em;text-transform:uppercase;font-weight:500}
+  .arch-brand.flag .name{font-weight:700}
+  .news-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
+  .inv-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:20px;max-width:1200px;margin:0 auto 80px}
+  .inv-chip.all{display:flex;align-items:center;justify-content:center;background:var(--surf-high);padding:32px 20px;aspect-ratio:16/9;font-family:var(--font-display);font-size:12px;letter-spacing:.15em;text-transform:uppercase;color:var(--muted);font-weight:500;transition:background .24s ease}
+  .inv-chip.all:hover{background:var(--surf-highest);color:var(--primary)}
+  .cta-final{text-align:center;max-width:1200px;margin:0 auto}
+  .cta-final h2{font-family:var(--font-display);font-size:clamp(44px,6vw,88px);font-weight:700;line-height:.95;letter-spacing:-.04em;margin:80px 0 48px;text-wrap:balance}
+  .cta-final h2 em{font-style:normal;font-weight:300;color:var(--secondary)}
+  .cta-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;margin-top:40px}
+  .cta-btn{display:flex;align-items:center;justify-content:center;background:var(--surf-high);padding:48px 24px;aspect-ratio:1/1;font-family:var(--font-display);font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--primary);text-align:center;text-decoration:none;transition:background .24s ease, transform .24s ease, color .24s ease}
+  .cta-btn:not(.primary):hover{background:var(--surf-highest);transform:translateY(-2px)}
+  .cta-btn.primary{background:var(--primary);color:var(--on-primary)}
+  .cta-btn.primary:hover{background:#f0f0f0;transform:translateY(-2px)}
+  .cta-btn .label{line-height:1.3}
+  @media(max-width:1024px){
+    .numbers,.arch-col-grid{grid-template-columns:repeat(2,1fr)}
+    .news-grid{grid-template-columns:1fr}
+    .inv-grid,.cta-grid{grid-template-columns:repeat(2,1fr)}
+    .cta-btn{aspect-ratio:auto;padding:32px 16px}
+  }
+</style>

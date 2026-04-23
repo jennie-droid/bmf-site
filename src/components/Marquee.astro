@@ -1,0 +1,20 @@
+---
+interface Props {
+  text?: string;
+  pairs?: number;
+}
+const { text = 'Everyone is a fan of something.', pairs = 8 } = Astro.props;
+// produce pairs × 2 duplicates for seamless -50% loop
+const items = Array.from({ length: pairs * 2 });
+---
+
+<section class="marquee-strip">
+  <div class="marquee-track">
+    {items.map(() => (
+      <>
+        <span class="marquee-item">{text}</span>
+        <span class="marquee-item emblem"><img src="/assets/bmf-emblem.png" alt="" /></span>
+      </>
+    ))}
+  </div>
+</section>

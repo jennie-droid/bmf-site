@@ -1,0 +1,48 @@
+---
+interface Props {
+  name: string;
+  nameKo?: string;
+  tag: string;
+  description: string;
+  image?: string;
+  link?: string;
+  stats?: { label: string; value: string }[];
+  reverse?: boolean;
+}
+const { name, nameKo, tag, description, image, link, stats = [], reverse = false } = Astro.props;
+---
+
+<div class={`brand-row ${reverse ? 'rev' : ''}`}>
+  <div class="brand-info">
+    <div class="brand-tag">{tag}</div>
+    <h3 class="brand-name">{name}{nameKo && <span class="ko"> · {nameKo}</span>}</h3>
+    <p class="brand-desc">{description}</p>
+    {stats.length > 0 && (
+      <div class="brand-stats">
+        {stats.map((s) => (
+          <div class="bs"><b>{s.value}</b><span>{s.label}</span></div>
+        ))}
+      </div>
+    )}
+    {link && <a href={link} class="cta-arrow">Learn more</a>}
+  </div>
+  {image && <div class="brand-side" style={`background-image:url('${image}')`}></div>}
+</div>
+
+<style>
+  .brand-row{display:grid;grid-template-columns:1fr 1fr;gap:60px;padding:60px 0;border-bottom:1px solid var(--line);align-items:center}
+  .brand-row.rev .brand-info{order:2}
+  .brand-row.rev .brand-side{order:1}
+  .brand-tag{font-family:var(--font-display);font-size:11px;letter-spacing:.28em;color:var(--muted);text-transform:uppercase;font-weight:500;margin-bottom:16px}
+  .brand-name{font-family:var(--font-display);font-size:clamp(32px,3.2vw,48px);font-weight:700;letter-spacing:-.035em;margin:0 0 20px;line-height:1}
+  .brand-name .ko{color:var(--muted);font-weight:400;font-size:.55em;letter-spacing:-.01em}
+  .brand-desc{font-size:16px;color:var(--secondary);line-height:1.65;margin-bottom:24px;max-width:56ch}
+  .brand-stats{display:flex;gap:40px;margin-bottom:28px;flex-wrap:wrap}
+  .bs b{display:block;font-family:var(--font-display);font-size:28px;font-weight:700;letter-spacing:-.02em;color:var(--primary)}
+  .bs span{font-family:var(--font-display);font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);font-weight:500}
+  .brand-side{aspect-ratio:4/3;background:var(--surf-high);background-size:cover;background-position:center;min-height:280px}
+  @media(max-width:1024px){
+    .brand-row{grid-template-columns:1fr;gap:32px}
+    .brand-row.rev .brand-info,.brand-row.rev .brand-side{order:initial}
+  }
+</style>

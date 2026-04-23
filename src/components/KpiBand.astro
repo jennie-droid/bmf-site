@@ -1,0 +1,40 @@
+---
+interface Metric {
+  key: string;
+  value: string;
+  label: string;
+  yoyChange?: number;
+}
+interface Props {
+  metrics: Metric[];
+}
+const { metrics } = Astro.props;
+---
+
+<div class="kpi-band">
+  {metrics.map((m) => (
+    <div class="kpi-card">
+      <div class="v">{m.value}</div>
+      <div class="l">{m.label}</div>
+      {typeof m.yoyChange === 'number' && (
+        <div class={`chg ${m.yoyChange >= 0 ? 'up' : 'down'}`}>
+          {m.yoyChange >= 0 ? '↑' : '↓'} {Math.abs(m.yoyChange)}% YoY
+        </div>
+      )}
+    </div>
+  ))}
+</div>
+
+<style>
+  .kpi-band{display:grid;grid-template-columns:repeat(4,1fr);background:var(--surf-low);margin:48px 0}
+  .kpi-card{padding:40px 28px;border-right:1px solid var(--line)}
+  .kpi-card:last-child{border-right:0}
+  .v{font-family:var(--font-display);font-size:clamp(36px,4.2vw,56px);font-weight:700;letter-spacing:-.035em;line-height:1;margin-bottom:10px;font-variant-numeric:tabular-nums}
+  .l{font-family:var(--font-display);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);font-weight:500;margin-bottom:14px}
+  .chg{font-family:var(--font-display);font-size:12px;letter-spacing:.1em;font-weight:600;font-variant-numeric:tabular-nums}
+  .chg.up{color:#4ade80}
+  .chg.down{color:var(--accent)}
+  @media(max-width:1024px){
+    .kpi-band{grid-template-columns:repeat(2,1fr)}
+  }
+</style>

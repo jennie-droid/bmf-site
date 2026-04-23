@@ -1,0 +1,49 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="Dreamus Story — bemyfriends" active="dreamus">
+  <section class="page-hero">
+    <div class="page-hero-bg" style="background-image:url('/uploads/hero/bmf-shot002.jpg')"></div>
+    <div class="page-hero-content container">
+      <div class="breadcrumb"><a href="/">Home</a><span>/</span><a href="/who/about">Who we are</a><span>/</span><span>Dreamus Story</span></div>
+      <h1>The Dreamus Story.</h1>
+      <p class="sub">팬덤 비즈니스가 음악 유통을 장착하다 — 2025년 드림어스 편입의 전략적 의미.</p>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="container">
+      <blockquote class="big-quote">
+        "팬을 이해하는 자가 유통을 장착한다."
+        <cite>— Steve Seo, CEO</cite>
+      </blockquote>
+      <div class="deal-grid">
+        <div class="deal-card"><div class="dv">550억</div><div class="dl">투자 규모</div></div>
+        <div class="deal-card"><div class="dv">31.35%</div><div class="dl">지분율</div></div>
+        <div class="deal-card"><div class="dv">5M+</div><div class="dl">FLO 구독자</div></div>
+        <div class="deal-card"><div class="dv">2025</div><div class="dl">그룹 편입</div></div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .page-hero{position:relative;min-height:420px;padding:180px 0 80px;display:flex;align-items:flex-end;overflow:hidden}
+  .page-hero-bg{position:absolute;inset:0;z-index:0;background-size:cover;background-position:center}
+  .page-hero-bg::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(19,19,19,.5),rgba(19,19,19,.98))}
+  .page-hero-content{position:relative;z-index:2;width:100%}
+  .breadcrumb{font-family:var(--font-display);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--secondary);margin-bottom:24px;display:flex;gap:12px;flex-wrap:wrap}
+  .breadcrumb a{color:inherit;text-decoration:none;opacity:.6}
+  .page-hero h1{font-family:var(--font-display);font-size:clamp(56px,8vw,120px);font-weight:700;letter-spacing:-.045em;line-height:.92;margin:0}
+  .sub{color:var(--secondary);font-size:18px;margin-top:24px;max-width:56ch;line-height:1.55}
+  .sec{padding:120px 0}
+  .container{max-width:1200px;margin:0 auto;padding:0 40px}
+  .big-quote{font-family:var(--font-display);font-size:clamp(36px,4.4vw,72px);font-weight:500;line-height:1.25;letter-spacing:-.03em;color:var(--primary);margin:0 0 80px;max-width:900px;border-left:3px solid var(--accent);padding-left:40px}
+  .big-quote cite{display:block;font-size:.25em;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-top:32px;font-style:normal;font-weight:500}
+  .deal-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+  .deal-card{background:var(--surf-high);padding:48px 28px;text-align:center}
+  .dv{font-family:var(--font-display);font-size:clamp(36px,4vw,56px);font-weight:700;letter-spacing:-.035em;margin-bottom:10px;font-variant-numeric:tabular-nums}
+  .dl{font-family:var(--font-display);font-size:11px;letter-spacing:.22em;color:var(--muted);text-transform:uppercase;font-weight:500}
+  @media(max-width:1024px){.deal-grid{grid-template-columns:repeat(2,1fr)}}
+</style>
