@@ -3,7 +3,7 @@
 
 backend:
   name: github
-  repo: bemyfriends/bmf-site               # ← GitHub repo path. UPDATE AFTER PUSHING
+  repo: jennie-droid/bmf-site               # ← GitHub repo path. UPDATE AFTER PUSHING
   branch: main
   base_url: https://bmf-preview.vercel.app
   auth_endpoint: api/auth/github
