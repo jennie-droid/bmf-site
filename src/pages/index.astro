@@ -42,39 +42,46 @@ const kpi = Object.fromEntries(metrics.map((m) => [m.data.key, m.data]));
     </div>
   </section>
 
-  <!-- Brand Architecture -->
-  <section class="sec low">
+  <!-- Brand Architecture — Visual Brand Wall -->
+  <section class="sec low arch-wall-sec">
     <div class="container">
       <div class="sec-head">
         <span class="kicker">Brand Architecture</span>
         <h2>하나의 비전,<br/><em>여러 개의 브랜드.</em></h2>
-        <p>팬덤 비즈니스의 전 영역을 전문 브랜드로 운영합니다.</p>
+        <p>팬덤 비즈니스의 전 영역을 전문 브랜드로 운영합니다. 각 브랜드는 독립적으로 작동하며, 하나의 비전 아래 서로를 증폭시킵니다.</p>
       </div>
-      <div class="arch-col-grid">
-        <div class="arch-col">
-          <div class="col-head">Platform</div>
-          <div class="col-body">
-            {platformBrands.map((b) => (
-              <div class="arch-brand"><a href={b.data.link}><span class="name">{b.data.name}</span><span class="tag">{b.data.tag}</span></a></div>
-            ))}
-          </div>
-        </div>
-        <div class="arch-col">
-          <div class="col-head">Business</div>
-          <div class="col-body">
-            {businessBrands.map((b) => (
-              <div class={`arch-brand ${b.id.includes('bbd') ? 'bbd' : ''}`}><a href={b.data.link}><span class="name">{b.data.name}</span><span class="tag">{b.data.tag}</span></a></div>
-            ))}
-          </div>
-        </div>
-        <div class="arch-col">
-          <div class="col-head">Affiliates</div>
-          <div class="col-body">
-            {affiliateBrands.map((b) => (
-              <div class="arch-brand flag"><a href={b.data.link}><span class="name">{b.data.name}</span><span class="tag">{b.data.tag}</span></a></div>
-            ))}
-          </div>
-        </div>
+      <div class="brand-wall">
+        {brands.map((b, i) => {
+          const tier = b.data.tier === 'platform' ? 'Platform' : b.data.tier === 'business' ? 'Business' : 'Affiliate';
+          const primaryStat = b.data.stats?.[0];
+          const isNew = (b.data.launchYear ?? 0) >= 2026;
+          return (
+            <a class="brand-card" href={b.data.link} style={`--idx:${i}`} data-tier={b.data.tier}>
+              <div class="brand-card-bg"></div>
+              <div class="brand-card-inner">
+                <div class="brand-card-top">
+                  <span class="brand-tier">{tier}</span>
+                  {isNew && <span class="brand-new">★ NEW</span>}
+                </div>
+                <div class="brand-card-mid">
+                  <h3 class="brand-card-name">{b.data.name}</h3>
+                  <p class="brand-card-tag">{b.data.tag}</p>
+                </div>
+                <div class="brand-card-bot">
+                  {primaryStat ? (
+                    <div class="brand-card-stat">
+                      <b>{primaryStat.value}</b>
+                      <span>{primaryStat.label}</span>
+                    </div>
+                  ) : (
+                    <div class="brand-card-stat"><b>{b.data.launchYear ?? '—'}</b><span>Launch year</span></div>
+                  )}
+                  <span class="brand-card-arrow">→</span>
+                </div>
+              </div>
+            </a>
+          );
+        })}
       </div>
     </div>
   </section>
@@ -144,15 +151,89 @@ const kpi = Object.fromEntries(metrics.map((m) => [m.data.key, m.data]));
   .num .v{font-family:var(--font-display);font-size:clamp(44px,4.8vw,72px);font-weight:700;letter-spacing:-.04em;line-height:1;margin-bottom:12px;font-variant-numeric:tabular-nums}
   .num .v sub{font-size:.4em;vertical-align:super;font-weight:500;color:var(--muted);margin-left:4px;letter-spacing:0}
   .num .l{font-family:var(--font-display);font-size:11px;color:var(--muted);letter-spacing:.22em;text-transform:uppercase;font-weight:500}
-  .arch-col-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;align-items:stretch}
-  .arch-col{display:flex;flex-direction:column}
-  .col-head{font-family:var(--font-display);font-size:10px;letter-spacing:.32em;color:var(--muted);text-transform:uppercase;font-weight:500;margin-bottom:18px}
-  .col-body{background:var(--surf-high);padding:32px;flex:1}
-  .arch-brand{padding:14px 0;font-size:15px}
-  .arch-brand a{display:flex;justify-content:space-between;width:100%;align-items:center;color:inherit;text-decoration:none}
-  .arch-brand .name{font-weight:500;letter-spacing:-.01em}
-  .arch-brand .tag{font-family:var(--font-display);font-size:10px;color:var(--muted);letter-spacing:.2em;text-transform:uppercase;font-weight:500}
-  .arch-brand.flag .name{font-weight:700}
+  /* Brand Wall — Visual Grid */
+  .brand-wall{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:20px;
+    transition:opacity .3s ease;
+  }
+  .brand-wall:hover .brand-card:not(:hover){opacity:.38;filter:grayscale(.4)}
+  .brand-card{
+    position:relative;aspect-ratio:1/1;
+    background:var(--surf-high);overflow:hidden;
+    display:flex;flex-direction:column;
+    text-decoration:none;color:inherit;
+    transition:opacity .3s ease, transform .4s cubic-bezier(.2,.8,.2,1), filter .3s ease;
+  }
+  .brand-card:hover{transform:translateY(-4px)}
+  .brand-card-bg{
+    position:absolute;inset:0;z-index:0;
+    background:radial-gradient(circle at 30% 20%, rgba(255,255,255,.04) 0%, transparent 55%),
+               linear-gradient(135deg, var(--surf-high) 0%, var(--surf-highest) 100%);
+    transition:transform .8s ease;
+  }
+  .brand-card[data-tier="platform"] .brand-card-bg{
+    background:radial-gradient(circle at 30% 20%, rgba(255,255,255,.06) 0%, transparent 55%),
+               linear-gradient(135deg, #1c1c1c 0%, #2a2a2a 100%);
+  }
+  .brand-card[data-tier="business"] .brand-card-bg{
+    background:radial-gradient(circle at 70% 80%, rgba(255,90,0,.04) 0%, transparent 60%),
+               linear-gradient(135deg, #161616 0%, #252525 100%);
+  }
+  .brand-card[data-tier="affiliate"] .brand-card-bg{
+    background:radial-gradient(circle at 50% 50%, rgba(100,100,255,.04) 0%, transparent 60%),
+               linear-gradient(135deg, #141414 0%, #1f1f24 100%);
+  }
+  .brand-card:hover .brand-card-bg{transform:scale(1.04)}
+  .brand-card-inner{
+    position:relative;z-index:1;padding:24px;
+    display:flex;flex-direction:column;justify-content:space-between;
+    height:100%;width:100%;
+  }
+  .brand-card-top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+  .brand-tier{
+    font-family:var(--font-display);
+    font-size:10px;letter-spacing:.28em;text-transform:uppercase;
+    color:var(--muted);font-weight:600;
+  }
+  .brand-new{
+    font-family:var(--font-display);
+    font-size:9px;letter-spacing:.22em;text-transform:uppercase;
+    color:var(--accent);font-weight:700;
+    background:rgba(255,0,0,.08);padding:4px 8px;
+  }
+  .brand-card-mid{margin-top:auto;padding-top:40px}
+  .brand-card-name{
+    font-family:var(--font-display);
+    font-size:clamp(24px,2.4vw,34px);font-weight:700;
+    letter-spacing:-.03em;line-height:1;margin:0 0 8px;
+    color:var(--primary);
+  }
+  .brand-card-tag{
+    font-family:var(--font-body);
+    font-size:13px;line-height:1.5;margin:0;
+    color:var(--secondary);
+    max-width:90%;
+  }
+  .brand-card-bot{
+    display:flex;justify-content:space-between;align-items:flex-end;
+    margin-top:24px;padding-top:16px;
+    border-top:1px solid rgba(255,255,255,.08);
+  }
+  .brand-card-stat b{
+    display:block;font-family:var(--font-display);
+    font-size:20px;font-weight:700;letter-spacing:-.02em;
+    color:var(--primary);font-variant-numeric:tabular-nums;
+  }
+  .brand-card-stat span{
+    font-family:var(--font-display);
+    font-size:9.5px;letter-spacing:.22em;text-transform:uppercase;
+    color:var(--muted);font-weight:500;
+  }
+  .brand-card-arrow{
+    font-size:20px;color:var(--muted);font-weight:300;
+    transition:transform .3s ease, color .3s ease;
+  }
+  .brand-card:hover .brand-card-arrow{transform:translateX(6px);color:var(--primary)}
   .news-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
   .inv-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:20px;max-width:1200px;margin:0 auto 80px}
   .inv-chip.all{display:flex;align-items:center;justify-content:center;background:var(--surf-high);padding:32px 20px;aspect-ratio:16/9;font-family:var(--font-display);font-size:12px;letter-spacing:.15em;text-transform:uppercase;color:var(--muted);font-weight:500;transition:background .24s ease}
@@ -166,10 +247,16 @@ const kpi = Object.fromEntries(metrics.map((m) => [m.data.key, m.data]));
   .cta-btn.primary{background:var(--primary);color:var(--on-primary)}
   .cta-btn.primary:hover{background:#f0f0f0;transform:translateY(-2px)}
   .cta-btn .label{line-height:1.3}
+  @media(max-width:1200px){
+    .brand-wall{grid-template-columns:repeat(2,1fr)}
+  }
   @media(max-width:1024px){
-    .numbers,.arch-col-grid{grid-template-columns:repeat(2,1fr)}
+    .numbers{grid-template-columns:repeat(2,1fr)}
     .news-grid{grid-template-columns:1fr}
     .inv-grid,.cta-grid{grid-template-columns:repeat(2,1fr)}
     .cta-btn{aspect-ratio:auto;padding:32px 16px}
+  }
+  @media(max-width:640px){
+    .brand-wall{grid-template-columns:1fr}
   }
 </style>
