@@ -68,17 +68,26 @@ const partners = defineCollection({
   }),
 });
 
+const newsSchema = z.object({
+  title: z.string(),
+  date: z.coerce.date(),
+  category: z.enum(['ma', 'product', 'partnership', 'global', 'investment', 'press', 'etc']),
+  excerpt: z.string(),
+  image: z.string().optional(),
+  featured: z.boolean().default(false),
+  link: z.string().optional(),
+  sourceUrl: z.string().optional(),
+  originalId: z.number().optional(),
+});
+
 const news = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/news' }),
-  schema: z.object({
-    title: z.string(),
-    date: z.coerce.date(),
-    category: z.enum(['ma', 'product', 'partnership', 'global', 'investment', 'press', 'etc']),
-    excerpt: z.string(),
-    image: z.string().optional(),
-    featured: z.boolean().default(false),
-    link: z.string().optional(),
-  }),
+  schema: newsSchema,
+});
+
+const newsEn = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/news-en' }),
+  schema: newsSchema,
 });
 
 const jobs = defineCollection({
@@ -186,6 +195,7 @@ export const collections = {
   offices,
   partners,
   news,
+  'news-en': newsEn,
   jobs,
   investors,
   'funding-rounds': fundingRounds,

@@ -65,6 +65,43 @@ collections:
       - { name: image, label: 'Cover Image', widget: image, required: false }
       - { name: featured, label: 'Featured', widget: boolean, default: false }
       - { name: link, label: 'External Link', widget: string, required: false }
+      - { name: sourceUrl, label: 'Source URL (legacy)', widget: string, required: false }
+      - { name: originalId, label: 'Original ID', widget: number, required: false }
+      - { name: body, label: 'Body', widget: markdown, required: false }
+
+  # ─── Newsroom (English) ─────────────────────────────────────────────
+  - name: news-en
+    label: '📰 Newsroom (English)'
+    label_singular: 'Article (EN)'
+    folder: src/content/news-en
+    create: true
+    delete: true
+    slug: '{{year}}-{{slug}}'
+    identifier_field: title
+    summary: '{{title}} · {{date | date("YYYY-MM-DD")}}'
+    sortable_fields: [date, title]
+    view_groups:
+      - { label: Category, field: category }
+    fields:
+      - { name: title, label: 'Title (English)', widget: string }
+      - { name: date, label: 'Publish Date', widget: datetime }
+      - name: category
+        label: 'Category'
+        widget: select
+        options:
+          - { label: 'M&A', value: ma }
+          - { label: 'Product', value: product }
+          - { label: 'Partnership', value: partnership }
+          - { label: 'Global', value: global }
+          - { label: 'Investment', value: investment }
+          - { label: 'Press', value: press }
+          - { label: 'Etc', value: etc }
+      - { name: excerpt, label: 'Excerpt', widget: text }
+      - { name: image, label: 'Cover Image', widget: image, required: false }
+      - { name: featured, label: 'Featured', widget: boolean, default: false }
+      - { name: link, label: 'External Link', widget: string, required: false }
+      - { name: sourceUrl, label: 'Source URL (legacy)', widget: string, required: false }
+      - { name: originalId, label: 'Original ID', widget: number, required: false }
       - { name: body, label: 'Body', widget: markdown, required: false }
 
   # ─── Jobs ───────────────────────────────────────────────────────────
