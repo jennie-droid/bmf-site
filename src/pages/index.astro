@@ -16,6 +16,10 @@ const news = (await getCollection('news'))
   .sort((a, b) => b.data.date.getTime() - a.data.date.getTime())
   .slice(0, 4);
 
+const cases = (await getCollection('case-studies'))
+  .filter((c) => c.data.featured)
+  .sort((a, b) => a.data.order - b.data.order);
+
 const investors = (await getCollection('investors')).sort((a, b) => a.data.order - b.data.order);
 
 const metrics = await getCollection('metrics');
@@ -78,6 +82,54 @@ const kpi = Object.fromEntries(metrics.map((m) => [m.data.key, m.data]));
                   )}
                   <span class="brand-card-arrow">→</span>
                 </div>
+              </div>
+            </a>
+          );
+        })}
+      </div>
+    </div>
+  </section>
+
+  <!-- Case Studies — Featured IP success stories -->
+  <section class="sec cases-sec">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Success Stories</span>
+        <h2>팬덤 비즈니스가<br/><em>만드는 결과.</em></h2>
+        <p>글로벌 IP 가 b.stage 로 이뤄낸 실제 성과를 소개합니다.</p>
+      </div>
+      <div class="cases-grid">
+        {cases.map((c, i) => {
+          const catLabel = { kpop: 'K-POP', esports: 'E-Sports', sports: 'Sports', entertainment: 'Entertainment', brand: 'Brand', actor: 'Actor', creator: 'Creator' }[c.data.category] ?? c.data.category;
+          return (
+            <a class="case-card" href={c.data.link ?? '/partners'} style={`--idx:${i}`}>
+              <div class="case-img" style={c.data.heroImage ? `background-image:url('${c.data.heroImage}')` : ''}></div>
+              <div class="case-body">
+                <div class="case-meta">
+                  <span class="case-cat">{catLabel}</span>
+                  {c.data.launchedAt && (
+                    <span class="case-date">{new Intl.DateTimeFormat('en-US', { year: 'numeric', month: 'short' }).format(c.data.launchedAt)}</span>
+                  )}
+                </div>
+                <h3 class="case-name">{c.data.name}</h3>
+                <p class="case-tagline">{c.data.tagline}</p>
+                {c.data.highlights && c.data.highlights.length > 0 && (
+                  <div class="case-highlights">
+                    {c.data.highlights.slice(0, 3).map((h) => (
+                      <div class="hl">
+                        <b>{h.value}</b>
+                        <span>{h.label}</span>
+                      </div>
+                    ))}
+                  </div>
+                )}
+                {c.data.quote && (
+                  <blockquote class="case-quote">
+                    <span>"{c.data.quote}"</span>
+                    {c.data.quoteAttrib && <cite>{c.data.quoteAttrib}</cite>}
+                  </blockquote>
+                )}
+                <span class="case-cta">View story <em>→</em></span>
               </div>
             </a>
           );
@@ -264,6 +316,92 @@ const kpi = Object.fromEntries(metrics.map((m) => [m.data.key, m.data]));
   }
   .brand-card:hover .brand-card-arrow{transform:translateX(6px);color:var(--primary)}
   .news-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
+  /* Case Studies */
+  .cases-sec{padding-top:140px;padding-bottom:140px}
+  .cases-grid{
+    display:grid;grid-template-columns:repeat(2,1fr);gap:28px;
+  }
+  .case-card{
+    position:relative;display:grid;grid-template-rows:auto 1fr;
+    background:var(--surf-high);overflow:hidden;
+    text-decoration:none;color:inherit;
+    transition:background .3s ease, transform .3s ease;
+  }
+  .case-card:hover{background:var(--surf-highest);transform:translateY(-4px)}
+  .case-img{
+    aspect-ratio:16/10;width:100%;
+    background:var(--surf-base) center/cover no-repeat;
+    position:relative;
+    transition:transform .8s ease;
+  }
+  .case-img::after{
+    content:'';position:absolute;inset:0;
+    background:linear-gradient(180deg,rgba(0,0,0,0) 40%,rgba(0,0,0,.55) 100%);
+  }
+  .case-card:hover .case-img{transform:scale(1.04)}
+  .case-body{padding:40px 36px 36px;display:flex;flex-direction:column;gap:14px}
+  .case-meta{display:flex;gap:14px;align-items:center}
+  .case-cat{
+    font-family:var(--font-display);
+    font-size:10px;letter-spacing:.28em;text-transform:uppercase;
+    color:var(--accent);font-weight:700;
+    padding:4px 10px;background:rgba(255,0,0,.08);
+  }
+  .case-date{
+    font-family:var(--font-display);
+    font-size:11px;letter-spacing:.2em;text-transform:uppercase;
+    color:var(--muted);font-weight:500;
+  }
+  .case-name{
+    font-family:var(--font-display);
+    font-size:clamp(32px,3.2vw,48px);font-weight:700;
+    letter-spacing:-.035em;line-height:1;margin:0;
+    color:var(--primary);
+  }
+  .case-tagline{
+    font-family:var(--font-body);
+    font-size:16px;line-height:1.55;margin:0;
+    color:var(--secondary);
+  }
+  .case-highlights{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:16px;
+    margin-top:8px;padding-top:20px;
+    border-top:1px solid rgba(255,255,255,.08);
+  }
+  .hl b{
+    display:block;font-family:var(--font-display);
+    font-size:clamp(20px,1.7vw,24px);font-weight:700;
+    letter-spacing:-.02em;color:var(--primary);
+    font-variant-numeric:tabular-nums;
+  }
+  .hl span{
+    font-family:var(--font-display);
+    font-size:9.5px;letter-spacing:.22em;text-transform:uppercase;
+    color:var(--muted);font-weight:500;margin-top:4px;display:block;
+  }
+  .case-quote{
+    margin:8px 0 0;padding:16px 0 0;
+    border-top:1px solid rgba(255,255,255,.08);
+    font-style:italic;
+  }
+  .case-quote span{
+    font-size:14px;line-height:1.55;color:var(--secondary);display:block;
+  }
+  .case-quote cite{
+    font-style:normal;display:block;margin-top:8px;
+    font-family:var(--font-display);font-size:10px;letter-spacing:.22em;
+    text-transform:uppercase;color:var(--muted);font-weight:500;
+  }
+  .case-cta{
+    margin-top:auto;padding-top:14px;
+    font-family:var(--font-display);font-size:12px;
+    letter-spacing:.15em;text-transform:uppercase;
+    color:var(--primary);font-weight:600;
+    display:inline-flex;align-items:center;gap:8px;
+  }
+  .case-cta em{font-style:normal;transition:transform .24s ease}
+  .case-card:hover .case-cta em{transform:translateX(6px)}
+
   /* Investor logo chips */
   .inv-logos{
     display:grid;grid-template-columns:repeat(5,1fr);gap:14px;
@@ -361,11 +499,13 @@ const kpi = Object.fromEntries(metrics.map((m) => [m.data.key, m.data]));
   }
   @media(max-width:1024px){
     .numbers{grid-template-columns:repeat(2,1fr)}
-    .news-grid{grid-template-columns:1fr}
+    .news-grid,.cases-grid{grid-template-columns:1fr}
     .inv-logos{grid-template-columns:repeat(3,1fr)}
     .cta-grid-3{grid-template-columns:1fr}
     .cta-card{min-height:auto;padding:32px}
     .cta-card-arrow{top:36px;right:28px}
+    .case-body{padding:28px 24px 24px}
+    .case-highlights{grid-template-columns:repeat(3,1fr);gap:12px}
   }
   @media(max-width:640px){
     .brand-wall{grid-template-columns:1fr}

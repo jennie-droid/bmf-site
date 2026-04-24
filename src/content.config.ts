@@ -189,6 +189,23 @@ const pages = defineCollection({
   }),
 });
 
+const caseStudies = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/case-studies' }),
+  schema: z.object({
+    name: z.string(),
+    tagline: z.string(),
+    category: z.enum(['kpop', 'esports', 'sports', 'entertainment', 'brand', 'actor', 'creator']),
+    heroImage: z.string().optional(),
+    launchedAt: z.coerce.date().optional(),
+    highlights: z.array(z.object({ label: z.string(), value: z.string() })).default([]),
+    quote: z.string().optional(),
+    quoteAttrib: z.string().optional(),
+    link: z.string().optional(),
+    featured: z.boolean().default(false),
+    order: z.number().default(100),
+  }),
+});
+
 export const collections = {
   brands,
   leaders,
@@ -204,4 +221,5 @@ export const collections = {
   'business-units': businessUnits,
   metrics,
   pages,
+  'case-studies': caseStudies,
 };

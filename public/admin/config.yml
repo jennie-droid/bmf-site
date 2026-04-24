@@ -380,6 +380,38 @@ collections:
       - { name: yoyChange, label: 'YoY Change (%)', widget: number, required: false }
       - { name: updatedAt, label: 'Updated At', widget: datetime, required: false }
 
+  # ─── Case Studies ───────────────────────────────────────────────────
+  - name: case-studies
+    label: '🏆 Case Studies'
+    label_singular: 'Case Study'
+    folder: src/content/case-studies
+    create: true
+    delete: true
+    slug: '{{slug}}'
+    identifier_field: name
+    summary: '{{name}} · {{category}}'
+    fields:
+      - { name: name, label: 'IP Name', widget: string }
+      - { name: tagline, label: 'Tagline', widget: string }
+      - name: category
+        label: 'Category'
+        widget: select
+        options: [kpop, esports, sports, entertainment, brand, actor, creator]
+      - { name: heroImage, label: 'Hero Image', widget: image, required: false }
+      - { name: launchedAt, label: 'Launched At', widget: datetime, required: false }
+      - name: highlights
+        label: 'Highlights (up to 3)'
+        widget: list
+        fields:
+          - { name: label, label: 'Label', widget: string }
+          - { name: value, label: 'Value', widget: string }
+      - { name: quote, label: 'Quote', widget: text, required: false }
+      - { name: quoteAttrib, label: 'Quote Attribution', widget: string, required: false }
+      - { name: link, label: 'Story Link', widget: string, required: false }
+      - { name: featured, label: 'Featured on Homepage', widget: boolean, default: true }
+      - { name: order, label: 'Order', widget: number, default: 100 }
+      - { name: body, label: 'Body', widget: markdown, required: false }
+
   # ─── Pages (Long-form) ──────────────────────────────────────────────
   - name: pages
     label: '📝 Pages'
