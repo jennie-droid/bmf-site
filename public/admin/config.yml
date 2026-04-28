@@ -34,6 +34,32 @@ i18n:
   default_locale: ko
 
 collections:
+  # ─── UI Copy Dictionary (Page UX Writing) ──────────────────────────
+  # All page-level text (titles, descriptions, CTAs) lives here.
+  # Edit one file per page to update all copy at once.
+  - name: ui
+    label: '✏️ UI Copy / 페이지 텍스트'
+    label_singular: 'Page UI'
+    folder: src/content/ui
+    create: true
+    delete: false
+    slug: '{{page}}'
+    identifier_field: label
+    summary: '{{label}}'
+    fields:
+      - { name: page, label: 'Page Slug', widget: string }
+      - { name: label, label: 'Display Label', widget: string }
+      - name: sections
+        label: 'Sections (각 섹션의 모든 UX 텍스트)'
+        widget: object
+        types:
+          - name: object
+            widget: object
+            fields:
+              - { name: _hint, label: 'Hint', widget: string, required: false }
+        # Use raw object widget — schema is flexible per page
+        # Editors can directly edit nested keys via Sveltia's nested object editor
+
   # ─── Newsroom ──────────────────────────────────────────────────────
   - name: news
     label: '📰 Newsroom'

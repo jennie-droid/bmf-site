@@ -5,7 +5,11 @@ import Marquee from '../components/Marquee.astro';
 import BrandCard from '../components/BrandCard.astro';
 import NewsCard from '../components/NewsCard.astro';
 import InvestorChip from '../components/InvestorChip.astro';
-import { getCollection } from 'astro:content';
+import { getCollection, getEntry } from 'astro:content';
+
+// Centralized UX writing — edit src/content/ui/home.md to update all copy
+const homeUI = await getEntry('ui', 'home');
+const ui = homeUI.data.sections;
 
 const brands = (await getCollection('brands')).sort((a, b) => a.data.order - b.data.order);
 const platformBrands = brands.filter((b) => b.data.tier === 'platform');
@@ -27,15 +31,26 @@ const kpi = Object.fromEntries(metrics.map((m) => [m.data.key, m.data]));
 ---
 
 <BaseLayout title="bemyfriends — Global Fandom Business Group" active="home">
-  <Hero />
-  <Marquee />
+  <Hero
+    eyebrow={ui.hero.eyebrow}
+    vol={ui.hero.vol}
+    location={ui.hero.location}
+    heroImage={ui.hero.image}
+    metabarIssue={ui.hero.metabar.issue}
+    metabarStats={ui.hero.metabar.stats}
+    metabarBrands={ui.hero.metabar.brands}
+    imageMetaTitle={ui.hero.imageMeta.title}
+    imageMetaSubtitle={ui.hero.imageMeta.subtitle}
+    scrollLabel={ui.hero.scrollLabel}
+  />
+  <Marquee text={ui.marquee.text} />
 
   <!-- Who we are -->
   <section class="sec">
     <div class="container">
       <div class="sec-head">
-        <span class="kicker">Who we are</span>
-        <h2>팬이 있는 곳에<br/><em>비즈니스가 있습니다.</em></h2>
+        <span class="kicker">{ui.who.kicker}</span>
+        <h2>{ui.who.titleLine1}<br/><em>{ui.who.titleLine2}</em></h2>
       </div>
       <div class="numbers">
         <div class="num"><div class="v">{kpi['total-ips']?.value ?? '—'}</div><div class="l">Global IPs</div></div>
@@ -50,9 +65,9 @@ const kpi = Object.fromEntries(metrics.map((m) => [m.data.key, m.data]));
   <section class="sec low arch-wall-sec">
     <div class="container">
       <div class="sec-head">
-        <span class="kicker">Brand Architecture</span>
-        <h2>하나의 비전,<br/><em>여러 개의 브랜드.</em></h2>
-        <p>팬덤 비즈니스의 전 영역을 전문 브랜드로 운영합니다. 각 브랜드는 독립적으로 작동하며, 하나의 비전 아래 서로를 증폭시킵니다.</p>
+        <span class="kicker">{ui.brandArch.kicker}</span>
+        <h2>{ui.brandArch.titleLine1}<br/><em>{ui.brandArch.titleLine2}</em></h2>
+        <p>{ui.brandArch.description}</p>
       </div>
       <div class="brand-wall">
         {brands.map((b, i) => {
@@ -94,9 +109,9 @@ const kpi = Object.fromEntries(metrics.map((m) => [m.data.key, m.data]));
   <section class="sec cases-sec">
     <div class="container">
       <div class="sec-head">
-        <span class="kicker">Success Stories</span>
-        <h2>팬덤 비즈니스가<br/><em>만드는 결과.</em></h2>
-        <p>글로벌 IP 가 b.stage 로 이뤄낸 실제 성과를 소개합니다.</p>
+        <span class="kicker">{ui.cases.kicker}</span>
+        <h2>{ui.cases.titleLine1}<br/><em>{ui.cases.titleLine2}</em></h2>
+        <p>{ui.cases.description}</p>
       </div>
       <div class="cases-grid">
         {cases.map((c, i) => {
@@ -129,7 +144,7 @@ const kpi = Object.fromEntries(metrics.map((m) => [m.data.key, m.data]));
                     {c.data.quoteAttrib && <cite>{c.data.quoteAttrib}</cite>}
                   </blockquote>
                 )}
-                <span class="case-cta">View story <em>→</em></span>
+                <span class="case-cta">{ui.cases.ctaLabel} <em>→</em></span>
               </div>
             </a>
           );
@@ -142,8 +157,8 @@ const kpi = Object.fromEntries(metrics.map((m) => [m.data.key, m.data]));
   <section class="sec">
     <div class="container">
       <div class="sec-head">
-        <span class="kicker">Newsroom</span>
-        <h2>최신 소식.</h2>
+        <span class="kicker">{ui.newsroom.kicker}</span>
+        <h2>{ui.newsroom.title}</h2>
       </div>
       <div class="news-grid">
         {news.map((n) => (
@@ -158,7 +173,7 @@ const kpi = Object.fromEntries(metrics.map((m) => [m.data.key, m.data]));
           />
         ))}
       </div>
-      <div style="text-align:center;margin-top:72px"><a class="btn-outline" href="/newsroom">모든 소식 보기</a></div>
+      <div style="text-align:center;margin-top:72px"><a class="btn-outline" href="/newsroom">{ui.newsroom.ctaLabel}</a></div>
     </div>
   </section>
 
@@ -166,9 +181,9 @@ const kpi = Object.fromEntries(metrics.map((m) => [m.data.key, m.data]));
   <section class="sec low finale-section">
     <div class="container">
       <div class="sec-head" style="text-align:center;margin:0 auto 48px">
-        <span class="kicker">Our Investors</span>
-        <h2 style="margin:24px auto 0">함께 만들어가는 <em>파트너.</em></h2>
-        <p style="margin:24px auto 0;max-width:56ch;color:var(--muted)">Seed 부터 Series C 까지 — 글로벌 팬덤 비즈니스 유일 기업을 지원합니다.</p>
+        <span class="kicker">{ui.finale.investors.kicker}</span>
+        <h2 style="margin:24px auto 0">{ui.finale.investors.titleLine1} <em>{ui.finale.investors.titleLine2}</em></h2>
+        <p style="margin:24px auto 0;max-width:56ch;color:var(--muted)">{ui.finale.investors.description}</p>
       </div>
       <div class="inv-logos">
         {investors.map((inv) => (
@@ -180,38 +195,39 @@ const kpi = Object.fromEntries(metrics.map((m) => [m.data.key, m.data]));
             )}
           </div>
         ))}
-        <a href="/investors" class="inv-logo-chip all">View all<br/><span>→</span></a>
+        <a href="/investors" class="inv-logo-chip all">{ui.finale.investors.viewAllLabel}<br/><span>→</span></a>
       </div>
 
       <div class="cta-final">
         <div class="cta-headline-row">
-          <span class="kicker">Get in touch</span>
-          <h2>Want to partner <em>with us?</em></h2>
-          <p>파트너십, 투자, IR, 보도 문의 — 어떤 주제든 담당자가 빠르게 응답합니다.</p>
+          <span class="kicker">{ui.finale.cta.kicker}</span>
+          <h2>{ui.finale.cta.titleLine1} <em>{ui.finale.cta.titleLine2}</em></h2>
+          <p>{ui.finale.cta.description}</p>
         </div>
         <div class="cta-grid-3">
-          <a class="cta-card primary" href="/contact">
-            <div class="cta-card-label">Launch a b.stage</div>
-            <div class="cta-card-desc">팬덤 플랫폼 구축 · IP 파트너 문의</div>
+          <a class="cta-card primary" href={ui.finale.cta.primary.href}>
+            <div class="cta-card-label">{ui.finale.cta.primary.label}</div>
+            <div class="cta-card-desc">{ui.finale.cta.primary.description}</div>
             <div class="cta-card-arrow">→</div>
           </a>
-          <a class="cta-card" href="/partners">
-            <div class="cta-card-label">Partnership</div>
-            <div class="cta-card-desc">전략적 제휴 · MOU · 콜라보레이션</div>
+          <a class="cta-card" href={ui.finale.cta.secondary1.href}>
+            <div class="cta-card-label">{ui.finale.cta.secondary1.label}</div>
+            <div class="cta-card-desc">{ui.finale.cta.secondary1.description}</div>
             <div class="cta-card-arrow">→</div>
           </a>
-          <a class="cta-card" href="/ir-room">
-            <div class="cta-card-label">Investor Relations</div>
-            <div class="cta-card-desc">Series C · IR 자료 요청 · 재무 문의</div>
+          <a class="cta-card" href={ui.finale.cta.secondary2.href}>
+            <div class="cta-card-label">{ui.finale.cta.secondary2.label}</div>
+            <div class="cta-card-desc">{ui.finale.cta.secondary2.description}</div>
             <div class="cta-card-arrow">→</div>
           </a>
         </div>
         <div class="cta-footnote">
-          <a href="/newsroom">Press inquiry</a>
-          <span>·</span>
-          <a href="/contact">General inquiry</a>
-          <span>·</span>
-          <a href="/careers">Careers</a>
+          {ui.finale.cta.footnote.map((link, i) => (
+            <>
+              {i > 0 && <span>·</span>}
+              <a href={link.href}>{link.label}</a>
+            </>
+          ))}
         </div>
       </div>
     </div>

@@ -1,7 +1,10 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import JobRow from '../components/JobRow.astro';
-import { getCollection } from 'astro:content';
+import { getCollection, getEntry } from 'astro:content';
+
+const uiEntry = await getEntry('ui', 'careers');
+const ui = uiEntry.data.sections;
 
 const jobs = (await getCollection('jobs'))
   .filter((j) => j.data.isActive)
@@ -13,30 +16,30 @@ const locations = Array.from(new Set(jobs.map((j) => j.data.location)));
 
 <BaseLayout title="Careers — bemyfriends" active="careers">
   <section class="page-hero">
-    <div class="page-hero-bg" style="background-image:url('/uploads/hero/bmf-shot004.jpg')"></div>
+    <div class="page-hero-bg" style={`background-image:url('${ui.hero.image}')`}></div>
     <div class="page-hero-content container">
-      <div class="breadcrumb"><a href="/">Home</a><span>/</span><span>Careers</span></div>
-      <h1>Join the Fandom<br/>Business Group.</h1>
-      <p class="sub">함께 성장할 동료를 찾고 있습니다.</p>
+      <div class="breadcrumb"><a href="/">Home</a><span>/</span><span>{ui.hero.breadcrumb}</span></div>
+      <h1>{ui.hero.titleLine1}<br/>{ui.hero.titleLine2}</h1>
+      <p class="sub">{ui.hero.subtitle}</p>
     </div>
   </section>
 
   <section class="sec">
     <div class="container">
       <div class="sec-head">
-        <span class="kicker">Open Positions</span>
-        <h2>Current Openings ({jobs.length})</h2>
+        <span class="kicker">{ui.jobs.kicker}</span>
+        <h2>{ui.jobs.titlePrefix} ({jobs.length})</h2>
       </div>
 
       <div class="filter-bar">
         <div class="filter-group">
-          <span class="filter-label">Team</span>
-          <button class="filter-chip active" data-team="all">All</button>
+          <span class="filter-label">{ui.jobs.teamFilterLabel}</span>
+          <button class="filter-chip active" data-team="all">{ui.jobs.allLabel}</button>
           {teams.map((t) => <button class="filter-chip" data-team={t}>{t}</button>)}
         </div>
         <div class="filter-group">
-          <span class="filter-label">Location</span>
-          <button class="filter-chip active" data-loc="all">All</button>
+          <span class="filter-label">{ui.jobs.locationFilterLabel}</span>
+          <button class="filter-chip active" data-loc="all">{ui.jobs.allLabel}</button>
           {locations.map((l) => <button class="filter-chip" data-loc={l}>{l}</button>)}
         </div>
       </div>

@@ -1,7 +1,10 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import InvestorChip from '../components/InvestorChip.astro';
-import { getCollection } from 'astro:content';
+import { getCollection, getEntry } from 'astro:content';
+
+const uiEntry = await getEntry('ui', 'investors');
+const ui = uiEntry.data.sections;
 
 const investors = (await getCollection('investors')).sort((a, b) => a.data.order - b.data.order);
 const rounds = (await getCollection('funding-rounds')).sort((a, b) => a.data.year - b.data.year);
@@ -9,19 +12,19 @@ const rounds = (await getCollection('funding-rounds')).sort((a, b) => a.data.yea
 
 <BaseLayout title="Investors — bemyfriends" active="investors">
   <section class="page-hero">
-    <div class="page-hero-bg" style="background-image:url('/uploads/hero/bmf-shot002.jpg')"></div>
+    <div class="page-hero-bg" style={`background-image:url('${ui.hero.image}')`}></div>
     <div class="page-hero-content container">
-      <div class="breadcrumb"><a href="/">Home</a><span>/</span><span>Investors</span></div>
-      <h1>Our Investors.</h1>
-      <p class="sub">Seed 부터 Series C 까지 — 글로벌 팬덤 비즈니스 유일 기업을 함께 만들어가는 파트너.</p>
+      <div class="breadcrumb"><a href="/">Home</a><span>/</span><span>{ui.hero.breadcrumb}</span></div>
+      <h1>{ui.hero.title}</h1>
+      <p class="sub">{ui.hero.subtitle}</p>
     </div>
   </section>
 
   <section class="sec">
     <div class="container">
       <div class="sec-head">
-        <span class="kicker">Our Partners</span>
-        <h2>Growth · Strategic · Early.</h2>
+        <span class="kicker">{ui.partners.kicker}</span>
+        <h2>{ui.partners.title}</h2>
       </div>
       <div class="inv-grid">
         {investors.map((inv) => (
@@ -34,16 +37,16 @@ const rounds = (await getCollection('funding-rounds')).sort((a, b) => a.data.yea
   <section class="sec low">
     <div class="container">
       <div class="sec-head">
-        <span class="kicker">Funding History</span>
-        <h2>누적 투자 유치.</h2>
+        <span class="kicker">{ui.funding.kicker}</span>
+        <h2>{ui.funding.title}</h2>
       </div>
       <div class="rounds-table">
         <div class="round-row head">
-          <div>Year</div>
-          <div>Round</div>
-          <div>Amount</div>
-          <div>Description</div>
-          <div>Status</div>
+          <div>{ui.funding.columns.year}</div>
+          <div>{ui.funding.columns.round}</div>
+          <div>{ui.funding.columns.amount}</div>
+          <div>{ui.funding.columns.description}</div>
+          <div>{ui.funding.columns.status}</div>
         </div>
         {rounds.map((r) => (
           <div class={`round-row ${r.data.status}`}>
@@ -53,7 +56,7 @@ const rounds = (await getCollection('funding-rounds')).sort((a, b) => a.data.yea
             <div class="desc">{r.data.description}</div>
             <div class="status">
               <span class={`status-dot ${r.data.status}`}></span>
-              {r.data.status === 'active' ? 'Active' : 'Closed'}
+              {r.data.status === 'active' ? ui.funding.statusActive : ui.funding.statusClosed}
             </div>
           </div>
         ))}

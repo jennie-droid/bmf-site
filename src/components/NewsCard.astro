@@ -22,7 +22,11 @@ const catLabel: Record<string, string> = {
 ---
 
 <a class={featured ? 'news-feat' : 'news-item'} href={href}>
-  {image && <div class="news-img" style={`background-image:url('${image}')`}></div>}
+  {image && (
+    <div class="news-img">
+      <img src={image} alt={title} loading="lazy" />
+    </div>
+  )}
   <div class="news-body">
     <div class="news-meta">
       <span class="cat">{catLabel[category] ?? category}</span>
@@ -37,8 +41,21 @@ const catLabel: Record<string, string> = {
   .news-item,.news-feat{display:flex;flex-direction:column;background:var(--surf-high);overflow:hidden;transition:transform .3s ease, background .3s ease;text-decoration:none;color:inherit}
   .news-item:hover,.news-feat:hover{transform:translateY(-3px);background:var(--surf-highest)}
   .news-feat{grid-column:span 2;display:grid;grid-template-columns:1.2fr 1fr;gap:0;min-height:360px}
-  .news-img{background-size:cover;background-position:center;min-height:240px}
-  .news-feat .news-img{min-height:100%}
+  .news-img{
+    position:relative;width:100%;
+    aspect-ratio:16/10;
+    background:#0a0a0a;
+    display:flex;align-items:center;justify-content:center;
+    overflow:hidden;
+  }
+  .news-img img{
+    width:100%;height:100%;
+    object-fit:contain;object-position:center;
+    transition:transform .6s cubic-bezier(.2,.8,.2,1);
+    padding:6%;
+  }
+  .news-item:hover .news-img img,.news-feat:hover .news-img img{transform:scale(1.04)}
+  .news-feat .news-img{aspect-ratio:auto;min-height:100%}
   .news-body{padding:28px;display:flex;flex-direction:column;gap:16px}
   .news-feat .news-body{padding:40px;justify-content:center}
   .news-meta{display:flex;gap:14px;align-items:center}

@@ -1,16 +1,31 @@
 ---
+interface MetaStats { bold1?: string; text1?: string; bold2?: string; text2?: string }
 interface Props {
   eyebrow?: string;
   vol?: string;
   location?: string;
   heroImage?: string;
+  metabarIssue?: string;
+  metabarStats?: MetaStats;
+  metabarBrands?: string;
+  imageMetaTitle?: string;
+  imageMetaSubtitle?: string;
+  scrollLabel?: string;
 }
 const {
   eyebrow = 'Global Fandom Business Group · Est. 2018',
   vol = 'Vol. 01',
   location = 'Seoul · 2026',
-  heroImage = '/uploads/hero/bmf-shot001.jpg',
+  heroImage = '/uploads/sections/home/hero.jpg',
+  metabarIssue = 'Issue No. 01 — The Curator',
+  metabarStats = { bold1: '350+', text1: 'Global IPs', bold2: '230', text2: 'Countries' },
+  metabarBrands = 'b.stage · BBD · Commerce',
+  imageMetaTitle = 'Issue No. 01 — The Curator',
+  imageMetaSubtitle = 'Fandom · Business · Global',
+  scrollLabel = 'Scroll',
 } = Astro.props;
+
+const issueParts = metabarIssue.split('—').map((s) => s.trim());
 ---
 
 <section class="hero">
@@ -27,18 +42,18 @@ const {
       <span class="line"><span class="mask"><span class="inner">Of It<span class="accent">.</span></span></span></span>
     </h1>
     <div class="hero-metabar">
-      <span>Issue No. 01 <span class="dash">—</span> <span class="val">The Curator</span></span>
-      <span><span class="val">350+</span> Global IPs <span class="dash">·</span> <span class="val">230</span> Countries</span>
-      <span>b.stage <span class="dash">·</span> BBD <span class="dash">·</span> Commerce</span>
+      <span>{issueParts[0]} {issueParts[1] && <><span class="dash">—</span> <span class="val">{issueParts[1]}</span></>}</span>
+      <span><span class="val">{metabarStats.bold1}</span> {metabarStats.text1} <span class="dash">·</span> <span class="val">{metabarStats.bold2}</span> {metabarStats.text2}</span>
+      <span>{metabarBrands}</span>
     </div>
     <div class="hero-image" style={`--hero-img:url('${heroImage}')`}>
       <div class="hero-image-meta">
-        <span>Issue No. 01 — The Curator</span>
-        <span>Fandom · Business · Global</span>
+        <span>{imageMetaTitle}</span>
+        <span>{imageMetaSubtitle}</span>
       </div>
     </div>
   </div>
-  <div class="hero-scroll"><span class="tick"></span>Scroll</div>
+  <div class="hero-scroll"><span class="tick"></span>{scrollLabel}</div>
 </section>
 
 <style>

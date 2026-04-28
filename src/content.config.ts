@@ -189,6 +189,17 @@ const pages = defineCollection({
   }),
 });
 
+// UI Copy Dictionary — page-level UX writing (titles, descriptions, CTAs)
+// One file per page. Section image slots referenced by convention path.
+const ui = defineCollection({
+  loader: glob({ pattern: '**/*.{yml,yaml,md}', base: './src/content/ui' }),
+  schema: z.object({
+    page: z.string(),
+    label: z.string().optional(),
+    sections: z.record(z.any()),
+  }),
+});
+
 const caseStudies = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/case-studies' }),
   schema: z.object({
@@ -221,5 +232,6 @@ export const collections = {
   'business-units': businessUnits,
   metrics,
   pages,
+  ui,
   'case-studies': caseStudies,
 };

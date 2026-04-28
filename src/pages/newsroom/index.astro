@@ -1,26 +1,26 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import NewsCard from '../../components/NewsCard.astro';
-import { getCollection } from 'astro:content';
+import { getCollection, getEntry } from 'astro:content';
+
+const uiEntry = await getEntry('ui', 'newsroom');
+const ui = uiEntry.data.sections;
 
 const all = (await getCollection('news')).sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
 const featured = all.find((n) => n.data.featured) ?? all[0];
 const rest = all.filter((n) => n.id !== featured?.id);
 
 const categories = ['all', 'ma', 'product', 'partnership', 'global', 'investment', 'press'];
-const catLabel: Record<string, string> = {
-  all: 'All', ma: 'M&A', product: 'Product', partnership: 'Partnership',
-  global: 'Global', investment: 'Investment', press: 'Press',
-};
+const catLabel: Record<string, string> = ui.filterLabels;
 ---
 
 <BaseLayout title="Newsroom — bemyfriends" active="newsroom">
   <section class="page-hero">
-    <div class="page-hero-bg" style="background-image:url('/uploads/hero/bmf-shot003.jpg')"></div>
+    <div class="page-hero-bg" style={`background-image:url('${ui.hero.image}')`}></div>
     <div class="page-hero-content container">
-      <div class="breadcrumb"><a href="/">Home</a><span>/</span><span>Newsroom</span></div>
-      <h1>Newsroom</h1>
-      <p class="sub">비마이프렌즈의 최신 소식과 보도자료.</p>
+      <div class="breadcrumb"><a href="/">{ui.hero.breadcrumbHome}</a><span>/</span><span>{ui.hero.breadcrumb}</span></div>
+      <h1>{ui.hero.title}</h1>
+      <p class="sub">{ui.hero.subtitle}</p>
     </div>
   </section>
 
