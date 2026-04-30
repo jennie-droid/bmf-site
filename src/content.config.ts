@@ -59,12 +59,25 @@ const partners = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/partners' }),
   schema: z.object({
     name: z.string(),
-    category: z.enum(['kpop', 'jpop', 'sports', 'actor', 'creator', 'brand']),
+    // Primary domain (matches bstage.in/owners categorization)
+    category: z.enum(['kpop', 'jpop', 'sports', 'actor', 'creator', 'brand', 'music', 'esports']),
+    // Country / region
+    country: z.enum(['korea', 'japan', 'global']).optional(),
+    // b.stage subdomain or external IP URL
+    stageUrl: z.string().optional(),
+    appUrl: z.string().optional(),
+    // Display assets
     logo: z.string().optional(),
     image: z.string().optional(),
+    // Visual treatment from bstage.in
+    nameFontColor: z.string().optional(),
+    maskColor: z.string().optional(),
+    maskType: z.string().optional(),
     isSpotlight: z.boolean().default(false),
     description: z.string().optional(),
+    subDescription: z.string().optional(),
     order: z.number().default(100),
+    stageIdx: z.number().optional(),
   }),
 });
 
