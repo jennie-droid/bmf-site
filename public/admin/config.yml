@@ -280,27 +280,6 @@ collections:
       - { name: logo, label: 'Logo', widget: image, required: false }
       - { name: order, label: 'Order', widget: number, default: 100 }
 
-  # ─── Funding Rounds ─────────────────────────────────────────────────
-  - name: funding-rounds
-    label: '💵 Investors — 투자 유치 이력'
-    label_singular: 'Round'
-    folder: src/content/funding-rounds
-    create: true
-    delete: true
-    slug: '{{slug}}'
-    identifier_field: roundName
-    fields:
-      - { name: year, label: 'Year', widget: number }
-      - { name: roundName, label: 'Round Name', widget: string }
-      - { name: amount, label: 'Amount', widget: string }
-      - { name: description, label: 'Description', widget: text, required: false }
-      - name: status
-        label: 'Status'
-        widget: select
-        options: [closed, active]
-        default: closed
-      - { name: order, label: 'Order', widget: number, default: 100 }
-
   # ─── Platforms (b.stage / b.stage+ / bstage.fan) ────────────────────
   - name: platforms
     label: '🚀 Business — 플랫폼 (b.stage 등)'

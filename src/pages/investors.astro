@@ -5,7 +5,6 @@ import { getCollection, getEntry } from 'astro:content';
 const invUI = (await getEntry('ui', 'investors'))!.data.sections;
 
 const investors = (await getCollection('investors')).sort((a, b) => a.data.order - b.data.order);
-const rounds = (await getCollection('funding-rounds')).sort((a, b) => b.data.year - a.data.year || a.data.order - b.data.order);
 ---
 
 <BaseLayout title="Investors — bemyfriends" active="investors" ogImage={invUI.hero.image}>
@@ -36,25 +35,6 @@ const rounds = (await getCollection('funding-rounds')).sort((a, b) => b.data.yea
     </div>
   </section>
 
-  <!-- Funding history -->
-  <section class="sec low">
-    <div class="container">
-      <div class="sec-head">
-        <span class="kicker">{invUI.funding.kicker}</span>
-        <h2>{invUI.funding.title}</h2>
-      </div>
-      <div class="round-table">
-        {rounds.map((r) => (
-          <div class="round-row">
-            <span class="r-year">{r.data.year}</span>
-            <span class="r-name">{r.data.roundName}</span>
-            <span class="r-amount">{r.data.amount}</span>
-            <span class={`r-status ${r.data.status}`}>{r.data.status === 'active' ? invUI.funding.statusActive : invUI.funding.statusClosed}</span>
-          </div>
-        ))}
-      </div>
-    </div>
-  </section>
 
 </BaseLayout>
 
@@ -69,16 +49,7 @@ const rounds = (await getCollection('funding-rounds')).sort((a, b) => b.data.yea
   .inv-cell img{max-width:70%;max-height:60%;object-fit:contain;filter:grayscale(1) brightness(1.6) contrast(.9);opacity:.7;transition:all .24s ease}
   .inv-cell:hover img{opacity:1;filter:none}
   .inv-cell span{font-size:14px;font-weight:600;letter-spacing:-.01em}
-  .round-table{max-width:980px}
-  .round-row{display:grid;grid-template-columns:90px 1fr 200px 110px;gap:20px;align-items:baseline;padding:22px 0;border-bottom:1px solid rgba(255,255,255,.07)}
-  .r-year{font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}
-  .r-name{font-family:var(--font-display);font-size:clamp(18px,1.8vw,24px);font-weight:700;letter-spacing:-.02em}
-  .r-amount{font-size:16px;font-weight:600;font-variant-numeric:tabular-nums;text-align:right}
-  .r-status{font-size:11.5px;font-weight:600;text-align:right;color:var(--muted)}
-  .r-status.active{color:var(--accent)}
   @media(max-width:1024px){
     .inv-grid{grid-template-columns:repeat(3,1fr)}
-    .round-row{grid-template-columns:70px 1fr 120px}
-    .r-status{display:none}
   }
 </style>

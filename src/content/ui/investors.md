@@ -10,15 +10,4 @@ sections:
   partners:
     kicker: "Our Partners"
     title: "Growth · Strategic · Early."
-  funding:
-    kicker: "Funding History"
-    title: "누적 투자 유치."
-    columns:
-      year: "Year"
-      round: "Round"
-      amount: "Amount"
-      description: "Description"
-      status: "Status"
-    statusActive: "Active"
-    statusClosed: "Closed"
 ---
