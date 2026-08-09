@@ -14,7 +14,7 @@ const units = (await getCollection('business-units')).sort((a, b) => a.data.orde
     <div class="page-hero-bg" style={`background-image:url('${brandsUI.hero.image}')`}></div>
     <div class="page-hero-content container">
       <div class="breadcrumb"><a href="/">Home</a><span>/</span><span>Business</span></div>
-      <h1>Business.</h1>
+      <h1>{brandsUI.page.title}</h1>
       <p class="sub">{brandsUI.hero.subtitle}</p>
     </div>
   </section>
@@ -25,7 +25,7 @@ const units = (await getCollection('business-units')).sort((a, b) => a.data.orde
       <div class="container">
         <div class={`plat-row ${i % 2 === 1 ? 'flip' : ''}`}>
           <div class="plat-copy">
-            <span class="kicker">Platform</span>
+            <span class="kicker">{brandsUI.page.platformKicker}</span>
             <h2>{p.data.name}</h2>
             <p class="plat-headline">{p.data.heroHeadline}</p>
             <div class="plat-features">
@@ -52,8 +52,8 @@ const units = (await getCollection('business-units')).sort((a, b) => a.data.orde
   <section class="sec low">
     <div class="container">
       <div class="sec-head">
-        <span class="kicker">Business</span>
-        <h2>BBD · Commerce · Ads</h2>
+        <span class="kicker">{brandsUI.page.unitsKicker}</span>
+        <h2>{brandsUI.page.unitsTitle}</h2>
       </div>
       <div class="unit-grid">
         {units.map((u, i) => (
@@ -79,10 +79,10 @@ const units = (await getCollection('business-units')).sort((a, b) => a.data.orde
   <!-- Partners CTA -->
   <section class="sec biz-cta">
     <div class="container" style="text-align:center">
-      <h2 class="biz-cta-h">350+ IPs work with us.</h2>
+      <h2 class="biz-cta-h">{brandsUI.page.ctaTitle}</h2>
       <div class="biz-cta-actions">
-        <a class="btn-primary" href="/partners">View Partners</a>
-        <a class="btn-outline" href="/contact">Work with us</a>
+        <a class="btn-primary" href="/partners">{brandsUI.page.ctaPrimaryLabel}</a>
+        <a class="btn-outline" href="/contact">{brandsUI.page.ctaSecondaryLabel}</a>
       </div>
     </div>
   </section>

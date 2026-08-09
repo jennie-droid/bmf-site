@@ -43,7 +43,7 @@ const catLabel: Record<string, string> = {
     <div class="container">
       <div class="edhero-top">
         <span>{ui.hero.eyebrow}</span>
-        <span class="edhero-loc">Seoul · Tokyo · Los Angeles</span>
+        <span class="edhero-loc">{ui.hero.location}</span>
       </div>
       <h1 class="edhero-h">
         {(ui.hero.headline?.lines ?? ['Make More', 'Of It.']).map((line: string, i: number) => (
@@ -52,7 +52,9 @@ const catLabel: Record<string, string> = {
       </h1>
     </div>
     <div class="container">
-      <div class="edhero-media" style={`background-image:url('${ui.hero.image ?? '/uploads/sections/home/hero.jpg'}')`}></div>
+      <div class="edhero-media" style={`background-image:url('${ui.hero.image ?? '/uploads/sections/home/hero.jpg'}')`}>
+        {ui.hero.bannerLogo && <img class="edhero-logo" src={ui.hero.bannerLogo} alt="bemyfriends" />}
+      </div>
     </div>
   </section>
 
@@ -61,8 +63,8 @@ const catLabel: Record<string, string> = {
     <div class="container ed-head">
       <span class="ed-idx">(01)</span>
       <div>
-        <span class="kicker">Our IPs</span>
-        <h2 class="ed-h2">{ui.marquee.text}</h2>
+        <span class="kicker">{ui.ipwall.kicker}</span>
+        <h2 class="ed-h2">{ui.ipwall.title}</h2>
       </div>
     </div>
     <div class="ipwall-track">
@@ -84,7 +86,7 @@ const catLabel: Record<string, string> = {
       </div>
     </div>
     <div class="ipwall-cta container">
-      <a class="btn-outline" href="/partners">350+ Global IPs →</a>
+      <a class="btn-outline" href="/partners">{ui.ipwall.ctaLabel}</a>
     </div>
   </section>
 
@@ -93,16 +95,15 @@ const catLabel: Record<string, string> = {
     <div class="container ed-head">
       <span class="ed-idx">(02)</span>
       <div>
-        <span class="kicker">{ui.who.kicker}</span>
-        <h2 class="ed-h2">{ui.who.titleLine1} {ui.who.titleLine2}</h2>
+        <span class="kicker">{ui.numbers.kicker}</span>
+        <h2 class="ed-h2">{ui.numbers.title}</h2>
       </div>
     </div>
     <div class="container">
       <div class="ed-numbers">
-        <div class="ed-num"><b class="big-num">350+</b><span>Global IPs</span></div>
-        <div class="ed-num"><b class="big-num">1,050+</b><span>Artists</span></div>
-        <div class="ed-num"><b class="big-num">{kpi['total-countries']?.value ?? '230'}</b><span>Countries</span></div>
-        <div class="ed-num"><b class="big-num">{kpi['annual-gmv']?.value ?? '800억'}+</b><span>Annual GMV (KRW)</span></div>
+        {['total-ips', 'artists', 'total-countries', 'annual-gmv'].map((k) => kpi[k] && (
+          <div class="ed-num"><b class="big-num">{kpi[k].value}</b><span>{kpi[k].label}</span></div>
+        ))}
       </div>
     </div>
   </section>
@@ -112,8 +113,8 @@ const catLabel: Record<string, string> = {
     <div class="container ed-head">
       <span class="ed-idx">(03)</span>
       <div>
-        <span class="kicker">{ui.brandArch.kicker}</span>
-        <h2 class="ed-h2">{ui.brandArch.titleLine1} {ui.brandArch.titleLine2}</h2>
+        <span class="kicker">{ui.brands.kicker}</span>
+        <h2 class="ed-h2">{ui.brands.title}</h2>
       </div>
     </div>
     <div class="container brand-index">
@@ -138,7 +139,7 @@ const catLabel: Record<string, string> = {
       <span class="ed-idx">(04)</span>
       <div>
         <span class="kicker">{ui.cases.kicker}</span>
-        <h2 class="ed-h2">{ui.cases.titleLine1} {ui.cases.titleLine2}</h2>
+        <h2 class="ed-h2">{ui.cases.title}</h2>
       </div>
     </div>
     <div class="container cases-grid">
@@ -202,10 +203,10 @@ const catLabel: Record<string, string> = {
         ))}
       </div>
       <div class="ed-cta">
-        <h2>{ui.finale.cta.titleLine1}<br/>{ui.finale.cta.titleLine2}</h2>
+        <h2>{ui.finale.ctaTitleLine1}<br/>{ui.finale.ctaTitleLine2}</h2>
         <div class="ed-cta-actions">
-          <a class="btn-primary" href={ui.finale.cta.primary.href}>{ui.finale.cta.primary.label}</a>
-          <a class="btn-outline" href="/contact">Contact</a>
+          <a class="btn-primary" href={ui.finale.primaryHref}>{ui.finale.primaryLabel}</a>
+          <a class="btn-outline" href={ui.finale.secondaryHref}>{ui.finale.secondaryLabel}</a>
         </div>
       </div>
     </div>
@@ -239,9 +240,15 @@ const catLabel: Record<string, string> = {
   }
   @keyframes edUp{to{transform:translateY(0)}}
   .edhero-media{
-    width:100%;aspect-ratio:21/9;min-height:380px;
+    position:relative;width:100%;aspect-ratio:21/9;min-height:380px;
     background:var(--surf-high) center/cover no-repeat;
-    margin-bottom:0;
+    margin-bottom:0;display:flex;align-items:center;justify-content:center;
+  }
+  .edhero-media::after{content:'';position:absolute;inset:0;background:rgba(0,0,0,.18)}
+  .edhero-logo{
+    position:relative;z-index:2;
+    width:clamp(110px,14vw,200px);height:auto;opacity:.96;
+    filter:drop-shadow(0 4px 24px rgba(0,0,0,.35));
   }
 
   /* ---- Editorial section chrome ---- */

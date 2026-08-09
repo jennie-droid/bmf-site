@@ -79,14 +79,22 @@ const allLd = [orgLd, websiteLd, ...pageLd];
 
 const isActive = (groups: string[]) => (groups.includes(active) ? 'active' : '');
 
+// ---- Global copy (CMS: 공통 — 메뉴·푸터 문구) ----
+import { getEntry } from 'astro:content';
+const globalUI = (await getEntry('ui', 'global'))?.data.sections;
+const navLabels = globalUI?.nav ?? {};
+const footerUI = globalUI?.footer ?? {};
+
 // ---- Simplified IA: 5 items + Contact ----
 const nav = [
-  { href: `${P}about`, label: 'About', groups: ['about', 'leadership', 'brands', 'offices', 'dreamus'] },
-  { href: `${P}business`, label: 'Business', groups: ['business', 'bstage', 'bstage-plus', 'bbd', 'commerce', 'ads'] },
-  { href: `${P}newsroom`, label: 'Newsroom', groups: ['newsroom'] },
-  { href: `${P}investors`, label: 'Investors', groups: ['investors', 'ir-room'] },
-  { href: `${P}careers`, label: 'Careers', groups: ['careers'] },
+  { href: `${P}about`, label: navLabels.about ?? 'About', groups: ['about', 'leadership', 'brands', 'offices', 'dreamus'] },
+  { href: `${P}business`, label: navLabels.business ?? 'Business', groups: ['business', 'bstage', 'bstage-plus', 'bbd', 'commerce', 'ads'] },
+  { href: `${P}newsroom`, label: navLabels.newsroom ?? 'Newsroom', groups: ['newsroom'] },
+  { href: `${P}investors`, label: navLabels.investors ?? 'Investors', groups: ['investors', 'ir-room'] },
+  { href: `${P}careers`, label: navLabels.careers ?? 'Careers', groups: ['careers'] },
 ];
+const contactLabel = navLabels.contact ?? 'Contact';
+const partnersLabel = navLabels.partners ?? 'Partners';
 ---
 
 <!DOCTYPE html>
@@ -137,7 +145,7 @@ const nav = [
       {nav.map((item) => (
         <a href={item.href} class={isActive(item.groups)}>{item.label}</a>
       ))}
-      <a href={`${P}contact`} class="nav-cta">Contact</a>
+      <a href={`${P}contact`} class="nav-cta">{contactLabel}</a>
     </div>
     <div class="lang">
       <a href="/" class={lang === 'ko' ? 'active' : ''}>KO</a>
@@ -155,7 +163,7 @@ const nav = [
   <div class="mobile-panel-inner">
     <div class="mp-group">
       {nav.map((item) => <a href={item.href}>{item.label}</a>)}
-      <a href={`${P}contact`}>Contact</a>
+      <a href={`${P}contact`}>{contactLabel}</a>
     </div>
   </div>
 </div>
@@ -170,13 +178,13 @@ const nav = [
       <div class="foot-wordmark">bemyfriends</div>
       <div class="foot-links">
         {nav.map((item) => <a href={item.href}>{item.label}</a>)}
-        <a href={`${P}partners`}>Partners</a>
-        <a href={`${P}contact`}>Contact</a>
+        <a href={`${P}partners`}>{partnersLabel}</a>
+        <a href={`${P}contact`}>{contactLabel}</a>
       </div>
     </div>
     <div class="foot-bot-row">
-      <div>© 2026 bemyfriends Inc.</div>
-      <div>Seoul · Tokyo · Los Angeles</div>
+      <div>{footerUI.copyright ?? '© 2026 bemyfriends Inc.'}</div>
+      <div>{footerUI.locations ?? 'Seoul · Tokyo · Los Angeles'}</div>
     </div>
   </div>
 </footer>

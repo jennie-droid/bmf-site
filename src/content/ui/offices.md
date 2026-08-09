@@ -7,4 +7,7 @@ sections:
     title: "Global Offices."
     subtitle: "서울 · 도쿄 · 로스앤젤레스 — 230개국 팬덤을 잇는 거점."
     image: "/uploads/sections/offices/hero.jpg"
+  section:
+    kicker: "Global Offices"
+    title: "Seoul · Tokyo · LA"
 ---

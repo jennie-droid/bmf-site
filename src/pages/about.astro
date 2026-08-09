@@ -70,8 +70,8 @@ const plain = (s: string) => s.replaceAll('**', '');
   <section class="sec">
     <div class="container">
       <div class="sec-head">
-        <span class="kicker">Global Offices</span>
-        <h2>Seoul · Tokyo · LA</h2>
+        <span class="kicker">{officesUI.section.kicker}</span>
+        <h2>{officesUI.section.title}</h2>
       </div>
       <div class="office-grid">
         {offices.map((o) => (
@@ -93,7 +93,7 @@ const plain = (s: string) => s.replaceAll('**', '');
   <!-- Dreamus -->
   <section class="sec low dreamus-band" style={`--dreamus-img:url('${dreamusUI.hero.image}')`}>
     <div class="container">
-      <span class="kicker">Dreamus</span>
+      <span class="kicker">{dreamusUI.body.kicker}</span>
       <blockquote class="dreamus-quote">"{dreamusUI.body.quote}"<cite>{dreamusUI.body.quoteAttrib}</cite></blockquote>
       <div class="dreamus-deals">
         {dreamusUI.body.deals.map((d: { value: string; label: string }) => (
