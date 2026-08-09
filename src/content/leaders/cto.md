@@ -1,7 +1,8 @@
 ---
-nameKo: "박O성"
-nameEn: "CTO"
-roleKo: "CTO · 기술총괄"
-roleEn: "Chief Technology Officer"
+nameKo: 김준기
+nameEn: CTO
+roleKo: CTO · 기술총괄
+roleEn: Chief Technology Officer
+quote: ''
 order: 3
 ---
