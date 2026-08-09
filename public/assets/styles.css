@@ -61,6 +61,7 @@ img{display:block;max-width:100%}
 h1,h2,h3,.section-head h2,.page-hero h1{
   font-family:var(--font-display);
   letter-spacing:-.03em;
+  word-break:keep-all;
 }
 .make-headline{
   font-family:var(--font-display);
@@ -80,15 +81,15 @@ h1,h2,h3,.section-head h2,.page-hero h1{
 .kicker{
   display:inline-block;
   font-family:var(--font-display);
-  font-size:16px;letter-spacing:.22em;font-weight:600;
-  text-transform:uppercase;color:var(--muted);
+  font-size:15px;letter-spacing:.2em;font-weight:700;
+  text-transform:uppercase;color:#111;
   padding-bottom:4px;
 }
 
 /* Section head */
 .section-head{margin-bottom:96px}
 .section-head h2{
-  font-size:clamp(40px,5.6vw,88px);font-weight:700;
+  font-size:clamp(40px,5.6vw,88px);font-weight:800;
   line-height:.96;letter-spacing:-.04em;
   margin-top:24px;max-width:980px;
   text-transform:none;
@@ -128,10 +129,10 @@ header{
   100%      { transform:translateY(0); }
 }
 
-.nav-menu{display:flex;gap:8px;font-size:17px;font-weight:500;letter-spacing:-.01em;font-family:var(--font-display)}
+.nav-menu{display:flex;gap:8px;font-size:15px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;font-family:var(--font-display)}
 .nav-menu > a{padding:8px 14px !important;border-radius:0}
 .nav-menu > a.nav-cta{
-  font-family:var(--font-display);font-size:16px;font-weight:600;letter-spacing:-.01em;
+  font-family:var(--font-display);font-size:15px;font-weight:700;letter-spacing:.05em;
   background:var(--primary);color:var(--on-primary);
   margin-left:10px;opacity:1;
   transition:opacity .2s ease;
@@ -215,7 +216,7 @@ header{
 .page-hero .breadcrumb a{color:inherit;opacity:.55;transition:opacity .2s}
 .page-hero .breadcrumb a:hover{opacity:1}
 .page-hero h1{
-  font-size:clamp(56px,8vw,120px);font-weight:700;
+  font-size:clamp(56px,8vw,120px);font-weight:800;
   letter-spacing:-.045em;line-height:.92;max-width:1000px;
   text-transform:none;
 }
@@ -239,7 +240,7 @@ header{
 /* ========== BUTTONS — Sharp, Metallic ========== */
 .btn-primary{
   display:inline-flex;align-items:center;gap:10px;
-  padding:16px 28px;
+  padding:19px 34px;
   background:#111111;
   color:var(--on-primary);
   border-radius:var(--r-sm);
@@ -254,7 +255,7 @@ header{
 }
 .btn-outline{
   display:inline-flex;align-items:center;gap:10px;
-  padding:16px 28px;background:transparent;color:var(--primary);
+  padding:19px 34px;background:transparent;color:var(--primary);
   border:1px solid rgba(0,0,0,.25);
   border-radius:var(--r-sm);
   font-family:var(--font-display);

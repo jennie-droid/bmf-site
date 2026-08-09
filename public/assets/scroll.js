@@ -20,7 +20,8 @@
     '.bbd-copy','.bbd-info',
     '.dreamus','.dreamus-stats > *',
     '.inv-cell','.career-card','.cta-btn',
-    '.cta-final h2','.cta-final p'
+    '.cta-final h2','.cta-final p',
+    '.ed-head','.ed-num','.brand-row','.news-row','.case-card','.edhero-media','.ed-cta h2','.inv-logo-chip'
   ];
   const nodes = document.querySelectorAll(revealSelectors.join(','));
   nodes.forEach((el,i)=>{
