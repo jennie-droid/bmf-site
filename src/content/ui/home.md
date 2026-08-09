@@ -10,7 +10,7 @@ sections:
         - "Make More"
         - "Of It."
     image: "/uploads/sections/home/hero.jpg"
-    bannerLogo: "/uploads/brand/bmf-emblem-white.png"
+    bannerLogo: "/uploads/brand/bmf-logo-horizontal-white.png"
 
   ipwall:
     kicker: "Our IPs"
