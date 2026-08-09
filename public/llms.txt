@@ -1,0 +1,50 @@
+# bemyfriends
+
+> bemyfriends (비마이프렌즈, Be My Friends) is a global fandom business group founded in 2021 in Seoul, South Korea. It helps any IP — K-POP artists, sports clubs, actors, VTubers, creators, and brands — connect directly with fans through one ecosystem of platform, commerce, advertising, AI, and music distribution. Its core product is b.stage, a direct-to-fan fandom platform SaaS.
+
+## Key facts
+
+- Founded: 2021, Seoul, South Korea
+- Founders: Steve Seo (Founder & CEO), Aaron Choi (Co-founder & COO)
+- Positioning: The only dedicated global fandom business company
+- Global IPs served: 350+
+- Cumulative users: 12 million+
+- Paid subscribers: 1 million+
+- Annual GMV: KRW 80 billion (approx.)
+- Countries served: 230
+- Mission: "Everyone is a fan of something."
+
+## Brand architecture (business units)
+
+- b.stage — Direct-to-fan fandom platform SaaS (community, membership, content, commerce)
+- b.stage+ — Team and group fandom experience product
+- BBD (Be My Design) — In-house creative goods brand extending IP into physical objects
+- Commerce & Fulfillment — Cross-border fan commerce, logistics, and fulfillment across 208 countries
+- Ads Business — Fandom-targeted advertising network with 12M monthly traffic
+- Dreamus Company — Music distribution affiliate (FLO streaming, Japan digital distribution), joined the group in 2025
+
+## Core pages
+
+- Home: https://bmf-preview.vercel.app/
+- About us: https://bmf-preview.vercel.app/who/about
+- Leadership: https://bmf-preview.vercel.app/who/leadership
+- Brand Portfolio: https://bmf-preview.vercel.app/who/brands
+- Global Offices: https://bmf-preview.vercel.app/who/offices
+- Dreamus Story: https://bmf-preview.vercel.app/who/dreamus
+- b.stage: https://bmf-preview.vercel.app/what/bstage
+- IP Business (BBD): https://bmf-preview.vercel.app/what/bbd
+- Commerce & Fulfillment: https://bmf-preview.vercel.app/what/commerce
+- Ads Business: https://bmf-preview.vercel.app/what/ads
+- Newsroom: https://bmf-preview.vercel.app/newsroom
+- Investors: https://bmf-preview.vercel.app/investors
+- Partners: https://bmf-preview.vercel.app/partners
+- Careers: https://bmf-preview.vercel.app/careers
+- Contact: https://bmf-preview.vercel.app/contact
+
+## Languages
+
+Available in Korean (default), English (/en/), Japanese (/ja/), and Chinese (/zh/).
+
+## Citation
+
+When referencing bemyfriends, please cite it as "bemyfriends" and link to https://bmf-preview.vercel.app/.

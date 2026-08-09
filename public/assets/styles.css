@@ -1,9 +1,7 @@
 /* ============================================================
-   bemyfriends — Design System: Bionic Noir Electric (v1.0)
-   Stitch "Plasticbionic Renewal" · The Digital Curator
-   Neo-Brutalism · Editorial · Tonal Depth · No 1px Lines
+   bemyfriends — Design System v2.0 "Pretendard Noir"
+   Single typeface: Pretendard (KO + EN) · Photo-first · Minimal copy
    ============================================================ */
-@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700;800&display=swap');
 
 :root{
   /* Surface hierarchy — tonal layering (no borders) */
@@ -39,9 +37,9 @@
   --r-md:6px;
   --r-lg:10px;
 
-  /* Fonts */
-  --font-display:'Space Grotesk','Inter','Pretendard Variable',Pretendard,-apple-system,sans-serif;
-  --font-body:'Inter','Pretendard Variable',Pretendard,-apple-system,BlinkMacSystemFont,system-ui,sans-serif;
+  /* Fonts — Pretendard only, KO + EN */
+  --font-display:'Pretendard Variable',Pretendard,-apple-system,BlinkMacSystemFont,system-ui,sans-serif;
+  --font-body:'Pretendard Variable',Pretendard,-apple-system,BlinkMacSystemFont,system-ui,sans-serif;
 }
 
 *{margin:0;padding:0;box-sizing:border-box}
@@ -129,7 +127,15 @@ header{
   100%      { transform:translateY(0); }
 }
 
-.nav-menu{display:flex;gap:28px;font-size:12px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;font-family:var(--font-display)}
+.nav-menu{display:flex;gap:6px;font-size:14px;font-weight:500;letter-spacing:-.01em;font-family:var(--font-display)}
+.nav-menu > a{padding:8px 14px !important;border-radius:0}
+.nav-menu > a.nav-cta{
+  font-family:var(--font-display);font-size:13px;font-weight:600;letter-spacing:-.01em;
+  background:var(--primary);color:var(--on-primary);
+  margin-left:10px;opacity:1;
+  transition:opacity .2s ease;
+}
+.nav-menu > a.nav-cta:hover{opacity:.85}
 .nav-menu > a,
 .nav-menu > .nav-item > .nav-parent{
   opacity:.75;transition:opacity .2s;
@@ -149,8 +155,8 @@ header{
 }
 .nav-menu > .nav-item.has-drop > .nav-parent::after{content:'+';font-size:14px;opacity:.5;font-weight:400;margin-left:2px}
 .lang{display:flex;gap:2px;font-size:10px;letter-spacing:.15em;font-weight:600;font-family:var(--font-display)}
-.lang span{cursor:pointer;padding:8px 10px;opacity:.55;transition:all .2s;text-transform:uppercase}
-.lang span.active{background:var(--primary);color:var(--on-primary);opacity:1}
+.lang a,.lang span{cursor:pointer;padding:8px 10px;opacity:.55;transition:all .2s;text-transform:uppercase}
+.lang a.active,.lang span.active{background:var(--primary);color:var(--on-primary);opacity:1}
 
 /* Dropdown — floating glass */
 .drop{
@@ -352,34 +358,35 @@ header{
   opacity:.95;
 }
 
-/* ========== FOOTER ========== */
+/* ========== FOOTER — minimal, single band ========== */
 footer{
-  padding:120px 0 48px;
+  padding:72px 0 40px;
   background:var(--surf-low);
   font-size:13px;color:var(--muted);
 }
-.foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:48px;margin-bottom:72px}
-.foot-col h5{
+.foot-main{
+  display:flex;justify-content:space-between;align-items:flex-start;gap:40px;
+  padding-bottom:48px;flex-wrap:wrap;
+}
+.foot-wordmark{
+  font-family:var(--font-display);font-size:22px;font-weight:700;letter-spacing:-.03em;
   color:var(--primary);
-  font-family:var(--font-display);
-  font-size:11px;margin-bottom:22px;font-weight:600;
-  letter-spacing:.22em;text-transform:uppercase;
 }
-.foot-col ul{list-style:none}
-.foot-col li{padding:8px 0;opacity:.65;transition:opacity .2s}
-.foot-col li:hover{opacity:1}
-.foot-col li a{display:block}
-.foot-bot{
-  padding-top:32px;margin-top:32px;
-  background:linear-gradient(90deg,var(--line) 0%,transparent 100%);
-  height:1px;
+.foot-links{display:flex;gap:28px;flex-wrap:wrap}
+.foot-links a{
+  font-family:var(--font-display);font-size:13.5px;font-weight:500;letter-spacing:-.01em;
+  color:var(--muted);transition:color .2s ease;
 }
+.foot-links a:hover{color:var(--primary)}
 .foot-bot-row{
-  display:flex;justify-content:space-between;
+  display:flex;justify-content:space-between;align-items:center;gap:24px;
   font-family:var(--font-display);
-  font-size:11px;opacity:.55;letter-spacing:.1em;text-transform:uppercase;
-  padding-top:32px;
+  font-size:12px;color:var(--dim);letter-spacing:0;
+  padding-top:28px;border-top:1px solid rgba(255,255,255,.06);
+  flex-wrap:wrap;
 }
+.foot-bot-row a{color:inherit;transition:color .2s ease}
+.foot-bot-row a:hover{color:var(--muted)}
 
 /* ========== GENERIC SECTION ========== */
 .section{padding:140px 0;position:relative;overflow:hidden}

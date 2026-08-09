@@ -5,7 +5,7 @@ sections:
   hero:
     breadcrumb: "About"
     title: "About bemyfriends."
-    subtitle: "팬덤 비즈니스 그룹 — 2018년 서울 창립, 230개국 글로벌 확장 중."
+    subtitle: "팬덤 비즈니스의 모든 것 — 2021년 서울 창립, 230개국 글로벌 확장 중."
     image: "/uploads/sections/about/hero.jpg"
   mission:
     kicker: "Our Mission"

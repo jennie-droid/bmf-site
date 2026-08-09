@@ -1,7 +1,7 @@
 ---
 nameKo: "김O철"
-nameEn: "CFO"
-roleKo: "CFO · 재무총괄"
-roleEn: "Chief Financial Officer"
-order: 3
+nameEn: "CBO"
+roleKo: "CBO · 사업총괄"
+roleEn: "Chief Business Officer"
+order: 4
 ---

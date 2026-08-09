@@ -10,9 +10,33 @@ export async function getStaticPaths() {
 const { entry } = Astro.props;
 const { Content } = await render(entry);
 const dateStr = new Intl.DateTimeFormat('ko-KR', { year: 'numeric', month: 'long', day: 'numeric' }).format(entry.data.date);
+
+const SITE = (Astro.site ?? new URL('https://bmf-preview.vercel.app/')).href.replace(/\/$/, '');
+const articleLd = {
+  '@context': 'https://schema.org',
+  '@type': 'NewsArticle',
+  headline: entry.data.title,
+  description: entry.data.excerpt,
+  image: entry.data.image ? [`${SITE}${entry.data.image}`] : undefined,
+  datePublished: entry.data.date.toISOString(),
+  dateModified: entry.data.date.toISOString(),
+  inLanguage: 'ko',
+  articleSection: entry.data.category,
+  isAccessibleForFree: true,
+  author: { '@type': 'Organization', name: 'bemyfriends', '@id': `${SITE}/#organization` },
+  publisher: { '@id': `${SITE}/#organization` },
+  mainEntityOfPage: `${SITE}/newsroom/${entry.id}`,
+};
 ---
 
-<BaseLayout title={`${entry.data.title} — Newsroom`} active="newsroom" description={entry.data.excerpt}>
+<BaseLayout
+  title={`${entry.data.title} — Newsroom`}
+  active="newsroom"
+  description={entry.data.excerpt}
+  ogType="article"
+  ogImage={entry.data.image ?? '/uploads/sections/home/hero.jpg'}
+  jsonLd={articleLd}
+>
   <article class="article">
     <div class="article-hero">
       <div class="container">

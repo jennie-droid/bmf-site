@@ -1,6 +1,15 @@
 {
   "cleanUrls": true,
   "trailingSlash": false,
+  "redirects": [
+    { "source": "/who/brands", "destination": "/business", "permanent": true },
+    { "source": "/who/:path*", "destination": "/about", "permanent": true },
+    { "source": "/what/:path*", "destination": "/business", "permanent": true },
+    { "source": "/ir-room", "destination": "/investors", "permanent": true },
+    { "source": "/:lang(en|ja|zh)/who/:path*", "destination": "/:lang/about", "permanent": true },
+    { "source": "/:lang(en|ja|zh)/what/:path*", "destination": "/:lang/business", "permanent": true },
+    { "source": "/:lang(en|ja|zh)/ir-room", "destination": "/:lang/investors", "permanent": true }
+  ],
   "headers": [
     {
       "source": "/assets/(.*)",

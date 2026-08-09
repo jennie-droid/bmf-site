@@ -4,6 +4,10 @@ interface Props {
   description?: string;
   active?: string;
   lang?: 'ko' | 'en' | 'ja' | 'zh';
+  ogImage?: string;
+  ogType?: 'website' | 'article' | 'profile';
+  jsonLd?: Record<string, any> | Record<string, any>[];
+  noindex?: boolean;
 }
 
 const {
@@ -11,38 +15,109 @@ const {
   description = '비마이프렌즈 — 글로벌 팬덤 비즈니스 그룹. b.stage · BBD · Commerce · Ads · AI.',
   active = '',
   lang = 'ko',
+  ogImage = '/uploads/sections/home/hero.jpg',
+  ogType = 'website',
+  jsonLd,
+  noindex = false,
 } = Astro.props;
 
 const P = lang === 'ko' ? '/' : `/${lang}/`;
 
-const isActive = (groups: string[]) => groups.includes(active) ? 'active' : '';
+// ---- SEO / GEO ----
+const SITE = (Astro.site ?? new URL('https://bmf-preview.vercel.app/')).href.replace(/\/$/, '');
+const abs = (p: string) => (p.startsWith('http') ? p : `${SITE}${p.startsWith('/') ? '' : '/'}${p}`);
 
-const navWho = [
-  { href: `${P}who/about`, label: 'About us' },
-  { href: `${P}who/leadership`, label: 'Leadership' },
-  { href: `${P}who/brands`, label: 'Brand Portfolio ★', hot: true },
-  { href: `${P}who/offices`, label: 'Global Offices' },
-  { href: `${P}who/dreamus`, label: 'Dreamus Story' },
-];
+const pageLang = lang;
+const canonical = abs(Astro.url.pathname);
+const ogLocale = { ko: 'ko_KR', en: 'en_US', ja: 'ja_JP', zh: 'zh_CN' }[pageLang];
+const ogImageAbs = abs(ogImage);
 
-const navWhat = [
-  { href: `${P}what/bstage`, label: 'b.stage', group: 'Platform' },
-  { href: `${P}what/bstage-plus`, label: 'b.stage+' },
-  { href: `${P}what/bstage-fan`, label: 'bstage.fan' },
-  { href: `${P}what/bbd`, label: 'IP Business · BBD ★', group: 'Business', hot: true },
-  { href: `${P}what/commerce`, label: 'Commerce & Fulfillment' },
-  { href: `${P}what/ads`, label: 'Ads Business' },
-  { href: `${P}what/ai`, label: 'AI / BCB', group: 'Technology' },
+const orgLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Organization',
+  '@id': `${SITE}/#organization`,
+  name: 'bemyfriends',
+  alternateName: ['비마이프렌즈', 'Be My Friends', 'BMF'],
+  url: `${SITE}/`,
+  logo: ogImageAbs,
+  image: ogImageAbs,
+  description:
+    'bemyfriends is a global fandom business group. It operates b.stage (fandom platform SaaS), BBD, fan commerce & fulfillment, ads, AI, and Dreamus music distribution as one ecosystem connecting IPs directly with fans.',
+  slogan: 'Everyone is a fan of something.',
+  foundingDate: '2021',
+  foundingLocation: { '@type': 'Place', name: 'Seoul, South Korea' },
+  founders: [
+    { '@type': 'Person', name: 'Steve Seo', jobTitle: 'Founder & CEO' },
+    { '@type': 'Person', name: 'Aaron Choi', jobTitle: 'Co-founder & COO' },
+  ],
+  knowsAbout: [
+    'Fandom business',
+    'K-POP',
+    'Fan community platform',
+    'b.stage',
+    'Fan commerce',
+    'Fandom data',
+    'Superfan economy',
+    'Music distribution',
+  ],
+  areaServed: 'Worldwide',
+  sameAs: ['https://bemyfriends.com'],
+};
+
+const websiteLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  '@id': `${SITE}/#website`,
+  name: 'bemyfriends',
+  url: `${SITE}/`,
+  publisher: { '@id': `${SITE}/#organization` },
+  inLanguage: ['ko', 'en', 'ja', 'zh'],
+};
+
+const pageLd = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
+const allLd = [orgLd, websiteLd, ...pageLd];
+
+const isActive = (groups: string[]) => (groups.includes(active) ? 'active' : '');
+
+// ---- Simplified IA: 5 items + Contact ----
+const nav = [
+  { href: `${P}about`, label: 'About', groups: ['about', 'leadership', 'brands', 'offices', 'dreamus'] },
+  { href: `${P}business`, label: 'Business', groups: ['business', 'bstage', 'bstage-plus', 'bbd', 'commerce', 'ads'] },
+  { href: `${P}newsroom`, label: 'Newsroom', groups: ['newsroom'] },
+  { href: `${P}investors`, label: 'Investors', groups: ['investors', 'ir-room'] },
+  { href: `${P}careers`, label: 'Careers', groups: ['careers'] },
 ];
 ---
 
 <!DOCTYPE html>
-<html lang={lang}>
+<html lang={pageLang}>
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>{title}</title>
 <meta name="description" content={description} />
+
+<link rel="canonical" href={canonical} />
+
+<meta name="robots" content={noindex ? 'noindex, nofollow' : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1'} />
+<meta name="theme-color" content="#131313" />
+
+<meta property="og:type" content={ogType} />
+<meta property="og:site_name" content="bemyfriends" />
+<meta property="og:title" content={title} />
+<meta property="og:description" content={description} />
+<meta property="og:url" content={canonical} />
+<meta property="og:image" content={ogImageAbs} />
+<meta property="og:locale" content={ogLocale} />
+
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content={title} />
+<meta name="twitter:description" content={description} />
+<meta name="twitter:image" content={ogImageAbs} />
+
+<script type="application/ld+json" is:inline set:html={JSON.stringify(allLd)} />
+
+<link rel="sitemap" type="application/xml" href="/sitemap-index.xml" />
 <link rel="stylesheet" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
 <link rel="stylesheet" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css" />
 <link rel="stylesheet" href="/assets/styles.css" />
@@ -59,32 +134,10 @@ const navWhat = [
       </span>
     </a>
     <div class="nav-menu">
-      <div class={`nav-item has-drop ${isActive(['about','leadership','brands','offices','dreamus'])}`}>
-        <a href={`${P}who/about`} class="nav-parent">Who we are</a>
-        <div class="drop">
-          <div class="group-label">Overview</div>
-          {navWho.map((item) => (
-            <a href={item.href} class={item.hot ? 'hot' : ''}>{item.label}</a>
-          ))}
-        </div>
-      </div>
-      <div class={`nav-item has-drop ${isActive(['bstage','bstage-plus','bstage-fan','bbd','commerce','ads','ai'])}`}>
-        <a href={`${P}what/bstage`} class="nav-parent">What we do</a>
-        <div class="drop">
-          {navWhat.map((item) => (
-            <>
-              {item.group && <div class="group-label">{item.group}</div>}
-              <a href={item.href} class={item.hot ? 'hot' : ''}>{item.label}</a>
-            </>
-          ))}
-        </div>
-      </div>
-      <a href={`${P}investors`} class={isActive(['investors'])}>Investors</a>
-      <a href={`${P}partners`} class={isActive(['partners'])}>Partners</a>
-      <a href={`${P}newsroom`} class={isActive(['newsroom'])}>Newsroom</a>
-      <a href={`${P}ir-room`} class={isActive(['ir-room'])}>IR Room</a>
-      <a href={`${P}careers`} class={isActive(['careers'])}>Careers</a>
-      <a href={`${P}contact`} class={isActive(['contact'])}>Contact</a>
+      {nav.map((item) => (
+        <a href={item.href} class={isActive(item.groups)}>{item.label}</a>
+      ))}
+      <a href={`${P}contact`} class="nav-cta">Contact</a>
     </div>
     <div class="lang">
       <a href="/" class={lang === 'ko' ? 'active' : ''}>KO</a>
@@ -101,20 +154,7 @@ const navWhat = [
 <div class="mobile-panel" aria-hidden="true">
   <div class="mobile-panel-inner">
     <div class="mp-group">
-      <div class="mp-label">Who we are</div>
-      {navWho.map((item) => <a href={item.href}>{item.label.replace(' ★', '')}</a>)}
-    </div>
-    <div class="mp-group">
-      <div class="mp-label">What we do</div>
-      {navWhat.map((item) => <a href={item.href}>{item.label.replace(' ★', '')}</a>)}
-    </div>
-    <div class="mp-group">
-      <div class="mp-label">Company</div>
-      <a href={`${P}investors`}>Investors</a>
-      <a href={`${P}partners`}>Partners</a>
-      <a href={`${P}newsroom`}>Newsroom</a>
-      <a href={`${P}ir-room`}>IR Room</a>
-      <a href={`${P}careers`}>Careers</a>
+      {nav.map((item) => <a href={item.href}>{item.label}</a>)}
       <a href={`${P}contact`}>Contact</a>
     </div>
   </div>
@@ -126,41 +166,17 @@ const navWhat = [
 
 <footer>
   <div class="container">
-    <div class="foot-grid">
-      <div class="foot-col">
-        <h5>bemyfriends</h5>
-        <p style="color:var(--muted);font-size:13px;line-height:1.7;max-width:360px">
-          Global Fandom Business Group.<br/>
-          b.stage · BBD · Commerce · Ads · AI · Dreamus.
-        </p>
-      </div>
-      <div class="foot-col">
-        <h5>Who we are</h5>
-        <ul>
-          {navWho.map((item) => <li><a href={item.href}>{item.label.replace(' ★', '')}</a></li>)}
-        </ul>
-      </div>
-      <div class="foot-col">
-        <h5>What we do</h5>
-        <ul>
-          {navWhat.map((item) => <li><a href={item.href}>{item.label.replace(' ★', '')}</a></li>)}
-        </ul>
-      </div>
-      <div class="foot-col">
-        <h5>Company</h5>
-        <ul>
-          <li><a href={`${P}investors`}>Investors</a></li>
-          <li><a href={`${P}partners`}>Partners</a></li>
-          <li><a href={`${P}newsroom`}>Newsroom</a></li>
-          <li><a href={`${P}ir-room`}>IR Room</a></li>
-          <li><a href={`${P}careers`}>Careers</a></li>
-          <li><a href={`${P}contact`}>Contact</a></li>
-        </ul>
+    <div class="foot-main">
+      <div class="foot-wordmark">bemyfriends</div>
+      <div class="foot-links">
+        {nav.map((item) => <a href={item.href}>{item.label}</a>)}
+        <a href={`${P}partners`}>Partners</a>
+        <a href={`${P}contact`}>Contact</a>
       </div>
     </div>
     <div class="foot-bot-row">
       <div>© 2026 bemyfriends Inc.</div>
-      <div>KO · EN · JA · ZH</div>
+      <div>Seoul · Tokyo · Los Angeles</div>
     </div>
   </div>
 </footer>

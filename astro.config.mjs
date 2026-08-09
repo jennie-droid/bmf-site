@@ -23,7 +23,14 @@ export default defineConfig({
       zh: 'ko',
     },
   },
-  integrations: [sitemap()],
+  integrations: [
+    sitemap({
+      i18n: {
+        defaultLocale: 'ko',
+        locales: { ko: 'ko', en: 'en', ja: 'ja', zh: 'zh' },
+      },
+    }),
+  ],
   build: {
     format: 'directory',
     assets: '_astro',

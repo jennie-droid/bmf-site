@@ -9,12 +9,12 @@ sections:
     image: "/uploads/sections/brands/hero.jpg"
   tiers:
     platform:
-      kicker: "Tier 1"
+      kicker: "01"
       title: "Platform"
     business:
-      kicker: "Tier 2"
+      kicker: "02"
       title: "Business"
     affiliate:
-      kicker: "Tier 3"
+      kicker: "03"
       title: "Affiliates"
 ---

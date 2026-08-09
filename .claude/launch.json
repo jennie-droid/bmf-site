@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "site-v2",
+      "runtimeExecutable": "/Users/jennie/.nvm/versions/node/v24.14.1/bin/node",
+      "runtimeArgs": ["node_modules/astro/astro.js", "dev", "--port", "4399"],
+      "port": 4399
+    }
+  ]
+}

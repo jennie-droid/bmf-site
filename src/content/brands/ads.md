@@ -7,5 +7,5 @@ description: "200+ 브랜드가 선택한 팬덤 기반 정밀 타겟팅 광고 
 link: "/what/ads"
 stats:
   - { label: "Advertiser Brands", value: "200+" }
-order: 60
+order: 50
 ---
