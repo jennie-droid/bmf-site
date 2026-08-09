@@ -50,9 +50,10 @@ const plain = (s: string) => s.replaceAll('**', '');
       </div>
       {ceo && (
         <div class="ceo-card">
+          {ceo.data.image && <div class="ceo-photo" style={`background-image:url('${ceo.data.image}')`}></div>}
           <div class="ceo-info">
-            <h3>{ceo.data.nameEn}</h3>
-            <p class="ceo-role">{ceo.data.roleEn}</p>
+            <h3>{loc === 'en' ? ceo.data.nameEn : ceo.data.nameKo}</h3>
+            <p class="ceo-role">{loc === 'en' ? ceo.data.roleEn : ceo.data.roleKo}</p>
             {ceo.data.quote && <blockquote>"{ceo.data.quote}"</blockquote>}
           </div>
         </div>
@@ -60,8 +61,9 @@ const plain = (s: string) => s.replaceAll('**', '');
       <div class="exec-grid">
         {execs.map((l) => (
           <div class="exec-cell">
-            <h4>{l.data.nameEn}</h4>
-            <p>{l.data.roleEn}</p>
+            {l.data.image && <div class="exec-photo" style={`background-image:url('${l.data.image}')`}></div>}
+            <h4>{loc === 'en' ? l.data.nameEn : l.data.nameKo}</h4>
+            <p>{loc === 'en' ? l.data.roleEn : l.data.roleKo}</p>
           </div>
         ))}
       </div>
@@ -114,7 +116,9 @@ const plain = (s: string) => s.replaceAll('**', '');
   .sec-head h2 em{font-style:normal;font-weight:300;color:var(--secondary)}
   .mission-copy{max-width:760px}
   .mission-copy p{font-size:23px;line-height:1.75;color:var(--secondary);margin-bottom:28px}
-  .ceo-card{background:var(--surf-high);padding:56px;margin-bottom:16px}
+  .ceo-card{background:var(--surf-high);padding:56px;margin-bottom:16px;display:flex;gap:48px;align-items:center}
+  .ceo-photo{width:180px;aspect-ratio:1;border-radius:0;background:var(--surf-highest) center/cover no-repeat;flex-shrink:0}
+  .exec-photo{width:100%;aspect-ratio:4/3;background:var(--surf-highest) center/cover no-repeat;margin-bottom:20px}
   .ceo-info h3{font-family:var(--font-display);font-size:clamp(30px,3vw,44px);font-weight:700;letter-spacing:-.03em}
   .ceo-role{color:var(--muted);font-size:17px;margin-top:8px}
   .ceo-info blockquote{margin-top:28px;font-size:24px;line-height:1.6;color:var(--secondary);max-width:600px}
@@ -142,6 +146,6 @@ const plain = (s: string) => s.replaceAll('**', '');
     .exec-grid{grid-template-columns:repeat(2,1fr)}
     .office-grid{grid-template-columns:1fr}
     .dreamus-deals{grid-template-columns:repeat(2,1fr)}
-    .ceo-card{padding:36px 28px}
+    .ceo-card{padding:36px 28px;flex-direction:column;align-items:flex-start}
   }
 </style>

@@ -1668,35 +1668,35 @@ collections:
   summary: '{{nameKo}} ({{nameEn}}) · {{roleKo}}'
   fields:
   - name: nameKo
-    label: Name (Korean)
+    label: 이름 (한글)
     widget: string
   - name: nameEn
-    label: Name (English)
+    label: 이름 (영문)
     widget: string
   - name: roleKo
-    label: Role (Korean)
+    label: 직책 (한글)
     widget: string
   - name: roleEn
-    label: Role (English)
+    label: 직책 (영문)
     widget: string
   - name: image
-    label: Portrait
+    label: 프로필 사진
     widget: image
     required: false
   - name: quote
-    label: Quote
+    label: 대표 인용문 (CEO 카드에 표시)
     widget: string
     required: false
   - name: isCeo
-    label: CEO Feature
+    label: CEO 대형 카드로 표시
     widget: boolean
     default: false
   - name: order
-    label: Order
+    label: 표시 순서 (낮을수록 먼저)
     widget: number
     default: 100
   - name: body
-    label: Bio
+    label: 소개 (선택)
     widget: markdown
     required: false
 - name: offices
@@ -1959,7 +1959,7 @@ collections:
       label: Value
       widget: string
   - name: quote
-    label: Quote
+    label: 대표 인용문 (CEO 카드에 표시)
     widget: text
     required: false
   - name: quoteAttrib
