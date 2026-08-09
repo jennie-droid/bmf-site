@@ -91,20 +91,20 @@ const units = (await getCollection('business-units')).sort((a, b) => a.data.orde
 <style>
   .sec{padding:110px 0}
   .sec.low{background:var(--surf-low)}
-  .sec-head{margin-bottom:56px}
+  .sec-head{margin-bottom:88px}
   .sec-head h2{font-family:var(--font-display);font-size:clamp(36px,4.8vw,72px);font-weight:700;line-height:1;letter-spacing:-.04em;margin-top:20px}
   .plat-row{display:grid;grid-template-columns:1fr 1.1fr;gap:64px;align-items:center}
   .plat-row.flip{grid-template-columns:1.1fr 1fr}
   .plat-row.flip .plat-copy{order:2}
   .plat-row.flip .plat-visual{order:1}
   .plat-copy h2{font-family:var(--font-display);font-size:clamp(40px,5vw,72px);font-weight:700;letter-spacing:-.04em;line-height:1;margin:18px 0 10px}
-  .plat-headline{font-size:19px;color:var(--secondary);margin-bottom:32px}
+  .plat-headline{font-size:23px;color:var(--secondary);margin-bottom:40px}
   .plat-features{display:grid;grid-template-columns:1fr 1fr;gap:18px 24px;margin-bottom:32px}
-  .pf b{display:block;font-size:15px;font-weight:700;letter-spacing:-.01em;margin-bottom:3px}
-  .pf span{font-size:13.5px;color:var(--muted);line-height:1.5}
+  .pf b{display:block;font-size:18px;font-weight:700;letter-spacing:-.01em;margin-bottom:5px}
+  .pf span{font-size:16px;color:var(--muted);line-height:1.55}
   .plat-stats{display:flex;gap:36px;margin-bottom:36px;padding-top:22px;border-top:1px solid rgba(255,255,255,.08)}
   .plat-stats b{display:block;font-size:clamp(22px,2vw,30px);font-weight:700;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
-  .plat-stats span{font-size:12.5px;color:var(--muted)}
+  .plat-stats span{font-size:15px;color:var(--muted)}
   .plat-visual{aspect-ratio:4/5;max-height:640px;background:var(--surf-high) center/cover no-repeat;width:100%}
   .unit-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
   .unit-card{background:var(--surf-high);overflow:hidden;transition:transform .3s ease}
@@ -112,11 +112,11 @@ const units = (await getCollection('business-units')).sort((a, b) => a.data.orde
   .unit-visual{aspect-ratio:16/10;background:var(--surf-base) center/cover no-repeat}
   .unit-body{padding:28px}
   .unit-body h3{font-family:var(--font-display);font-size:clamp(22px,2vw,30px);font-weight:700;letter-spacing:-.03em}
-  .unit-body p{color:var(--secondary);font-size:14px;margin-top:8px}
+  .unit-body p{color:var(--secondary);font-size:17px;margin-top:10px}
   .unit-stats{display:flex;gap:28px;margin-top:20px;padding-top:16px;border-top:1px solid rgba(255,255,255,.08)}
-  .unit-stats b{display:block;font-size:18px;font-weight:700;font-variant-numeric:tabular-nums}
-  .unit-stats span{font-size:12px;color:var(--muted)}
-  .biz-cta-h{font-family:var(--font-display);font-size:clamp(40px,6vw,84px);font-weight:700;letter-spacing:-.04em;margin-bottom:40px}
+  .unit-stats b{display:block;font-size:21px;font-weight:700;font-variant-numeric:tabular-nums}
+  .unit-stats span{font-size:15px;color:var(--muted)}
+  .biz-cta-h{font-family:var(--font-display);font-size:clamp(40px,6vw,84px);font-weight:700;letter-spacing:-.04em;margin-bottom:56px}
   .biz-cta-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
   @media(max-width:1024px){
     .plat-row,.plat-row.flip{grid-template-columns:1fr}

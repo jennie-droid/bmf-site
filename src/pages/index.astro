@@ -35,17 +35,14 @@ const ipRowB = partnersAll.slice(14, 28);
   <!-- HERO — full-bleed photo, one statement -->
   <section class="hero2">
     <div class="hero2-bg" style={`background-image:url('${ui.hero.image ?? '/uploads/sections/home/hero.jpg'}')`}></div>
-    <div class="hero2-content container">
-      <p class="hero2-eyebrow">{ui.hero.eyebrow}</p>
-      <h1 class="hero2-headline">
-        {(ui.hero.headline?.lines ?? ['Make More', 'Of It.']).map((line: string) => (
-          <span class="line">{line}</span>
-        ))}
-      </h1>
-      <div class="hero2-stats">
-        <span><b>{ui.hero.metabar.stats.bold1}</b> {ui.hero.metabar.stats.text1}</span>
-        <span><b>{ui.hero.metabar.stats.bold2}</b> {ui.hero.metabar.stats.text2}</span>
-        <span class="hero2-brands">{ui.hero.metabar.brands}</span>
+    <div class="hero2-content">
+      <div class="container">
+        <p class="hero2-eyebrow">{ui.hero.eyebrow}</p>
+        <h1 class="hero2-headline">
+          {(ui.hero.headline?.lines ?? ['Make More', 'Of It.']).map((line: string) => (
+            <span class="line">{line}</span>
+          ))}
+        </h1>
       </div>
     </div>
     <div class="hero2-scroll" aria-hidden="true"><span class="tick"></span>{ui.hero.scrollLabel}</div>
@@ -53,7 +50,7 @@ const ipRowB = partnersAll.slice(14, 28);
 
   <!-- IP VISUAL WALL — fandom imagery marquee -->
   <section class="ipwall">
-    <p class="ipwall-statement container">{ui.marquee.text}</p>
+    <div class="container"><p class="ipwall-statement">{ui.marquee.text}</p></div>
     <div class="ipwall-track">
       <div class="ipwall-row a">
         {[...ipRowA, ...ipRowA].map((p) => (
@@ -72,7 +69,7 @@ const ipRowB = partnersAll.slice(14, 28);
         ))}
       </div>
     </div>
-    <div class="ipwall-cta container">
+    <div class="ipwall-cta">
       <a class="btn-outline" href="/partners">350+ Global IPs →</a>
     </div>
   </section>
@@ -182,7 +179,7 @@ const ipRowB = partnersAll.slice(14, 28);
           />
         ))}
       </div>
-      <div style="text-align:center;margin-top:64px"><a class="btn-outline" href="/newsroom">{ui.newsroom.ctaLabel}</a></div>
+      <div style="text-align:center;margin-top:96px"><a class="btn-outline" href="/newsroom">{ui.newsroom.ctaLabel}</a></div>
     </div>
   </section>
 
@@ -216,19 +213,16 @@ const ipRowB = partnersAll.slice(14, 28);
   .hero2{position:relative;min-height:92vh;display:flex;align-items:flex-end;overflow:hidden}
   .hero2-bg{position:absolute;inset:0;background-size:cover;background-position:center;animation:kenburns 18s ease-out both}
   .hero2-bg::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,11,.35) 0%,rgba(10,10,11,.15) 45%,rgba(10,10,11,.92) 100%)}
-  .hero2-content{position:relative;z-index:2;width:100%;padding-bottom:96px}
-  .hero2-eyebrow{font-size:14px;font-weight:500;color:rgba(255,255,255,.75);letter-spacing:0;margin-bottom:20px}
+  .hero2-content{position:relative;z-index:2;width:100%;padding-bottom:120px}
+  .hero2-eyebrow{font-size:20px;font-weight:500;color:rgba(255,255,255,.8);letter-spacing:0;margin-bottom:28px}
   .hero2-headline{font-family:var(--font-display);font-size:clamp(64px,11.5vw,176px);font-weight:800;line-height:.92;letter-spacing:-.05em;margin:0}
   .hero2-headline .line{display:block}
-  .hero2-stats{display:flex;gap:36px;align-items:baseline;margin-top:44px;font-size:14px;color:rgba(255,255,255,.7);flex-wrap:wrap}
-  .hero2-stats b{font-size:22px;font-weight:700;color:#fff;margin-right:6px;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
-  .hero2-brands{margin-left:auto;font-weight:500}
   .hero2-scroll{position:absolute;bottom:32px;right:40px;z-index:3;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.55);display:flex;align-items:center;gap:12px;writing-mode:vertical-rl}
   .hero2-scroll .tick{width:1px;height:44px;background:rgba(255,255,255,.5);animation:scrollHint 2.4s ease-in-out infinite;writing-mode:horizontal-tb}
 
   /* ---- IP WALL — image marquee ---- */
-  .ipwall{padding:120px 0 100px;overflow:hidden;background:var(--surf-base)}
-  .ipwall-statement{font-family:var(--font-display);font-size:clamp(32px,4.5vw,64px);font-weight:700;letter-spacing:-.04em;line-height:1.05;margin-bottom:72px;max-width:1320px}
+  .ipwall{padding:140px 0 140px;overflow:hidden;background:var(--surf-base)}
+  .ipwall-statement{font-family:var(--font-display);font-size:clamp(32px,4.5vw,64px);font-weight:700;letter-spacing:-.04em;line-height:1.05;margin-bottom:110px;max-width:1320px}
   .ipwall-track{display:flex;flex-direction:column;gap:16px}
   .ipwall-row{display:flex;gap:16px;width:max-content}
   .ipwall-row.a{animation:marquee 60s linear infinite}
@@ -238,15 +232,15 @@ const ipRowB = partnersAll.slice(14, 28);
   .ip-tile img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease,filter .4s ease}
   .ip-tile:hover img{transform:scale(1.06)}
   .ip-tile::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(0,0,0,.72) 100%)}
-  .ip-name{position:absolute;left:14px;bottom:12px;z-index:2;font-size:13px;font-weight:600;color:#fff;letter-spacing:-.01em}
-  .ipwall-cta{margin-top:64px;text-align:center}
+  .ip-name{position:absolute;left:16px;bottom:14px;z-index:2;font-size:17px;font-weight:600;color:#fff;letter-spacing:-.01em}
+  .ipwall-cta{margin-top:110px;text-align:center}
 
   /* ---- shared section chrome ---- */
   .sec{padding:120px 0;position:relative;overflow:hidden}
   .sec.low{background:var(--surf-low)}
   .container{max-width:1320px;margin:0 auto;padding:0 40px}
-  .sec-head{max-width:1100px;margin-bottom:64px}
-  .sec-head .kicker{margin-bottom:20px}
+  .sec-head{max-width:1100px;margin-bottom:96px}
+  .sec-head .kicker{margin-bottom:24px}
   .sec-head h2{font-family:var(--font-display);font-size:clamp(40px,5.5vw,84px);font-weight:700;line-height:.98;letter-spacing:-.04em;max-width:900px;text-wrap:balance}
   .sec-head h2 em{font-style:normal;font-weight:300;color:var(--secondary)}
 
@@ -254,7 +248,7 @@ const ipRowB = partnersAll.slice(14, 28);
   .num{padding:44px 32px}
   .num .v{font-family:var(--font-display);font-size:clamp(40px,4.6vw,68px);font-weight:700;letter-spacing:-.04em;line-height:1;margin-bottom:10px;font-variant-numeric:tabular-nums}
   .num .v sub{font-size:.4em;vertical-align:super;font-weight:500;color:var(--muted);margin-left:4px}
-  .num .l{font-size:13px;color:var(--muted);font-weight:500}
+  .num .l{font-size:17px;color:var(--muted);font-weight:500;margin-top:4px}
 
   /* ---- Brand wall ---- */
   .brand-wall{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
@@ -264,13 +258,13 @@ const ipRowB = partnersAll.slice(14, 28);
   .brand-card-bg{position:absolute;inset:0;background:radial-gradient(circle at 30% 20%,rgba(255,255,255,.05) 0%,transparent 55%),linear-gradient(135deg,var(--surf-high) 0%,var(--surf-highest) 100%);transition:transform .8s ease}
   .brand-card:hover .brand-card-bg{transform:scale(1.05)}
   .brand-card-inner{position:relative;z-index:1;padding:28px;display:flex;flex-direction:column;height:100%}
-  .brand-tier{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:600}
+  .brand-tier{font-size:14px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:600}
   .brand-card-mid{margin-top:auto}
   .brand-card-name{font-family:var(--font-display);font-size:clamp(26px,2.4vw,36px);font-weight:700;letter-spacing:-.03em;line-height:1;margin:0 0 8px;color:var(--primary)}
-  .brand-card-tag{font-size:14px;line-height:1.5;margin:0;color:var(--secondary);max-width:92%}
+  .brand-card-tag{font-size:17px;line-height:1.5;margin:0;color:var(--secondary);max-width:92%}
   .brand-card-bot{display:flex;justify-content:space-between;align-items:flex-end;margin-top:22px;padding-top:14px;border-top:1px solid rgba(255,255,255,.08)}
-  .brand-card-stat b{display:block;font-size:19px;font-weight:700;letter-spacing:-.02em;color:var(--primary);font-variant-numeric:tabular-nums}
-  .brand-card-stat span{font-size:11.5px;color:var(--muted);font-weight:500}
+  .brand-card-stat b{display:block;font-size:22px;font-weight:700;letter-spacing:-.02em;color:var(--primary);font-variant-numeric:tabular-nums}
+  .brand-card-stat span{font-size:14px;color:var(--muted);font-weight:500}
   .brand-card-arrow{font-size:20px;color:var(--muted);font-weight:300;transition:transform .3s ease,color .3s ease}
   .brand-card:hover .brand-card-arrow{transform:translateX(6px);color:var(--primary)}
 
@@ -283,22 +277,22 @@ const ipRowB = partnersAll.slice(14, 28);
   .case-img::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 30%,rgba(0,0,0,.78) 100%)}
   .case-overlay{position:relative;z-index:2;padding:32px}
   .case-name{font-family:var(--font-display);font-size:clamp(30px,3vw,44px);font-weight:700;letter-spacing:-.035em;line-height:1;margin:0 0 8px;color:#fff}
-  .case-tagline{font-size:15px;line-height:1.5;margin:0;color:rgba(255,255,255,.8)}
+  .case-tagline{font-size:18px;line-height:1.55;margin:0;color:rgba(255,255,255,.8)}
   .case-highlights{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding:24px 32px 28px}
-  .hl b{display:block;font-size:clamp(19px,1.6vw,23px);font-weight:700;letter-spacing:-.02em;color:var(--primary);font-variant-numeric:tabular-nums}
-  .hl span{font-size:12px;color:var(--muted);font-weight:500;margin-top:3px;display:block}
+  .hl b{display:block;font-size:clamp(22px,1.9vw,28px);font-weight:700;letter-spacing:-.02em;color:var(--primary);font-variant-numeric:tabular-nums}
+  .hl span{font-size:15px;color:var(--muted);font-weight:500;margin-top:4px;display:block}
 
   .news-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
 
   /* ---- Finale ---- */
-  .inv-strip{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-bottom:96px}
+  .inv-strip{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-bottom:120px}
   .inv-logo-chip{background:var(--surf-high);width:180px;aspect-ratio:16/9;display:flex;align-items:center;justify-content:center;padding:20px 24px;transition:background .24s ease}
   .inv-logo-chip:hover{background:var(--surf-highest)}
   .inv-logo-chip img{max-width:72%;max-height:64%;object-fit:contain;filter:grayscale(1) brightness(1.6) contrast(.9);opacity:.7;transition:opacity .24s ease,filter .24s ease}
   .inv-logo-chip:hover img{opacity:1;filter:none}
-  .inv-chip-text{font-size:14px;font-weight:600;letter-spacing:-.01em;color:var(--primary)}
+  .inv-chip-text{font-size:17px;font-weight:600;letter-spacing:-.01em;color:var(--primary)}
   .cta-final{max-width:900px;margin:0 auto;text-align:center}
-  .cta-final h2{font-family:var(--font-display);font-size:clamp(44px,6vw,88px);font-weight:700;line-height:.95;letter-spacing:-.04em;margin:0 0 40px;text-wrap:balance}
+  .cta-final h2{font-family:var(--font-display);font-size:clamp(44px,6vw,88px);font-weight:700;line-height:.95;letter-spacing:-.04em;margin:0 0 56px;text-wrap:balance}
   .cta-final h2 em{font-style:normal;font-weight:300;color:var(--secondary)}
   .cta-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
 
@@ -306,7 +300,6 @@ const ipRowB = partnersAll.slice(14, 28);
     .numbers{grid-template-columns:repeat(2,1fr)}
     .news-grid,.cases-grid{grid-template-columns:1fr}
     .brand-wall{grid-template-columns:repeat(2,1fr)}
-    .hero2-brands{display:none}
     .ip-tile{width:170px}
   }
   @media(max-width:640px){
