@@ -11,7 +11,7 @@ highlights:
 quote: "라운딩부터 팬사인회까지, 골프 산업에 팬덤 생태계를 구축합니다."
 quoteAttrib: "Grounding by b.stage"
 link: "/newsroom/0-bstage-launches-grounding-a-golf-specific-fandom-platform"
-featured: true
+featured: false
 order: 40
 ---
 

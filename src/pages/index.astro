@@ -15,7 +15,8 @@ const news = (await getCollection(loc === 'en' ? 'news-en' : 'news'))
 
 const cases = (await getCollection('case-studies'))
   .filter((c) => c.data.featured)
-  .sort((a, b) => a.data.order - b.data.order);
+  .sort((a, b) => a.data.order - b.data.order)
+  .slice(0, 3);
 
 const investors = (await getCollection('investors')).sort((a, b) => a.data.order - b.data.order);
 
@@ -152,16 +153,6 @@ const catLabel: Record<string, string> = {
               <p class="case-tagline">{c.data.tagline}</p>
             </div>
           </div>
-          {c.data.highlights && c.data.highlights.length > 0 && (
-            <div class="case-highlights">
-              {c.data.highlights.slice(0, 3).map((h) => (
-                <div class="hl">
-                  <b>{h.value}</b>
-                  <span>{h.label}</span>
-                </div>
-              ))}
-            </div>
-          )}
         </a>
       ))}
     </div>
@@ -254,7 +245,7 @@ const catLabel: Record<string, string> = {
 
   /* ---- Editorial section chrome ---- */
   .ed-sec{padding:150px 0 140px}
-  .ed-sec + .ed-sec{padding-top:0}
+  .ed-sec + .ed-sec:not(.ed-finale){padding-top:0}
   .ed-head{
     display:grid;grid-template-columns:120px 1fr;gap:24px;align-items:start;
     border-top:1px solid #111;
@@ -326,9 +317,6 @@ const catLabel: Record<string, string> = {
   .case-overlay{position:relative;z-index:2;padding:36px}
   .case-name{font-family:var(--font-display);font-size:clamp(32px,3.4vw,56px);font-weight:800;letter-spacing:-.035em;line-height:1;margin:0 0 10px;color:#fff}
   .case-tagline{font-size:18px;line-height:1.55;margin:0;color:rgba(255,255,255,.85)}
-  .case-highlights{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding:26px 36px 30px;background:#fff;border:1px solid rgba(0,0,0,.12);border-top:0}
-  .hl b{display:block;font-size:clamp(22px,1.9vw,28px);font-weight:800;letter-spacing:-.02em;color:#111;font-variant-numeric:tabular-nums}
-  .hl span{font-size:15px;color:var(--muted);font-weight:500;margin-top:4px;display:block}
 
   /* ---- News index list ---- */
   .news-index{display:flex;flex-direction:column}
@@ -352,7 +340,7 @@ const catLabel: Record<string, string> = {
   .news-more{margin-top:72px;text-align:center}
 
   /* ---- Finale ---- */
-  .ed-finale{border-top:1px solid #111;padding-top:110px}
+  .ed-finale{border-top:1px solid #111;padding-top:120px}
   .inv-strip{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-bottom:130px}
   .inv-logo-chip{background:var(--surf-high);width:172px;aspect-ratio:16/9;display:flex;align-items:center;justify-content:center;padding:20px 24px;transition:background .24s ease}
   .inv-logo-chip:hover{background:var(--surf-highest)}
