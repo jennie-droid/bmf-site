@@ -6,9 +6,11 @@
     { "source": "/who/:path*", "destination": "/about", "permanent": true },
     { "source": "/what/:path*", "destination": "/business", "permanent": true },
     { "source": "/ir-room", "destination": "/investors", "permanent": true },
-    { "source": "/:lang(en|ja|zh)/who/:path*", "destination": "/:lang/about", "permanent": true },
-    { "source": "/:lang(en|ja|zh)/what/:path*", "destination": "/:lang/business", "permanent": true },
-    { "source": "/:lang(en|ja|zh)/ir-room", "destination": "/:lang/investors", "permanent": true }
+    { "source": "/en/who/:path*", "destination": "/en/about", "permanent": true },
+    { "source": "/en/what/:path*", "destination": "/en/business", "permanent": true },
+    { "source": "/en/ir-room", "destination": "/en/investors", "permanent": true },
+    { "source": "/:lang(ja|zh)", "destination": "/en/", "permanent": false },
+    { "source": "/:lang(ja|zh)/:path*", "destination": "/en/:path*", "permanent": false }
   ],
   "headers": [
     {

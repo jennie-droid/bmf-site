@@ -1,9 +1,10 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { getCollection, getEntry } from 'astro:content';
+import { getCollection } from 'astro:content';
+import { getUI, pageLocale } from '../lib/ui';
 
-const uiEntry = await getEntry('ui', 'partners');
-const ui = uiEntry?.data.sections ?? {};
+const loc = pageLocale(Astro.currentLocale);
+const ui = await getUI('partners', loc);
 
 const partners = (await getCollection('partners')).sort((a, b) => a.data.order - b.data.order);
 const spotlight = partners.filter((p) => p.data.isSpotlight);
@@ -31,7 +32,7 @@ const usedCountries = Array.from(new Set(partners.map((p) => p.data.country).fil
 const total = partners.length;
 ---
 
-<BaseLayout title={`Partners — ${total} IPs · bemyfriends`} active="partners">
+<BaseLayout title={`Partners — ${total} IPs · bemyfriends`} active="partners" lang={loc}>
   <section class="page-hero">
     <div class="page-hero-bg" style={`background-image:url('${ui.hero?.image ?? '/uploads/sections/partners/hero.jpg'}')`}></div>
     <div class="page-hero-content container">

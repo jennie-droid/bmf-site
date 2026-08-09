@@ -1,14 +1,16 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { getCollection, getEntry } from 'astro:content';
+import { getCollection } from 'astro:content';
+import { getUI, pageLocale } from '../lib/ui';
 
-const brandsUI = (await getEntry('ui', 'brands'))!.data.sections;
+const loc = pageLocale(Astro.currentLocale);
+const brandsUI = await getUI('brands', loc);
 
 const platforms = (await getCollection('platforms')).sort((a, b) => a.data.order - b.data.order);
 const units = (await getCollection('business-units')).sort((a, b) => a.data.order - b.data.order);
 ---
 
-<BaseLayout title="Business — bemyfriends" active="business" ogImage={brandsUI.hero.image}>
+<BaseLayout title="Business — bemyfriends" active="business" ogImage={brandsUI.hero.image} lang={loc}>
 
   <section class="page-hero">
     <div class="page-hero-bg" style={`background-image:url('${brandsUI.hero.image}')`}></div>

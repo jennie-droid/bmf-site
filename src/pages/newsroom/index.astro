@@ -1,12 +1,13 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import NewsCard from '../../components/NewsCard.astro';
-import { getCollection, getEntry } from 'astro:content';
+import { getCollection } from 'astro:content';
+import { getUI, pageLocale } from '../../lib/ui';
 
-const uiEntry = await getEntry('ui', 'newsroom');
-const ui = uiEntry.data.sections;
+const loc = pageLocale(Astro.currentLocale);
+const ui = await getUI('newsroom', loc);
 
-const all = (await getCollection('news')).sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
+const all = (await getCollection(loc === 'en' ? 'news-en' : 'news')).sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
 const featured = all.find((n) => n.data.featured) ?? all[0];
 const rest = all.filter((n) => n.id !== featured?.id);
 
@@ -14,7 +15,7 @@ const categories = ['all', 'ma', 'product', 'partnership', 'global', 'investment
 const catLabel: Record<string, string> = ui.filterLabels;
 ---
 
-<BaseLayout title="Newsroom — bemyfriends" active="newsroom">
+<BaseLayout title="Newsroom — bemyfriends" active="newsroom" lang={loc}>
   <section class="page-hero">
     <div class="page-hero-bg" style={`background-image:url('${ui.hero.image}')`}></div>
     <div class="page-hero-content container">
@@ -39,7 +40,7 @@ const catLabel: Record<string, string> = ui.filterLabels;
           category={featured.data.category}
           excerpt={featured.data.excerpt}
           image={featured.data.image}
-          href={`/newsroom/${featured.id}`}
+          href={`${loc === 'en' ? '/en' : ''}/newsroom/${featured.id}`}
           featured
         />
       )}
@@ -53,7 +54,7 @@ const catLabel: Record<string, string> = ui.filterLabels;
               category={n.data.category}
               excerpt={n.data.excerpt}
               image={n.data.image}
-              href={`/newsroom/${n.id}`}
+              href={`${loc === 'en' ? '/en' : ''}/newsroom/${n.id}`}
             />
           </div>
         ))}

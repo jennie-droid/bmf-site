@@ -1,11 +1,13 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { getCollection, getEntry } from 'astro:content';
+import { getCollection } from 'astro:content';
+import { getUI, pageLocale } from '../lib/ui';
 
-const aboutUI = (await getEntry('ui', 'about'))!.data.sections;
-const leadershipUI = (await getEntry('ui', 'leadership'))!.data.sections;
-const officesUI = (await getEntry('ui', 'offices'))!.data.sections;
-const dreamusUI = (await getEntry('ui', 'dreamus'))!.data.sections;
+const loc = pageLocale(Astro.currentLocale);
+const aboutUI = await getUI('about', loc);
+const leadershipUI = await getUI('leadership', loc);
+const officesUI = await getUI('offices', loc);
+const dreamusUI = await getUI('dreamus', loc);
 
 const leaders = (await getCollection('leaders')).sort((a, b) => a.data.order - b.data.order);
 const ceo = leaders.find((l) => l.data.isCeo);
@@ -15,7 +17,7 @@ const offices = (await getCollection('offices')).sort((a, b) => a.data.order - b
 const plain = (s: string) => s.replaceAll('**', '');
 ---
 
-<BaseLayout title="About — bemyfriends" active="about" ogImage={aboutUI.hero.image}>
+<BaseLayout title="About — bemyfriends" active="about" ogImage={aboutUI.hero.image} lang={loc}>
 
   <section class="page-hero">
     <div class="page-hero-bg" style={`background-image:url('${aboutUI.hero.image}')`}></div>

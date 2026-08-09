@@ -1,11 +1,12 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { getEntry } from 'astro:content';
+import { getUI, pageLocale } from '../lib/ui';
 
-const ui = (await getEntry('ui', 'careers'))!.data.sections;
+const loc = pageLocale(Astro.currentLocale);
+const ui = await getUI('careers', loc);
 ---
 
-<BaseLayout title="Work with us — bemyfriends" active="careers" ogImage={ui.hero.image}>
+<BaseLayout title="Work with us — bemyfriends" active="careers" ogImage={ui.hero.image} lang={loc}>
 
   <section class="page-hero">
     <div class="page-hero-bg" style={`background-image:url('${ui.hero.image}')`}></div>

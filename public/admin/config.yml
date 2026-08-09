@@ -1,9 +1,6 @@
-# bemyfriends CMS — Sveltia/Decap Configuration
-# Docs: https://decapcms.org/docs/configuration-options/
-
 backend:
   name: github
-  repo: jennie-droid/bmf-site               # ← GitHub repo path. UPDATE AFTER PUSHING
+  repo: jennie-droid/bmf-site
   branch: main
   base_url: https://bmf-preview.vercel.app
   auth_endpoint: api/auth/github
@@ -13,750 +10,2001 @@ backend:
     delete: 'content: delete {{collection}} "{{slug}}"'
     uploadMedia: 'content: upload media "{{path}}"'
     deleteMedia: 'content: delete media "{{path}}"'
-
-# Local dev mode — connects to decap-server on port 8081
 local_backend:
   url: http://localhost:8081/api/v1
-  allowed_hosts: ['127.0.0.1', 'localhost', '0.0.0.0']
-
+  allowed_hosts:
+  - 127.0.0.1
+  - localhost
+  - 0.0.0.0
 publish_mode: simple
 media_folder: public/uploads
 public_folder: /uploads
-
 site_url: https://bmf-preview.vercel.app
 display_url: https://bmf-preview.vercel.app
 logo_url: /assets/bmf-emblem.png
-
-# ── Global i18n defaults ─────────────────────────────────────────────
 i18n:
   structure: single_file
-  locales: [ko, en, ja, zh]
+  locales:
+  - ko
+  - en
+  - ja
+  - zh
   default_locale: ko
-
 collections:
-  # ─── 페이지 문구 (모든 UX 카피 · 파일별 명시 스키마) ─────────────────
-  - name: ui
-    label: '✏️ 페이지 문구 (UI Copy)'
-    files:
-      - name: global
-        label: '공통 — 메뉴·푸터'
-        file: src/content/ui/global.md
+- name: ui
+  label: ✏️ 페이지 문구 (UI Copy)
+  files:
+  - name: global
+    label: 공통 — 메뉴·푸터
+    file: src/content/ui/global.md
+    fields:
+    - name: page
+      widget: hidden
+      default: global
+    - name: label
+      widget: hidden
+      default: 공통 — 메뉴·푸터 문구
+    - name: sections
+      label: 문구
+      widget: object
+      fields:
+      - name: nav
+        label: 상단 메뉴
+        widget: object
         fields:
-          - { name: page, widget: hidden, default: global }
-          - { name: label, widget: hidden, default: '공통 — 메뉴·푸터 문구' }
-          - name: sections
-            label: '문구'
-            widget: object
-            fields:
-              - name: nav
-                label: '상단 메뉴'
-                widget: object
-                fields:
-                  - { name: about, label: 'About', widget: string }
-                  - { name: business, label: 'Business', widget: string }
-                  - { name: newsroom, label: 'Newsroom', widget: string }
-                  - { name: investors, label: 'Investors', widget: string }
-                  - { name: careers, label: 'Careers', widget: string }
-                  - { name: contact, label: 'Contact 버튼', widget: string }
-                  - { name: partners, label: 'Partners (푸터)', widget: string }
-              - name: footer
-                label: '푸터'
-                widget: object
-                fields:
-                  - { name: locations, label: '오피스 표기', widget: string }
-                  - { name: copyright, label: '카피라이트', widget: string }
-      - name: home
-        label: 'Home'
-        file: src/content/ui/home.md
+        - name: about
+          label: About
+          widget: string
+        - name: business
+          label: Business
+          widget: string
+        - name: newsroom
+          label: Newsroom
+          widget: string
+        - name: investors
+          label: Investors
+          widget: string
+        - name: careers
+          label: Careers
+          widget: string
+        - name: contact
+          label: Contact 버튼
+          widget: string
+        - name: partners
+          label: Partners (푸터)
+          widget: string
+      - name: footer
+        label: 푸터
+        widget: object
         fields:
-          - { name: page, widget: hidden, default: home }
-          - { name: label, widget: hidden, default: 'Home — 페이지 문구' }
-          - name: sections
-            label: '문구'
-            widget: object
-            fields:
-              - name: hero
-                label: '히어로 (Make More Of It)'
-                widget: object
-                fields:
-                  - { name: eyebrow, label: '상단 소개 문구', widget: string }
-                  - { name: location, label: '오피스 표기 (우측)', widget: string }
-                  - name: headline
-                    label: '헤드라인'
-                    widget: object
-                    fields:
-                      - { name: lines, label: '줄 (한 줄씩)', widget: list, field: { name: line, label: '줄', widget: string } }
-                  - { name: image, label: '배너 이미지', widget: image }
-                  - { name: bannerLogo, label: '배너 로고 (비우면 미표시)', widget: image, required: false }
-              - name: ipwall
-                label: 'IP 월 (01)'
-                widget: object
-                fields:
-                  - { name: kicker, label: '섹션명', widget: string }
-                  - { name: title, label: '타이틀', widget: string }
-                  - { name: ctaLabel, label: '버튼 문구', widget: string }
-              - name: numbers
-                label: '핵심 숫자 (02) — 숫자 값은 "핵심 숫자(KPI)" 메뉴에서'
-                widget: object
-                fields:
-                  - { name: kicker, label: '섹션명', widget: string }
-                  - { name: title, label: '타이틀', widget: string }
-              - name: brands
-                label: '브랜드 (03)'
-                widget: object
-                fields:
-                  - { name: kicker, label: '섹션명', widget: string }
-                  - { name: title, label: '타이틀', widget: string }
-              - name: cases
-                label: '성공사례 (04)'
-                widget: object
-                fields:
-                  - { name: kicker, label: '섹션명', widget: string }
-                  - { name: title, label: '타이틀', widget: string }
-              - name: newsroom
-                label: '뉴스 (05)'
-                widget: object
-                fields:
-                  - { name: kicker, label: '섹션명', widget: string }
-                  - { name: title, label: '타이틀', widget: string }
-                  - { name: ctaLabel, label: '버튼 문구', widget: string }
-              - name: finale
-                label: '마무리 CTA'
-                widget: object
-                fields:
-                  - { name: ctaTitleLine1, label: '타이틀 1줄', widget: string }
-                  - { name: ctaTitleLine2, label: '타이틀 2줄', widget: string }
-                  - { name: primaryLabel, label: '메인 버튼 문구', widget: string }
-                  - { name: primaryHref, label: '메인 버튼 링크', widget: string }
-                  - { name: secondaryLabel, label: '보조 버튼 문구', widget: string }
-                  - { name: secondaryHref, label: '보조 버튼 링크', widget: string }
-      - name: about
-        label: 'About — 회사소개'
-        file: src/content/ui/about.md
+        - name: locations
+          label: 오피스 표기
+          widget: string
+        - name: copyright
+          label: 카피라이트
+          widget: string
+  - name: home
+    label: Home
+    file: src/content/ui/home.md
+    fields:
+    - name: page
+      widget: hidden
+      default: home
+    - name: label
+      widget: hidden
+      default: Home — 페이지 문구
+    - name: sections
+      label: 문구
+      widget: object
+      fields:
+      - name: hero
+        label: 히어로 (Make More Of It)
+        widget: object
         fields:
-          - { name: page, widget: hidden, default: about }
-          - { name: label, widget: hidden, default: 'About — 회사소개 (통합 페이지)' }
-          - name: sections
-            label: '문구'
-            widget: object
-            fields:
-              - name: hero
-                label: '상단 히어로'
-                widget: object
-                fields:
-                  - { name: breadcrumb, label: '경로 표시', widget: string }
-                  - { name: title, label: '타이틀', widget: string }
-                  - { name: subtitle, label: '서브 타이틀', widget: string }
-                  - { name: image, label: '배경 이미지', widget: image }
-              - name: mission
-                label: '미션'
-                widget: object
-                fields:
-                  - { name: kicker, label: '섹션명', widget: string }
-                  - { name: titleLine1, label: '타이틀 1줄', widget: string }
-                  - { name: titleLine2, label: '타이틀 2줄', widget: string }
-                  - { name: paragraphs, label: '본문 문단', widget: list, field: { name: p, label: '문단', widget: text } }
-      - name: leadership
-        label: 'About — 리더십 섹션'
-        file: src/content/ui/leadership.md
+        - name: eyebrow
+          label: 상단 소개 문구
+          widget: string
+        - name: location
+          label: 오피스 표기 (우측)
+          widget: string
+        - name: headline
+          label: 헤드라인
+          widget: object
+          fields:
+          - name: lines
+            label: 줄 (한 줄씩)
+            widget: list
+            field:
+              name: line
+              label: 줄
+              widget: string
+        - name: image
+          label: 배너 이미지
+          widget: image
+        - name: bannerLogo
+          label: 배너 로고 (비우면 미표시)
+          widget: image
+          required: false
+      - name: ipwall
+        label: IP 월 (01)
+        widget: object
         fields:
-          - { name: page, widget: hidden, default: leadership }
-          - { name: label, widget: hidden, default: 'About — 리더십 섹션' }
-          - name: sections
-            label: '문구'
-            widget: object
-            fields:
-              - name: hero
-                label: '(미사용) 구 페이지 히어로'
-                widget: object
-                collapsed: true
-                fields:
-                  - { name: breadcrumb, widget: string, required: false }
-                  - { name: title, widget: string, required: false }
-                  - { name: subtitle, widget: string, required: false }
-                  - { name: image, widget: image, required: false }
-              - name: exec
-                label: '리더십 섹션'
-                widget: object
-                fields:
-                  - { name: kicker, label: '섹션명', widget: string }
-                  - { name: title, label: '타이틀', widget: string }
-      - name: offices
-        label: 'About — 오피스 섹션'
-        file: src/content/ui/offices.md
+        - name: kicker
+          label: 섹션명
+          widget: string
+        - name: title
+          label: 타이틀
+          widget: string
+        - name: ctaLabel
+          label: 버튼 문구
+          widget: string
+      - name: numbers
+        label: 핵심 숫자 (02) — 숫자 값은 "핵심 숫자(KPI)" 메뉴에서
+        widget: object
         fields:
-          - { name: page, widget: hidden, default: offices }
-          - { name: label, widget: hidden, default: 'About — 오피스 섹션' }
-          - name: sections
-            label: '문구'
-            widget: object
-            fields:
-              - name: hero
-                label: '(미사용) 구 페이지 히어로'
-                widget: object
-                collapsed: true
-                fields:
-                  - { name: breadcrumb, widget: string, required: false }
-                  - { name: title, widget: string, required: false }
-                  - { name: subtitle, widget: string, required: false }
-                  - { name: image, widget: image, required: false }
-              - name: section
-                label: '오피스 섹션'
-                widget: object
-                fields:
-                  - { name: kicker, label: '섹션명', widget: string }
-                  - { name: title, label: '타이틀', widget: string }
-      - name: dreamus
-        label: 'About — Dreamus 섹션'
-        file: src/content/ui/dreamus.md
-        fields:
-          - { name: page, widget: hidden, default: dreamus }
-          - { name: label, widget: hidden, default: 'About — Dreamus 섹션' }
-          - name: sections
-            label: '문구'
-            widget: object
-            fields:
-              - name: hero
-                label: '배경 이미지'
-                widget: object
-                fields:
-                  - { name: breadcrumb, widget: hidden, required: false }
-                  - { name: title, widget: hidden, required: false }
-                  - { name: subtitle, widget: hidden, required: false }
-                  - { name: image, label: '배경 이미지', widget: image }
-              - name: body
-                label: '본문'
-                widget: object
-                fields:
-                  - { name: kicker, label: '섹션명', widget: string }
-                  - { name: quote, label: '인용문', widget: string }
-                  - { name: quoteAttrib, label: '인용 출처', widget: string }
-                  - name: deals
-                    label: '수치 (4개)'
-                    widget: list
-                    fields:
-                      - { name: value, label: '값', widget: string }
-                      - { name: label, label: '설명', widget: string }
+        - name: kicker
+          label: 섹션명
+          widget: string
+        - name: title
+          label: 타이틀
+          widget: string
       - name: brands
-        label: 'Business'
-        file: src/content/ui/brands.md
+        label: 브랜드 (03)
+        widget: object
         fields:
-          - { name: page, widget: hidden, default: brands }
-          - { name: label, widget: hidden, default: 'Business — 페이지 문구' }
-          - name: sections
-            label: '문구'
-            widget: object
-            fields:
-              - name: hero
-                label: '상단 히어로'
-                widget: object
-                fields:
-                  - { name: breadcrumb, label: '경로 표시', widget: string }
-                  - { name: title, label: '(구) 타이틀', widget: string, required: false }
-                  - { name: subtitle, label: '서브 타이틀', widget: string }
-                  - { name: image, label: '배경 이미지', widget: image }
-              - name: page
-                label: '페이지 문구'
-                widget: object
-                fields:
-                  - { name: title, label: '페이지 타이틀', widget: string }
-                  - { name: platformKicker, label: '플랫폼 섹션명', widget: string }
-                  - { name: unitsKicker, label: '사업부 섹션명', widget: string }
-                  - { name: unitsTitle, label: '사업부 타이틀', widget: string }
-                  - { name: ctaTitle, label: '하단 CTA 타이틀', widget: string }
-                  - { name: ctaPrimaryLabel, label: 'CTA 메인 버튼', widget: string }
-                  - { name: ctaSecondaryLabel, label: 'CTA 보조 버튼', widget: string }
-      - name: investors
-        label: 'Investors'
-        file: src/content/ui/investors.md
+        - name: kicker
+          label: 섹션명
+          widget: string
+        - name: title
+          label: 타이틀
+          widget: string
+      - name: cases
+        label: 성공사례 (04)
+        widget: object
         fields:
-          - { name: page, widget: hidden, default: investors }
-          - { name: label, widget: hidden, default: 'Investors — 페이지 문구' }
-          - name: sections
-            label: '문구'
-            widget: object
-            fields:
-              - name: hero
-                label: '상단 히어로'
-                widget: object
-                fields:
-                  - { name: breadcrumb, label: '경로 표시', widget: string }
-                  - { name: title, label: '타이틀', widget: string }
-                  - { name: subtitle, label: '서브 타이틀', widget: string }
-                  - { name: image, label: '배경 이미지', widget: image }
-              - name: partners
-                label: '투자사 섹션'
-                widget: object
-                fields:
-                  - { name: kicker, label: '섹션명', widget: string }
-                  - { name: title, label: '타이틀', widget: string }
-      - name: careers
-        label: 'Careers'
-        file: src/content/ui/careers.md
-        fields:
-          - { name: page, widget: hidden, default: careers }
-          - { name: label, widget: hidden, default: 'Careers — 페이지 문구' }
-          - name: sections
-            label: '문구'
-            widget: object
-            fields:
-              - name: hero
-                label: '상단 히어로'
-                widget: object
-                fields:
-                  - { name: breadcrumb, label: '경로 표시', widget: string }
-                  - { name: title, label: '타이틀', widget: string }
-                  - { name: subtitle, label: '서브 타이틀', widget: string }
-                  - { name: image, label: '배경 이미지', widget: image }
-              - name: values
-                label: '일하는 방식'
-                widget: object
-                fields:
-                  - { name: kicker, label: '섹션명', widget: string }
-                  - { name: title, label: '타이틀', widget: string }
-                  - name: items
-                    label: '가치 (4개)'
-                    widget: list
-                    fields:
-                      - { name: title, label: '제목', widget: string }
-                      - { name: description, label: '설명', widget: text }
-              - name: recruit
-                label: '채용 CTA'
-                widget: object
-                fields:
-                  - { name: kicker, label: '섹션명', widget: string }
-                  - { name: title, label: '타이틀', widget: string }
-                  - { name: description, label: '설명', widget: text }
-                  - { name: ctaLabel, label: '버튼 문구', widget: string }
-                  - { name: ctaLink, label: '버튼 링크 (외부 URL)', widget: string }
-      - name: contact
-        label: 'Contact'
-        file: src/content/ui/contact.md
-        fields:
-          - { name: page, widget: hidden, default: contact }
-          - { name: label, widget: hidden, default: 'Contact — 페이지 문구' }
-          - name: sections
-            label: '문구'
-            widget: object
-            fields:
-              - name: hero
-                label: '상단 히어로'
-                widget: object
-                fields:
-                  - { name: breadcrumb, label: '경로 표시', widget: string }
-                  - { name: title, label: '타이틀', widget: string }
-                  - { name: subtitle, label: '서브 타이틀', widget: string }
-                  - { name: image, label: '배경 이미지', widget: image }
-              - name: channels
-                label: '문의 채널'
-                widget: object
-                fields:
-                  - { name: title, label: '타이틀', widget: string }
-                  - name: items
-                    label: '채널 목록'
-                    widget: list
-                    fields:
-                      - { name: label, label: '이름', widget: string }
-                      - { name: value, label: '이메일', widget: string }
-              - name: form
-                label: '문의 폼'
-                widget: object
-                fields:
-                  - { name: nameLabel, label: '이름 라벨', widget: string }
-                  - { name: emailLabel, label: '이메일 라벨', widget: string }
-                  - { name: companyLabel, label: '회사 라벨', widget: string }
-                  - { name: topicLabel, label: '주제 라벨', widget: string }
-                  - { name: messageLabel, label: '내용 라벨', widget: string }
-                  - { name: submitLabel, label: '보내기 버튼', widget: string }
-                  - { name: topics, label: '주제 선택지', widget: list, field: { name: topic, label: '주제', widget: string } }
+        - name: kicker
+          label: 섹션명
+          widget: string
+        - name: title
+          label: 타이틀
+          widget: string
       - name: newsroom
-        label: 'Newsroom'
-        file: src/content/ui/newsroom.md
+        label: 뉴스 (05)
+        widget: object
         fields:
-          - { name: page, widget: hidden, default: newsroom }
-          - { name: label, widget: hidden, default: 'Newsroom — 페이지 문구' }
-          - name: sections
-            label: '문구'
-            widget: object
-            fields:
-              - name: hero
-                label: '상단 히어로'
-                widget: object
-                fields:
-                  - { name: breadcrumbHome, label: '경로 Home 표기', widget: string }
-                  - { name: breadcrumb, label: '경로 표시', widget: string }
-                  - { name: title, label: '타이틀', widget: string }
-                  - { name: subtitle, label: '서브 타이틀', widget: string }
-                  - { name: image, label: '배경 이미지', widget: image }
-              - name: filterLabels
-                label: '카테고리 필터 라벨'
-                widget: object
-                fields:
-                  - { name: all, label: 'All', widget: string }
-                  - { name: ma, label: 'M&A', widget: string }
-                  - { name: product, label: 'Product', widget: string }
-                  - { name: partnership, label: 'Partnership', widget: string }
-                  - { name: global, label: 'Global', widget: string }
-                  - { name: investment, label: 'Investment', widget: string }
-                  - { name: press, label: 'Press', widget: string }
-      - name: partners
-        label: 'Partners'
-        file: src/content/ui/partners.md
+        - name: kicker
+          label: 섹션명
+          widget: string
+        - name: title
+          label: 타이틀
+          widget: string
+        - name: ctaLabel
+          label: 버튼 문구
+          widget: string
+      - name: finale
+        label: 마무리 CTA
+        widget: object
         fields:
-          - { name: page, widget: hidden, default: partners }
-          - { name: label, widget: hidden, default: 'Partners — 페이지 문구' }
-          - name: sections
-            label: '문구'
-            widget: object
-            fields:
-              - name: hero
-                label: '상단 히어로'
-                widget: object
-                fields:
-                  - { name: breadcrumb, label: '경로 표시', widget: string }
-                  - { name: title, label: '타이틀', widget: string }
-                  - { name: subtitle, label: '서브 타이틀', widget: string }
-                  - { name: image, label: '배경 이미지', widget: image }
-              - name: spotlight
-                label: '스포트라이트 섹션'
-                widget: object
-                fields:
-                  - { name: kicker, label: '섹션명', widget: string }
-                  - { name: title, label: '타이틀', widget: string }
-              - name: all
-                label: '전체 목록 섹션'
-                widget: object
-                fields:
-                  - { name: kicker, label: '섹션명', widget: string }
-                  - { name: title, label: '타이틀', widget: string }
-              - name: categories
-                label: '카테고리 라벨'
-                widget: object
-                fields:
-                  - { name: all, label: 'All', widget: string }
-                  - { name: kpop, label: 'K-POP', widget: string }
-                  - { name: jpop, label: 'J-POP', widget: string }
-                  - { name: sports, label: 'Sports', widget: string }
-                  - { name: actor, label: 'Actor', widget: string }
-                  - { name: creator, label: 'Creator', widget: string }
-                  - { name: brand, label: 'Brand', widget: string }
-
-  # ─── Newsroom ──────────────────────────────────────────────────────
-  - name: news
-    label: '📰 Newsroom — 뉴스 (KO)'
-    label_singular: 'Article'
-    folder: src/content/news
-    create: true
-    delete: true
-    slug: '{{year}}-{{slug}}'
-    identifier_field: title
-    summary: '{{title}} · {{date | date("YYYY-MM-DD")}}'
-    sortable_fields: [date, title]
-    view_groups:
-      - { label: Category, field: category }
+        - name: ctaTitleLine1
+          label: 타이틀 1줄
+          widget: string
+        - name: ctaTitleLine2
+          label: 타이틀 2줄
+          widget: string
+        - name: primaryLabel
+          label: 메인 버튼 문구
+          widget: string
+        - name: primaryHref
+          label: 메인 버튼 링크
+          widget: string
+        - name: secondaryLabel
+          label: 보조 버튼 문구
+          widget: string
+        - name: secondaryHref
+          label: 보조 버튼 링크
+          widget: string
+  - name: about
+    label: About — 회사소개
+    file: src/content/ui/about.md
     fields:
-      - { name: title, label: 'Title', widget: string }
-      - { name: date, label: 'Publish Date', widget: datetime }
-      - name: category
-        label: 'Category'
-        widget: select
-        options:
-          - { label: 'M&A', value: ma }
-          - { label: 'Product', value: product }
-          - { label: 'Partnership', value: partnership }
-          - { label: 'Global', value: global }
-          - { label: 'Investment', value: investment }
-          - { label: 'Press', value: press }
-          - { label: 'Etc', value: etc }
-      - { name: excerpt, label: 'Excerpt', widget: text }
-      - { name: image, label: 'Cover Image', widget: image, required: false }
-      - { name: featured, label: 'Featured', widget: boolean, default: false }
-      - { name: link, label: 'External Link', widget: string, required: false }
-      - { name: sourceUrl, label: 'Source URL (legacy)', widget: string, required: false }
-      - { name: originalId, label: 'Original ID', widget: number, required: false }
-      - { name: body, label: 'Body', widget: markdown, required: false }
-
-  # ─── Newsroom (English) ─────────────────────────────────────────────
-  - name: news-en
-    label: '📰 Newsroom — 뉴스 (EN)'
-    label_singular: 'Article (EN)'
-    folder: src/content/news-en
-    create: true
-    delete: true
-    slug: '{{year}}-{{slug}}'
-    identifier_field: title
-    summary: '{{title}} · {{date | date("YYYY-MM-DD")}}'
-    sortable_fields: [date, title]
-    view_groups:
-      - { label: Category, field: category }
-    fields:
-      - { name: title, label: 'Title (English)', widget: string }
-      - { name: date, label: 'Publish Date', widget: datetime }
-      - name: category
-        label: 'Category'
-        widget: select
-        options:
-          - { label: 'M&A', value: ma }
-          - { label: 'Product', value: product }
-          - { label: 'Partnership', value: partnership }
-          - { label: 'Global', value: global }
-          - { label: 'Investment', value: investment }
-          - { label: 'Press', value: press }
-          - { label: 'Etc', value: etc }
-      - { name: excerpt, label: 'Excerpt', widget: text }
-      - { name: image, label: 'Cover Image', widget: image, required: false }
-      - { name: featured, label: 'Featured', widget: boolean, default: false }
-      - { name: link, label: 'External Link', widget: string, required: false }
-      - { name: sourceUrl, label: 'Source URL (legacy)', widget: string, required: false }
-      - { name: originalId, label: 'Original ID', widget: number, required: false }
-      - { name: body, label: 'Body', widget: markdown, required: false }
-
-  # ─── Partners ───────────────────────────────────────────────────────
-  - name: partners
-    label: '🤝 Partners — IP 목록'
-    label_singular: 'Partner'
-    folder: src/content/partners
-    create: true
-    delete: true
-    slug: '{{slug}}'
-    identifier_field: name
-    summary: '{{name}} · {{category}}'
-    view_groups:
-      - { label: Category, field: category }
-    fields:
-      - { name: name, label: 'Name', widget: string }
-      - name: category
-        label: 'Category'
-        widget: select
-        options: [kpop, jpop, sports, actor, creator, brand]
-      - { name: logo, label: 'Logo', widget: image, required: false }
-      - { name: image, label: 'Cover Image', widget: image, required: false }
-      - { name: isSpotlight, label: 'Spotlight', widget: boolean, default: false }
-      - { name: description, label: 'Description', widget: text, required: false }
-      - { name: order, label: 'Order', widget: number, default: 100 }
-
-  # ─── Brands ─────────────────────────────────────────────────────────
-  - name: brands
-    label: '🧩 Home · Business — 브랜드'
-    label_singular: 'Brand'
-    folder: src/content/brands
-    create: true
-    delete: true
-    slug: '{{slug}}'
-    identifier_field: name
-    summary: '{{name}} · {{tier}}'
-    fields:
-      - { name: name, label: 'English Name', widget: string }
-      - { name: nameKo, label: 'Korean Name', widget: string }
-      - name: tier
-        label: 'Tier'
-        widget: select
-        options: [platform, business, affiliate]
-      - { name: tag, label: 'Tag / Subtitle', widget: string }
-      - { name: description, label: 'Description', widget: text }
-      - { name: launchYear, label: 'Launch Year', widget: number, required: false }
-      - { name: image, label: 'Cover Image', widget: image, required: false }
-      - { name: link, label: 'Detail Page Link', widget: string, required: false }
-      - name: stats
-        label: 'Stats'
-        widget: list
-        required: false
+    - name: page
+      widget: hidden
+      default: about
+    - name: label
+      widget: hidden
+      default: About — 회사소개 (통합 페이지)
+    - name: sections
+      label: 문구
+      widget: object
+      fields:
+      - name: hero
+        label: 상단 히어로
+        widget: object
         fields:
-          - { name: label, label: 'Label', widget: string }
-          - { name: value, label: 'Value', widget: string }
-      - { name: order, label: 'Order', widget: number, default: 100 }
-
-  # ─── Leaders ────────────────────────────────────────────────────────
-  - name: leaders
-    label: '👤 About — 리더십'
-    label_singular: 'Leader'
-    folder: src/content/leaders
-    create: true
-    delete: true
-    slug: '{{slug}}'
-    identifier_field: nameEn
-    summary: '{{nameKo}} ({{nameEn}}) · {{roleKo}}'
+        - name: breadcrumb
+          label: 경로 표시
+          widget: string
+        - name: title
+          label: 타이틀
+          widget: string
+        - name: subtitle
+          label: 서브 타이틀
+          widget: string
+        - name: image
+          label: 배경 이미지
+          widget: image
+      - name: mission
+        label: 미션
+        widget: object
+        fields:
+        - name: kicker
+          label: 섹션명
+          widget: string
+        - name: titleLine1
+          label: 타이틀 1줄
+          widget: string
+        - name: titleLine2
+          label: 타이틀 2줄
+          widget: string
+        - name: paragraphs
+          label: 본문 문단
+          widget: list
+          field:
+            name: p
+            label: 문단
+            widget: text
+  - name: leadership
+    label: About — 리더십 섹션
+    file: src/content/ui/leadership.md
     fields:
-      - { name: nameKo, label: 'Name (Korean)', widget: string }
-      - { name: nameEn, label: 'Name (English)', widget: string }
-      - { name: roleKo, label: 'Role (Korean)', widget: string }
-      - { name: roleEn, label: 'Role (English)', widget: string }
-      - { name: image, label: 'Portrait', widget: image, required: false }
-      - { name: quote, label: 'Quote', widget: string, required: false }
-      - { name: isCeo, label: 'CEO Feature', widget: boolean, default: false }
-      - { name: order, label: 'Order', widget: number, default: 100 }
-      - { name: body, label: 'Bio', widget: markdown, required: false }
-
-  # ─── Offices ────────────────────────────────────────────────────────
+    - name: page
+      widget: hidden
+      default: leadership
+    - name: label
+      widget: hidden
+      default: About — 리더십 섹션
+    - name: sections
+      label: 문구
+      widget: object
+      fields:
+      - name: hero
+        label: (미사용) 구 페이지 히어로
+        widget: object
+        collapsed: true
+        fields:
+        - name: breadcrumb
+          widget: string
+          required: false
+        - name: title
+          widget: string
+          required: false
+        - name: subtitle
+          widget: string
+          required: false
+        - name: image
+          widget: image
+          required: false
+      - name: exec
+        label: 리더십 섹션
+        widget: object
+        fields:
+        - name: kicker
+          label: 섹션명
+          widget: string
+        - name: title
+          label: 타이틀
+          widget: string
   - name: offices
-    label: '🌍 About — 글로벌 오피스'
-    label_singular: 'Office'
-    folder: src/content/offices
-    create: true
-    delete: true
-    slug: '{{slug}}'
-    identifier_field: city
+    label: About — 오피스 섹션
+    file: src/content/ui/offices.md
     fields:
-      - { name: city, label: 'City', widget: string }
-      - { name: region, label: 'Region / Office Name', widget: string }
-      - { name: establishedYear, label: 'Established Year', widget: number }
-      - { name: image, label: 'Cover Image', widget: image, required: false }
-      - { name: description, label: 'Description', widget: text }
-      - name: meta
-        label: 'Meta Grid'
-        widget: list
+    - name: page
+      widget: hidden
+      default: offices
+    - name: label
+      widget: hidden
+      default: About — 오피스 섹션
+    - name: sections
+      label: 문구
+      widget: object
+      fields:
+      - name: hero
+        label: (미사용) 구 페이지 히어로
+        widget: object
+        collapsed: true
         fields:
-          - { name: label, label: 'Label', widget: string }
-          - { name: value, label: 'Value', widget: string }
-      - { name: order, label: 'Order', widget: number, default: 100 }
-
-  # ─── Investors ──────────────────────────────────────────────────────
+        - name: breadcrumb
+          widget: string
+          required: false
+        - name: title
+          widget: string
+          required: false
+        - name: subtitle
+          widget: string
+          required: false
+        - name: image
+          widget: image
+          required: false
+      - name: section
+        label: 오피스 섹션
+        widget: object
+        fields:
+        - name: kicker
+          label: 섹션명
+          widget: string
+        - name: title
+          label: 타이틀
+          widget: string
+  - name: dreamus
+    label: About — Dreamus 섹션
+    file: src/content/ui/dreamus.md
+    fields:
+    - name: page
+      widget: hidden
+      default: dreamus
+    - name: label
+      widget: hidden
+      default: About — Dreamus 섹션
+    - name: sections
+      label: 문구
+      widget: object
+      fields:
+      - name: hero
+        label: 배경 이미지
+        widget: object
+        fields:
+        - name: breadcrumb
+          widget: hidden
+          required: false
+        - name: title
+          widget: hidden
+          required: false
+        - name: subtitle
+          widget: hidden
+          required: false
+        - name: image
+          label: 배경 이미지
+          widget: image
+      - name: body
+        label: 본문
+        widget: object
+        fields:
+        - name: kicker
+          label: 섹션명
+          widget: string
+        - name: quote
+          label: 인용문
+          widget: string
+        - name: quoteAttrib
+          label: 인용 출처
+          widget: string
+        - name: deals
+          label: 수치 (4개)
+          widget: list
+          fields:
+          - name: value
+            label: 값
+            widget: string
+          - name: label
+            label: 설명
+            widget: string
+  - name: brands
+    label: Business
+    file: src/content/ui/brands.md
+    fields:
+    - name: page
+      widget: hidden
+      default: brands
+    - name: label
+      widget: hidden
+      default: Business — 페이지 문구
+    - name: sections
+      label: 문구
+      widget: object
+      fields:
+      - name: hero
+        label: 상단 히어로
+        widget: object
+        fields:
+        - name: breadcrumb
+          label: 경로 표시
+          widget: string
+        - name: title
+          label: (구) 타이틀
+          widget: string
+          required: false
+        - name: subtitle
+          label: 서브 타이틀
+          widget: string
+        - name: image
+          label: 배경 이미지
+          widget: image
+      - name: page
+        label: 페이지 문구
+        widget: object
+        fields:
+        - name: title
+          label: 페이지 타이틀
+          widget: string
+        - name: platformKicker
+          label: 플랫폼 섹션명
+          widget: string
+        - name: unitsKicker
+          label: 사업부 섹션명
+          widget: string
+        - name: unitsTitle
+          label: 사업부 타이틀
+          widget: string
+        - name: ctaTitle
+          label: 하단 CTA 타이틀
+          widget: string
+        - name: ctaPrimaryLabel
+          label: CTA 메인 버튼
+          widget: string
+        - name: ctaSecondaryLabel
+          label: CTA 보조 버튼
+          widget: string
   - name: investors
-    label: '💰 Investors — 투자사'
-    label_singular: 'Investor'
-    folder: src/content/investors
-    create: true
-    delete: true
-    slug: '{{slug}}'
-    identifier_field: name
+    label: Investors
+    file: src/content/ui/investors.md
     fields:
-      - { name: name, label: 'Name', widget: string }
-      - name: role
-        label: 'Role'
-        widget: select
-        options:
-          - { label: 'Growth Partner', value: growth }
-          - { label: 'Strategic Investor', value: strategic }
-          - { label: 'Early Investor', value: early }
-      - { name: logo, label: 'Logo', widget: image, required: false }
-      - { name: order, label: 'Order', widget: number, default: 100 }
-
-  # ─── Platforms (b.stage / b.stage+ / bstage.fan) ────────────────────
-  - name: platforms
-    label: '🚀 Business — 플랫폼 (b.stage 등)'
-    label_singular: 'Platform'
-    folder: src/content/platforms
-    create: true
-    delete: false
-    slug: '{{slug}}'
-    identifier_field: name
-    fields:
-      - { name: name, label: 'Name', widget: string }
-      - { name: slug, label: 'URL Slug', widget: string }
-      - { name: tagline, label: 'Tagline', widget: string }
-      - { name: heroImage, label: 'Hero Image', widget: image, required: false }
-      - { name: heroHeadline, label: 'Hero Headline', widget: string, required: false }
-      - name: features
-        label: 'Features'
-        widget: list
-        required: false
+    - name: page
+      widget: hidden
+      default: investors
+    - name: label
+      widget: hidden
+      default: Investors — 페이지 문구
+    - name: sections
+      label: 문구
+      widget: object
+      fields:
+      - name: hero
+        label: 상단 히어로
+        widget: object
         fields:
-          - { name: title, label: 'Title', widget: string }
-          - { name: description, label: 'Description', widget: text }
-      - name: stats
-        label: 'Stats'
-        widget: list
-        required: false
+        - name: breadcrumb
+          label: 경로 표시
+          widget: string
+        - name: title
+          label: 타이틀
+          widget: string
+        - name: subtitle
+          label: 서브 타이틀
+          widget: string
+        - name: image
+          label: 배경 이미지
+          widget: image
+      - name: partners
+        label: 투자사 섹션
+        widget: object
         fields:
-          - { name: value, label: 'Value', widget: string }
-          - { name: label, label: 'Label', widget: string }
-      - { name: ctaLabel, label: 'CTA Label', widget: string, required: false }
-      - { name: ctaLink, label: 'CTA Link', widget: string, required: false }
-      - { name: order, label: 'Order', widget: number, default: 100 }
-
-  # ─── Business Units (BBD / Commerce / Ads / AI) ─────────────────────
-  - name: business-units
-    label: '🏢 Business — 사업 부문'
-    label_singular: 'Unit'
-    folder: src/content/business-units
-    create: true
-    delete: false
-    slug: '{{slug}}'
-    identifier_field: name
+        - name: kicker
+          label: 섹션명
+          widget: string
+        - name: title
+          label: 타이틀
+          widget: string
+  - name: careers
+    label: Careers
+    file: src/content/ui/careers.md
     fields:
-      - { name: name, label: 'Name', widget: string }
-      - { name: slug, label: 'URL Slug', widget: string }
-      - { name: tagline, label: 'Tagline', widget: string }
-      - { name: heroImage, label: 'Hero Image', widget: image, required: false }
-      - name: features
-        label: 'Features'
-        widget: list
-        required: false
+    - name: page
+      widget: hidden
+      default: careers
+    - name: label
+      widget: hidden
+      default: Careers — 페이지 문구
+    - name: sections
+      label: 문구
+      widget: object
+      fields:
+      - name: hero
+        label: 상단 히어로
+        widget: object
         fields:
-          - { name: title, label: 'Title', widget: string }
-          - { name: description, label: 'Description', widget: text }
-      - name: stats
-        label: 'Stats'
-        widget: list
-        required: false
+        - name: breadcrumb
+          label: 경로 표시
+          widget: string
+        - name: title
+          label: 타이틀
+          widget: string
+        - name: subtitle
+          label: 서브 타이틀
+          widget: string
+        - name: image
+          label: 배경 이미지
+          widget: image
+      - name: values
+        label: 일하는 방식
+        widget: object
         fields:
-          - { name: value, label: 'Value', widget: string }
-          - { name: label, label: 'Label', widget: string }
-      - { name: ctaLabel, label: 'CTA Label', widget: string, required: false }
-      - { name: ctaLink, label: 'CTA Link', widget: string, required: false }
-      - { name: order, label: 'Order', widget: number, default: 100 }
-
-  # ─── Metrics / KPI Singleton ────────────────────────────────────────
-  - name: metrics
-    label: '📊 Home — 핵심 숫자 (KPI)'
-    label_singular: 'Metric'
-    folder: src/content/metrics
-    create: true
-    delete: true
-    slug: '{{key}}'
-    identifier_field: key
-    summary: '{{label}} · {{value}}'
-    fields:
-      - { name: key, label: 'Key (slug)', widget: string, hint: 'e.g. total-ips, annual-gmv' }
-      - { name: value, label: 'Value', widget: string, hint: 'Display string, e.g. "350+", "800억"' }
-      - { name: label, label: 'Label', widget: string }
-      - { name: yoyChange, label: 'YoY Change (%)', widget: number, required: false }
-      - { name: updatedAt, label: 'Updated At', widget: datetime, required: false }
-
-  # ─── Case Studies ───────────────────────────────────────────────────
-  - name: case-studies
-    label: '🏆 Home — 성공사례'
-    label_singular: 'Case Study'
-    folder: src/content/case-studies
-    create: true
-    delete: true
-    slug: '{{slug}}'
-    identifier_field: name
-    summary: '{{name}} · {{category}}'
-    fields:
-      - { name: name, label: 'IP Name', widget: string }
-      - { name: tagline, label: 'Tagline', widget: string }
-      - name: category
-        label: 'Category'
-        widget: select
-        options: [kpop, esports, sports, entertainment, brand, actor, creator]
-      - { name: heroImage, label: 'Hero Image', widget: image, required: false }
-      - { name: launchedAt, label: 'Launched At', widget: datetime, required: false }
-      - name: highlights
-        label: 'Highlights (up to 3)'
-        widget: list
+        - name: kicker
+          label: 섹션명
+          widget: string
+        - name: title
+          label: 타이틀
+          widget: string
+        - name: items
+          label: 가치 (4개)
+          widget: list
+          fields:
+          - name: title
+            label: 제목
+            widget: string
+          - name: description
+            label: 설명
+            widget: text
+      - name: recruit
+        label: 채용 CTA
+        widget: object
         fields:
-          - { name: label, label: 'Label', widget: string }
-          - { name: value, label: 'Value', widget: string }
-      - { name: quote, label: 'Quote', widget: text, required: false }
-      - { name: quoteAttrib, label: 'Quote Attribution', widget: string, required: false }
-      - { name: link, label: 'Story Link', widget: string, required: false }
-      - { name: featured, label: 'Featured on Homepage', widget: boolean, default: true }
-      - { name: order, label: 'Order', widget: number, default: 100 }
-      - { name: body, label: 'Body', widget: markdown, required: false }
-
-  # ─── Pages (Long-form) ──────────────────────────────────────────────
-  - name: pages
-    label: '📝 기타 페이지 (현재 미사용)'
-    label_singular: 'Page'
-    folder: src/content/pages
-    create: true
-    delete: false
-    slug: '{{slug}}'
-    identifier_field: title
+        - name: kicker
+          label: 섹션명
+          widget: string
+        - name: title
+          label: 타이틀
+          widget: string
+        - name: description
+          label: 설명
+          widget: text
+        - name: ctaLabel
+          label: 버튼 문구
+          widget: string
+        - name: ctaLink
+          label: 버튼 링크 (외부 URL)
+          widget: string
+  - name: contact
+    label: Contact
+    file: src/content/ui/contact.md
     fields:
-      - { name: slug, label: 'URL Slug', widget: string }
-      - { name: title, label: 'Title', widget: string }
-      - { name: heroImage, label: 'Hero Image', widget: image, required: false }
-      - { name: heroHeadline, label: 'Hero Headline', widget: string, required: false }
-      - { name: body, label: 'Body', widget: markdown }
+    - name: page
+      widget: hidden
+      default: contact
+    - name: label
+      widget: hidden
+      default: Contact — 페이지 문구
+    - name: sections
+      label: 문구
+      widget: object
+      fields:
+      - name: hero
+        label: 상단 히어로
+        widget: object
+        fields:
+        - name: breadcrumb
+          label: 경로 표시
+          widget: string
+        - name: title
+          label: 타이틀
+          widget: string
+        - name: subtitle
+          label: 서브 타이틀
+          widget: string
+        - name: image
+          label: 배경 이미지
+          widget: image
+      - name: channels
+        label: 문의 채널
+        widget: object
+        fields:
+        - name: title
+          label: 타이틀
+          widget: string
+        - name: items
+          label: 채널 목록
+          widget: list
+          fields:
+          - name: label
+            label: 이름
+            widget: string
+          - name: value
+            label: 이메일
+            widget: string
+      - name: form
+        label: 문의 폼
+        widget: object
+        fields:
+        - name: nameLabel
+          label: 이름 라벨
+          widget: string
+        - name: emailLabel
+          label: 이메일 라벨
+          widget: string
+        - name: companyLabel
+          label: 회사 라벨
+          widget: string
+        - name: topicLabel
+          label: 주제 라벨
+          widget: string
+        - name: messageLabel
+          label: 내용 라벨
+          widget: string
+        - name: submitLabel
+          label: 보내기 버튼
+          widget: string
+        - name: topics
+          label: 주제 선택지
+          widget: list
+          field:
+            name: topic
+            label: 주제
+            widget: string
+  - name: newsroom
+    label: Newsroom
+    file: src/content/ui/newsroom.md
+    fields:
+    - name: page
+      widget: hidden
+      default: newsroom
+    - name: label
+      widget: hidden
+      default: Newsroom — 페이지 문구
+    - name: sections
+      label: 문구
+      widget: object
+      fields:
+      - name: hero
+        label: 상단 히어로
+        widget: object
+        fields:
+        - name: breadcrumbHome
+          label: 경로 Home 표기
+          widget: string
+        - name: breadcrumb
+          label: 경로 표시
+          widget: string
+        - name: title
+          label: 타이틀
+          widget: string
+        - name: subtitle
+          label: 서브 타이틀
+          widget: string
+        - name: image
+          label: 배경 이미지
+          widget: image
+      - name: filterLabels
+        label: 카테고리 필터 라벨
+        widget: object
+        fields:
+        - name: all
+          label: All
+          widget: string
+        - name: ma
+          label: M&A
+          widget: string
+        - name: product
+          label: Product
+          widget: string
+        - name: partnership
+          label: Partnership
+          widget: string
+        - name: global
+          label: Global
+          widget: string
+        - name: investment
+          label: Investment
+          widget: string
+        - name: press
+          label: Press
+          widget: string
+  - name: partners
+    label: Partners
+    file: src/content/ui/partners.md
+    fields:
+    - name: page
+      widget: hidden
+      default: partners
+    - name: label
+      widget: hidden
+      default: Partners — 페이지 문구
+    - name: sections
+      label: 문구
+      widget: object
+      fields:
+      - name: hero
+        label: 상단 히어로
+        widget: object
+        fields:
+        - name: breadcrumb
+          label: 경로 표시
+          widget: string
+        - name: title
+          label: 타이틀
+          widget: string
+        - name: subtitle
+          label: 서브 타이틀
+          widget: string
+        - name: image
+          label: 배경 이미지
+          widget: image
+      - name: spotlight
+        label: 스포트라이트 섹션
+        widget: object
+        fields:
+        - name: kicker
+          label: 섹션명
+          widget: string
+        - name: title
+          label: 타이틀
+          widget: string
+      - name: all
+        label: 전체 목록 섹션
+        widget: object
+        fields:
+        - name: kicker
+          label: 섹션명
+          widget: string
+        - name: title
+          label: 타이틀
+          widget: string
+      - name: categories
+        label: 카테고리 라벨
+        widget: object
+        fields:
+        - name: all
+          label: All
+          widget: string
+        - name: kpop
+          label: K-POP
+          widget: string
+        - name: jpop
+          label: J-POP
+          widget: string
+        - name: sports
+          label: Sports
+          widget: string
+        - name: actor
+          label: Actor
+          widget: string
+        - name: creator
+          label: Creator
+          widget: string
+        - name: brand
+          label: Brand
+          widget: string
+  - name: global-en
+    label: 공통 (EN)
+    file: src/content/ui/global-en.md
+    fields:
+    - name: page
+      widget: hidden
+      default: global-en
+    - name: label
+      widget: hidden
+      default: 공통 (EN)
+    - name: sections
+      label: 문구
+      widget: object
+      fields:
+      - name: nav
+        label: 상단 메뉴
+        widget: object
+        fields:
+        - name: about
+          label: About
+          widget: string
+        - name: business
+          label: Business
+          widget: string
+        - name: newsroom
+          label: Newsroom
+          widget: string
+        - name: investors
+          label: Investors
+          widget: string
+        - name: careers
+          label: Careers
+          widget: string
+        - name: contact
+          label: Contact 버튼
+          widget: string
+        - name: partners
+          label: Partners (푸터)
+          widget: string
+      - name: footer
+        label: 푸터
+        widget: object
+        fields:
+        - name: locations
+          label: 오피스 표기
+          widget: string
+        - name: copyright
+          label: 카피라이트
+          widget: string
+  - name: home-en
+    label: Home (EN)
+    file: src/content/ui/home-en.md
+    fields:
+    - name: page
+      widget: hidden
+      default: home-en
+    - name: label
+      widget: hidden
+      default: Home (EN)
+    - name: sections
+      label: 문구
+      widget: object
+      fields:
+      - name: hero
+        label: 히어로 (Make More Of It)
+        widget: object
+        fields:
+        - name: eyebrow
+          label: 상단 소개 문구
+          widget: string
+        - name: location
+          label: 오피스 표기 (우측)
+          widget: string
+        - name: headline
+          label: 헤드라인
+          widget: object
+          fields:
+          - name: lines
+            label: 줄 (한 줄씩)
+            widget: list
+            field:
+              name: line
+              label: 줄
+              widget: string
+        - name: image
+          label: 배너 이미지
+          widget: image
+        - name: bannerLogo
+          label: 배너 로고 (비우면 미표시)
+          widget: image
+          required: false
+      - name: ipwall
+        label: IP 월 (01)
+        widget: object
+        fields:
+        - name: kicker
+          label: 섹션명
+          widget: string
+        - name: title
+          label: 타이틀
+          widget: string
+        - name: ctaLabel
+          label: 버튼 문구
+          widget: string
+      - name: numbers
+        label: 핵심 숫자 (02) — 숫자 값은 "핵심 숫자(KPI)" 메뉴에서
+        widget: object
+        fields:
+        - name: kicker
+          label: 섹션명
+          widget: string
+        - name: title
+          label: 타이틀
+          widget: string
+      - name: brands
+        label: 브랜드 (03)
+        widget: object
+        fields:
+        - name: kicker
+          label: 섹션명
+          widget: string
+        - name: title
+          label: 타이틀
+          widget: string
+      - name: cases
+        label: 성공사례 (04)
+        widget: object
+        fields:
+        - name: kicker
+          label: 섹션명
+          widget: string
+        - name: title
+          label: 타이틀
+          widget: string
+      - name: newsroom
+        label: 뉴스 (05)
+        widget: object
+        fields:
+        - name: kicker
+          label: 섹션명
+          widget: string
+        - name: title
+          label: 타이틀
+          widget: string
+        - name: ctaLabel
+          label: 버튼 문구
+          widget: string
+      - name: finale
+        label: 마무리 CTA
+        widget: object
+        fields:
+        - name: ctaTitleLine1
+          label: 타이틀 1줄
+          widget: string
+        - name: ctaTitleLine2
+          label: 타이틀 2줄
+          widget: string
+        - name: primaryLabel
+          label: 메인 버튼 문구
+          widget: string
+        - name: primaryHref
+          label: 메인 버튼 링크
+          widget: string
+        - name: secondaryLabel
+          label: 보조 버튼 문구
+          widget: string
+        - name: secondaryHref
+          label: 보조 버튼 링크
+          widget: string
+  - name: about-en
+    label: About (EN)
+    file: src/content/ui/about-en.md
+    fields:
+    - name: page
+      widget: hidden
+      default: about-en
+    - name: label
+      widget: hidden
+      default: About (EN)
+    - name: sections
+      label: 문구
+      widget: object
+      fields:
+      - name: hero
+        label: 상단 히어로
+        widget: object
+        fields:
+        - name: breadcrumb
+          label: 경로 표시
+          widget: string
+        - name: title
+          label: 타이틀
+          widget: string
+        - name: subtitle
+          label: 서브 타이틀
+          widget: string
+        - name: image
+          label: 배경 이미지
+          widget: image
+      - name: mission
+        label: 미션
+        widget: object
+        fields:
+        - name: kicker
+          label: 섹션명
+          widget: string
+        - name: titleLine1
+          label: 타이틀 1줄
+          widget: string
+        - name: titleLine2
+          label: 타이틀 2줄
+          widget: string
+        - name: paragraphs
+          label: 본문 문단
+          widget: list
+          field:
+            name: p
+            label: 문단
+            widget: text
+  - name: leadership-en
+    label: About — 리더십 (EN)
+    file: src/content/ui/leadership-en.md
+    fields:
+    - name: page
+      widget: hidden
+      default: leadership-en
+    - name: label
+      widget: hidden
+      default: About — 리더십 (EN)
+    - name: sections
+      label: 문구
+      widget: object
+      fields:
+      - name: hero
+        label: (미사용) 구 페이지 히어로
+        widget: object
+        collapsed: true
+        fields:
+        - name: breadcrumb
+          widget: string
+          required: false
+        - name: title
+          widget: string
+          required: false
+        - name: subtitle
+          widget: string
+          required: false
+        - name: image
+          widget: image
+          required: false
+      - name: exec
+        label: 리더십 섹션
+        widget: object
+        fields:
+        - name: kicker
+          label: 섹션명
+          widget: string
+        - name: title
+          label: 타이틀
+          widget: string
+  - name: offices-en
+    label: About — 오피스 (EN)
+    file: src/content/ui/offices-en.md
+    fields:
+    - name: page
+      widget: hidden
+      default: offices-en
+    - name: label
+      widget: hidden
+      default: About — 오피스 (EN)
+    - name: sections
+      label: 문구
+      widget: object
+      fields:
+      - name: hero
+        label: (미사용) 구 페이지 히어로
+        widget: object
+        collapsed: true
+        fields:
+        - name: breadcrumb
+          widget: string
+          required: false
+        - name: title
+          widget: string
+          required: false
+        - name: subtitle
+          widget: string
+          required: false
+        - name: image
+          widget: image
+          required: false
+      - name: section
+        label: 오피스 섹션
+        widget: object
+        fields:
+        - name: kicker
+          label: 섹션명
+          widget: string
+        - name: title
+          label: 타이틀
+          widget: string
+  - name: dreamus-en
+    label: About — Dreamus (EN)
+    file: src/content/ui/dreamus-en.md
+    fields:
+    - name: page
+      widget: hidden
+      default: dreamus-en
+    - name: label
+      widget: hidden
+      default: About — Dreamus (EN)
+    - name: sections
+      label: 문구
+      widget: object
+      fields:
+      - name: hero
+        label: 배경 이미지
+        widget: object
+        fields:
+        - name: breadcrumb
+          widget: hidden
+          required: false
+        - name: title
+          widget: hidden
+          required: false
+        - name: subtitle
+          widget: hidden
+          required: false
+        - name: image
+          label: 배경 이미지
+          widget: image
+      - name: body
+        label: 본문
+        widget: object
+        fields:
+        - name: kicker
+          label: 섹션명
+          widget: string
+        - name: quote
+          label: 인용문
+          widget: string
+        - name: quoteAttrib
+          label: 인용 출처
+          widget: string
+        - name: deals
+          label: 수치 (4개)
+          widget: list
+          fields:
+          - name: value
+            label: 값
+            widget: string
+          - name: label
+            label: 설명
+            widget: string
+  - name: brands-en
+    label: Business (EN)
+    file: src/content/ui/brands-en.md
+    fields:
+    - name: page
+      widget: hidden
+      default: brands-en
+    - name: label
+      widget: hidden
+      default: Business (EN)
+    - name: sections
+      label: 문구
+      widget: object
+      fields:
+      - name: hero
+        label: 상단 히어로
+        widget: object
+        fields:
+        - name: breadcrumb
+          label: 경로 표시
+          widget: string
+        - name: title
+          label: (구) 타이틀
+          widget: string
+          required: false
+        - name: subtitle
+          label: 서브 타이틀
+          widget: string
+        - name: image
+          label: 배경 이미지
+          widget: image
+      - name: page
+        label: 페이지 문구
+        widget: object
+        fields:
+        - name: title
+          label: 페이지 타이틀
+          widget: string
+        - name: platformKicker
+          label: 플랫폼 섹션명
+          widget: string
+        - name: unitsKicker
+          label: 사업부 섹션명
+          widget: string
+        - name: unitsTitle
+          label: 사업부 타이틀
+          widget: string
+        - name: ctaTitle
+          label: 하단 CTA 타이틀
+          widget: string
+        - name: ctaPrimaryLabel
+          label: CTA 메인 버튼
+          widget: string
+        - name: ctaSecondaryLabel
+          label: CTA 보조 버튼
+          widget: string
+  - name: investors-en
+    label: Investors (EN)
+    file: src/content/ui/investors-en.md
+    fields:
+    - name: page
+      widget: hidden
+      default: investors-en
+    - name: label
+      widget: hidden
+      default: Investors (EN)
+    - name: sections
+      label: 문구
+      widget: object
+      fields:
+      - name: hero
+        label: 상단 히어로
+        widget: object
+        fields:
+        - name: breadcrumb
+          label: 경로 표시
+          widget: string
+        - name: title
+          label: 타이틀
+          widget: string
+        - name: subtitle
+          label: 서브 타이틀
+          widget: string
+        - name: image
+          label: 배경 이미지
+          widget: image
+      - name: partners
+        label: 투자사 섹션
+        widget: object
+        fields:
+        - name: kicker
+          label: 섹션명
+          widget: string
+        - name: title
+          label: 타이틀
+          widget: string
+  - name: contact-en
+    label: Contact (EN)
+    file: src/content/ui/contact-en.md
+    fields:
+    - name: page
+      widget: hidden
+      default: contact-en
+    - name: label
+      widget: hidden
+      default: Contact (EN)
+    - name: sections
+      label: 문구
+      widget: object
+      fields:
+      - name: hero
+        label: 상단 히어로
+        widget: object
+        fields:
+        - name: breadcrumb
+          label: 경로 표시
+          widget: string
+        - name: title
+          label: 타이틀
+          widget: string
+        - name: subtitle
+          label: 서브 타이틀
+          widget: string
+        - name: image
+          label: 배경 이미지
+          widget: image
+      - name: channels
+        label: 문의 채널
+        widget: object
+        fields:
+        - name: title
+          label: 타이틀
+          widget: string
+        - name: items
+          label: 채널 목록
+          widget: list
+          fields:
+          - name: label
+            label: 이름
+            widget: string
+          - name: value
+            label: 이메일
+            widget: string
+      - name: form
+        label: 문의 폼
+        widget: object
+        fields:
+        - name: nameLabel
+          label: 이름 라벨
+          widget: string
+        - name: emailLabel
+          label: 이메일 라벨
+          widget: string
+        - name: companyLabel
+          label: 회사 라벨
+          widget: string
+        - name: topicLabel
+          label: 주제 라벨
+          widget: string
+        - name: messageLabel
+          label: 내용 라벨
+          widget: string
+        - name: submitLabel
+          label: 보내기 버튼
+          widget: string
+        - name: topics
+          label: 주제 선택지
+          widget: list
+          field:
+            name: topic
+            label: 주제
+            widget: string
+  - name: newsroom-en
+    label: Newsroom (EN)
+    file: src/content/ui/newsroom-en.md
+    fields:
+    - name: page
+      widget: hidden
+      default: newsroom-en
+    - name: label
+      widget: hidden
+      default: Newsroom (EN)
+    - name: sections
+      label: 문구
+      widget: object
+      fields:
+      - name: hero
+        label: 상단 히어로
+        widget: object
+        fields:
+        - name: breadcrumbHome
+          label: 경로 Home 표기
+          widget: string
+        - name: breadcrumb
+          label: 경로 표시
+          widget: string
+        - name: title
+          label: 타이틀
+          widget: string
+        - name: subtitle
+          label: 서브 타이틀
+          widget: string
+        - name: image
+          label: 배경 이미지
+          widget: image
+      - name: filterLabels
+        label: 카테고리 필터 라벨
+        widget: object
+        fields:
+        - name: all
+          label: All
+          widget: string
+        - name: ma
+          label: M&A
+          widget: string
+        - name: product
+          label: Product
+          widget: string
+        - name: partnership
+          label: Partnership
+          widget: string
+        - name: global
+          label: Global
+          widget: string
+        - name: investment
+          label: Investment
+          widget: string
+        - name: press
+          label: Press
+          widget: string
+  - name: partners-en
+    label: Partners (EN)
+    file: src/content/ui/partners-en.md
+    fields:
+    - name: page
+      widget: hidden
+      default: partners-en
+    - name: label
+      widget: hidden
+      default: Partners (EN)
+    - name: sections
+      label: 문구
+      widget: object
+      fields:
+      - name: hero
+        label: 상단 히어로
+        widget: object
+        fields:
+        - name: breadcrumb
+          label: 경로 표시
+          widget: string
+        - name: title
+          label: 타이틀
+          widget: string
+        - name: subtitle
+          label: 서브 타이틀
+          widget: string
+        - name: image
+          label: 배경 이미지
+          widget: image
+      - name: spotlight
+        label: 스포트라이트 섹션
+        widget: object
+        fields:
+        - name: kicker
+          label: 섹션명
+          widget: string
+        - name: title
+          label: 타이틀
+          widget: string
+      - name: all
+        label: 전체 목록 섹션
+        widget: object
+        fields:
+        - name: kicker
+          label: 섹션명
+          widget: string
+        - name: title
+          label: 타이틀
+          widget: string
+      - name: categories
+        label: 카테고리 라벨
+        widget: object
+        fields:
+        - name: all
+          label: All
+          widget: string
+        - name: kpop
+          label: K-POP
+          widget: string
+        - name: jpop
+          label: J-POP
+          widget: string
+        - name: sports
+          label: Sports
+          widget: string
+        - name: actor
+          label: Actor
+          widget: string
+        - name: creator
+          label: Creator
+          widget: string
+        - name: brand
+          label: Brand
+          widget: string
+- name: news
+  label: 📰 Newsroom — 뉴스 (KO)
+  label_singular: Article
+  folder: src/content/news
+  create: true
+  delete: true
+  slug: '{{year}}-{{slug}}'
+  identifier_field: title
+  summary: '{{title}} · {{date | date("YYYY-MM-DD")}}'
+  sortable_fields:
+  - date
+  - title
+  view_groups:
+  - label: Category
+    field: category
+  fields:
+  - name: title
+    label: Title
+    widget: string
+  - name: date
+    label: Publish Date
+    widget: datetime
+  - name: category
+    label: Category
+    widget: select
+    options:
+    - label: M&A
+      value: ma
+    - label: Product
+      value: product
+    - label: Partnership
+      value: partnership
+    - label: Global
+      value: global
+    - label: Investment
+      value: investment
+    - label: Press
+      value: press
+    - label: Etc
+      value: etc
+  - name: excerpt
+    label: Excerpt
+    widget: text
+  - name: image
+    label: Cover Image
+    widget: image
+    required: false
+  - name: featured
+    label: Featured
+    widget: boolean
+    default: false
+  - name: link
+    label: External Link
+    widget: string
+    required: false
+  - name: sourceUrl
+    label: Source URL (legacy)
+    widget: string
+    required: false
+  - name: originalId
+    label: Original ID
+    widget: number
+    required: false
+  - name: body
+    label: Body
+    widget: markdown
+    required: false
+- name: news-en
+  label: 📰 Newsroom — 뉴스 (EN)
+  label_singular: Article (EN)
+  folder: src/content/news-en
+  create: true
+  delete: true
+  slug: '{{year}}-{{slug}}'
+  identifier_field: title
+  summary: '{{title}} · {{date | date("YYYY-MM-DD")}}'
+  sortable_fields:
+  - date
+  - title
+  view_groups:
+  - label: Category
+    field: category
+  fields:
+  - name: title
+    label: Title (English)
+    widget: string
+  - name: date
+    label: Publish Date
+    widget: datetime
+  - name: category
+    label: Category
+    widget: select
+    options:
+    - label: M&A
+      value: ma
+    - label: Product
+      value: product
+    - label: Partnership
+      value: partnership
+    - label: Global
+      value: global
+    - label: Investment
+      value: investment
+    - label: Press
+      value: press
+    - label: Etc
+      value: etc
+  - name: excerpt
+    label: Excerpt
+    widget: text
+  - name: image
+    label: Cover Image
+    widget: image
+    required: false
+  - name: featured
+    label: Featured
+    widget: boolean
+    default: false
+  - name: link
+    label: External Link
+    widget: string
+    required: false
+  - name: sourceUrl
+    label: Source URL (legacy)
+    widget: string
+    required: false
+  - name: originalId
+    label: Original ID
+    widget: number
+    required: false
+  - name: body
+    label: Body
+    widget: markdown
+    required: false
+- name: partners
+  label: 🤝 Partners — IP 목록
+  label_singular: Partner
+  folder: src/content/partners
+  create: true
+  delete: true
+  slug: '{{slug}}'
+  identifier_field: name
+  summary: '{{name}} · {{category}}'
+  view_groups:
+  - label: Category
+    field: category
+  fields:
+  - name: name
+    label: Name
+    widget: string
+  - name: category
+    label: Category
+    widget: select
+    options:
+    - kpop
+    - jpop
+    - sports
+    - actor
+    - creator
+    - brand
+  - name: logo
+    label: Logo
+    widget: image
+    required: false
+  - name: image
+    label: Cover Image
+    widget: image
+    required: false
+  - name: isSpotlight
+    label: Spotlight
+    widget: boolean
+    default: false
+  - name: description
+    label: Description
+    widget: text
+    required: false
+  - name: order
+    label: Order
+    widget: number
+    default: 100
+- name: brands
+  label: 🧩 Home · Business — 브랜드
+  label_singular: Brand
+  folder: src/content/brands
+  create: true
+  delete: true
+  slug: '{{slug}}'
+  identifier_field: name
+  summary: '{{name}} · {{tier}}'
+  fields:
+  - name: name
+    label: English Name
+    widget: string
+  - name: nameKo
+    label: Korean Name
+    widget: string
+  - name: tier
+    label: Tier
+    widget: select
+    options:
+    - platform
+    - business
+    - affiliate
+  - name: tag
+    label: Tag / Subtitle
+    widget: string
+  - name: description
+    label: Description
+    widget: text
+  - name: launchYear
+    label: Launch Year
+    widget: number
+    required: false
+  - name: image
+    label: Cover Image
+    widget: image
+    required: false
+  - name: link
+    label: Detail Page Link
+    widget: string
+    required: false
+  - name: stats
+    label: Stats
+    widget: list
+    required: false
+    fields:
+    - name: label
+      label: Label
+      widget: string
+    - name: value
+      label: Value
+      widget: string
+  - name: order
+    label: Order
+    widget: number
+    default: 100
+- name: leaders
+  label: 👤 About — 리더십
+  label_singular: Leader
+  folder: src/content/leaders
+  create: true
+  delete: true
+  slug: '{{slug}}'
+  identifier_field: nameEn
+  summary: '{{nameKo}} ({{nameEn}}) · {{roleKo}}'
+  fields:
+  - name: nameKo
+    label: Name (Korean)
+    widget: string
+  - name: nameEn
+    label: Name (English)
+    widget: string
+  - name: roleKo
+    label: Role (Korean)
+    widget: string
+  - name: roleEn
+    label: Role (English)
+    widget: string
+  - name: image
+    label: Portrait
+    widget: image
+    required: false
+  - name: quote
+    label: Quote
+    widget: string
+    required: false
+  - name: isCeo
+    label: CEO Feature
+    widget: boolean
+    default: false
+  - name: order
+    label: Order
+    widget: number
+    default: 100
+  - name: body
+    label: Bio
+    widget: markdown
+    required: false
+- name: offices
+  label: 🌍 About — 글로벌 오피스
+  label_singular: Office
+  folder: src/content/offices
+  create: true
+  delete: true
+  slug: '{{slug}}'
+  identifier_field: city
+  fields:
+  - name: city
+    label: City
+    widget: string
+  - name: region
+    label: Region / Office Name
+    widget: string
+  - name: establishedYear
+    label: Established Year
+    widget: number
+  - name: image
+    label: Cover Image
+    widget: image
+    required: false
+  - name: description
+    label: Description
+    widget: text
+  - name: meta
+    label: Meta Grid
+    widget: list
+    fields:
+    - name: label
+      label: Label
+      widget: string
+    - name: value
+      label: Value
+      widget: string
+  - name: order
+    label: Order
+    widget: number
+    default: 100
+- name: investors
+  label: 💰 Investors — 투자사
+  label_singular: Investor
+  folder: src/content/investors
+  create: true
+  delete: true
+  slug: '{{slug}}'
+  identifier_field: name
+  fields:
+  - name: name
+    label: Name
+    widget: string
+  - name: role
+    label: Role
+    widget: select
+    options:
+    - label: Growth Partner
+      value: growth
+    - label: Strategic Investor
+      value: strategic
+    - label: Early Investor
+      value: early
+  - name: logo
+    label: Logo
+    widget: image
+    required: false
+  - name: order
+    label: Order
+    widget: number
+    default: 100
+- name: platforms
+  label: 🚀 Business — 플랫폼 (b.stage 등)
+  label_singular: Platform
+  folder: src/content/platforms
+  create: true
+  delete: false
+  slug: '{{slug}}'
+  identifier_field: name
+  fields:
+  - name: name
+    label: Name
+    widget: string
+  - name: slug
+    label: URL Slug
+    widget: string
+  - name: tagline
+    label: Tagline
+    widget: string
+  - name: heroImage
+    label: Hero Image
+    widget: image
+    required: false
+  - name: heroHeadline
+    label: Hero Headline
+    widget: string
+    required: false
+  - name: features
+    label: Features
+    widget: list
+    required: false
+    fields:
+    - name: title
+      label: Title
+      widget: string
+    - name: description
+      label: Description
+      widget: text
+  - name: stats
+    label: Stats
+    widget: list
+    required: false
+    fields:
+    - name: value
+      label: Value
+      widget: string
+    - name: label
+      label: Label
+      widget: string
+  - name: ctaLabel
+    label: CTA Label
+    widget: string
+    required: false
+  - name: ctaLink
+    label: CTA Link
+    widget: string
+    required: false
+  - name: order
+    label: Order
+    widget: number
+    default: 100
+- name: business-units
+  label: 🏢 Business — 사업 부문
+  label_singular: Unit
+  folder: src/content/business-units
+  create: true
+  delete: false
+  slug: '{{slug}}'
+  identifier_field: name
+  fields:
+  - name: name
+    label: Name
+    widget: string
+  - name: slug
+    label: URL Slug
+    widget: string
+  - name: tagline
+    label: Tagline
+    widget: string
+  - name: heroImage
+    label: Hero Image
+    widget: image
+    required: false
+  - name: features
+    label: Features
+    widget: list
+    required: false
+    fields:
+    - name: title
+      label: Title
+      widget: string
+    - name: description
+      label: Description
+      widget: text
+  - name: stats
+    label: Stats
+    widget: list
+    required: false
+    fields:
+    - name: value
+      label: Value
+      widget: string
+    - name: label
+      label: Label
+      widget: string
+  - name: ctaLabel
+    label: CTA Label
+    widget: string
+    required: false
+  - name: ctaLink
+    label: CTA Link
+    widget: string
+    required: false
+  - name: order
+    label: Order
+    widget: number
+    default: 100
+- name: metrics
+  label: 📊 Home — 핵심 숫자 (KPI)
+  label_singular: Metric
+  folder: src/content/metrics
+  create: true
+  delete: true
+  slug: '{{key}}'
+  identifier_field: key
+  summary: '{{label}} · {{value}}'
+  fields:
+  - name: key
+    label: Key (slug)
+    widget: string
+    hint: e.g. total-ips, annual-gmv
+  - name: value
+    label: Value
+    widget: string
+    hint: Display string, e.g. "350+", "800억"
+  - name: label
+    label: Label
+    widget: string
+  - name: yoyChange
+    label: YoY Change (%)
+    widget: number
+    required: false
+  - name: updatedAt
+    label: Updated At
+    widget: datetime
+    required: false
+- name: case-studies
+  label: 🏆 Home — 성공사례
+  label_singular: Case Study
+  folder: src/content/case-studies
+  create: true
+  delete: true
+  slug: '{{slug}}'
+  identifier_field: name
+  summary: '{{name}} · {{category}}'
+  fields:
+  - name: name
+    label: IP Name
+    widget: string
+  - name: tagline
+    label: Tagline
+    widget: string
+  - name: category
+    label: Category
+    widget: select
+    options:
+    - kpop
+    - esports
+    - sports
+    - entertainment
+    - brand
+    - actor
+    - creator
+  - name: heroImage
+    label: Hero Image
+    widget: image
+    required: false
+  - name: launchedAt
+    label: Launched At
+    widget: datetime
+    required: false
+  - name: highlights
+    label: Highlights (up to 3)
+    widget: list
+    fields:
+    - name: label
+      label: Label
+      widget: string
+    - name: value
+      label: Value
+      widget: string
+  - name: quote
+    label: Quote
+    widget: text
+    required: false
+  - name: quoteAttrib
+    label: Quote Attribution
+    widget: string
+    required: false
+  - name: link
+    label: Story Link
+    widget: string
+    required: false
+  - name: featured
+    label: Featured on Homepage
+    widget: boolean
+    default: true
+  - name: order
+    label: Order
+    widget: number
+    default: 100
+  - name: body
+    label: Body
+    widget: markdown
+    required: false
+- name: pages
+  label: 📝 기타 페이지 (현재 미사용)
+  label_singular: Page
+  folder: src/content/pages
+  create: true
+  delete: false
+  slug: '{{slug}}'
+  identifier_field: title
+  fields:
+  - name: slug
+    label: URL Slug
+    widget: string
+  - name: title
+    label: Title
+    widget: string
+  - name: heroImage
+    label: Hero Image
+    widget: image
+    required: false
+  - name: heroHeadline
+    label: Hero Headline
+    widget: string
+    required: false
+  - name: body
+    label: Body
+    widget: markdown

@@ -1,14 +1,15 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { getCollection, getEntry } from 'astro:content';
+import { getCollection } from 'astro:content';
+import { getUI, pageLocale } from '../lib/ui';
 
-// Centralized UX writing — edit src/content/ui/home.md to update all copy
-const homeUI = await getEntry('ui', 'home');
-const ui = homeUI.data.sections;
+// Centralized UX writing — edit src/content/ui/home(-en).md to update all copy
+const loc = pageLocale(Astro.currentLocale);
+const ui = await getUI('home', loc);
 
 const brands = (await getCollection('brands')).sort((a, b) => a.data.order - b.data.order);
 
-const news = (await getCollection('news'))
+const news = (await getCollection(loc === 'en' ? 'news-en' : 'news'))
   .sort((a, b) => b.data.date.getTime() - a.data.date.getTime())
   .slice(0, 5);
 
@@ -36,7 +37,7 @@ const catLabel: Record<string, string> = {
 };
 ---
 
-<BaseLayout title="bemyfriends — Global Fandom Business Group" active="home">
+<BaseLayout title="bemyfriends — Global Fandom Business Group" active="home" lang={loc}>
 
   <!-- HERO — editorial: massive type on white, image below -->
   <section class="edhero">
@@ -177,7 +178,7 @@ const catLabel: Record<string, string> = {
     </div>
     <div class="container news-index">
       {news.map((n) => (
-        <a class="news-row" href={`/newsroom/${n.id}`}>
+        <a class="news-row" href={`${loc === 'en' ? '/en' : ''}/newsroom/${n.id}`}>
           <span class="nr-date">{fmtDate(n.data.date)}</span>
           <span class="nr-cat">{catLabel[n.data.category] ?? n.data.category}</span>
           <h3 class="nr-title">{n.data.title}</h3>

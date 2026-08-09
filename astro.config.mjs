@@ -12,22 +12,21 @@ export default defineConfig({
   }),
   i18n: {
     defaultLocale: 'ko',
-    locales: ['ko', 'en', 'ja', 'zh'],
+    locales: ['ko', 'en'],
     routing: {
       prefixDefaultLocale: false,
       redirectToDefaultLocale: false,
+      fallbackType: 'rewrite',
     },
     fallback: {
       en: 'ko',
-      ja: 'ko',
-      zh: 'ko',
     },
   },
   integrations: [
     sitemap({
       i18n: {
         defaultLocale: 'ko',
-        locales: { ko: 'ko', en: 'en', ja: 'ja', zh: 'zh' },
+        locales: { ko: 'ko', en: 'en' },
       },
     }),
   ],

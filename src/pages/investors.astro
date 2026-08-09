@@ -1,13 +1,15 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { getCollection, getEntry } from 'astro:content';
+import { getCollection } from 'astro:content';
+import { getUI, pageLocale } from '../lib/ui';
 
-const invUI = (await getEntry('ui', 'investors'))!.data.sections;
+const loc = pageLocale(Astro.currentLocale);
+const invUI = await getUI('investors', loc);
 
 const investors = (await getCollection('investors')).sort((a, b) => a.data.order - b.data.order);
 ---
 
-<BaseLayout title="Investors — bemyfriends" active="investors" ogImage={invUI.hero.image}>
+<BaseLayout title="Investors — bemyfriends" active="investors" ogImage={invUI.hero.image} lang={loc}>
 
   <section class="page-hero">
     <div class="page-hero-bg" style={`background-image:url('${invUI.hero.image}')`}></div>

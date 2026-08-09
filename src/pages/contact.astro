@@ -1,44 +1,42 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { getUI, pageLocale } from '../lib/ui';
+
+const loc = pageLocale(Astro.currentLocale);
+const ui = await getUI('contact', loc);
 ---
 
-<BaseLayout title="Contact — bemyfriends" active="contact">
+<BaseLayout title="Contact — bemyfriends" active="contact" ogImage={ui.hero.image} lang={loc}>
   <section class="page-hero">
-    <div class="page-hero-bg" style="background-image:url('/uploads/hero/bmf-shot003.jpg')"></div>
+    <div class="page-hero-bg" style={`background-image:url('${ui.hero.image}')`}></div>
     <div class="page-hero-content container">
-      <div class="breadcrumb"><a href="/">Home</a><span>/</span><span>Contact</span></div>
-      <h1>Let's Talk.</h1>
-      <p class="sub">파트너십·언론·투자·채용 문의. 담당자가 빠르게 연락드립니다.</p>
+      <div class="breadcrumb"><a href={loc === 'en' ? '/en/' : '/'}>Home</a><span>/</span><span>{ui.hero.breadcrumb}</span></div>
+      <h1>{ui.hero.title}</h1>
+      <p class="sub">{ui.hero.subtitle}</p>
     </div>
   </section>
 
   <section class="sec">
     <div class="container contact-grid">
       <div class="contact-info">
-        <h2>Inquiry Channels.</h2>
+        <h2>{ui.channels.title}</h2>
         <dl>
-          <dt>Partnership</dt><dd>partnership@bemyfriends.io</dd>
-          <dt>Press</dt><dd>press@bemyfriends.io</dd>
-          <dt>Investor Relations</dt><dd>ir@bemyfriends.io</dd>
-          <dt>Careers</dt><dd>careers@bemyfriends.io</dd>
-          <dt>General</dt><dd>hello@bemyfriends.io</dd>
+          {ui.channels.items.map((c: { label: string; value: string }) => (
+            <><dt>{c.label}</dt><dd>{c.value}</dd></>
+          ))}
         </dl>
       </div>
       <form class="contact-form">
-        <label><span>Name</span><input type="text" required /></label>
-        <label><span>Email</span><input type="email" required /></label>
-        <label><span>Company</span><input type="text" /></label>
-        <label><span>Topic</span>
+        <label><span>{ui.form.nameLabel}</span><input type="text" required /></label>
+        <label><span>{ui.form.emailLabel}</span><input type="email" required /></label>
+        <label><span>{ui.form.companyLabel}</span><input type="text" /></label>
+        <label><span>{ui.form.topicLabel}</span>
           <select>
-            <option>Partnership</option>
-            <option>Press</option>
-            <option>Investor Relations</option>
-            <option>Careers</option>
-            <option>Other</option>
+            {ui.form.topics.map((t: string) => <option>{t}</option>)}
           </select>
         </label>
-        <label><span>Message</span><textarea rows="5" required></textarea></label>
-        <button type="submit" class="btn-primary">Send message</button>
+        <label><span>{ui.form.messageLabel}</span><textarea rows="5" required></textarea></label>
+        <button type="submit" class="btn-primary">{ui.form.submitLabel}</button>
       </form>
     </div>
   </section>

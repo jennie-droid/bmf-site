@@ -80,8 +80,8 @@ const allLd = [orgLd, websiteLd, ...pageLd];
 const isActive = (groups: string[]) => (groups.includes(active) ? 'active' : '');
 
 // ---- Global copy (CMS: 공통 — 메뉴·푸터 문구) ----
-import { getEntry } from 'astro:content';
-const globalUI = (await getEntry('ui', 'global'))?.data.sections;
+import { getUI } from '../lib/ui';
+const globalUI = await getUI('global', lang);
 const navLabels = globalUI?.nav ?? {};
 const footerUI = globalUI?.footer ?? {};
 
@@ -150,8 +150,8 @@ const partnersLabel = navLabels.partners ?? 'Partners';
     <div class="lang">
       <a href="/" class={lang === 'ko' ? 'active' : ''}>KO</a>
       <a href="/en/" class={lang === 'en' ? 'active' : ''}>EN</a>
-      <a href="/ja/" class={lang === 'ja' ? 'active' : ''}>JA</a>
-      <a href="/zh/" class={lang === 'zh' ? 'active' : ''}>ZH</a>
+      <a href="#" data-translate="ja" title="日本語 (자동 번역)">JA</a>
+      <a href="#" data-translate="zh-CN" title="中文 (자동 번역)">ZH</a>
     </div>
     <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
       <span></span><span></span><span></span>
@@ -214,6 +214,19 @@ const partnersLabel = navLabels.partners ?? 'Partners';
       document.body.style.overflow = '';
     }
   });
+</script>
+<script>
+  // JA/ZH — Google auto-translate of the EN site (opens in new tab)
+  document.querySelectorAll('[data-translate]').forEach((a) =>
+    a.addEventListener('click', (e) => {
+      e.preventDefault();
+      const tl = (a as HTMLElement).dataset.translate;
+      const host = location.host.replace(/-/g, '--').replace(/\./g, '-');
+      let path = location.pathname;
+      if (!path.startsWith('/en')) path = '/en' + (path === '/' ? '/' : path);
+      window.open(`https://${host}.translate.goog${path}?_x_tr_sl=en&_x_tr_tl=${tl}&_x_tr_hl=${tl}`, '_blank');
+    })
+  );
 </script>
 <script src="/assets/scroll.js" defer></script>
 </body>
