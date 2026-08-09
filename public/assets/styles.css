@@ -740,3 +740,17 @@ img{image-rendering:auto}
   background:var(--surf-bright) !important;
   transform:translateY(-2px);
 }
+
+
+/* ========== GOOGLE IN-PAGE TRANSLATE (JA/ZH) ========== */
+.goog-te-banner-frame,iframe.skiptranslate{display:none !important}
+body{top:0 !important}
+.goog-tooltip,.goog-tooltip:hover,#goog-gt-tt{display:none !important}
+.goog-text-highlight{background:transparent !important;box-shadow:none !important}
+.lang-reset{
+  background:transparent;border:1px solid rgba(0,0,0,.2);cursor:pointer;
+  font-family:var(--font-display);font-size:12px;font-weight:600;color:var(--muted);
+  padding:7px 10px;margin-left:6px;transition:all .2s ease;
+}
+.lang-reset:hover{border-color:#111;color:#111}
+.lang a.active{background:var(--primary);color:var(--on-primary);opacity:1}

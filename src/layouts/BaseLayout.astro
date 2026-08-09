@@ -152,6 +152,7 @@ const partnersLabel = navLabels.partners ?? 'Partners';
       <a href="/en/" class={lang === 'en' ? 'active' : ''}>EN</a>
       <a href="#" data-translate="ja" title="日本語 (자동 번역)">JA</a>
       <a href="#" data-translate="zh-CN" title="中文 (자동 번역)">ZH</a>
+      <button type="button" class="lang-reset" hidden>원문 ↺</button>
     </div>
     <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
       <span></span><span></span><span></span>
@@ -215,18 +216,51 @@ const partnersLabel = navLabels.partners ?? 'Partners';
     }
   });
 </script>
-<script>
-  // JA/ZH — Google auto-translate of the EN site (opens in new tab)
-  document.querySelectorAll('[data-translate]').forEach((a) =>
-    a.addEventListener('click', (e) => {
-      e.preventDefault();
-      const tl = (a as HTMLElement).dataset.translate;
-      const host = location.host.replace(/-/g, '--').replace(/\./g, '-');
-      let path = location.pathname;
-      if (!path.startsWith('/en')) path = '/en' + (path === '/' ? '/' : path);
-      window.open(`https://${host}.translate.goog${path}?_x_tr_sl=en&_x_tr_tl=${tl}&_x_tr_hl=${tl}`, '_blank');
-    })
-  );
+<div id="google_translate_element" style="display:none"></div>
+<script is:inline>
+  // JA/ZH — in-page Google translation (same URL, no navigation)
+  (function () {
+    var pageLang = document.documentElement.lang || 'ko';
+    function setCookie(v) {
+      document.cookie = 'googtrans=' + v + ';path=/';
+      document.cookie = 'googtrans=' + v + ';domain=.' + location.hostname + ';path=/';
+    }
+    function clearCookie() {
+      ['','domain=.' + location.hostname + ';'].forEach(function (d) {
+        document.cookie = 'googtrans=;' + d + 'path=/;expires=Thu, 01 Jan 1970 00:00:00 GMT';
+      });
+    }
+    function getCookie() {
+      var m = document.cookie.match(/(?:^|;\s*)googtrans=([^;]+)/);
+      return m ? decodeURIComponent(m[1]) : '';
+    }
+    window.googleTranslateElementInit = function () {
+      new window.google.translate.TranslateElement(
+        { pageLanguage: pageLang, autoDisplay: false },
+        'google_translate_element'
+      );
+    };
+    var active = getCookie();
+    if (active && active.indexOf('/' + pageLang + '/') === 0) {
+      var s = document.createElement('script');
+      s.src = 'https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit';
+      document.head.appendChild(s);
+      var reset = document.querySelector('.lang-reset');
+      if (reset) reset.hidden = false;
+      document.querySelectorAll('[data-translate]').forEach(function (a) {
+        if (active.endsWith('/' + a.dataset.translate)) a.classList.add('active');
+      });
+    }
+    document.querySelectorAll('[data-translate]').forEach(function (a) {
+      a.addEventListener('click', function (e) {
+        e.preventDefault();
+        setCookie('/' + pageLang + '/' + a.dataset.translate);
+        location.reload();
+      });
+    });
+    var resetBtn = document.querySelector('.lang-reset');
+    if (resetBtn) resetBtn.addEventListener('click', function () { clearCookie(); location.reload(); });
+  })();
 </script>
 <script src="/assets/scroll.js" defer></script>
 </body>
