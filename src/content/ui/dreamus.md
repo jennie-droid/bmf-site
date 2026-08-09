@@ -9,7 +9,7 @@ sections:
     image: /uploads/sections/dreamus/hero.jpg
   body:
     kicker: Dreamus Company
-    quote: 음악 IP를 위한 풀 밸류체인을 완성합니다.
+    quote: 음악 IP 풀 밸류체인을 완성합니다.
     quoteAttrib: 음악 IP 생애주기 성장 파트너
     deals:
       - value: 음원반 유통
