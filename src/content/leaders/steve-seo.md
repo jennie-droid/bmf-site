@@ -4,7 +4,7 @@ nameEn: Steve Seo
 roleKo: 대표이사 · CEO
 roleEn: Founder & CEO
 image: /uploads/서우석 대표_비마이프렌즈.png
-quote: 모든 IP 사업의 본질은 유통이다.
+quote: ''
 isCeo: true
 order: 1
 ---
