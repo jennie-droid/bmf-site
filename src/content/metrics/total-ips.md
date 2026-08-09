@@ -1,7 +1,7 @@
 ---
 key: total-ips
-value: "350+"
-label: "Global IPs"
+value: 400+
+label: Global IPs
 yoyChange: 81
-updatedAt: 2026-04-01
+updatedAt: 2026-08-09T20:47
 ---
