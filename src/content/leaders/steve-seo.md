@@ -3,7 +3,7 @@ nameKo: 서우석
 nameEn: Steve Seo
 roleKo: 대표이사 · CEO
 roleEn: Founder & CEO
-image: /uploads/서우석 대표_비마이프렌즈.png
+image: /uploads/서우석 비마이프렌즈 대표_증명사진.png
 quote: ''
 isCeo: true
 order: 1
