@@ -1,6 +1,6 @@
 ---
 page: contact
-label: "Contact Page"
+label: "Contact — 페이지 문구"
 sections:
   hero:
     breadcrumb: "Contact"

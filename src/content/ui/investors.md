@@ -1,6 +1,6 @@
 ---
 page: investors
-label: "Investors Page"
+label: "Investors — 페이지 문구"
 sections:
   hero:
     breadcrumb: "Investors"

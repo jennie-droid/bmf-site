@@ -1,6 +1,6 @@
 ---
 page: brands
-label: "Brand Portfolio Page"
+label: "Business — 페이지 문구"
 sections:
   hero:
     breadcrumb: "Brand Portfolio"

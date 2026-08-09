@@ -1,6 +1,6 @@
 ---
 page: home
-label: "Home Page"
+label: "Home — 페이지 문구"
 sections:
   hero:
     eyebrow: "Global No.1 Fandom Business Company"
@@ -73,7 +73,7 @@ sections:
       secondary2:
         label: "Investor Relations"
         description: "Series C · IR 자료 요청 · 재무 문의"
-        href: "/ir-room"
+        href: "/investors"
       footnote:
         - { label: "Press inquiry", href: "/newsroom" }
         - { label: "General inquiry", href: "/contact" }

@@ -1,6 +1,6 @@
 ---
 page: about
-label: "About Page"
+label: "About — 회사소개 (통합 페이지)"
 sections:
   hero:
     breadcrumb: "About"

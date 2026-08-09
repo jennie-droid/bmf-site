@@ -3,16 +3,9 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import { getCollection, getEntry } from 'astro:content';
 
 const invUI = (await getEntry('ui', 'investors'))!.data.sections;
-const irUI = (await getEntry('ui', 'ir-room'))!.data.sections;
 
 const investors = (await getCollection('investors')).sort((a, b) => a.data.order - b.data.order);
 const rounds = (await getCollection('funding-rounds')).sort((a, b) => b.data.year - a.data.year || a.data.order - b.data.order);
-const docs = (await getCollection('ir-documents')).sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
-const metrics = await getCollection('metrics');
-const kpi = Object.fromEntries(metrics.map((m) => [m.data.key, m.data]));
-
-const typeLabel = (t: string) => (irUI.documents.typeLabels?.[t] ?? t);
-const fmtDate = (d: Date) => new Intl.DateTimeFormat('en-US', { year: 'numeric', month: 'short' }).format(d);
 ---
 
 <BaseLayout title="Investors — bemyfriends" active="investors" ogImage={invUI.hero.image}>
@@ -26,24 +19,8 @@ const fmtDate = (d: Date) => new Intl.DateTimeFormat('en-US', { year: 'numeric',
     </div>
   </section>
 
-  <!-- Key metrics -->
-  <section class="sec">
-    <div class="container">
-      <div class="sec-head">
-        <span class="kicker">{irUI.metrics.kicker}</span>
-        <h2>{irUI.metrics.title}</h2>
-      </div>
-      <div class="kpi-band">
-        <div class="kpi"><b>{kpi['annual-gmv']?.value ?? '—'}</b><span>{kpi['annual-gmv']?.label ?? 'Annual GMV'}</span></div>
-        <div class="kpi"><b>{kpi['paid-subs']?.value ?? '—'}</b><span>{kpi['paid-subs']?.label ?? 'Paid Subscribers'}</span></div>
-        <div class="kpi"><b>{kpi['total-ips']?.value ?? '—'}</b><span>{kpi['total-ips']?.label ?? 'Global IPs'}</span></div>
-        <div class="kpi"><b>{kpi['cumulative-users']?.value ?? '—'}</b><span>{kpi['cumulative-users']?.label ?? 'Cumulative Users'}</span></div>
-      </div>
-    </div>
-  </section>
-
   <!-- Investors -->
-  <section class="sec low">
+  <section class="sec">
     <div class="container">
       <div class="sec-head">
         <span class="kicker">{invUI.partners.kicker}</span>
@@ -60,7 +37,7 @@ const fmtDate = (d: Date) => new Intl.DateTimeFormat('en-US', { year: 'numeric',
   </section>
 
   <!-- Funding history -->
-  <section class="sec">
+  <section class="sec low">
     <div class="container">
       <div class="sec-head">
         <span class="kicker">{invUI.funding.kicker}</span>
@@ -79,29 +56,6 @@ const fmtDate = (d: Date) => new Intl.DateTimeFormat('en-US', { year: 'numeric',
     </div>
   </section>
 
-  <!-- IR documents -->
-  <section class="sec low">
-    <div class="container">
-      <div class="sec-head">
-        <span class="kicker">{irUI.documents.kicker}</span>
-        <h2>{irUI.documents.title}</h2>
-      </div>
-      <div class="doc-list">
-        {docs.map((d) => (
-          <div class="doc-row">
-            <span class="d-type">{typeLabel(d.data.type)}</span>
-            <span class="d-title">{d.data.title}</span>
-            <span class="d-date">{fmtDate(d.data.date)}</span>
-            {d.data.file ? (
-              <a class="d-action" href={d.data.file} download>{irUI.documents.downloadLabel}</a>
-            ) : (
-              <a class="d-action muted" href="/contact">{irUI.documents.requestAccessLabel}</a>
-            )}
-          </div>
-        ))}
-      </div>
-    </div>
-  </section>
 </BaseLayout>
 
 <style>
@@ -109,10 +63,6 @@ const fmtDate = (d: Date) => new Intl.DateTimeFormat('en-US', { year: 'numeric',
   .sec.low{background:var(--surf-low)}
   .sec-head{margin-bottom:56px}
   .sec-head h2{font-family:var(--font-display);font-size:clamp(36px,4.8vw,72px);font-weight:700;line-height:1;letter-spacing:-.04em;margin-top:20px}
-  .kpi-band{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-  .kpi{background:var(--surf-high);padding:40px 32px}
-  .kpi b{display:block;font-family:var(--font-display);font-size:clamp(34px,3.6vw,54px);font-weight:700;letter-spacing:-.04em;font-variant-numeric:tabular-nums;line-height:1;margin-bottom:10px}
-  .kpi span{font-size:13px;color:var(--muted);font-weight:500}
   .inv-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
   .inv-cell{background:var(--surf-high);aspect-ratio:16/9;display:flex;align-items:center;justify-content:center;padding:22px 28px;transition:background .24s ease}
   .inv-cell:hover{background:var(--surf-highest)}
@@ -126,21 +76,9 @@ const fmtDate = (d: Date) => new Intl.DateTimeFormat('en-US', { year: 'numeric',
   .r-amount{font-size:16px;font-weight:600;font-variant-numeric:tabular-nums;text-align:right}
   .r-status{font-size:11.5px;font-weight:600;text-align:right;color:var(--muted)}
   .r-status.active{color:var(--accent)}
-  .doc-list{max-width:980px}
-  .doc-row{display:grid;grid-template-columns:120px 1fr 90px 150px;gap:20px;align-items:center;padding:20px 0;border-bottom:1px solid rgba(255,255,255,.07)}
-  .d-type{font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600}
-  .d-title{font-size:16px;font-weight:600;letter-spacing:-.01em}
-  .d-date{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
-  .d-action{font-size:13px;font-weight:600;text-align:right;transition:color .2s ease}
-  .d-action:hover{color:var(--accent)}
-  .d-action.muted{color:var(--muted)}
-  .d-action.muted:hover{color:var(--primary)}
   @media(max-width:1024px){
-    .kpi-band{grid-template-columns:repeat(2,1fr)}
     .inv-grid{grid-template-columns:repeat(3,1fr)}
     .round-row{grid-template-columns:70px 1fr 120px}
     .r-status{display:none}
-    .doc-row{grid-template-columns:1fr 130px}
-    .d-type,.d-date{display:none}
   }
 </style>

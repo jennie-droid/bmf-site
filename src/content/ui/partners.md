@@ -1,6 +1,6 @@
 ---
 page: partners
-label: "Partners Page"
+label: "Partners — 페이지 문구"
 sections:
   hero:
     breadcrumb: "Partners"

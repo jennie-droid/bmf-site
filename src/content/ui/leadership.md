@@ -1,6 +1,6 @@
 ---
 page: leadership
-label: "Leadership Page"
+label: "About — 리더십 섹션"
 sections:
   hero:
     breadcrumb: "Leadership"

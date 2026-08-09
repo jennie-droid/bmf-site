@@ -1,6 +1,6 @@
 ---
 page: dreamus
-label: "Dreamus Story Page"
+label: "About — Dreamus 섹션"
 sections:
   hero:
     breadcrumb: "Dreamus Story"

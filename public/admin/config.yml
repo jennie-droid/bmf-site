@@ -38,7 +38,7 @@ collections:
   # All page-level text (titles, descriptions, CTAs) lives here.
   # Edit one file per page to update all copy at once.
   - name: ui
-    label: '✏️ UI Copy / 페이지 텍스트'
+    label: '✏️ 페이지 문구 (UI Copy)'
     label_singular: 'Page UI'
     folder: src/content/ui
     create: true
@@ -62,7 +62,7 @@ collections:
 
   # ─── Newsroom ──────────────────────────────────────────────────────
   - name: news
-    label: '📰 Newsroom'
+    label: '📰 Newsroom — 뉴스 (KO)'
     label_singular: 'Article'
     folder: src/content/news
     create: true
@@ -97,7 +97,7 @@ collections:
 
   # ─── Newsroom (English) ─────────────────────────────────────────────
   - name: news-en
-    label: '📰 Newsroom (English)'
+    label: '📰 Newsroom — 뉴스 (EN)'
     label_singular: 'Article (EN)'
     folder: src/content/news-en
     create: true
@@ -132,7 +132,7 @@ collections:
 
   # ─── Jobs ───────────────────────────────────────────────────────────
   - name: jobs
-    label: '💼 Jobs'
+    label: '💼 Careers — 채용 공고'
     label_singular: 'Job'
     folder: src/content/jobs
     create: true
@@ -162,7 +162,7 @@ collections:
 
   # ─── Partners ───────────────────────────────────────────────────────
   - name: partners
-    label: '🤝 Partners / IPs'
+    label: '🤝 Partners — IP 목록'
     label_singular: 'Partner'
     folder: src/content/partners
     create: true
@@ -186,7 +186,7 @@ collections:
 
   # ─── Brands ─────────────────────────────────────────────────────────
   - name: brands
-    label: '🏷️ Brand Portfolio'
+    label: '🧩 Home · Business — 브랜드'
     label_singular: 'Brand'
     folder: src/content/brands
     create: true
@@ -217,7 +217,7 @@ collections:
 
   # ─── Leaders ────────────────────────────────────────────────────────
   - name: leaders
-    label: '👤 Leadership'
+    label: '👤 About — 리더십'
     label_singular: 'Leader'
     folder: src/content/leaders
     create: true
@@ -238,7 +238,7 @@ collections:
 
   # ─── Offices ────────────────────────────────────────────────────────
   - name: offices
-    label: '🌍 Global Offices'
+    label: '🌍 About — 글로벌 오피스'
     label_singular: 'Office'
     folder: src/content/offices
     create: true
@@ -261,7 +261,7 @@ collections:
 
   # ─── Investors ──────────────────────────────────────────────────────
   - name: investors
-    label: '💰 Investors'
+    label: '💰 Investors — 투자사'
     label_singular: 'Investor'
     folder: src/content/investors
     create: true
@@ -282,7 +282,7 @@ collections:
 
   # ─── Funding Rounds ─────────────────────────────────────────────────
   - name: funding-rounds
-    label: '💵 Funding Rounds'
+    label: '💵 Investors — 투자 유치 이력'
     label_singular: 'Round'
     folder: src/content/funding-rounds
     create: true
@@ -301,32 +301,9 @@ collections:
         default: closed
       - { name: order, label: 'Order', widget: number, default: 100 }
 
-  # ─── IR Documents ───────────────────────────────────────────────────
-  - name: ir-documents
-    label: '📄 IR Documents'
-    label_singular: 'Document'
-    folder: src/content/ir-documents
-    create: true
-    delete: true
-    slug: '{{slug}}'
-    identifier_field: title
-    fields:
-      - { name: title, label: 'Title', widget: string }
-      - { name: date, label: 'Publish Date', widget: datetime }
-      - name: type
-        label: 'Type'
-        widget: select
-        options: [deck, press, financial, factbook]
-      - name: format
-        label: 'Format'
-        widget: select
-        options: [pdf, pptx, xlsx, docx]
-        default: pdf
-      - { name: file, label: 'File', widget: file, required: false }
-
   # ─── Platforms (b.stage / b.stage+ / bstage.fan) ────────────────────
   - name: platforms
-    label: '📱 Platforms'
+    label: '🚀 Business — 플랫폼 (b.stage 등)'
     label_singular: 'Platform'
     folder: src/content/platforms
     create: true
@@ -359,7 +336,7 @@ collections:
 
   # ─── Business Units (BBD / Commerce / Ads / AI) ─────────────────────
   - name: business-units
-    label: '🏢 Business Units'
+    label: '🏢 Business — 사업 부문'
     label_singular: 'Unit'
     folder: src/content/business-units
     create: true
@@ -391,7 +368,7 @@ collections:
 
   # ─── Metrics / KPI Singleton ────────────────────────────────────────
   - name: metrics
-    label: '📊 Metrics / KPI'
+    label: '📊 Home — 핵심 숫자 (KPI)'
     label_singular: 'Metric'
     folder: src/content/metrics
     create: true
@@ -408,7 +385,7 @@ collections:
 
   # ─── Case Studies ───────────────────────────────────────────────────
   - name: case-studies
-    label: '🏆 Case Studies'
+    label: '🏆 Home — 성공사례'
     label_singular: 'Case Study'
     folder: src/content/case-studies
     create: true
@@ -440,7 +417,7 @@ collections:
 
   # ─── Pages (Long-form) ──────────────────────────────────────────────
   - name: pages
-    label: '📝 Pages'
+    label: '📝 기타 페이지 (현재 미사용)'
     label_singular: 'Page'
     folder: src/content/pages
     create: true

@@ -1,6 +1,6 @@
 ---
 page: careers
-label: "Careers Page"
+label: "Careers — 페이지 문구"
 sections:
   hero:
     breadcrumb: "Careers"

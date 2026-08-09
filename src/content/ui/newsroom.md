@@ -1,6 +1,6 @@
 ---
 page: newsroom
-label: "Newsroom Page"
+label: "Newsroom — 페이지 문구"
 sections:
   hero:
     breadcrumbHome: "Home"

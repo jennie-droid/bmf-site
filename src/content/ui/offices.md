@@ -1,6 +1,6 @@
 ---
 page: offices
-label: "Global Offices Page"
+label: "About — 오피스 섹션"
 sections:
   hero:
     breadcrumb: "Global Offices"
