@@ -215,7 +215,7 @@ const ipRowB = partnersAll.slice(14, 28);
   .hero2-bg::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,11,.35) 0%,rgba(10,10,11,.15) 45%,rgba(10,10,11,.92) 100%)}
   .hero2-content{position:relative;z-index:2;width:100%;padding-bottom:120px}
   .hero2-eyebrow{font-size:20px;font-weight:500;color:rgba(255,255,255,.8);letter-spacing:0;margin-bottom:28px}
-  .hero2-headline{font-family:var(--font-display);font-size:clamp(64px,11.5vw,176px);font-weight:800;line-height:.92;letter-spacing:-.05em;margin:0}
+  .hero2-headline{color:#fff;font-family:var(--font-display);font-size:clamp(64px,11.5vw,176px);font-weight:800;line-height:.92;letter-spacing:-.05em;margin:0}
   .hero2-headline .line{display:block}
   .hero2-scroll{position:absolute;bottom:32px;right:40px;z-index:3;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.55);display:flex;align-items:center;gap:12px;writing-mode:vertical-rl}
   .hero2-scroll .tick{width:1px;height:44px;background:rgba(255,255,255,.5);animation:scrollHint 2.4s ease-in-out infinite;writing-mode:horizontal-tb}
@@ -255,14 +255,14 @@ const ipRowB = partnersAll.slice(14, 28);
   .brand-wall:hover .brand-card:not(:hover){opacity:.45}
   .brand-card{position:relative;aspect-ratio:4/3;background:var(--surf-high);overflow:hidden;display:flex;flex-direction:column;color:inherit;transition:opacity .3s ease,transform .35s ease}
   .brand-card:hover{transform:translateY(-4px)}
-  .brand-card-bg{position:absolute;inset:0;background:radial-gradient(circle at 30% 20%,rgba(255,255,255,.05) 0%,transparent 55%),linear-gradient(135deg,var(--surf-high) 0%,var(--surf-highest) 100%);transition:transform .8s ease}
+  .brand-card-bg{position:absolute;inset:0;background:radial-gradient(circle at 30% 20%,rgba(0,0,0,.02) 0%,transparent 55%),linear-gradient(135deg,var(--surf-high) 0%,var(--surf-highest) 100%);transition:transform .8s ease}
   .brand-card:hover .brand-card-bg{transform:scale(1.05)}
   .brand-card-inner{position:relative;z-index:1;padding:28px;display:flex;flex-direction:column;height:100%}
   .brand-tier{font-size:14px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:600}
   .brand-card-mid{margin-top:auto}
   .brand-card-name{font-family:var(--font-display);font-size:clamp(26px,2.4vw,36px);font-weight:700;letter-spacing:-.03em;line-height:1;margin:0 0 8px;color:var(--primary)}
   .brand-card-tag{font-size:17px;line-height:1.5;margin:0;color:var(--secondary);max-width:92%}
-  .brand-card-bot{display:flex;justify-content:space-between;align-items:flex-end;margin-top:22px;padding-top:14px;border-top:1px solid rgba(255,255,255,.08)}
+  .brand-card-bot{display:flex;justify-content:space-between;align-items:flex-end;margin-top:22px;padding-top:14px;border-top:1px solid rgba(0,0,0,.1)}
   .brand-card-stat b{display:block;font-size:22px;font-weight:700;letter-spacing:-.02em;color:var(--primary);font-variant-numeric:tabular-nums}
   .brand-card-stat span{font-size:14px;color:var(--muted);font-weight:500}
   .brand-card-arrow{font-size:20px;color:var(--muted);font-weight:300;transition:transform .3s ease,color .3s ease}
@@ -288,7 +288,7 @@ const ipRowB = partnersAll.slice(14, 28);
   .inv-strip{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-bottom:120px}
   .inv-logo-chip{background:var(--surf-high);width:180px;aspect-ratio:16/9;display:flex;align-items:center;justify-content:center;padding:20px 24px;transition:background .24s ease}
   .inv-logo-chip:hover{background:var(--surf-highest)}
-  .inv-logo-chip img{max-width:72%;max-height:64%;object-fit:contain;filter:grayscale(1) brightness(1.6) contrast(.9);opacity:.7;transition:opacity .24s ease,filter .24s ease}
+  .inv-logo-chip img{max-width:72%;max-height:64%;object-fit:contain;filter:grayscale(1);opacity:.6;transition:opacity .24s ease,filter .24s ease}
   .inv-logo-chip:hover img{opacity:1;filter:none}
   .inv-chip-text{font-size:17px;font-weight:600;letter-spacing:-.01em;color:var(--primary)}
   .cta-final{max-width:900px;margin:0 auto;text-align:center}

@@ -130,36 +130,6 @@ collections:
       - { name: originalId, label: 'Original ID', widget: number, required: false }
       - { name: body, label: 'Body', widget: markdown, required: false }
 
-  # ─── Jobs ───────────────────────────────────────────────────────────
-  - name: jobs
-    label: '💼 Careers — 채용 공고'
-    label_singular: 'Job'
-    folder: src/content/jobs
-    create: true
-    delete: true
-    slug: '{{slug}}'
-    identifier_field: title
-    summary: '{{title}} · {{location}}'
-    fields:
-      - { name: title, label: 'Job Title', widget: string }
-      - name: team
-        label: 'Team'
-        widget: select
-        options: [product, engineering, ai, business, design, global, ops]
-      - name: location
-        label: 'Location'
-        widget: select
-        options: [seoul, tokyo, la, remote]
-      - name: type
-        label: 'Type'
-        widget: select
-        options: [fulltime, contract, intern]
-        default: fulltime
-      - { name: link, label: 'Application URL', widget: string, required: false }
-      - { name: postedAt, label: 'Posted At', widget: datetime, required: false }
-      - { name: isActive, label: 'Active', widget: boolean, default: true }
-      - { name: body, label: 'Job Description', widget: markdown, required: false }
-
   # ─── Partners ───────────────────────────────────────────────────────
   - name: partners
     label: '🤝 Partners — IP 목록'

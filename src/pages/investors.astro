@@ -46,7 +46,7 @@ const investors = (await getCollection('investors')).sort((a, b) => a.data.order
   .inv-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
   .inv-cell{background:var(--surf-high);aspect-ratio:16/9;display:flex;align-items:center;justify-content:center;padding:22px 28px;transition:background .24s ease}
   .inv-cell:hover{background:var(--surf-highest)}
-  .inv-cell img{max-width:70%;max-height:60%;object-fit:contain;filter:grayscale(1) brightness(1.6) contrast(.9);opacity:.7;transition:all .24s ease}
+  .inv-cell img{max-width:70%;max-height:60%;object-fit:contain;filter:grayscale(1);opacity:.6;transition:all .24s ease}
   .inv-cell:hover img{opacity:1;filter:none}
   .inv-cell span{font-size:17px;font-weight:600;letter-spacing:-.01em}
   @media(max-width:1024px){

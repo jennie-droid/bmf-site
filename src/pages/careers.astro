@@ -1,114 +1,66 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import JobRow from '../components/JobRow.astro';
-import { getCollection, getEntry } from 'astro:content';
+import { getEntry } from 'astro:content';
 
-const uiEntry = await getEntry('ui', 'careers');
-const ui = uiEntry.data.sections;
-
-const jobs = (await getCollection('jobs'))
-  .filter((j) => j.data.isActive)
-  .sort((a, b) => a.data.title.localeCompare(b.data.title));
-
-const teams = Array.from(new Set(jobs.map((j) => j.data.team)));
-const locations = Array.from(new Set(jobs.map((j) => j.data.location)));
+const ui = (await getEntry('ui', 'careers'))!.data.sections;
 ---
 
-<BaseLayout title="Careers — bemyfriends" active="careers">
+<BaseLayout title="Work with us — bemyfriends" active="careers" ogImage={ui.hero.image}>
+
   <section class="page-hero">
     <div class="page-hero-bg" style={`background-image:url('${ui.hero.image}')`}></div>
     <div class="page-hero-content container">
       <div class="breadcrumb"><a href="/">Home</a><span>/</span><span>{ui.hero.breadcrumb}</span></div>
-      <h1>{ui.hero.titleLine1}<br/>{ui.hero.titleLine2}</h1>
+      <h1>{ui.hero.title}</h1>
       <p class="sub">{ui.hero.subtitle}</p>
     </div>
   </section>
 
+  <!-- Values — how we work -->
   <section class="sec">
     <div class="container">
       <div class="sec-head">
-        <span class="kicker">{ui.jobs.kicker}</span>
-        <h2>{ui.jobs.titlePrefix} ({jobs.length})</h2>
+        <span class="kicker">{ui.values.kicker}</span>
+        <h2>{ui.values.title}</h2>
       </div>
-
-      <div class="filter-bar">
-        <div class="filter-group">
-          <span class="filter-label">{ui.jobs.teamFilterLabel}</span>
-          <button class="filter-chip active" data-team="all">{ui.jobs.allLabel}</button>
-          {teams.map((t) => <button class="filter-chip" data-team={t}>{t}</button>)}
-        </div>
-        <div class="filter-group">
-          <span class="filter-label">{ui.jobs.locationFilterLabel}</span>
-          <button class="filter-chip active" data-loc="all">{ui.jobs.allLabel}</button>
-          {locations.map((l) => <button class="filter-chip" data-loc={l}>{l}</button>)}
-        </div>
-      </div>
-
-      <div class="job-list">
-        {jobs.map((j) => (
-          <div class="job-cell" data-team={j.data.team} data-loc={j.data.location}>
-            <JobRow
-              title={j.data.title}
-              team={j.data.team}
-              location={j.data.location}
-              type={j.data.type}
-              href={j.data.link ?? '/contact'}
-            />
+      <div class="value-grid">
+        {ui.values.items.map((v: { title: string; description: string }, i: number) => (
+          <div class="value-card">
+            <span class="value-num">{String(i + 1).padStart(2, '0')}</span>
+            <h3>{v.title}</h3>
+            <p>{v.description}</p>
           </div>
         ))}
       </div>
     </div>
   </section>
+
+  <!-- Recruit CTA — external link -->
+  <section class="sec low recruit-sec">
+    <div class="container" style="text-align:center">
+      <span class="kicker">{ui.recruit.kicker}</span>
+      <h2 class="recruit-h">{ui.recruit.title}</h2>
+      <p class="recruit-p">{ui.recruit.description}</p>
+      <a class="btn-primary" href={ui.recruit.ctaLink} target="_blank" rel="noopener">{ui.recruit.ctaLabel} ↗</a>
+    </div>
+  </section>
 </BaseLayout>
 
 <style>
-  .page-hero{position:relative;min-height:480px;padding:180px 0 80px;display:flex;align-items:flex-end;overflow:hidden}
-  .page-hero-bg{position:absolute;inset:0;z-index:0;background-size:cover;background-position:center}
-  .page-hero-bg::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(19,19,19,.5),rgba(19,19,19,.98))}
-  .page-hero-content{position:relative;z-index:2;width:100%}
-  .breadcrumb{font-family:var(--font-display);font-size:14px;letter-spacing:.22em;text-transform:uppercase;color:var(--secondary);margin-bottom:24px;display:flex;gap:12px}
-  .breadcrumb a{color:inherit;text-decoration:none;opacity:.6}
-  .page-hero h1{font-family:var(--font-display);font-size:clamp(56px,8vw,120px);font-weight:700;letter-spacing:-.045em;line-height:.92;margin:0}
-  .sub{color:var(--secondary);font-size:22px;margin-top:32px;max-width:56ch;line-height:1.6}
-  .sec{padding:120px 0}
-  .container{max-width:1320px;margin:0 auto;padding:0 40px}
-  .sec-head{margin-bottom:56px}
-  .sec-head .kicker{margin-bottom:16px}
-  .sec-head h2{font-family:var(--font-display);font-size:clamp(40px,5vw,72px);font-weight:700;letter-spacing:-.04em;line-height:.95;margin:0;text-wrap:balance}
-  .filter-bar{display:flex;flex-direction:column;gap:20px;padding:28px;background:var(--surf-low);margin-bottom:40px}
-  .filter-group{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
-  .filter-label{font-family:var(--font-display);font-size:14px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);font-weight:600;min-width:80px}
-  .filter-chip{background:transparent;border:1px solid var(--line);padding:12px 22px;font-family:var(--font-display);font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);cursor:pointer;font-weight:500;transition:all .24s ease}
-  .filter-chip.active,.filter-chip:hover{background:var(--primary);color:var(--on-primary);border-color:var(--primary)}
-  .job-list{display:flex;flex-direction:column}
+  .sec{padding:130px 0}
+  .sec.low{background:var(--surf-low)}
+  .sec-head{margin-bottom:96px}
+  .sec-head h2{font-family:var(--font-display);font-size:clamp(38px,5vw,76px);font-weight:700;line-height:1;letter-spacing:-.04em;margin-top:24px}
+  .value-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+  .value-card{background:var(--surf-high);padding:56px 48px}
+  .value-num{font-family:var(--font-display);font-size:16px;font-weight:700;letter-spacing:.1em;color:var(--dim)}
+  .value-card h3{font-family:var(--font-display);font-size:clamp(26px,2.4vw,36px);font-weight:700;letter-spacing:-.03em;margin:20px 0 16px}
+  .value-card p{font-size:19px;line-height:1.7;color:var(--secondary);max-width:44ch}
+  .recruit-sec .kicker{display:inline-block}
+  .recruit-h{font-family:var(--font-display);font-size:clamp(40px,6vw,84px);font-weight:700;letter-spacing:-.04em;margin:24px 0 28px}
+  .recruit-p{font-size:20px;color:var(--muted);line-height:1.65;max-width:52ch;margin:0 auto 56px}
+  @media(max-width:1024px){
+    .value-grid{grid-template-columns:1fr}
+    .value-card{padding:40px 32px}
+  }
 </style>
-
-<script>
-  const teamChips = document.querySelectorAll('.filter-chip[data-team]');
-  const locChips = document.querySelectorAll('.filter-chip[data-loc]');
-  const cells = document.querySelectorAll('.job-cell');
-  let currentTeam = 'all';
-  let currentLoc = 'all';
-
-  const apply = () => {
-    cells.forEach((cell) => {
-      const t = cell.getAttribute('data-team');
-      const l = cell.getAttribute('data-loc');
-      const ok = (currentTeam === 'all' || currentTeam === t) && (currentLoc === 'all' || currentLoc === l);
-      (cell as HTMLElement).style.display = ok ? '' : 'none';
-    });
-  };
-
-  teamChips.forEach((c) => c.addEventListener('click', () => {
-    teamChips.forEach((x) => x.classList.remove('active'));
-    c.classList.add('active');
-    currentTeam = c.getAttribute('data-team') ?? 'all';
-    apply();
-  }));
-  locChips.forEach((c) => c.addEventListener('click', () => {
-    locChips.forEach((x) => x.classList.remove('active'));
-    c.classList.add('active');
-    currentLoc = c.getAttribute('data-loc') ?? 'all';
-    apply();
-  }));
-</script>
