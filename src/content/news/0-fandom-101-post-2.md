@@ -4,6 +4,8 @@ date: "2021-05-19T00:00:00.000Z"
 category: "success-stories"
 excerpt: "BTS(방탄소년단)를 중심으로 유수 아티스트들이 입점하며 글로벌 최대 팬 커뮤니티 플랫폼으로 떠오른 ‘위버스’를 개발하고 운영한 핵심 인력들이 독립해 ‘제2의 위버스 만들기’에 나서 눈길을 끈다. 이번엔 세계 최고의 e스포츠 선수로 꼽히는 ‘페이커’ 이상혁 선수가 소속된 T1과 손을 잡았다."
 image: "/uploads/news/ko/0-fandom-101-post-2.jpg"
+cover: "/uploads/news/ko/cover/0-fandom-101-post-2.jpg"
+related: ["0-owner-stories-28","3-fandom-101-post-23","0-fandom-101-post-22"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-101-post-2-kr/"
 originalId: 28

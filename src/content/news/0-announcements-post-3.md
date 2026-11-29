@@ -4,6 +4,8 @@ date: "2021-06-03T00:00:00.000Z"
 category: "bfriends"
 excerpt: "‘방탄(BTS) 팬 플랫폼’으로 잘 알려져 있는 글로벌 팬 커뮤니티 플랫폼 ‘위버스’. 위버스를 글로벌 최대 팬 플랫폼으로 만들어낸 사업·운영 리더 배상훈 CEO와 개발 리더 김준기 CTO가 새로운 팬 플랫폼의 시대를 열고자 ‘비마이프렌즈’를 세상에 내놓는다."
 image: "/uploads/news/ko/0-announcements-post-3.jpg"
+cover: "/uploads/news/ko/cover/0-announcements-post-3.jpg"
+related: ["0-bfriends-post-32","8-bfriends-post-31","0-bfriends-post-29"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-3-kr/"
 originalId: 29

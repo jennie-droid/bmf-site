@@ -4,6 +4,8 @@ date: "2024-11-21T00:00:00.000Z"
 category: "success-stories"
 excerpt: "비스테이지-태피툰, 전략적 파트너십 통해 K-웹툰 글로벌 팬덤 비즈니스 영역 확대 비스테이지, 태피툰 글로벌 커머스 몰 구축부터 물류 인프라, 팬덤 소통 강화 등 다방면 지원 비스테이지, 한국·미국·일본 서 팬덤 비즈니스 인프라로 각광···국내외 약 200개 고객사 확보"
 image: "/uploads/news/ko/21-tappytoon-webtoon-fandom-business.jpg"
+cover: "/uploads/news/ko/cover/21-tappytoon-webtoon-fandom-business.jpg"
+related: ["30-the-creator-economy-2025-startup-landscape","0-kinkyboots-pricenson","11-launch-sticker-shop-feature"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/tappytoon-webtoon-fandom-business-ko/"
 originalId: 684

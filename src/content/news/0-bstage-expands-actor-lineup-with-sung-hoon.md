@@ -4,6 +4,8 @@ date: "2026-09-14T00:00:00.000Z"
 category: "success-stories"
 excerpt: "작품 밖 일상·근황 등 소식 한데 모아… 성훈과 팬 잇는 소통 채널 마련 성훈·김민기 비스테이지서 참여형 이벤트 전개… 다채로운 팬 경험으로 커뮤니티 활성화 아티스트·브랜드 등 다양한 IP 아우르는 비스테이지, 배우 팬덤 비즈니스 경쟁력 강화"
 image: "/uploads/news/ko/0-bstage-expands-actor-lineup-with-sung-hoon.jpg"
+cover: "/uploads/news/ko/cover/0-bstage-expands-actor-lineup-with-sung-hoon.jpg"
+related: ["0-bstage-partners-with-mmusic","0-bemyfriends-swings-to-operating-profit-in-q2","0-bstage-expands-fan-benefits-for-artist"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-expands-actor-lineup-with-sung-hoon-ko/"
 originalId: 1030

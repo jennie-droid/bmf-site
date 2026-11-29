@@ -4,6 +4,8 @@ date: "2022-01-13T00:00:00.000Z"
 category: "announcements"
 excerpt: "크리에이터 창작 플랫폼 선도 기업들과 손잡고 크리에이터 창의성 지원 방안 마련 크리에이터-팬덤 연결하는 비즈니스 플랫폼 넘어 폭넓은 크리에이터 이코노미 생태계 구축 앞장서"
 image: "/uploads/news/ko/0-announcements-post-17.jpg"
+cover: "/uploads/news/ko/cover/0-announcements-post-17.jpg"
+related: ["0-announcements-post-38","0-announcements-post-37","19-announcements-post-36"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-17-kr/"
 originalId: 50

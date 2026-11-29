@@ -4,6 +4,8 @@ date: "2022-09-07T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "크리에이터 이코노미가 부상하는 오늘날에는 좋든 싫든 모두 창작자가 되어야 하는 것처럼 보인다. 조회수와 도달률을 높이는 알고리즘과 유료 광고 사이, IP와 데이터 보안 사이. 그 틈에 낀 수많은 창작자들은 피로감을 느끼기 시작했다."
 image: "/uploads/news/ko/0-fandom-101-post-33.jpg"
+cover: "/uploads/news/ko/cover/0-fandom-101-post-33.jpg"
+related: ["0-fandom-101-post-28","0-fandom-101-post-27"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-101-post-33-kr/"
 originalId: 91

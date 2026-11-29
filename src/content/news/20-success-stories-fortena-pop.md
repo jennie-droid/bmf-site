@@ -4,6 +4,8 @@ date: "2024-03-20T00:00:00.000Z"
 category: "success-stories"
 excerpt: "포르테나, 팀 결성부터 비스테이지 활용해 팬덤과 적극 소통 중 ‘비스테이지 팝’으로 실시간 양방향 소통∙∙∙직전 동기간 대비 가입자 320% 증가해"
 image: "/uploads/news/ko/20-success-stories-fortena-pop.jpg"
+cover: "/uploads/news/ko/cover/20-success-stories-fortena-pop.jpg"
+related: ["18-companysoosoo-dohkyungsoo-fanclub","14-daesung-fanday-merchandise","13-ab6ix-popup-store"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/success-stories-fortena-pop-kr/"
 originalId: 552

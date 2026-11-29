@@ -4,6 +4,8 @@ date: "2022-11-29T00:00:00.000Z"
 category: "success-stories"
 excerpt: "그룹 카라, 컴백 앞두고 비스테이지에서 팬 참여 이벤트 진행 비스테이지를 통해 7년만의 재결합에 화력을 더하는 글로벌 공식 팬 집결 공간 마련"
 image: "/uploads/news/ko/29-bstage-owners-59.jpg"
+cover: "/uploads/news/ko/cover/29-bstage-owners-59.jpg"
+related: ["0-owner-stories-39","25-bstage-owners-57","0-owner-stories-28"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-owners-59-kr/"
 originalId: 207

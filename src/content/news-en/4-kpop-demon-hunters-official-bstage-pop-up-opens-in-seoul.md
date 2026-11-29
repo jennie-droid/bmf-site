@@ -4,6 +4,8 @@ date: "2025-12-04T00:00:00.000Z"
 category: "success-stories"
 excerpt: "Immersive fan experience across three floors featuring worldview exploration and merchandise customization Official partner b.stage enables on-site pickup commerce with mobile QR verification and pager system for enhanced fan convenience"
 image: "/uploads/news/4-kpop-demon-hunters-official-bstage-pop-up-opens-in-seoul.jpg"
+cover: "/uploads/news/cover/4-kpop-demon-hunters-official-bstage-pop-up-opens-in-seoul.jpg"
+related: ["13-kpop-demon-hunters-official-pop-up-merch","24-bstage-launches-mark-tuan-fan-community","22-launches-official-homepage-for-trot-queen-song-ga-in"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/kpop-demon-hunters-official-bstage-pop-up-opens-in-seoul-en/"
 originalId: 897

@@ -4,6 +4,8 @@ date: "2026-01-15T00:00:00.000Z"
 category: "announcements"
 excerpt: "월간 활성화 유료 구독자 100만 명·누적 회원 550만 명… 슈퍼팬 기반 비즈니스 모델 안착 연간 GMV 800억 원 기록, '팬덤 비즈니스 360' 통한 전방위 수익 창출 구조 구축 글로벌 유저 70%로 해외 시장 성장세 이어가"
 image: "/uploads/news/ko/15-bstage-surpasses-1-million-monthly-active-paid-subscribers.jpg"
+cover: "/uploads/news/ko/cover/15-bstage-surpasses-1-million-monthly-active-paid-subscribers.jpg"
+related: ["16-expands-as-global-superfan-business-partner","28-bemyfriends-dreamus-acquisition","19-bstage-5million-total-users"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-surpasses-1-million-monthly-active-paid-subscribers-ko/"
 originalId: 906

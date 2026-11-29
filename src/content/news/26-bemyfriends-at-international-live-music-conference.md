@@ -4,6 +4,8 @@ date: "2026-02-26T00:00:00.000Z"
 category: "announcements"
 excerpt: "세계 최대 라이브 음악 산업 컨퍼런스 ’ILMC 38(International Live Music Conference)’에서 K-POP 팬덤 비즈니스 모델 공유 “K-POP은 이제 글로벌 팬덤 비즈니스의 표준, 비스테이지가 전 세계 음악 시장을 이끌 것”"
 image: "/uploads/news/ko/26-bemyfriends-at-international-live-music-conference.jpg"
+cover: "/uploads/news/ko/cover/26-bemyfriends-at-international-live-music-conference.jpg"
+related: ["23-bemyfriends-dreamus-integrate-music-ip-value-chain-with-fandom-business","0-differentiates-commerce-market-with-fandom-specialized-logistics-infrastructure","15-bstage-surpasses-1-million-monthly-active-paid-subscribers"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bemyfriends-at-international-live-music-conference-ko/"
 originalId: 928

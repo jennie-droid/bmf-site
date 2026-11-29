@@ -4,6 +4,8 @@ date: "2022-10-21T00:00:00.000Z"
 category: "fandom-trends"
 excerpt: "팬코노미(팬덤 이코노미), 팬더스트리(팬+인더스트리)라는 말이 등장할 정도로, 팬덤이 영향을 미치고 있는 요즘입니다. 이런 문화는 연예인과 스포츠 스타 기반에서 게이머, 유튜버, 일러스트레이터, 인플루언서 등 여러 분야로 뻗어나가고 있는데요. 팬덤을 강화하고 커뮤니티를 키우는 과정에서 NFT 또한 다양한 확장 가능성을 보여주고 있습니다."
 image: "/uploads/news/ko/0-fandom-trends-19.jpg"
+cover: "/uploads/news/ko/cover/0-fandom-trends-19.jpg"
+related: ["0-fandom-trends-18","0-fandom-trends-17","0-fandom-trends-16","0-fandom-trends-15","0-fandom-trends-14","0-fandom-trends-13","0-fandom-trends-12","0-fandom-trends-11","0-fandom-trends-10","0-fandom-trends-9","0-fandom-trends-8","0-fandom-trends-7","0-fandom-trends-6","0-fandom-trends-5","0-fandom-trends-4","0-fandom-trends-3","0-fandom-trends-2","0-fandom-trends-1"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-trends-19-kr/"
 originalId: 427

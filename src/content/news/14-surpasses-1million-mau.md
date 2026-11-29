@@ -4,6 +4,8 @@ date: "2024-05-14T00:00:00.000Z"
 category: "announcements"
 excerpt: "비스테이지, 한국, 미국, 일본 등서 성공적으로 글로벌 고객사 확보하며 MAU 급속 성장 224개국 사용자 분포·리텐션 70% 높은 충성도 증명하며 글로벌 입지 강화 비스테이지로 전 세계 팬덤이 있는 누구나 팬덤 비즈니스 가능하도록 정진할 것"
 image: "/uploads/news/ko/14-surpasses-1million-mau.jpg"
+cover: "/uploads/news/ko/cover/14-surpasses-1million-mau.jpg"
+related: ["18-sparklabs-demoday-2024","9-achieves-iso27701-certification","2-spreads-global-fandom-business"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/surpasses-1million-mau-kr/"
 originalId: 590

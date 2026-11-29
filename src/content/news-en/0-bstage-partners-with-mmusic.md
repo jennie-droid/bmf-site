@@ -4,6 +4,8 @@ date: "2026-08-19T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "b.stage and MMusic officially partnered to launch mfan, Vietnam's leading integrated fandom platform and fandom business solution. The platform combines global FanTech infrastructure with local fandom business expertise mfan empowers artists, IP owners, and brands to build direct fan relationships a"
 image: "/uploads/news/0-bstage-partners-with-mmusic.jpg"
+cover: "/uploads/news/cover/0-bstage-partners-with-mmusic.jpg"
+related: ["0-bstage-sdk-opens-fandom-business-infrastructure","0-bemyfriends-swings-to-operating-profit-in-q2","0-bemyfriends-secures-strategic-investment-from-amuse"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-partners-with-mmusic-en/"
 originalId: 1029

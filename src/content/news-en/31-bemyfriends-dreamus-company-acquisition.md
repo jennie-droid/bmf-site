@@ -4,6 +4,8 @@ date: "2025-10-31T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "Signs share purchase agreement with SK Square's subsidiary Dreamus Company, accelerating fandom business ecosystem development Integration of music streaming platform 'FLO' and 'b.stage' to encompass entire music industry ecosystem Secures $21 million investment from Goodwater Capital and partnershi"
 image: "/uploads/news/31-bemyfriends-dreamus-company-acquisition.jpg"
+cover: "/uploads/news/cover/31-bemyfriends-dreamus-company-acquisition.jpg"
+related: ["22-global-investment-from-goodwater-capital","25-launches-bstage-account-service","21-partners-with-life-4-cuts"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bemyfriends-dreamus-company-acquisition-en/"
 originalId: 872

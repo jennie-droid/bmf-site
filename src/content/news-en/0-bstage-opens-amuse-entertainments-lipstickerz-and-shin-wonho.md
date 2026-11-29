@@ -4,6 +4,8 @@ date: "2026-10-23T00:00:00.000Z"
 category: "success-stories"
 excerpt: "LIPSTICKERZ launches its first official fan club… SHIN WONHO opens a global fan club in response to requests from fans outside Japan Direct communication with artists through “Star Story”… Members-only content and digital rewards bemyfriends plans to continue collaborating with Amuse Entertainment a"
 image: "/uploads/news/0-bstage-opens-amuse-entertainments-lipstickerz-and-shin-wonho.jpg"
+cover: "/uploads/news/cover/0-bstage-opens-amuse-entertainments-lipstickerz-and-shin-wonho.jpg"
+related: ["0-bemyfriends-partners-with-us-film-and-japanese-artist-ip","0-bstage-expands-actor-lineup-with-sung-hoon","0-bemyfriends-secures-strategic-investment-from-amuse"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-opens-amuse-entertainments-lipstickerz-and-shin-wonho-en/"
 originalId: 1046

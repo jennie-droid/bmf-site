@@ -4,6 +4,8 @@ date: "2025-07-28T00:00:00.000Z"
 category: "success-stories"
 excerpt: "Unique \"Winter in Midsummer\" Concept Embodies Group Identity with Immersive Fan Experience Merchandise Pre-order and On-site Pickup System Enhances Platform-Based Operational Efficiency"
 image: "/uploads/news/28-snowman-1st-popup.jpg"
+cover: "/uploads/news/cover/28-snowman-1st-popup.jpg"
+related: ["24-bstageplus-pop-voice-actor-special-content","21-partners-with-japanese-idol-cosmosy","8-partners-with-urban-break"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/snowman-1st-popup-en/"
 originalId: 819

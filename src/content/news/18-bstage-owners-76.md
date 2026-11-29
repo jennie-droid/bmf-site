@@ -4,6 +4,8 @@ date: "2023-05-18T00:00:00.000Z"
 category: "success-stories"
 excerpt: "센티널즈, 비마이프렌즈의 IT 솔루션 및 서비스 적극 활용해 비스테이지 구축ㆍ멤버십 등 글로벌 팬 소통 공간 마련 서우석 비마이프렌즈 대표 “글로벌 시장에서 팬덤 소통 기반 비즈니스 전개 원하는 고객사와 함께 성장하겠다”"
 image: "/uploads/news/ko/18-bstage-owners-76.jpg"
+cover: "/uploads/news/ko/cover/18-bstage-owners-76.jpg"
+related: ["20-bfriends-post-73","8-announcements-post-60","0-announcements-post-45"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-owners-76-kr/"
 originalId: 274

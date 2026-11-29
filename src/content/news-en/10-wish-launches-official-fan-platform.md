@@ -4,6 +4,8 @@ date: "2025-06-10T00:00:00.000Z"
 category: "announcements"
 excerpt: "W.i.S.H. launches their official fan platform through b.stage, creating a new and interactive space for fans W.i.S.H. is leading the way in shaping the future of Indian Pop with boldness, authenticity, and innovation, making this their era. Driving global IP expansion through unique technology and b"
 image: "/uploads/news/10-wish-launches-official-fan-platform.jpg"
+cover: "/uploads/news/cover/10-wish-launches-official-fan-platform.jpg"
+related: ["26-jeonsomi-official-fan-community","21-kai-official-fan-community-open","14-mpmgmusic-touched-ydbb"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/wish-launches-official-fan-platform-en/"
 originalId: 788

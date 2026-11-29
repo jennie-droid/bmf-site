@@ -4,6 +4,8 @@ date: "2025-06-23T00:00:00.000Z"
 category: "success-stories"
 excerpt: "트리플에스·에이티즈 협업 상품 판매… 비스테이지 기반 글로벌 커머스 플랫폼 사용 사례 확장 브랜드·상품 중심 참여 설계 강화… 비스테이지, 리테일·패션 산업으로 팬덤 플랫폼 확장"
 image: "/uploads/news/ko/23-launches-global-fan-commerce-shop-for-kream.jpg"
+cover: "/uploads/news/ko/cover/23-launches-global-fan-commerce-shop-for-kream.jpg"
+related: ["19-bstage-expands-fandom-business-beyond-kpop","13-expands-chinese-fandom-market-wechat-mini","6-strengthen-music-content-fandom-business"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/launches-global-fan-commerce-shop-for-kream-ko/"
 originalId: 799

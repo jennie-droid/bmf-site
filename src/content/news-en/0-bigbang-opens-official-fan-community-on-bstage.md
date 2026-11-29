@@ -4,6 +4,8 @@ date: "2026-04-22T00:00:00.000Z"
 category: "announcements"
 excerpt: "Group BIGBANG's official fan community launches — first group activity following Coachella performances G-DRAGON, TAEYANG, and DAESUNG extend their fan experience from solo to group on b.stage"
 image: "/uploads/news/0-bigbang-opens-official-fan-community-on-bstage.jpg"
+cover: "/uploads/news/cover/0-bigbang-opens-official-fan-community-on-bstage.jpg"
+related: ["4-gdragon-official-fan-community","15-taeyang-opens-official-fan-community","14-daesung-fanday-merchandise"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bigbang-opens-official-fan-community-on-bstage-en/"
 originalId: 957

@@ -4,6 +4,8 @@ date: "2023-11-29T00:00:00.000Z"
 category: "success-stories"
 excerpt: "새로운 팬덤 허브에 춤신춤왕의 귀환 #청하, 홀로서기! 비스테이지가 응원해요! #라키, 비스테이지 팝으로 ‘최애’ 아이돌과 소통하세요! #NTX"
 image: "/uploads/news/ko/29-bstage-owners-103.jpg"
+cover: "/uploads/news/ko/cover/29-bstage-owners-103.jpg"
+related: ["25-bstage-owners-100","26-bstage-owners-97","31-bstage-owners-94"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-owners-103-kr/"
 originalId: 479

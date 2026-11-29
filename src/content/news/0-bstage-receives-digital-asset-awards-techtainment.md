@@ -4,6 +4,8 @@ date: "2026-09-21T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "9월 18일 DDP서 열린 ‘테크테인먼트 2026 서울(TECHTAINMENT 2026 SEOUL)’ 포럼에서 발표 및 시상 팬덤 활동 데이터와 디지털 상품을 IP 사업자가 직접 소유하는 구조 평가받아 자체 앱 구축용 소프트웨어 개발 키트(SDK) 공개로 팬덤 비즈니스 인프라 개방…AI 시대 진입장벽 낮춰"
 image: "/uploads/news/ko/0-bstage-receives-digital-asset-awards-techtainment.jpg"
+cover: "/uploads/news/ko/cover/0-bstage-receives-digital-asset-awards-techtainment.jpg"
+related: ["0-bstage-expands-actor-lineup-with-sung-hoon","0-bstage-partners-with-mmusic","0-bstage-sdk-opens-fandom-business-infrastructure"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-receives-digital-asset-awards-techtainment-ko/"
 originalId: 1040

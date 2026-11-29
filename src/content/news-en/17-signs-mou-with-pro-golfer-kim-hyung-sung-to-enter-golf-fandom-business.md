@@ -4,6 +4,8 @@ date: "2026-04-17T00:00:00.000Z"
 category: "announcements"
 excerpt: "Expanding sports fandom business portfolio from K-POP, esports, and football to golf Providing dedicated infrastructure connecting golf pros—now emerging as \"sports influencers\"—with fans, diversifying communication and revenue models Star pros including Kim Dong-hwi, Lee Mi-ji, and Lim Min-guk to j"
 image: "/uploads/news/17-signs-mou-with-pro-golfer-kim-hyung-sung-to-enter-golf-fandom-business.jpg"
+cover: "/uploads/news/cover/17-signs-mou-with-pro-golfer-kim-hyung-sung-to-enter-golf-fandom-business.jpg"
+related: ["26-bemyfriends-at-international-live-music-conference","28-bstageplus-launches-photocard-merchandise-for-mbcs-the-wonder-coach","19-geng-launches-membership-platform-with-bstage"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/signs-mou-with-pro-golfer-kim-hyung-sung-to-enter-golf-fandom-business-en/"
 originalId: 949

@@ -4,6 +4,8 @@ date: "2023-08-29T00:00:00.000Z"
 category: "announcements"
 excerpt: "bemyfriends teams up with TREASURE HUNTER to build the next generation of the creator business model and drive entrepreneurship among creators in the fandom business. \"True growth in the creator economy will come from creators' self-driven business development,\" says Brice Lee, co-CEO of bemyfriends"
 image: "/uploads/news/29-announcements-post-93.jpg"
+cover: "/uploads/news/cover/29-announcements-post-93.jpg"
+related: ["24-bstage-owners-92","9-announcements-post-91","25-announcements-post-89"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-93-en/"
 originalId: 356

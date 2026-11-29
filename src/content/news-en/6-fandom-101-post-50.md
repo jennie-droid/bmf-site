@@ -4,6 +4,8 @@ date: "2023-02-06T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "The Super Bowl has become a mecca for the fandom businesses of people worldwide. Let's find out why the Super Bowl, a brand in its own right, has captured the attention of global fans and companies beyond the US."
 image: "/uploads/news/6-fandom-101-post-50.jpg"
+cover: "/uploads/news/cover/6-fandom-101-post-50.jpg"
+related: ["12-fandom-101-post-29","24-fandom-101-post-25","11-fandom-101-post-16"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-101-post-50-en/"
 originalId: 170

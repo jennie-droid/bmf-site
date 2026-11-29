@@ -4,6 +4,8 @@ date: "2023-06-19T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "As the Internet and its platforms continue to evolve, so does the environment for publishing and consuming information. As a result, media organizations face inevitable concerns about their identity and revenue structure. It is now more crucial than ever to forge a path toward a sustainable and thri"
 image: "/uploads/news/19-fandom-101-post-86.jpg"
+cover: "/uploads/news/cover/19-fandom-101-post-86.jpg"
+related: ["12-fandom-101-post-84","8-fandom-101-post-83","19-fandom-101-post-77","6-fandom-101-post-68","17-fandom-101-post-55","13-fandom-101-post-53"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-101-post-86-en/"
 originalId: 320

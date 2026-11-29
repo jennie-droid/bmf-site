@@ -4,6 +4,8 @@ date: "2022-04-27T00:00:00.000Z"
 category: "bfriends"
 excerpt: "글로벌 팬덤 비즈니스 전문 스타트업 비마이프렌즈가 이기영 前 드림어스컴퍼니 대표를 공동대표(이하 대표)로 영입했다. 이기영 대표는 국내 고객과 파트너십 등을 총괄하며 비마이프렌즈의 사업 규모 확장을 주도할 예정이다. 향후 비마이프렌즈는 서우석·이기영 공동대표 체제로 운영된다."
 image: "/uploads/news/ko/0-announcements-post-25.jpg"
+cover: "/uploads/news/ko/cover/0-announcements-post-25.jpg"
+related: ["0-bfriends-post-32","8-bfriends-post-31","0-bfriends-post-29"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-25-kr/"
 originalId: 61

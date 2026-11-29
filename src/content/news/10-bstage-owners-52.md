@@ -4,6 +4,8 @@ date: "2023-02-10T00:00:00.000Z"
 category: "success-stories"
 excerpt: "걸그룹 트라이비, 팬덤 트루만을 위한 소통 공간인 비스테이지 오픈하고 글로벌 팬덤과 본격적인 직접 소통 강화 비스테이지, 글로벌 팬 참여 제고하는 모든 기술과 서비스 한 공간에서 제공… 아티스트와 팬덤의 안정적 소통 지원"
 image: "/uploads/news/ko/10-bstage-owners-52.jpg"
+cover: "/uploads/news/ko/cover/10-bstage-owners-52.jpg"
+related: ["0-owner-stories-51","0-owner-stories-48","0-owner-stories-39"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-owners-52-kr/"
 originalId: 180

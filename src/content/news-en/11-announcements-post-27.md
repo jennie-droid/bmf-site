@@ -4,6 +4,7 @@ date: "2022-07-11T00:00:00.000Z"
 category: "announcements"
 excerpt: "MoU allows creators to establish their own digital economy using bemyfriends’ bespoke platform builder, b.stage Adding social token support to b.stage opens up new ways for platform-independent creators to monetize content, boost engagement and reward fans MoU will accelerate transition to a sustain"
 image: "/uploads/news/11-announcements-post-27.jpg"
+related: ["14-announcements-post-30","23-announcements-post-29","19-announcements-post-32"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-27-en/"
 originalId: 80

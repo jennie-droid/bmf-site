@@ -4,6 +4,8 @@ date: "2022-06-09T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "We’re back with the second installment of our series covering the ins and outs of creator burnout. Whereas part one delved into common causes of burnout, here, we’ll go over steps creators can take to decompress and reclaim their passion for their work. Before diving into those tips, however, let’s "
 image: "/uploads/news/9-fandom-101-post-24.jpg"
+cover: "/uploads/news/cover/9-fandom-101-post-24.jpg"
+related: ["12-fandom-101-post-29","24-fandom-101-post-25","3-fandom-101-post-23"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-101-post-24-en/"
 originalId: 73

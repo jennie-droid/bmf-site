@@ -4,6 +4,8 @@ date: "2026-01-15T00:00:00.000Z"
 category: "announcements"
 excerpt: "1 Million Monthly Active Paid Subscribers and 5.5 Million Cumulative Members - Superfan-Based Business Model Takes Root Annual GMV Reaches 80 Billion KRW, Establishing Comprehensive Revenue Structure Through 'Fandom Business 360' Continues Global Market Growth with 70% International Users"
 image: "/uploads/news/15-bstage-surpasses-1-million-monthly-active-paid-subscribers.jpg"
+cover: "/uploads/news/cover/15-bstage-surpasses-1-million-monthly-active-paid-subscribers.jpg"
+related: ["16-expands-as-global-superfan-business-partner","28-bemyfriends-dreamus-acquisition","19-bstage-5million-total-users"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-surpasses-1-million-monthly-active-paid-subscribers-en/"
 originalId: 907

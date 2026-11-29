@@ -4,6 +4,8 @@ date: "2022-08-10T00:00:00.000Z"
 category: "announcements"
 excerpt: "글로벌 판매/결제/배송 지원하는 ‘이커머스’, 크리에이터와 팬들이 직접 소통하고 참여 가능한 ‘커뮤니티’ 오픈 크리에이터의 직접 수익화 모델 통해 지속가능한 크리에이터 이코노미 생태계와 팬덤 비즈니스 환경 조성"
 image: "/uploads/news/ko/14-announcements-post-30.jpg"
+cover: "/uploads/news/ko/cover/14-announcements-post-30.jpg"
+related: ["0-announcements-post-38","0-announcements-post-37","19-announcements-post-36"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-30-kr/"
 originalId: 85

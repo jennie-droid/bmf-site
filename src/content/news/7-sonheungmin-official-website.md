@@ -4,6 +4,8 @@ date: "2025-02-07T00:00:00.000Z"
 category: "success-stories"
 excerpt: "7일, 손흥민 선수 소속사 손앤풋볼리미티드 비스테이지 오픈 선수 관련 정확한 정보 전달 및 소통 창구 일원화 비스테이지 “많은 스포츠 스타와 구단이 비스테이지 활용… 팬들과 소통 지원뿐만 아니라 신뢰 구축에 기여”"
 image: "/uploads/news/ko/7-sonheungmin-official-website.jpg"
+cover: "/uploads/news/ko/cover/7-sonheungmin-official-website.jpg"
+related: ["4-gdragon-official-fan-community","16-bstage-leads-fan-tech-industry","8-t1-launches-bstage-pop"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/sonheungmin-official-website-ko/"
 originalId: 723

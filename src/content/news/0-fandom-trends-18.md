@@ -4,6 +4,8 @@ date: "2022-10-14T00:00:00.000Z"
 category: "fandom-trends"
 excerpt: "최근 캐릭터 IP와 콜라보레이션하거나 자체 캐릭터를 개발하려는 브랜드가 늘어나고 있습니다. 블랭크코퍼레이션처럼 미디어 커머스에서 IP 커머스로 기업의 사업 모델을 바꾸는 경우도 있죠."
 image: "/uploads/news/ko/0-fandom-trends-18.jpg"
+cover: "/uploads/news/ko/cover/0-fandom-trends-18.jpg"
+related: ["0-fandom-trends-17","0-fandom-trends-16","0-fandom-trends-15","0-fandom-trends-14","0-fandom-trends-13","0-fandom-trends-12","0-fandom-trends-11","0-fandom-trends-10","0-fandom-trends-9","0-fandom-trends-8","0-fandom-trends-7","0-fandom-trends-6","0-fandom-trends-5","0-fandom-trends-4","0-fandom-trends-3","0-fandom-trends-2","0-fandom-trends-1"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-trends-18-kr/"
 originalId: 422

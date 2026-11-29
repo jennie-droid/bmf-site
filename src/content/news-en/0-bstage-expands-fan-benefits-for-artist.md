@@ -4,6 +4,8 @@ date: "2026-07-21T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "Son Ho-young of god takes top spot in fan-voted 'b.stage Puppy' campaign Winner featured across the b.stage app, Gangnam's VPLEX digital billboard and NAVER fandom ads More than 14 million cumulative votes cast by fans in over 30 countries"
 image: "/uploads/news/0-bstage-expands-fan-benefits-for-artist.jpg"
+cover: "/uploads/news/cover/0-bstage-expands-fan-benefits-for-artist.jpg"
+related: ["0-bstage-launches-official-fan-community-membership-for-heonamjun","0-bbd-unveils-first-md-collection-for-taeyangs-official-character-team01","0-bemyfriends-powers-t1-counting-stars-pop-up"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-expands-fan-benefits-for-artist-en/"
 originalId: 1011

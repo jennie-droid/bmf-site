@@ -4,6 +4,8 @@ date: "2022-12-14T00:00:00.000Z"
 category: "announcements"
 excerpt: "글로벌 팬덤 비즈니스 스타트업과 협력해 첼로 스퀘어 해외 물류사업 확대 해외 풀필먼트 센터 재고 관리, 국제 운송/배송 조회 등 글로벌 K-Pop 아티스트 및 크리에이터를 위한 다양한 물류 서비스 제공"
 image: "/uploads/news/ko/0-announcements-post-38.jpg"
+cover: "/uploads/news/ko/cover/0-announcements-post-38.jpg"
+related: ["0-announcements-post-37","19-announcements-post-36","0-announcements-post-35"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-38-kr/"
 originalId: 100

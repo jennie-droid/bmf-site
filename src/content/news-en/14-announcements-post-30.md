@@ -4,6 +4,8 @@ date: "2022-12-14T00:00:00.000Z"
 category: "announcements"
 excerpt: "bemyfriends has announced the signing of partnership with Samsung SDS in order to expand global logistics business This partnership will provide the logistics services for global K-pop artists and creators, including inventory management of overseas fulfillment centers and international transportati"
 image: "/uploads/news/14-announcements-post-30.jpg"
+cover: "/uploads/news/cover/14-announcements-post-30.jpg"
+related: ["23-announcements-post-29","19-announcements-post-32","10-announcements-post-28"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-30-en/"
 originalId: 101

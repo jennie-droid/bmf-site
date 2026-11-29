@@ -4,6 +4,8 @@ date: "2026-02-12T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "2025년 비스테이지 거래액 800억 돌파, 실물 굿즈 거래액 전체 50% 이상 350개 고객사 중 200개 커머스 샵 운영, 60%는 물류 서비스까지 이용 커머스 운영부터 글로벌 배송까지 통합 체계 구축… IP 성장 전 주기 지원 강화"
 image: "/uploads/news/ko/0-differentiates-commerce-market-with-fandom-specialized-logistics-infrastructure.jpg"
+cover: "/uploads/news/ko/cover/0-differentiates-commerce-market-with-fandom-specialized-logistics-infrastructure.jpg"
+related: ["15-bstage-surpasses-1-million-monthly-active-paid-subscribers","16-expands-as-global-superfan-business-partner","19-bstage-5million-total-users"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/differentiates-commerce-market-with-fandom-specialized-logistics-infrastructure-ko/"
 originalId: 920

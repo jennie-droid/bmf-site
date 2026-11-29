@@ -4,6 +4,8 @@ date: "2026-06-25T00:00:00.000Z"
 category: "success-stories"
 excerpt: "38 new summer- and travel-themed items debut at the pop-up, sold exclusively during the run Hands-on fan experiences including a scent-tracking game and shaved-ice making; reservations now open on Naver A collaboration with Naver Webtoon leading overall concept and product planning and production, a"
 image: "/uploads/news/0-naver-webtoons-maru-the-puppy-pop-up.jpg"
+cover: "/uploads/news/cover/0-naver-webtoons-maru-the-puppy-pop-up.jpg"
+related: ["0-creative-brand-bbd-unveils-taeyangs-official-character-team01","0-coach-kim-yeon-koung-announces-first-fan-meeting-on-bstage","0-kpop-demon-hunters-one-year-anniversary-official-pop-up-opens"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/naver-webtoons-maru-the-puppy-pop-up-en/"
 originalId: 997

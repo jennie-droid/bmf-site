@@ -4,6 +4,8 @@ date: "2022-11-23T00:00:00.000Z"
 category: "announcements"
 excerpt: "SaaS solution’s expanded language support empowers more fans to interact with platforms and create their own Dashboard’s ability to identify users’ nationalities opens up a new world of opportunities for global fandom businesses"
 image: "/uploads/news/23-announcements-post-29.jpg"
+cover: "/uploads/news/cover/23-announcements-post-29.jpg"
+related: ["14-announcements-post-30","19-announcements-post-32","10-announcements-post-28"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-29-en/"
 originalId: 98

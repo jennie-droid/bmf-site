@@ -4,6 +4,8 @@ date: "2024-10-16T00:00:00.000Z"
 category: "success-stories"
 excerpt: "비스테이지, 日서 배우 첫 사례 발굴…열도 휩쓴 나카가와 타이시 팬덤 공략한다, 나카가와 타이시, 비스테이지 오픈과 함께 멤버십 모집···독점 콘텐츠로 팬들과 소통 강화, 비스테이지 “배우 나카가와 타이시의 글로벌 팬덤 확장을 위한 다양한 팬덤 비즈니스 적극 지원할 것”"
 image: "/uploads/news/ko/0-nakagawa-taishi-official-fan-club.jpg"
+cover: "/uploads/news/ko/cover/0-nakagawa-taishi-official-fan-club.jpg"
+related: ["0-kinkyboots-pricenson","19-nainwoo-global-fan-club","2-spreads-global-fandom-business"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/nakagawa-taishi-official-fan-club-ko/"
 originalId: 664

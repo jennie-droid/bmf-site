@@ -4,6 +4,8 @@ date: "2022-08-12T00:00:00.000Z"
 category: "fandom-trends"
 excerpt: "홍수처럼 콘텐츠가 범람하는 시대입니다. 그런데 우리가 보는 소셜 미디어 피드는 어떤가요? 일상 기록보다는 광고와 브랜드 콘텐츠 비중이 점점 더 늘어나지 않았나요? 그중에서 우리는 ‘진실성’을 지닌 콘텐츠를 어떻게 찾을 수 있을까요? 숏폼 콘텐츠가 강세지만 여전히 이야기의 힘은 셉니다."
 image: "/uploads/news/ko/0-fandom-trends-9.jpg"
+cover: "/uploads/news/ko/cover/0-fandom-trends-9.jpg"
+related: ["0-fandom-trends-8","0-fandom-trends-7","0-fandom-trends-6","0-fandom-trends-5","0-fandom-trends-4","0-fandom-trends-3","0-fandom-trends-2","0-fandom-trends-1"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-trends-9-kr/"
 originalId: 403

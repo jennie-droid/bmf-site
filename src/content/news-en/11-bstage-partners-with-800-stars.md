@@ -4,6 +4,8 @@ date: "2025-02-11T00:00:00.000Z"
 category: "announcements"
 excerpt: "■ Global Stars Join Across Genres: From T1, G-DRAGON to Son Heung-min ■ Differentiation Through Diversified Portfolio: K-POP, Sports, Musical Theater ■ Increasing Global Fandom Service Usage in New Memberships and POP Features"
 image: "/uploads/news/11-bstage-partners-with-800-stars.jpg"
+cover: "/uploads/news/cover/11-bstage-partners-with-800-stars.jpg"
+related: ["7-sonheungmin-official-website","4-gdragon-official-fan-community","16-bstage-leads-fan-tech-industry"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-partners-with-800-stars-en/"
 originalId: 728

@@ -4,6 +4,8 @@ date: "2024-08-02T00:00:00.000Z"
 category: "success-stories"
 excerpt: "b.stage is supporting the South Korean actor Bae In-hyuk with an official website and fandom communication platform. b.stage provides a fandom business total solution, including services such as global fan club memberships, merchandise sales, and the planning and organization of fan meetings. The K-"
 image: "/uploads/news/2-baeinhyuk-actor.jpg"
+cover: "/uploads/news/cover/2-baeinhyuk-actor.jpg"
+related: ["15-jungtaekwoon-vixx-leo","19-nainwoo-global-fan-club","3-hwangchansung-membership"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/baeinhyuk-actor-en/"
 originalId: 630

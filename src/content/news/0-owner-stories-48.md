@@ -4,6 +4,8 @@ date: "2023-01-31T00:00:00.000Z"
 category: "success-stories"
 excerpt: "비스테이지, K-POP 부터 e스포츠, 방송, 크리에이터를 넘어 OTT까지 팬덤 비즈니스 영역 확장 이기영 공동대표 ”콘텐츠에도 팬덤이 형성되는 시대∙∙∙ 비마이프렌즈만의 노하우로 콘텐츠 팬덤에 최상의 경험 제공 계획”"
 image: "/uploads/news/ko/0-owner-stories-48.jpg"
+cover: "/uploads/news/ko/cover/0-owner-stories-48.jpg"
+related: ["0-announcements-post-45","0-owner-stories-44","0-announcements-post-43"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/owner-stories-48-kr/"
 originalId: 162

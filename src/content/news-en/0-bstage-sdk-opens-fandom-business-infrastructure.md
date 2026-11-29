@@ -4,6 +4,8 @@ date: "2026-08-13T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "Releases a software development kit (SDK) for building and owning proprietary apps and independent fandom platforms IP holders gain 100% direct ownership — from platform operations to data, revenue, and fan relationships Membership, community, and global commerce — the fandom logic standardized by K"
 image: "/uploads/news/0-bstage-sdk-opens-fandom-business-infrastructure.jpg"
+cover: "/uploads/news/cover/0-bstage-sdk-opens-fandom-business-infrastructure.jpg"
+related: ["0-bemyfriends-swings-to-operating-profit-in-q2","0-bemyfriends-secures-strategic-investment-from-amuse","0-bstage-expands-fan-benefits-for-artist"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-sdk-opens-fandom-business-infrastructure-en/"
 originalId: 1027

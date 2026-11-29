@@ -4,6 +4,8 @@ date: "2026-05-14T00:00:00.000Z"
 category: "success-stories"
 excerpt: "팬 소통·멤버십·커머스 한 플랫폼에… 골프 산업 내 팬덤 생태계 구축 라운딩부터 팬사인회까지… 온·오프라인 경계 허무는 입체적 팬 경험 제공 국내외 파트너십 기반 협업으로 골프 대중화 및 글로벌 시장 진출 가속화"
 image: "/uploads/news/ko/0-bstage-launches-grounding-a-golf-specific-fandom-platform.jpg"
+cover: "/uploads/news/ko/cover/0-bstage-launches-grounding-a-golf-specific-fandom-platform.jpg"
+related: ["0-stage-launches-official-fan-community-for-liv-golfs-korean-golf-club","17-signs-mou-with-pro-golfer-kim-hyung-sung-to-enter-golf-fandom-business","28-bstageplus-launches-photocard-merchandise-for-mbcs-the-wonder-coach"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-launches-grounding-a-golf-specific-fandom-platform-ko/"
 originalId: 972

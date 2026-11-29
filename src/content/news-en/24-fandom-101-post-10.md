@@ -4,6 +4,8 @@ date: "2022-03-24T00:00:00.000Z"
 category: "success-stories"
 excerpt: "Membership platform launched today(24th)… To provide communication channels for players and fans, exclusive content, and various online-offline events Looking forward to a meaningful connection with fans around the world… To create unique value with differentiated membership services"
 image: "/uploads/news/24-fandom-101-post-10.jpg"
+cover: "/uploads/news/cover/24-fandom-101-post-10.jpg"
+related: ["17-creator-stories-24","5-creator-economy-stories-post-6","5-creator-economy-stories-post-7"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-101-post-10-en/"
 originalId: 57

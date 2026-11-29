@@ -4,6 +4,8 @@ date: "2023-02-06T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "슈퍼볼은 전 세계인들의 팬덤 비즈니스의 성지가 되었다. 존재 자체가 브랜드가 된 슈퍼볼, 슈퍼볼이 미국인을 넘어 전 세계 팬들과 기업의 관심을 끌어낸 비결을 알아보자."
 image: "/uploads/news/ko/6-fandom-101-post-50.jpg"
+cover: "/uploads/news/ko/cover/6-fandom-101-post-50.jpg"
+related: ["0-fandom-101-post-40","0-fandom-101-post-33","0-fandom-101-post-27"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-101-post-50-kr/"
 originalId: 169

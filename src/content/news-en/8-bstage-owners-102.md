@@ -4,6 +4,8 @@ date: "2023-11-08T00:00:00.000Z"
 category: "success-stories"
 excerpt: "Committed to strengthening fan communication, VIVO TV's b.stage enjoys a repeat visit rate surpassing 60%. The official merchandise released in collaboration with bemyfriends' IP business team has also gained popularity. Song Eun-i, CEO of Content Lab VIVO, values the ability to observe fans' reacti"
 image: "/uploads/news/8-bstage-owners-102.jpg"
+cover: "/uploads/news/cover/8-bstage-owners-102.jpg"
+related: ["31-announcements-post-101","16-announcements-post-98","1-bstage-owners-80"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-owners-102-en/"
 originalId: 472

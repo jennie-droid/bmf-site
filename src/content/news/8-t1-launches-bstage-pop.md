@@ -4,6 +4,8 @@ date: "2025-01-08T00:00:00.000Z"
 category: "success-stories"
 excerpt: "T1, 오늘(8일) 비스테이지 팝 오픈 예정… 1:1 TALK 기능으로 글로벌 팬덤 소통 강화 나서 비스테이지 “e스포츠에 특화된 팬덤 비즈니스를 강화할 수 있도록 지원을 아끼지 않을 예정”"
 image: "/uploads/news/ko/8-t1-launches-bstage-pop.jpg"
+cover: "/uploads/news/ko/cover/8-t1-launches-bstage-pop.jpg"
+related: ["30-musical-cyrano-launches-official-fan-community","15-taeyang-opens-official-fan-community","5-nmb48-bstage-pop"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/t1-launches-bstage-pop-ko/"
 originalId: 705

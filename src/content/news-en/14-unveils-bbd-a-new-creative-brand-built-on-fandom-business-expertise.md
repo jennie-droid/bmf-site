@@ -4,6 +4,8 @@ date: "2026-04-14T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "bemyfriends officially launches 'BBD,' an in-house creative goods brand powered by its fandom business expertise T1 kicks off the first BBD project with the debut of the 'T1klz' lineup at the April 24 homeground match Proven IP success formula with Netflix, Snow Man, and more to be systematically sc"
 image: "/uploads/news/14-unveils-bbd-a-new-creative-brand-built-on-fandom-business-expertise.jpg"
+cover: "/uploads/news/cover/14-unveils-bbd-a-new-creative-brand-built-on-fandom-business-expertise.jpg"
+related: ["31-bstage-brand-custom-builder-ai-powered-automatic-setup","12-ferentiates-commerce-market-with-fandom-specialized-logistics-infrastructure","4-kpop-demon-hunters-official-bstage-pop-up-opens-in-seoul"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/unveils-bbd-a-new-creative-brand-built-on-fandom-business-expertise-en/"
 originalId: 945

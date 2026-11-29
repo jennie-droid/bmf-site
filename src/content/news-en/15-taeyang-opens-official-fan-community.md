@@ -4,6 +4,8 @@ date: "2024-11-15T00:00:00.000Z"
 category: "success-stories"
 excerpt: "Taeyang will open his official fan community on b.stage today (November 15) at 1 PM, offering content and opportunities for community engagement. b.stage offers a variety of features for Taeyang’s global fans to connect with him on a deeper level and support his fandom business activities."
 image: "/uploads/news/15-taeyang-opens-official-fan-community.jpg"
+cover: "/uploads/news/cover/15-taeyang-opens-official-fan-community.jpg"
+related: ["5-nmb48-bstage-pop","30-jacqueline-fernandez-opens-official-website","7-kangdaniel-global-fandom-business"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/taeyang-opens-official-fan-community-en/"
 originalId: 681

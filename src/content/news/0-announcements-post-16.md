@@ -4,6 +4,8 @@ date: "2022-01-11T00:00:00.000Z"
 category: "bfriends"
 excerpt: "글로벌 팬덤 비즈니스 전문 스타트업 비마이프렌즈가 서우석 前 beNX(現 위버스컴퍼니) 대표이자 하이브 기술고문을 공동대표(이하 대표)로 영입했다고 밝혔다. 서 대표는 신개념 팬덤 플랫폼 서비스 비스테이지(b.stage)의 해외 서비스 진출과 비마이프렌즈의 비즈니스 전략을 총괄하며 글로벌 크리에이터 이코노미를 선도할 계획이다."
 image: "/uploads/news/ko/0-announcements-post-16.jpg"
+cover: "/uploads/news/ko/cover/0-announcements-post-16.jpg"
+related: ["0-bfriends-post-32","8-bfriends-post-31","0-bfriends-post-29"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-16-kr/"
 originalId: 47

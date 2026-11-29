@@ -4,6 +4,8 @@ date: "2023-03-17T00:00:00.000Z"
 category: "fandom-trends"
 excerpt: "성공하는 NFT와 실패하는 NFT를 가르는 결정적인 차이는 ‘커뮤니티의 활성화’로 보입니다. 커뮤니티는 브랜드와 고객의 관계를 팬으로 심화시키고 로열티와 리워드 프로그램을 구축할 힌트를 제공해 줍니다. 브랜드의 인지도보다는 커뮤니티를 구축해 확실한 브랜드 팬들을 확보하고, 브랜드 팬덤을 구축하기 위해 역으로 NFT 홀더(보유자) 커뮤니티를 활용해야 합니다."
 image: "/uploads/news/ko/0-fandom-trends-34.jpg"
+cover: "/uploads/news/ko/cover/0-fandom-trends-34.jpg"
+related: ["0-fandom-trends-33","0-fandom-trends-32","0-fandom-trends-31","0-fandom-trends-30","0-fandom-trends-29","0-fandom-trends-28","0-fandom-trends-27","0-fandom-trends-26","0-fandom-trends-25","0-fandom-trends-24","0-fandom-trends-23","0-fandom-trends-22","0-fandom-trends-21","0-fandom-trends-20","0-fandom-trends-19","0-fandom-trends-18","0-fandom-trends-17","0-fandom-trends-16","0-fandom-trends-15","0-fandom-trends-14","0-fandom-trends-13","0-fandom-trends-12","0-fandom-trends-11","0-fandom-trends-10","0-fandom-trends-9","0-fandom-trends-8","0-fandom-trends-7","0-fandom-trends-6","0-fandom-trends-5","0-fandom-trends-4","0-fandom-trends-3","0-fandom-trends-2","0-fandom-trends-1"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-trends-34-kr/"
 originalId: 442

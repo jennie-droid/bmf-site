@@ -4,6 +4,8 @@ date: "2026-11-18T00:00:00.000Z"
 category: "success-stories"
 excerpt: "정체 숨긴 채 SNS 선론칭…팬들 관심 집중되며 팔로워 4만 돌파 캐릭터 공식 SNS에서 시작해 비스테이지 커뮤니티로 연결되는 팬 여정 비비디, 티끌즈·팀영원 이어 캐릭터 IP 포트폴리오 확대"
 image: "/uploads/news/ko/0-bbd-unveils-bigbang-daesung-character-daessong.jpg"
+cover: "/uploads/news/ko/cover/0-bbd-unveils-bigbang-daesung-character-daessong.jpg"
+related: ["0-bbd-unveils-first-md-collection-for-taeyangs-official-character-team01","0-creative-brand-bbd-unveils-taeyangs-official-character-team01","14-unveils-bbd-a-new-creative-brand-built-on-fandom-business-expertise"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bbd-unveils-bigbang-daesung-character-daessong-ko/"
 originalId: 1062

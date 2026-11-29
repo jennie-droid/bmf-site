@@ -4,6 +4,8 @@ date: "2022-09-23T00:00:00.000Z"
 category: "fandom-trends"
 excerpt: "크리에이터가 지속적인 비즈니스를 영위하기 위해서는 안정적인 수익 기반이 필요하고, 그를 다지려면 무엇보다 팬과의 관계가 중요합니다. 팬의 커뮤니티 참여를 독려하고 직접 수익화에 초점을 맞춰야 하죠. 크리에이터와 팬이 의미 있게 소통하면서 오너십을 발휘할 수 있는 새로운 형태의 공간이 그 해답이 될 수 있지 않을까요?"
 image: "/uploads/news/ko/0-fandom-trends-15.jpg"
+cover: "/uploads/news/ko/cover/0-fandom-trends-15.jpg"
+related: ["0-fandom-trends-14","0-fandom-trends-13","0-fandom-trends-12","0-fandom-trends-11","0-fandom-trends-10","0-fandom-trends-9","0-fandom-trends-8","0-fandom-trends-7","0-fandom-trends-6","0-fandom-trends-5","0-fandom-trends-4","0-fandom-trends-3","0-fandom-trends-2","0-fandom-trends-1"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-trends-15-kr/"
 originalId: 419

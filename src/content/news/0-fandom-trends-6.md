@@ -4,6 +4,8 @@ date: "2022-07-22T00:00:00.000Z"
 category: "fandom-trends"
 excerpt: "요즘 드라마 팬덤의 움직임이 심상치 않습니다. 얼마 전 종영한 <나의 해방일지>도 팬덤의 인기를 톡톡히 누렸는데요. 방송 2회 만에 화제를 모은 <이상한 변호사 우영우>가 글로벌 팬덤 커뮤니티를 오픈하며 팬덤을 키워가고 있습니다. 비스테이지를 통해 구축한 이 커뮤니티에서는 공식 영상과 비하인드 콘텐츠를 볼 수 있고, 팬들과 소통하며 다양한 이벤트를 열고 있어요."
 image: "/uploads/news/ko/0-fandom-trends-6.jpg"
+cover: "/uploads/news/ko/cover/0-fandom-trends-6.jpg"
+related: ["0-fandom-trends-5","0-fandom-trends-4","0-fandom-trends-3","0-fandom-trends-2","0-fandom-trends-1"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-trends-6-kr/"
 originalId: 398

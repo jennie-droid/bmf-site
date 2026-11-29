@@ -4,6 +4,8 @@ date: "2026-10-12T00:00:00.000Z"
 category: "success-stories"
 excerpt: "뮤지컬 코미디 영화 ‘랙스 투 리치먼드(Rags 2 Richmond)’ 공식 비스테이지 오픈… 조나단 웡과 홍콩 영화계 거장 증지위·설가연 출연 … 아시아콘텐츠&필름마켓(ACFM) 기자회견서 비스테이지 팬 커뮤니티 소개 '한일축제한마당' 무대 오른 日 그룹 코스모시·엔진, 비스테이지 팝(POP)으로 국내외 팬과 실시간 소통… 해외 IP의 국내 진출 돕는 글로벌 인프라 입지 강화"
 image: "/uploads/news/ko/0-bemyfriends-partners-with-us-film-and-japanese-artist-ip.jpg"
+cover: "/uploads/news/ko/cover/0-bemyfriends-partners-with-us-film-and-japanese-artist-ip.jpg"
+related: ["0-bstage-receives-digital-asset-awards-techtainment","0-golf-platform-grounding-launches-pro-am-service","0-bstage-expands-actor-lineup-with-sung-hoon"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bemyfriends-partners-with-us-film-and-japanese-artist-ip-ko/"
 originalId: 1042

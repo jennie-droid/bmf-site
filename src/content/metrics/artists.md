@@ -1,5 +1,5 @@
 ---
 key: artists
-value: "1,050+"
+value: "1,300+"
 label: "Artists"
 ---

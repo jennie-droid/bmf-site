@@ -4,6 +4,8 @@ date: "2021-08-10T00:00:00.000Z"
 category: "announcements"
 excerpt: "비마이프렌즈는 글로벌 K-POP 팬덤 플랫폼인 ‘위버스’를 개발하고 운영한 핵심 인력들이 모여 창업한 스타트업으로 새로운 형태의 글로벌 팬덤 플랫폼을 다양한 클라이언트가 보유하고 직접 운영할 수 있도록 SaaS 형태로 제공되는 플랫폼인 ‘b.stage’를 개발하고 있다."
 image: "/uploads/news/ko/0-announcements-post-4.jpg"
+cover: "/uploads/news/ko/cover/0-announcements-post-4.jpg"
+related: ["0-announcements-post-38","0-announcements-post-37","19-announcements-post-36"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-4-kr/"
 originalId: 30

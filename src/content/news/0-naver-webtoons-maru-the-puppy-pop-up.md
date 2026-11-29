@@ -4,6 +4,8 @@ date: "2026-06-25T00:00:00.000Z"
 category: "success-stories"
 excerpt: "여름·여행 테마 신상품 38종 팝업 최초 공개·기간 단독 판매 노즈워킹·빙수 만들기 등 팬 참여형 체험 콘텐츠 마련…네이버 예약 오픈 네이버웹툰이 전체 컨셉 및 신상품 기획·제작, 비마이프렌즈가 공간·체험 기획 및 운영 맡아 협업"
 image: "/uploads/news/ko/0-naver-webtoons-maru-the-puppy-pop-up.jpg"
+cover: "/uploads/news/ko/cover/0-naver-webtoons-maru-the-puppy-pop-up.jpg"
+related: ["0-creative-brand-bbd-unveils-taeyangs-official-character-team01","0-coach-kim-yeon-koung-announces-first-fan-meeting-on-bstage","0-kpop-demon-hunters-one-year-anniversary-official-pop-up-opens"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/naver-webtoons-maru-the-puppy-pop-up-ko/"
 originalId: 996

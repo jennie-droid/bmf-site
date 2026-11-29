@@ -4,6 +4,7 @@ date: "2023-01-20T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "지난 12월 비마이프렌즈가 조사한 자체 데이터에 따르면 약 170개 이상의 전 세계 국가의 팬들이 비스테이지에 접속해 내가 좋아하는 아티스트, 선수, 크리에이터, 혹은 기업 브랜드와 소통하고 있는 것으로 확인된다. 전 세계의 팬들은 어떻게 비스테이지를 활용하고 있을까?"
 image: "/uploads/news/ko/0-bstage-post-46.jpg"
+cover: "/uploads/news/ko/cover/0-bstage-post-46.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-post-46-kr/"
 originalId: 156

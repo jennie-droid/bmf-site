@@ -4,6 +4,8 @@ date: "2024-11-05T00:00:00.000Z"
 category: "success-stories"
 excerpt: "NMB48 to launch b.stage POP on November 8, introducing the 1:1 TALK feature to strengthen global fan engagement. b.stage POP is gaining attention for its wide range of communication options, already popular with K-POP artists, actors, and more. b.stage aims to enhance its services and solutions to e"
 image: "/uploads/news/5-nmb48-bstage-pop.jpg"
+cover: "/uploads/news/cover/5-nmb48-bstage-pop.jpg"
+related: ["30-jacqueline-fernandez-opens-official-website","4-henry-opens-official-homepage","20-reaches-2million-mau"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/nmb48-bstage-pop-en/"
 originalId: 677

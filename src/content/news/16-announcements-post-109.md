@@ -4,6 +4,8 @@ date: "2024-01-16T00:00:00.000Z"
 category: "announcements"
 excerpt: "비스테이지, K-콘텐츠의 일본 진출 교두보 역할하며, 일본 시장 공략위한 다양한 활동 진행 비스테이지, 맞춤형 현지화 전략 즉각적 성과로… 고객사 확보 및 MOU 체결 비스테이지 “일본 내 K-콘텐츠에 대한 열기 높아…일본 내 ’팬덤 비즈니스’ 안착시킬 것”"
 image: "/uploads/news/ko/16-announcements-post-109.jpg"
+cover: "/uploads/news/ko/cover/16-announcements-post-109.jpg"
+related: ["19-announcements-post-88","14-announcements-post-71","8-announcements-post-60"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-109-kr/"
 originalId: 509

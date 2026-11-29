@@ -4,6 +4,8 @@ date: "2023-10-25T00:00:00.000Z"
 category: "success-stories"
 excerpt: "전 세계 팬덤 ‘비스테이지’로 모인다! 이거 정말 ‘흥미딘딘’한걸? 데뷔 10주년, 팬들에게 더 가까이! #딘딘 체리공주 비스테이지 온 걸 환영해요! #예은 월드투어로 전 세계 팬들에게 눈도장 꾹…이제 글로벌 멤버십 모집! #MCND"
 image: "/uploads/news/ko/25-bstage-owners-100.jpg"
+cover: "/uploads/news/ko/cover/25-bstage-owners-100.jpg"
+related: ["19-bstage-owners-99","26-bstage-owners-97","13-bstage-owners-96"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-owners-100-kr/"
 originalId: 423

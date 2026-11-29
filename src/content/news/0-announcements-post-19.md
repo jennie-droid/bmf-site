@@ -4,6 +4,8 @@ date: "2022-01-25T00:00:00.000Z"
 category: "bfriends"
 excerpt: "덤 비즈니스 전문 스타트업 비마이프렌즈가 글로벌 마케팅 전문가 박한나씨를 CMO로 영입하며 전 세계 크리에이터⋅브랜드와 팬을 아우르는 마케팅 및 브랜드 전략을 고도화한다고 밝혔다. 박한나 CMO는 하이테크, 소비자 가전 업계를 넘나들며 15년 이상 마케팅 커뮤니케이션 전 분야의 경험을 쌓았다."
 image: "/uploads/news/ko/0-announcements-post-19.jpg"
+cover: "/uploads/news/ko/cover/0-announcements-post-19.jpg"
+related: ["0-bfriends-post-32","8-bfriends-post-31","0-bfriends-post-29"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-19-kr/"
 originalId: 52

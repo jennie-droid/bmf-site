@@ -4,6 +4,8 @@ date: "2022-10-07T00:00:00.000Z"
 category: "fandom-trends"
 excerpt: "블록체인 기술을 근간으로 한 웹 3.0 환경은 크리에이터들이 자신의 콘텐츠 및 자산에 대한 온전한 소유권을 갖게 해주는 기반이죠. 이를 통해 크리에이터는 C2E(Create to Earn), 즉 여러 수익 활로를 개척하고 실현할 수 있습니다."
 image: "/uploads/news/ko/0-fandom-trends-17.jpg"
+cover: "/uploads/news/ko/cover/0-fandom-trends-17.jpg"
+related: ["0-fandom-trends-16","0-fandom-trends-15","0-fandom-trends-14","0-fandom-trends-13","0-fandom-trends-12","0-fandom-trends-11","0-fandom-trends-10","0-fandom-trends-9","0-fandom-trends-8","0-fandom-trends-7","0-fandom-trends-6","0-fandom-trends-5","0-fandom-trends-4","0-fandom-trends-3","0-fandom-trends-2","0-fandom-trends-1"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-trends-17-kr/"
 originalId: 421

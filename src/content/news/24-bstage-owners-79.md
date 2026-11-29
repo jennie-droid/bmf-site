@@ -4,6 +4,8 @@ date: "2023-05-24T00:00:00.000Z"
 category: "success-stories"
 excerpt: "‘이경규 비스테이지’에서 팬과 직접 만나 소통, 월 950원에 특전 콘텐츠 제공하는 멤버십 운영 이경규 소속사, 앞으로 비스테이지에서 방송인 이경규의 인간적인 면모 선보일 예정"
 image: "/uploads/news/ko/24-bstage-owners-79.jpg"
+cover: "/uploads/news/ko/cover/24-bstage-owners-79.jpg"
+related: ["22-bstage-owners-78","17-bstage-owners-75","10-bstage-owners-69"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-owners-79-kr/"
 originalId: 286

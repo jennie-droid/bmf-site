@@ -4,6 +4,8 @@ date: "2023-04-03T00:00:00.000Z"
 category: "bfriends"
 excerpt: "Fandom is not a new word, but people talk about it more often than ever before. Be it music or sports, the world has experienced how powerful fans’ hearts can be—not only in entertainment but also for corporate and personal branding."
 image: "/uploads/news/3-bfriends-post-67.jpg"
+cover: "/uploads/news/cover/3-bfriends-post-67.jpg"
+related: ["31-bfriends-post-66","11-bfriends-post-42"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bfriends-post-67-en/"
 originalId: 233

@@ -4,6 +4,8 @@ date: "2022-11-25T00:00:00.000Z"
 category: "fandom-trends"
 excerpt: "K-콘텐츠가 전 세계에 영향력을 발휘하고 있는 지금, 팬덤은 어떻게 진화해왔을까요? <팬덤 3.0>의 저자 신윤희는 팬덤 진화 과정을 위와 같이 설명했습니다. 팬덤 3세대는 이제 기획자인 동시에 전략가이자 마케터로 자리매김하고 있습니다."
 image: "/uploads/news/ko/0-fandom-trends-23.jpg"
+cover: "/uploads/news/ko/cover/0-fandom-trends-23.jpg"
+related: ["0-fandom-trends-22","0-fandom-trends-21","0-fandom-trends-20","0-fandom-trends-19","0-fandom-trends-18","0-fandom-trends-17","0-fandom-trends-16","0-fandom-trends-15","0-fandom-trends-14","0-fandom-trends-13","0-fandom-trends-12","0-fandom-trends-11","0-fandom-trends-10","0-fandom-trends-9","0-fandom-trends-8","0-fandom-trends-7","0-fandom-trends-6","0-fandom-trends-5","0-fandom-trends-4","0-fandom-trends-3","0-fandom-trends-2","0-fandom-trends-1"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-trends-23-kr/"
 originalId: 431

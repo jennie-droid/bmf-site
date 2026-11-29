@@ -4,6 +4,8 @@ date: "2023-01-03T00:00:00.000Z"
 category: "success-stories"
 excerpt: "글로벌 팬덤 비즈니스 기업 비마이프렌즈의 ‘비스테이지(b.stage)’ 솔루션 통해 새 보금자리 오픈, 콘텐츠·커뮤니티·멤버십 기능 활용해 팬들과 소통 예정 비마이프렌즈, “아티스트가 플랫폼의 주체가 되는 안전한 비스테이지에서 팬덤 비즈니스 확대할 수 있도록 지원 아끼지 않을 예정”"
 image: "/uploads/news/ko/0-owner-stories-39.jpg"
+cover: "/uploads/news/ko/cover/0-owner-stories-39.jpg"
+related: ["0-owner-stories-48","0-owner-stories-44","0-owner-stories-28"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/owner-stories-39-kr/"
 originalId: 102

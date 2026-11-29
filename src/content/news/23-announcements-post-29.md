@@ -4,6 +4,8 @@ date: "2022-07-11T00:00:00.000Z"
 category: "announcements"
 excerpt: "비마이프렌즈-팬토 MOU로 비스포크 플랫폼 빌더 ‘비스테이지’ 내 크리에이터만의 독자적 디지털 경제 구축 가능 비스테이지 내 소셜 토큰 활용으로 플랫폼에 의존 않는 크리에이터-콘텐츠 수익화 지원, 팬들에겐 참여-지원에 보상… Web 3.0 크리에이터 이코노미 선순환 구조 조성 박차"
 image: "/uploads/news/ko/23-announcements-post-29.jpg"
+cover: "/uploads/news/ko/cover/23-announcements-post-29.jpg"
+related: ["0-announcements-post-38","0-announcements-post-37","19-announcements-post-36"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-29-kr/"
 originalId: 82

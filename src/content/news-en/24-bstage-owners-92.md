@@ -4,6 +4,8 @@ date: "2023-08-24T00:00:00.000Z"
 category: "success-stories"
 excerpt: "AB6IX intends to communicate with global fans in their own exclusive space on b.stage rather than using a number of other platforms, with further plans to merge their official website and fan café for seamless engagement. bemyfriends will provide the full range of support, including comprehensive se"
 image: "/uploads/news/24-bstage-owners-92.jpg"
+cover: "/uploads/news/cover/24-bstage-owners-92.jpg"
+related: ["9-announcements-post-91","27-bstage-owners-90","25-announcements-post-89"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-owners-92-en/"
 originalId: 352

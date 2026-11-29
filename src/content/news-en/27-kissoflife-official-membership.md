@@ -4,6 +4,8 @@ date: "2024-08-27T00:00:00.000Z"
 category: "success-stories"
 excerpt: "KISS OF LIFE’s b.stage has been visited by fans in 115 countries worldwide, resulting in a 300% increase in views. The girl group has also launched its first official global membership, \"KISSY,\" with sign-ups available on b.stage until August 30. Highlighting that KISS OF LIFE’s success shows the im"
 image: "/uploads/news/27-kissoflife-official-membership.jpg"
+cover: "/uploads/news/cover/27-kissoflife-official-membership.jpg"
+related: ["12-nainwoo-fanmeeting","7-kangdaniel-global-fandom-business","2-baeinhyuk-actor"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/kissoflife-official-membership-en/"
 originalId: 645

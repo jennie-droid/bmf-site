@@ -4,6 +4,8 @@ date: "2025-09-09T00:00:00.000Z"
 category: "success-stories"
 excerpt: "First fandom lifestyle-specialized curated promotion debuts… 100-won deals and special price events achieve great success Direct brand-to-fandom connection through data-driven commerce accelerates evolution into fan experience platform"
 image: "/uploads/news/9-bstageplus-plusdeal-launch.jpg"
+cover: "/uploads/news/cover/9-bstageplus-plusdeal-launch.jpg"
+related: ["5-yunsiyun-fan-community-open","24-bstageplus-pop-voice-actor-special-content","8-partners-with-urban-break"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstageplus-plusdeal-launch-en/"
 originalId: 836

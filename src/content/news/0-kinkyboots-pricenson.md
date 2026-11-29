@@ -4,6 +4,8 @@ date: "2024-10-10T00:00:00.000Z"
 category: "success-stories"
 excerpt: "비스테이지, ‘어쩌면 해피엔딩’이어 뮤지컬 ‘킹키부츠’ 팬덤 비즈니스 지원 킹키부츠 비스테이지, 수제화 공장 공식 홈페이지 콘셉트로 기획···팬덤 몰입도 및 재미 극대화"
 image: "/uploads/news/ko/0-kinkyboots-pricenson.jpg"
+cover: "/uploads/news/ko/cover/0-kinkyboots-pricenson.jpg"
+related: ["11-launch-sticker-shop-feature","20-reaches-2million-mau","11-cjenm-musical"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/kinkyboots-pricenson-ko/"
 originalId: 661

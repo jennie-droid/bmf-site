@@ -4,6 +4,8 @@ date: "2023-10-25T00:00:00.000Z"
 category: "success-stories"
 excerpt: "Meet our b.stage owners! Let’s DinDin! #DinDin celebrates 10th anniversary by getting closer to fans Cherry Princess, Welcome to b.stage! #Ye-eun Post-world tour, MCND now recruiting global members!"
 image: "/uploads/news/25-bstage-owners-100.jpg"
+cover: "/uploads/news/cover/25-bstage-owners-100.jpg"
+related: ["19-bstage-owners-99","26-bstage-owners-97","13-bstage-owners-96"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-owners-100-en/"
 originalId: 424

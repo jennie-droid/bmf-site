@@ -4,6 +4,8 @@ date: "2025-11-13T00:00:00.000Z"
 category: "success-stories"
 excerpt: "Official “KPop Demon Hunters” merchandise debuts at Seoul pop-up… Online pre-sale starts November 25 Pop-up & merchandise global sales operations through official merchandise partner 'b.stage' Select limited-edition merchandise to be exclusively released at Seoul pop-up"
 image: "/uploads/news/13-kpop-demon-hunters-official-pop-up-merch.jpg"
+cover: "/uploads/news/cover/13-kpop-demon-hunters-official-pop-up-merch.jpg"
+related: ["24-bstage-launches-mark-tuan-fan-community","22-launches-official-homepage-for-trot-queen-song-ga-in","10-kimmingi-bstage-open"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/kpop-demon-hunters-official-pop-up-merch-en/"
 originalId: 876

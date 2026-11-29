@@ -4,6 +4,8 @@ date: "2023-01-19T00:00:00.000Z"
 category: "announcements"
 excerpt: "Based on its global fandom business know-how, bemyfriends accelerates its the global fandom business starting in the US, selecting major agency UTA as a strategic partner. Steve Seo, co-CEO of bemyfriends, says that \"we will promote the success of the K-Pop fandom business to the world and lead the "
 image: "/uploads/news/19-announcements-post-36.jpg"
+cover: "/uploads/news/cover/19-announcements-post-36.jpg"
+related: ["16-announcements-post-34","14-announcements-post-30","23-announcements-post-29"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-36-en/"
 originalId: 118

@@ -4,6 +4,8 @@ date: "2025-06-13T00:00:00.000Z"
 category: "success-stories"
 excerpt: "Musical actor and trot singer Enoch launches official fan community First trot artist case on b.stage... Expanding fandom business territory"
 image: "/uploads/news/13-enoch-official-fan-community.jpg"
+cover: "/uploads/news/cover/13-enoch-official-fan-community.jpg"
+related: ["26-jeonsomi-official-fan-community","21-kai-official-fan-community-open","14-mpmgmusic-touched-ydbb"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/enoch-official-fan-community-en/"
 originalId: 792

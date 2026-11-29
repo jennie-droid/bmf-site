@@ -4,6 +4,8 @@ date: "2024-08-12T00:00:00.000Z"
 category: "success-stories"
 excerpt: "b.stage handled the concept planning, official merchandise production, fan booths, and more for South Korean actor Na Inwoo's first fan meeting. Official merchandise was sold through on-site pickup, maximizing convenience for fans. \"b.stage will provide all-round support to enhance communication and"
 image: "/uploads/news/12-nainwoo-fanmeeting.jpg"
+cover: "/uploads/news/cover/12-nainwoo-fanmeeting.jpg"
+related: ["7-kangdaniel-global-fandom-business","2-baeinhyuk-actor","15-jungtaekwoon-vixx-leo"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/nainwoo-fanmeeting-en/"
 originalId: 636

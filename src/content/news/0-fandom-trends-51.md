@@ -4,6 +4,8 @@ date: "2023-07-14T00:00:00.000Z"
 category: "fandom-trends"
 excerpt: "Web3로의 진입으로 공정과 분배가 화두인 시대에 등장한 스레드! 기존 레거시인 트위터에 맞불이 예상됩니다. 메타는 스레드를 통한 광고 매출을 확보할 수 있을까요? 그리고 그 수익은 크리에이터에게 공정하게 분배하게 될까요? 트위터가 시동 건 ‘크리에이터 수익 배분’이 관련 업계와 크리에이터 이코노미 전반에 확산되길 기대하며 이번 주 뉴스 큐레이션 준비했습니다."
 image: "/uploads/news/ko/0-fandom-trends-51.jpg"
+cover: "/uploads/news/ko/cover/0-fandom-trends-51.jpg"
+related: ["0-fandom-trends-50","0-fandom-trends-49","0-fandom-trends-48","0-fandom-trends-47","0-fandom-trends-46","0-fandom-trends-45","0-fandom-trends-44","0-fandom-trends-43","0-fandom-trends-42","0-fandom-trends-41","0-fandom-trends-40","0-fandom-trends-39","0-fandom-trends-38","0-fandom-trends-37","0-fandom-trends-36","0-fandom-trends-35","0-fandom-trends-34","0-fandom-trends-33","0-fandom-trends-32","0-fandom-trends-31","0-fandom-trends-30","0-fandom-trends-29","0-fandom-trends-28","0-fandom-trends-27","0-fandom-trends-26","0-fandom-trends-25","0-fandom-trends-24","0-fandom-trends-23","0-fandom-trends-22","0-fandom-trends-21","0-fandom-trends-20","0-fandom-trends-19","0-fandom-trends-18","0-fandom-trends-17","0-fandom-trends-16","0-fandom-trends-15","0-fandom-trends-14","0-fandom-trends-13","0-fandom-trends-12","0-fandom-trends-11","0-fandom-trends-10","0-fandom-trends-9","0-fandom-trends-8","0-fandom-trends-7","0-fandom-trends-6","0-fandom-trends-5","0-fandom-trends-4","0-fandom-trends-3","0-fandom-trends-2","0-fandom-trends-1"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-trends-51-kr/"
 originalId: 461

@@ -4,6 +4,8 @@ date: "2023-04-18T00:00:00.000Z"
 category: "bfriends"
 excerpt: "오늘날의 크리에이터들은 여러 플랫폼에 콘텐츠를 공유하며 수익화 기회를 모색하고 있다. 그러나 수익 그 자체보다 앞서 고려해야 하는 점이 있다. 바로 강력한 팬덤을 만들기 위해 팔로워의 더 깊은 참여를 끌어내는 법이다. ‘팬’과 ‘팔로워'. 언뜻 비슷해 보이는 이들 사이에는 극명한 차이가 있다. 그들은 누구일까? 어떻게 콘텐츠와 상호작용할까?"
 image: "/uploads/news/ko/18-bfriends-post-72.jpg"
+cover: "/uploads/news/ko/cover/18-bfriends-post-72.jpg"
+related: ["11-bfriends-post-70","3-bfriends-post-67","31-bfriends-post-66","22-bfriends-post-63","1-bfriends-post-49"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bfriends-post-72-kr/"
 originalId: 260

@@ -4,6 +4,8 @@ date: "2026-07-06T00:00:00.000Z"
 category: "success-stories"
 excerpt: "bemyfriends' Creative Brand 'BBD' Unveils First MD Collection for TAEYANG's Official Character 'TEAM01'…Expanding Fan Experience with Lifestyle Products"
 image: "/uploads/news/0-bbd-unveils-first-md-collection-for-taeyangs-official-character-team01.jpg"
+cover: "/uploads/news/cover/0-bbd-unveils-first-md-collection-for-taeyangs-official-character-team01.jpg"
+related: ["0-bemyfriends-powers-t1-counting-stars-pop-up","0-naver-webtoons-maru-the-puppy-pop-up","0-creative-brand-bbd-unveils-taeyangs-official-character-team01"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bbd-unveils-first-md-collection-for-taeyangs-official-character-team01-en/"
 originalId: 1003

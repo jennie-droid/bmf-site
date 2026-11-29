@@ -12,7 +12,7 @@ features:
   - { title: "Multi-language", description: "KO · EN · JA · ZH 기본. 12개 언어 로컬라이제이션" }
   - { title: "Data", description: "팬 행동 · 매출 · 인게이지먼트 실시간 대시보드" }
 stats:
-  - { value: "350+", label: "Global IPs" }
+  - { value: "450+", label: "Global IPs" }
   - { value: "100만+", label: "Paid Subscribers" }
   - { value: "230", label: "Countries" }
 ctaLabel: "Launch a b.stage"

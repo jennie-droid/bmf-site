@@ -4,6 +4,8 @@ date: "2024-05-03T00:00:00.000Z"
 category: "announcements"
 excerpt: "Singer and actor Hwang Chansung has launched his official website and plans to open registrations for his official fan club using b.stage Membership. Membership will include exclusive benefits such as access to special content, membership kits, and priority ticketing. b.stage aims to be a “global co"
 image: "/uploads/news/3-hwangchansung-membership.jpg"
+cover: "/uploads/news/cover/3-hwangchansung-membership.jpg"
+related: ["12-im-popup-store","18-companysoosoo-dohkyungsoo-fanclub","14-daesung-fanday-merchandise"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/hwangchansung-membership-en/"
 originalId: 587

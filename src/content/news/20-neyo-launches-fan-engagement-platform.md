@@ -4,6 +4,8 @@ date: "2024-12-20T00:00:00.000Z"
 category: "success-stories"
 excerpt: "니요, 비스테이지 통해 다양한 콘텐츠 공유하며 글로벌 팬덤 소통 강화 비스테이지, 미국·일본 등서 글로벌 고객사 잇달아 확보하며 대표 글로벌 팬덤 플랫폼 자리매김"
 image: "/uploads/news/ko/20-neyo-launches-fan-engagement-platform.jpg"
+cover: "/uploads/news/ko/cover/20-neyo-launches-fan-engagement-platform.jpg"
+related: ["21-tappytoon-webtoon-fandom-business","15-taeyang-opens-official-fan-community","30-the-creator-economy-2025-startup-landscape"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/neyo-launches-fan-engagement-platform-ko/"
 originalId: 690

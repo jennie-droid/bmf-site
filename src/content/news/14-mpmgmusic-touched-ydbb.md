@@ -4,6 +4,8 @@ date: "2025-04-14T00:00:00.000Z"
 category: "success-stories"
 excerpt: "엠피엠지뮤직 소속 터치드·유다빈밴드, 비스테이지 통해 공식 홈페이지 오픈 비스테이지, K-밴드 팬덤 본격 진입… 공연 중심 밴드와 디지털 소통 접점 구축"
 image: "/uploads/news/ko/14-mpmgmusic-touched-ydbb.jpg"
+cover: "/uploads/news/ko/cover/14-mpmgmusic-touched-ydbb.jpg"
+related: ["14-kwonjinah-recruits-official-membership","6-strengthen-music-content-fandom-business","4-gdragon-official-fan-community"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/mpmgmusic-touched-ydbb-ko/"
 originalId: 755

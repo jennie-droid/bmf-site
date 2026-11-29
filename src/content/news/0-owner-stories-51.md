@@ -4,6 +4,8 @@ date: "2023-02-09T00:00:00.000Z"
 category: "success-stories"
 excerpt: "<싱어게인> 준우승자 로커 정홍일이 글로벌 팬덤 비즈니스 전문 기업 ‘비마이프렌즈’의 비스포크 플랫폼 빌더 ‘비스테이지(b.stage)’를 활용해 첫 단독 콘서트를 앞두고 ‘찐팬’들과 활발한 소통에 나섰다. 정홍일 비스테이지는(http://red-one.kr/)는 커뮤니티, 콘텐츠 기능을 기반으로 구축돼 아티스트와 팬이 양방향 소통이 가능하다."
 image: "/uploads/news/ko/0-owner-stories-51.jpg"
+cover: "/uploads/news/ko/cover/0-owner-stories-51.jpg"
+related: ["0-owner-stories-48","0-owner-stories-44","0-owner-stories-39"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/owner-stories-51-kr/"
 originalId: 173

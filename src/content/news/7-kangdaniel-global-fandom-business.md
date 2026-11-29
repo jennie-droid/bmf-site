@@ -4,6 +4,8 @@ date: "2024-08-07T00:00:00.000Z"
 category: "success-stories"
 excerpt: "강다니엘, 오늘(7일) 비스테이지로 공식 플랫폼 오픈 비스테이지, 스타 스토리·커뮤니티 등 다양한 커뮤니케이션 기능 제공"
 image: "/uploads/news/ko/7-kangdaniel-global-fandom-business.jpg"
+cover: "/uploads/news/ko/cover/7-kangdaniel-global-fandom-business.jpg"
+related: ["2-baeinhyuk-actor","15-jungtaekwoon-vixx-leo","11-bang-jung-yoo-moon"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/kangdaniel-global-fandom-business-ko/"
 originalId: 632

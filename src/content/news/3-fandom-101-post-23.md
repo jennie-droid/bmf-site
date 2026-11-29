@@ -4,6 +4,8 @@ date: "2022-04-05T00:00:00.000Z"
 category: "success-stories"
 excerpt: "쉘위골프 플랫폼은 프로 골퍼와 팬이 만나 소통하며 함께 즐기는 ‘골프 팬덤 플랫폼’으로, 비마이프렌즈의 비스포크 플랫폼 빌더 비스테이지 (b.stage)를 통해 구축했다. 쉘위골프만의 자체 플랫폼을 통해 골프 문화를 즐기는 팬들의 목소리를 직접 듣고 이야기 함으로써, 팬들이 원하는 것을 이해하고 더 좋은 콘텐츠를 제공하기 위해서다."
 image: "/uploads/news/ko/3-fandom-101-post-23.jpg"
+cover: "/uploads/news/ko/cover/3-fandom-101-post-23.jpg"
+related: ["0-owner-stories-28","0-fandom-101-post-22","24-fandom-101-post-21"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-101-post-23-kr/"
 originalId: 58

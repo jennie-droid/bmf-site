@@ -4,6 +4,8 @@ date: "2022-01-12T00:00:00.000Z"
 category: "announcements"
 excerpt: "bemyfriends deploys PayPal to create an easy way for fans to make purchases through b.stage. Launching in 2022, b.stage is an all-in-one software service designed for creators and iconic brands to create their own platform by harnessing the power of the K-Pop fandom mechanism to help users build a s"
 image: "/uploads/news/12-announcements-post-8.jpg"
+cover: "/uploads/news/cover/12-announcements-post-8.jpg"
+related: ["14-announcements-post-30","23-announcements-post-29","19-announcements-post-32"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-8-en/"
 originalId: 49

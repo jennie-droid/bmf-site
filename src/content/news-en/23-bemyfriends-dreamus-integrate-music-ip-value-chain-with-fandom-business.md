@@ -4,6 +4,8 @@ date: "2026-02-23T00:00:00.000Z"
 category: "announcements"
 excerpt: "bemyfriends and Dreamus Company to unveil super fan-focused business strategy at press conference on Monday, February 23 Building a full music IP value chain connecting release, distribution, fandom, commerce, live performances tour, and global expansion 51 million global fans across both companies "
 image: "/uploads/news/23-bemyfriends-dreamus-integrate-music-ip-value-chain-with-fandom-business.jpg"
+cover: "/uploads/news/cover/23-bemyfriends-dreamus-integrate-music-ip-value-chain-with-fandom-business.jpg"
+related: ["15-bstage-surpasses-1-million-monthly-active-paid-subscribers","28-bemyfriends-dreamus-acquisition","19-bstage-5million-total-users"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bemyfriends-dreamus-integrate-music-ip-value-chain-with-fandom-business-en/"
 originalId: 925

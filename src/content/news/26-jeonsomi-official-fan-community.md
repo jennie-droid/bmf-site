@@ -4,6 +4,8 @@ date: "2025-05-26T00:00:00.000Z"
 category: "success-stories"
 excerpt: "비스테이지 통해 실시간 소통 및 독점 콘텐츠 제공… 팬덤 활동 전 과정 통합 운영"
 image: "/uploads/news/ko/26-jeonsomi-official-fan-community.jpg"
+cover: "/uploads/news/ko/cover/26-jeonsomi-official-fan-community.jpg"
+related: ["21-kai-official-fan-community-open","14-mpmgmusic-touched-ydbb","14-kwonjinah-recruits-official-membership"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/jeonsomi-official-fan-community-ko/"
 originalId: 780

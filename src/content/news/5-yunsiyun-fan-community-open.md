@@ -4,6 +4,8 @@ date: "2025-09-05T00:00:00.000Z"
 category: "success-stories"
 excerpt: "드라마·영화·연극·예능 아우른 윤시윤의 활동 소식과 콘텐츠를 한데 모아 글로벌 팬덤 소통 본격화 실시간 소통 등 팬들과 더욱 밀도 있는 교류와 다채로운 경험 지원 예정"
 image: "/uploads/news/ko/5-yunsiyun-fan-community-open.jpg"
+cover: "/uploads/news/ko/cover/5-yunsiyun-fan-community-open.jpg"
+related: ["11-leesangjunshow-fan-community-open","28-snowman-1st-popup","24-bstageplus-pop-voice-actor-special-content"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/yunsiyun-fan-community-open-ko/"
 originalId: 830

@@ -4,6 +4,8 @@ date: "2022-04-27T00:00:00.000Z"
 category: "bfriends"
 excerpt: "Brice Lee, Former CEO of Dreamus Company, Joins bemyfriends to Lead Expansion of IP Partnerships and New Business As co-CEO, Lee will oversee bemyfriends’ efforts to accelerate the growth of the Korean creator economy."
 image: "/uploads/news/27-announcements-post-13.jpg"
+cover: "/uploads/news/cover/27-announcements-post-13.jpg"
+related: ["8-bfriends-post-31","30-bfriends-post-22","13-expert-insights-post-18"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-13-en/"
 originalId: 62

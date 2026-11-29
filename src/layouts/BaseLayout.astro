@@ -246,8 +246,23 @@ const partnersLabel = navLabels.partners ?? 'Partners';
         'google_translate_element'
       );
     };
+    // 자동 번역에서 영어 제목·소제목·메뉴·브랜드명은 그대로 둔다 (한글이 없는 것만).
+    // 기사 제목은 내용이라 번역한다.
+    function keepEnglish() {
+      var KEEP = '.logo, .nav-menu a, .lang a, .mp-group a, .mp-lang a, .foot-wordmark, .foot-links a, '
+        + 'h1, h2, h3, h4, .kicker, .breadcrumb, .edhero-top span, .ed-num span, .br-name, .br-tag, '
+        + '.plat-headline, .pf b, .plat-stats span, .p-name, .p-cat, .ceo-role, '
+        + '.article-cat, .nr-cat, .rr-cat, .filter-chip, .btn-primary, .btn-outline, .cta-arrow';
+      var SKIP = '.nr-title, .rr-title, .news-title, .article-hero h1';
+      document.querySelectorAll(KEEP).forEach(function (el) {
+        if (el.matches(SKIP) || /[가-힣]/.test(el.textContent)) return;
+        el.classList.add('notranslate');
+        el.setAttribute('translate', 'no');
+      });
+    }
     var active = getCookie();
     if (active && active.indexOf('/' + pageLang + '/') === 0) {
+      keepEnglish();
       var s = document.createElement('script');
       s.src = 'https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit';
       document.head.appendChild(s);

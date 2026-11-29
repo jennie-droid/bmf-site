@@ -4,6 +4,8 @@ date: "2026-05-18T00:00:00.000Z"
 category: "success-stories"
 excerpt: "BIGBANG’s official fan club V.I.P 6th term membership goes on sale today (May 18) at 12:00 PM KST First fan club recruitment in approximately 11 years since the 5th term in 2015, conducted through BIGBANG’s official fan community on b.stage From solo to group fan club, b.stage brings it all together"
 image: "/uploads/news/0-bstage-opens-bigbang-official-fan-club-vip-6th-membership.jpg"
+cover: "/uploads/news/cover/0-bstage-opens-bigbang-official-fan-club-vip-6th-membership.jpg"
+related: ["0-kpop-demon-hunters-one-year-anniversary-official-pop-up-launches-in-seoul","0-epik-high-launches-its-official-fan-community-on-bstage","0-bigbang-opens-official-fan-community-on-bstage"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-opens-bigbang-official-fan-club-vip-6th-membership-en/"
 originalId: 977

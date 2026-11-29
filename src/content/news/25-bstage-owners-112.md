@@ -4,6 +4,8 @@ date: "2024-01-25T00:00:00.000Z"
 category: "success-stories"
 excerpt: "디플러스 기아, 오늘(25일)부터 비스테이지로 공식 멤버십 회원 모집 디플러스 기아, 전용 커뮤니티∙콘텐츠∙굿즈 등 멤버십 독점 혜택 제공 비스테이지 “디플러스 기아의 브랜드 가치 제고, 성공적인 팬덤 비즈니스 적극 지원할 것”"
 image: "/uploads/news/ko/25-bstage-owners-112.jpg"
+cover: "/uploads/news/ko/cover/25-bstage-owners-112.jpg"
+related: ["0-announcements-post-106","5-bstage-owners-81","19-fandom-101-post-77"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-owners-112-kr/"
 originalId: 515

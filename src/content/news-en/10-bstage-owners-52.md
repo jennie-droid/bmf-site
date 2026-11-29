@@ -4,6 +4,8 @@ date: "2023-02-10T00:00:00.000Z"
 category: "success-stories"
 excerpt: "The girl group TRI.BE has announced that they will open a b.stage as an exclusive platform for their fandom TRUE, strengthening communication with global fans. b.stage provides all of the technology and services needed to increase fan engagement worldwide in one place."
 image: "/uploads/news/10-bstage-owners-52.jpg"
+cover: "/uploads/news/cover/10-bstage-owners-52.jpg"
+related: ["9-creator-stories-51","31-creator-stories-39","3-owner-stories-31"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-owners-52-en/"
 originalId: 181

@@ -4,6 +4,8 @@ date: "2024-09-04T00:00:00.000Z"
 category: "success-stories"
 excerpt: "b.stage is set to support the Canadian singer-songwriter Henry in expanding his global fandom business. On September 4, Henry’s b.stage platform will launch, featuring official schedules, exclusive content, and plans for a membership program. A representative from b.stage states, \"We aim to offer co"
 image: "/uploads/news/4-henry-opens-official-homepage.jpg"
+cover: "/uploads/news/cover/4-henry-opens-official-homepage.jpg"
+related: ["27-kissoflife-official-membership","20-reaches-2million-mau","7-kangdaniel-global-fandom-business"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/henry-opens-official-homepage-en/"
 originalId: 650

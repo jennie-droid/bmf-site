@@ -4,6 +4,8 @@ date: "2026-07-21T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "팬들의 선택으로 탄생한 '비스테이지 대표 강아지'…god 손호영 최종 1위 아티스트가 직접 활동하는 비스테이지 앱 전면 노출부터 강남 VPLEX 전광판, 네이버 팬덤 광고까지 누적 투표 1,400만 돌파…30개국 이상 글로벌 팬덤 아우르는 참여형 이벤트 확대"
 image: "/uploads/news/ko/0-bstage-expands-fan-benefits-for-artist.jpg"
+cover: "/uploads/news/ko/cover/0-bstage-expands-fan-benefits-for-artist.jpg"
+related: ["0-bstage-launches-official-fan-community-membership-for-heonamjun","0-bbd-unveils-first-md-collection-for-taeyangs-official-character-team01","0-bemyfriends-powers-t1-counting-stars-pop-up"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-expands-fan-benefits-for-artist-ko/"
 originalId: 1010

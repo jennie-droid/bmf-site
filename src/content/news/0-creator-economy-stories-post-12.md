@@ -4,6 +4,8 @@ date: "2021-11-29T00:00:00.000Z"
 category: "success-stories"
 excerpt: "콘텐츠가 곧 수익이 된다는 크리에이터 이코노미. 정형화된 플랫폼에서 콘텐츠의 인기도와 파악하기 어려운 알고리즘에 따라 광고 수익을 기대했던 수익 구조에서 벗어나 완전히 새로운 직접 소통 방식으로 가치도 키우고 수익창출도 하는, 세상에 유일무이한 나만의 플랫폼을 위한 소프트웨어 서비스, b.stage의 첫 베타오픈이 오늘 시작됐습니다!"
 image: "/uploads/news/ko/0-creator-economy-stories-post-12.jpg"
+cover: "/uploads/news/ko/cover/0-creator-economy-stories-post-12.jpg"
+related: ["0-owner-stories-28","3-fandom-101-post-23","0-fandom-101-post-22"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/creator-economy-stories-post-12-kr/"
 originalId: 39

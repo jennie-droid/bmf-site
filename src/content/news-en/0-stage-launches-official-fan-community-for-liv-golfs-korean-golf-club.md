@@ -4,6 +4,8 @@ date: "2026-04-28T00:00:00.000Z"
 category: "success-stories"
 excerpt: "Partnership with KGC, LIV Golf's first all-Korean team, brings K-culture-driven fan experiences to global golf Community designed as a participatory fan platform centered on direct athlete-to-fan engagement On-site fan experiences to expand around the May Busan stop of LIV Golf Korea, featuring a Pe"
 image: "/uploads/news/0-stage-launches-official-fan-community-for-liv-golfs-korean-golf-club.jpg"
+cover: "/uploads/news/cover/0-stage-launches-official-fan-community-for-liv-golfs-korean-golf-club.jpg"
+related: ["17-signs-mou-with-pro-golfer-kim-hyung-sung-to-enter-golf-fandom-business","19-geng-launches-membership-platform-with-bstage","19-bstage-expands-fandom-business-beyond-kpop"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/stage-launches-official-fan-community-for-liv-golfs-korean-golf-club-en/"
 originalId: 959

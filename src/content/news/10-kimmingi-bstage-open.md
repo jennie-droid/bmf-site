@@ -4,6 +4,8 @@ date: "2025-09-10T00:00:00.000Z"
 category: "success-stories"
 excerpt: "9월 10일 수요일 오후 12시 비스테이지를 통한 김민기 공식 팬클럽 플랫폼 론칭 배우 김민기, \"첫 공식 홈페이지 오픈, 팬들과 더 가까이 소통하겠다\""
 image: "/uploads/news/ko/10-kimmingi-bstage-open.jpg"
+cover: "/uploads/news/ko/cover/10-kimmingi-bstage-open.jpg"
+related: ["9-bstageplus-plusdeal-launch","5-yunsiyun-fan-community-open","11-leesangjunshow-fan-community-open"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/kimmingi-bstage-open-ko/"
 originalId: 840

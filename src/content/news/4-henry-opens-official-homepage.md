@@ -4,6 +4,8 @@ date: "2024-09-04T00:00:00.000Z"
 category: "success-stories"
 excerpt: "비스테이지, 가수 ‘헨리’ 공식 홈페이지 구축 및 글로벌 팬덤 소통 강화 지원 오늘(4일) 헨리 비스테이지 오픈, 공식 스케줄·독점 콘텐츠 등 제공···멤버십도 오픈 예정 비스테이지 “팬덤과 더 긴밀한 관계 구축하고, 성공적인 비즈니스 전개 지원할 것”"
 image: "/uploads/news/ko/4-henry-opens-official-homepage.jpg"
+cover: "/uploads/news/ko/cover/4-henry-opens-official-homepage.jpg"
+related: ["27-kissoflife-official-membership","20-reaches-2million-mau","7-kangdaniel-global-fandom-business"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/henry-opens-official-homepage-ko/"
 originalId: 651

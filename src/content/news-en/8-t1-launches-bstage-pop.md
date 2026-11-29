@@ -4,6 +4,8 @@ date: "2025-01-08T00:00:00.000Z"
 category: "success-stories"
 excerpt: "T1 to launch b.stage POP today (8th) to strengthen global fandom communication through 1:1 TALK feature b.stage commits to providing full support to enhance esports-specialized fandom business"
 image: "/uploads/news/8-t1-launches-bstage-pop.jpg"
+cover: "/uploads/news/cover/8-t1-launches-bstage-pop.jpg"
+related: ["30-musical-cyrano-launches-official-fan-community","15-taeyang-opens-official-fan-community","5-nmb48-bstage-pop"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/t1-launches-bstage-pop-en/"
 originalId: 706

@@ -4,6 +4,8 @@ date: "2022-09-14T00:00:00.000Z"
 category: "announcements"
 excerpt: "CJ올리브네트웍스의 라이브스트리밍 플랫폼을 비스테이지에 적용, 팬덤 솔루션 다양화 기대 온라인 결제 서비스, CX, 통합마케팅, NFT∙AI기반 솔루션 공동 개발 등 협력 예정"
 image: "/uploads/news/ko/16-announcements-post-34.jpg"
+cover: "/uploads/news/ko/cover/16-announcements-post-34.jpg"
+related: ["0-announcements-post-38","0-announcements-post-37","19-announcements-post-36"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-34-kr/"
 originalId: 93

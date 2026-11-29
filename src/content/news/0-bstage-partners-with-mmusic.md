@@ -4,6 +4,8 @@ date: "2026-08-19T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "비스테이지, 베트남 음악·문화·팬덤 생태계 선도 기업 엠뮤직과 '5주년 기념 & 엠팬 론칭 행사'서 전략적 파트너십 발표 엠팬, 글로벌 기술 인프라와 로컬 팬덤 비즈니스 전문성 결합한 베트남 대표 통합 팬덤 플랫폼 플랫폼부터 현지 전략·운영까지… 베트남 팬덤 비즈니스 전 과정 지원"
 image: "/uploads/news/ko/0-bstage-partners-with-mmusic.jpg"
+cover: "/uploads/news/ko/cover/0-bstage-partners-with-mmusic.jpg"
+related: ["0-bstage-sdk-opens-fandom-business-infrastructure","0-bemyfriends-swings-to-operating-profit-in-q2","0-bemyfriends-secures-strategic-investment-from-amuse"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-partners-with-mmusic-ko/"
 originalId: 1028

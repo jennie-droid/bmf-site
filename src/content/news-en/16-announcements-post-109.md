@@ -4,6 +4,8 @@ date: "2024-01-16T00:00:00.000Z"
 category: "announcements"
 excerpt: "b.stage acts as a bridge for K-Content to enter Japan, with plans for a wide range of activities to capture the Japanese market. The localization strategy has seen immediate results, evidenced by the acquisition of new clients and the establishment of MOUs. b.stage “will make moves to establish the "
 image: "/uploads/news/16-announcements-post-109.jpg"
+cover: "/uploads/news/cover/16-announcements-post-109.jpg"
+related: ["19-announcements-post-88","14-announcements-post-71","8-announcements-post-60"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-109-en/"
 originalId: 510

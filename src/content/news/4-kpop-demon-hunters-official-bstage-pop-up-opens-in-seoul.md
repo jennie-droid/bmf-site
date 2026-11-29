@@ -4,6 +4,8 @@ date: "2025-12-04T00:00:00.000Z"
 category: "success-stories"
 excerpt: "‘혼문’ 세계관 체험부터 굿즈 커스터마이징까지, 3개 층을 연결한 몰입형 팬 경험 제공 공식 파트너 ‘비스테이지’ 기반 ‘현장 수령 커머스’ 적용… 모바일 QR 인증 & 진동벨 시스템으로 팬 편의 극대화"
 image: "/uploads/news/ko/4-kpop-demon-hunters-official-bstage-pop-up-opens-in-seoul.jpg"
+cover: "/uploads/news/ko/cover/4-kpop-demon-hunters-official-bstage-pop-up-opens-in-seoul.jpg"
+related: ["13-kpop-demon-hunters-official-pop-up-merch","0-netflix-kpopdemonhunters-official-popup-seoul-notice","24-bstage-launches-mark-tuan-fan-community"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/kpop-demon-hunters-official-bstage-pop-up-opens-in-seoul-ko/"
 originalId: 896

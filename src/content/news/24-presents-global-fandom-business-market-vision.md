@@ -4,6 +4,8 @@ date: "2025-02-24T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "■ 팬덤 비즈니스 360 비즈니스를 수행할 수 있는 유일한 글로벌 기업, 비스테이지! ■ 향후 AI 팬덤 에이전트 도입 등 AI 기술을 적극 활용한 팬덤 비즈니스 모델을 더욱 진화, 발전시킬 것"
 image: "/uploads/news/ko/24-presents-global-fandom-business-market-vision.jpg"
+cover: "/uploads/news/ko/cover/24-presents-global-fandom-business-market-vision.jpg"
+related: ["11-bstage-partners-with-800-stars","16-bstage-leads-fan-tech-industry","30-the-creator-economy-2025-startup-landscape"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/presents-global-fandom-business-market-vision-ko/"
 originalId: 731

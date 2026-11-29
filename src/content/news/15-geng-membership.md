@@ -4,6 +4,8 @@ date: "2024-04-15T00:00:00.000Z"
 category: "success-stories"
 excerpt: "LCK 최초 포핏에 도전하는 스프링 결승전 현장에서 첫 공식 멤버십 ‘Gen.G Crew’ 모집 시작 젠지 롤팀 선수단 - 팬 양방향 소통∙전용 콘텐츠∙굿즈 우선 판매 등 멤버십 독점 혜택 제공 비스테이지 “이스포츠 구단의 성공적인 팬덤 비즈니스 파트너, 멤버십 플랫폼 각광”"
 image: "/uploads/news/ko/15-geng-membership.jpg"
+cover: "/uploads/news/ko/cover/15-geng-membership.jpg"
+related: ["3-announcements-post-108","0-announcements-post-106","0-owner-stories-44"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/geng-membership-kr/"
 originalId: 573

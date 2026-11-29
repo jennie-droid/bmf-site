@@ -4,6 +4,8 @@ date: "2026-05-21T00:00:00.000Z"
 category: "success-stories"
 excerpt: "비마이프렌즈, ‘더현대 서울’서 팝업 운영 돌입… 상품·공간·운영을 결합한 팬 경험 구현 헌트릭스 공식 인형 포함 신규 상품 59종 공개… 키즈·패밀리 타깃 확대 사전 예약이 빠르게 진행되며 관심 집중… 가정의 달 맞아 가족 단위 방문 증가 기대"
 image: "/uploads/news/ko/0-kpop-demon-hunters-one-year-anniversary-official-pop-up-opens.jpg"
+cover: "/uploads/news/ko/cover/0-kpop-demon-hunters-one-year-anniversary-official-pop-up-opens.jpg"
+related: ["0-bstage-opens-bigbang-official-fan-club-vip-6th-membership","0-kpop-demon-hunters-one-year-anniversary-official-pop-up-launches-in-seoul","14-unveils-bbd-a-new-creative-brand-built-on-fandom-business-expertise"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/kpop-demon-hunters-one-year-anniversary-official-pop-up-opens-ko/"
 originalId: 980

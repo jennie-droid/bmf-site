@@ -4,6 +4,8 @@ date: "2026-05-12T00:00:00.000Z"
 category: "success-stories"
 excerpt: "비마이프렌즈, 넷플릭스 애니메이션 〈케이팝 데몬 헌터스〉 1주년 공식 팝업 운영 총괄 자체 크리에이티브 브랜드 '비비디(BBD)' 통한 신규 공식 상품 라인업 공개 예정 서울 시작으로 홍콩, 대만, 싱가포르 등 순차 개최"
 image: "/uploads/news/ko/0-kpop-demon-hunters-one-year-anniversary-official-pop-up-launches-in-seoul.jpg"
+cover: "/uploads/news/ko/cover/0-kpop-demon-hunters-one-year-anniversary-official-pop-up-launches-in-seoul.jpg"
+related: ["14-unveils-bbd-a-new-creative-brand-built-on-fandom-business-expertise","4-kpop-demon-hunters-official-bstage-pop-up-opens-in-seoul","13-kpop-demon-hunters-official-pop-up-merch"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/kpop-demon-hunters-one-year-anniversary-official-pop-up-launches-in-seoul-ko/"
 originalId: 968

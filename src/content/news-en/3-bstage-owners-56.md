@@ -4,6 +4,8 @@ date: "2023-03-03T00:00:00.000Z"
 category: "success-stories"
 excerpt: "Hong Eui Jin, who will take on her first acting role in the upcoming drama \"King of Saju,\" has opened a b.stage to communicate more closely with her fans."
 image: "/uploads/news/3-bstage-owners-56.jpg"
+cover: "/uploads/news/cover/3-bstage-owners-56.jpg"
+related: ["10-bstage-owners-52","9-creator-stories-51","31-creator-stories-39"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-owners-56-en/"
 originalId: 198

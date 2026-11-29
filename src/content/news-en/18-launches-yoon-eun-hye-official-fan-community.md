@@ -4,6 +4,8 @@ date: "2025-06-18T00:00:00.000Z"
 category: "success-stories"
 excerpt: "Domestic fan meet-up news to be exclusively revealed through b.stage Expected to unite global fandom through stardom spanning dramas, variety shows, and stage performances"
 image: "/uploads/news/18-launches-yoon-eun-hye-official-fan-community.jpg"
+cover: "/uploads/news/cover/18-launches-yoon-eun-hye-official-fan-community.jpg"
+related: ["13-enoch-official-fan-community","10-wish-launches-official-fan-platform","26-jeonsomi-official-fan-community"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/launches-yoon-eun-hye-official-fan-community-en/"
 originalId: 796

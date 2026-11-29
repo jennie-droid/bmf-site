@@ -4,6 +4,8 @@ date: "2026-05-04T00:00:00.000Z"
 category: "success-stories"
 excerpt: "\"Love Love Love\" resurgence drives cross-generational popularity; EPIK HIGH to use b.stage to launch its first global fan engagement community Epik High HQ will offer both a membership with offline benefits and a membership designed for online participation including POP Live passes where the Epik H"
 image: "/uploads/news/0-epik-high-launches-its-official-fan-community-on-bstage.jpg"
+cover: "/uploads/news/cover/0-epik-high-launches-its-official-fan-community-on-bstage.jpg"
+related: ["0-bigbang-opens-official-fan-community-on-bstage","27-launches-official-fan-community-for-kevin-woo","4-kpop-demon-hunters-official-bstage-pop-up-opens-in-seoul"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/epik-high-launches-its-official-fan-community-on-bstage-en/"
 originalId: 961

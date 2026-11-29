@@ -4,6 +4,8 @@ date: "2023-02-15T00:00:00.000Z"
 category: "announcements"
 excerpt: "bemyfriends introduces a global live streaming feature to b.stage to help owners such as K-Pop artists, eSports teams, creators, and others communicate with their fans. b.stage owners will be able to interact closely with fans in live chats and maintain full ownership of the live streaming data. Inc"
 image: "/uploads/news/15-announcements-post-54.jpg"
+cover: "/uploads/news/cover/15-announcements-post-54.jpg"
+related: ["13-fandom-101-post-53","20-bstage-post-37","19-announcements-post-36"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-54-en/"
 originalId: 190

@@ -4,6 +4,8 @@ date: "2026-05-18T00:00:00.000Z"
 category: "success-stories"
 excerpt: "오늘(18일) 오후 12시, 빅뱅 공식 팬클럽 V.I.P 6기 멤버십 판매 시작 2015년 5기 이후 약 11년 만의 팬클럽 모집, 비스테이지 내 빅뱅 공식 커뮤니티에서 진행 솔로부터 그룹 팬클럽까지 비스테이지로 통합, 멤버십·커머스·소통을 하나의 플랫폼에서 제공"
 image: "/uploads/news/ko/0-bstage-opens-bigbang-official-fan-club-vip-6th-membership.jpg"
+cover: "/uploads/news/ko/cover/0-bstage-opens-bigbang-official-fan-club-vip-6th-membership.jpg"
+related: ["0-kpop-demon-hunters-one-year-anniversary-official-pop-up-launches-in-seoul","0-epik-high-launches-its-official-fan-community-on-bstage","0-bigbang-opens-official-fan-community-on-bstage"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-opens-bigbang-official-fan-club-vip-6th-membership-ko/"
 originalId: 976

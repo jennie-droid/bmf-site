@@ -4,6 +4,8 @@ date: "2024-06-19T00:00:00.000Z"
 category: "success-stories"
 excerpt: "South Korean actor Na Inwoo has begun recruiting members for his global fan club \"Nwoo-rungji\" starting today, June 19. Members will enjoy various benefits, including advance ticket sales for domestic fan meetings. ■ b.stage supports Na Inwoo's activities, from hosting a contest to choose an officia"
 image: "/uploads/news/19-nainwoo-global-fan-club.jpg"
+cover: "/uploads/news/cover/19-nainwoo-global-fan-club.jpg"
+related: ["11-cjenm-musical","14-surpasses-1million-mau","3-hwangchansung-membership"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/nainwoo-global-fan-club-en/"
 originalId: 607

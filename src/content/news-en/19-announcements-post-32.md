@@ -4,6 +4,8 @@ date: "2022-10-19T00:00:00.000Z"
 category: "announcements"
 excerpt: "Partnership to serve as a strategic partner for connecting NFT projects in real life (IRL) and building exclusive communities for NFT holders. bemyfriends and ALTAVA Group have committed to exploring opportunities to enlarge the scale of their business in the creator economy market."
 image: "/uploads/news/19-announcements-post-32.jpg"
+cover: "/uploads/news/cover/19-announcements-post-32.jpg"
+related: ["14-announcements-post-30","23-announcements-post-29","10-announcements-post-28"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-32-en/"
 originalId: 96

@@ -4,6 +4,8 @@ date: "2022-07-29T00:00:00.000Z"
 category: "fandom-trends"
 excerpt: "일반적으로 ‘구독자 수’는 크리에이터의 성공과 수익을 뜻하는 핵심 지표로 여겨져 왔습니다. 그러나 이제는 ‘구독자 수’가 수익의 열쇠가 아님을 지적합니다. 100만 명의 팔로워를 가진 크리에이터라도 그들이 비즈니스 면에서 성공했다고 볼 수는 없습니다. 100만 명이 팔로워보다 1,000명의 진정한 팬이 크리에이터에게 유의미한 성장과 수익을 가져다줄 수 있으니까요."
 image: "/uploads/news/ko/0-fandom-trends-7.jpg"
+cover: "/uploads/news/ko/cover/0-fandom-trends-7.jpg"
+related: ["0-fandom-trends-6","0-fandom-trends-5","0-fandom-trends-4","0-fandom-trends-3","0-fandom-trends-2","0-fandom-trends-1"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-trends-7-kr/"
 originalId: 399

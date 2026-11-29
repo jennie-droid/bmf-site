@@ -4,6 +4,8 @@ date: "2026-11-13T00:00:00.000Z"
 category: "success-stories"
 excerpt: "이승철, 13일 오후 6시 비스테이지(b.stage)에서 공식 팬클럽 모집… 누구나 무료 가입 가능 전국 투어부터 듀엣 프로젝트, 공식 팬클럽까지… 데뷔 40주년 맞아 활발한 행보 비스테이지서 오픈 기념 특별 이벤트 진행… 가입자 추첨을 통해 사인 굿즈 증정"
 image: "/uploads/news/ko/0-lee-seung-chul-opens-official-fan-club.jpg"
+cover: "/uploads/news/ko/cover/0-lee-seung-chul-opens-official-fan-club.jpg"
+related: ["0-bstage-opens-amuse-entertainments-lipstickerz-and-shin-wonho","0-bstage-expands-actor-lineup-with-sung-hoon","0-bstage-launches-official-fan-community-membership-for-heonamjun"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/lee-seung-chul-opens-official-fan-club-ko/"
 originalId: 1056

@@ -4,6 +4,8 @@ date: "2023-06-08T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "원천 IP는 확장이 가능한 특성으로 인해, 콘텐츠 IP의 다양한 상품들이 우리 생활 매우 가까이에 포진돼 있다. 무형의 콘텐츠 IP는 실물로 확장돼 수익화를 진행하게 되는데, 이것이 IP 기반 비즈니스인 것이다."
 image: "/uploads/news/ko/8-fandom-101-post-83.jpg"
+cover: "/uploads/news/ko/cover/8-fandom-101-post-83.jpg"
+related: ["1-bstage-owners-80","19-fandom-101-post-77","6-fandom-101-post-68","17-fandom-101-post-55","13-fandom-101-post-53","6-fandom-101-post-50"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-101-post-83-kr/"
 originalId: 304

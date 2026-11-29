@@ -4,6 +4,8 @@ date: "2026-07-07T00:00:00.000Z"
 category: "success-stories"
 excerpt: "Heo Nam-jun, propelled to stardom by \"Brave New World\"(멋진 신세계), begins connecting with global fans through b.stage Community, membership and content in one place — his first official fan destination Members gain exclusive content, limited rewards and priority access to official events"
 image: "/uploads/news/0-bstage-launches-official-fan-community-membership-for-heonamjun.jpg"
+cover: "/uploads/news/cover/0-bstage-launches-official-fan-community-membership-for-heonamjun.jpg"
+related: ["0-bemyfriends-powers-t1-counting-stars-pop-up","0-bstage-opens-bigbang-official-fan-club-vip-6th-membership","0-epik-high-launches-its-official-fan-community-on-bstage"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-launches-official-fan-community-membership-for-heonamjun-en/"
 originalId: 1007

@@ -4,6 +4,8 @@ date: "2022-05-10T00:00:00.000Z"
 category: "announcements"
 excerpt: "Strategic partnership will see CJ Group brands and IPs use b.stage to build bespoke fandom platforms Will also help CJ Group strengthen global direct-to-consumer marketing through NFT and AI technology"
 image: "/uploads/news/10-announcements-post-15.jpg"
+cover: "/uploads/news/cover/10-announcements-post-15.jpg"
+related: ["14-announcements-post-30","23-announcements-post-29","19-announcements-post-32"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-15-en/"
 originalId: 65

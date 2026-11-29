@@ -4,6 +4,8 @@ date: "2023-02-10T00:00:00.000Z"
 category: "fandom-trends"
 excerpt: "가상 아이돌 그룹이 등장하며 팬덤 비즈니스 씬에 새 바람을 일으키고 있습니다. 가상의 아이돌의 무대를 기술적으로 구현하는 것보다 더 어려운 것은, 이들을 좋아하게 하고 팬으로 만드는 것일 겁니다. 가상 아이돌이 화제성을 넘어 팬덤까지 형성하려면 ‘인간적인 요소’가 필요합니다."
 image: "/uploads/news/ko/0-fandom-trends-29.jpg"
+cover: "/uploads/news/ko/cover/0-fandom-trends-29.jpg"
+related: ["0-fandom-trends-28","0-fandom-trends-27","0-fandom-trends-26","0-fandom-trends-25","0-fandom-trends-24","0-fandom-trends-23","0-fandom-trends-22","0-fandom-trends-21","0-fandom-trends-20","0-fandom-trends-19","0-fandom-trends-18","0-fandom-trends-17","0-fandom-trends-16","0-fandom-trends-15","0-fandom-trends-14","0-fandom-trends-13","0-fandom-trends-12","0-fandom-trends-11","0-fandom-trends-10","0-fandom-trends-9","0-fandom-trends-8","0-fandom-trends-7","0-fandom-trends-6","0-fandom-trends-5","0-fandom-trends-4","0-fandom-trends-3","0-fandom-trends-2","0-fandom-trends-1"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-trends-29-kr/"
 originalId: 437

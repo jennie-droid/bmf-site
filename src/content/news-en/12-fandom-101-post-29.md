@@ -4,6 +4,8 @@ date: "2022-08-12T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "From single content sales to memberships, social tokens and NFTs, there are many ways for creators to monetize content online and grow their business. In a world that’s growing more digital by the day, tangible products are still a key source of revenue for many creators. In fact, according to the I"
 image: "/uploads/news/12-fandom-101-post-29.jpg"
+cover: "/uploads/news/cover/12-fandom-101-post-29.jpg"
+related: ["24-fandom-101-post-25","9-fandom-101-post-24","3-fandom-101-post-23"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-101-post-29-en/"
 originalId: 87

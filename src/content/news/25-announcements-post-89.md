@@ -4,6 +4,8 @@ date: "2023-07-25T00:00:00.000Z"
 category: "announcements"
 excerpt: "텍스트ㆍ라이브 아우르는 채팅 ‘비스테이지 팝’ 기능 추가∙∙∙향후 팬덤 경험 고도화 위한 다양한 기능 제공 및 서비스명 커스터마이징 등 지속 업데이트 예정 이기영 비마이프렌즈 공동대표 ”여러 플랫폼 관리하는 번거로움 없이 비스테이지 하나로 글로벌 팬덤 소통 가능∙∙∙팬 커뮤니케이션 기능 고도화 예정”"
 image: "/uploads/news/ko/25-announcements-post-89.jpg"
+cover: "/uploads/news/ko/cover/25-announcements-post-89.jpg"
+related: ["19-announcements-post-88","18-announcements-post-87","12-bstage-owners-85"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-89-kr/"
 originalId: 335

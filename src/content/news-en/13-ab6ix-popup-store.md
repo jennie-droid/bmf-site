@@ -4,6 +4,8 @@ date: "2024-02-13T00:00:00.000Z"
 category: "success-stories"
 excerpt: "b.stage will oversee the entire management of the AB6IX pop-up store, including planning, operation, merchandise development, and sales. The pop-up store is set to open at Marui Department Store in Tokyo, Japan on February 17. b.stage’s IP business team, composed of experts in IP and fandom business"
 image: "/uploads/news/13-ab6ix-popup-store.jpg"
+cover: "/uploads/news/cover/13-ab6ix-popup-store.jpg"
+related: ["16-announcements-post-109","3-announcements-post-108","24-bstage-owners-92"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/ab6ix-popup-store-en/"
 originalId: 532

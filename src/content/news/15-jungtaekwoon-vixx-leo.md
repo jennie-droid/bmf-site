@@ -4,6 +4,8 @@ date: "2024-07-15T00:00:00.000Z"
 category: "success-stories"
 excerpt: "정택운, 오늘 (15일) 비스테이지 오픈… 글로벌 팬덤 위한 인사 영상 공개 추후 정택운 비스테이지에서 공식 멤버십 모집 예정… 독점 콘텐츠와 우선 혜택 제공"
 image: "/uploads/news/ko/15-jungtaekwoon-vixx-leo.jpg"
+cover: "/uploads/news/ko/cover/15-jungtaekwoon-vixx-leo.jpg"
+related: ["11-bang-jung-yoo-moon","24-evnniz-character-ip-business","19-nainwoo-global-fan-club"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/jungtaekwoon-vixx-leo-ko/"
 originalId: 620

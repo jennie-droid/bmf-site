@@ -4,6 +4,8 @@ date: "2025-02-07T00:00:00.000Z"
 category: "success-stories"
 excerpt: "Son&Football Limited, Son Heung-min's agency, opens an official website on b.stage on February 7 Aims to centralize communication channels and deliver accurate player information b.stage: \"Many sports stars and teams utilize b.stage... Contributing not only to fan communication but also to building "
 image: "/uploads/news/7-sonheungmin-official-website.jpg"
+cover: "/uploads/news/cover/7-sonheungmin-official-website.jpg"
+related: ["4-gdragon-official-fan-community","16-bstage-leads-fan-tech-industry","8-t1-launches-bstage-pop"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/sonheungmin-official-website-en/"
 originalId: 724

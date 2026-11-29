@@ -4,6 +4,8 @@ date: "2023-04-20T00:00:00.000Z"
 category: "bfriends"
 excerpt: "4월에는 Web3 업계 글로벌 리더들이 NFT NYC 컨퍼런스를 위해 뉴욕에 모인 가운데 리츠칼튼 노마드 루프탑 누벨루즈에서 비마이프렌즈, UTA, AWS가 공동 호스트로 주최한 행사에서 오너십의 가치와 의미에 공감대를 형성하는 시간을 가졌다."
 image: "/uploads/news/ko/20-bfriends-post-73.jpg"
+cover: "/uploads/news/ko/cover/20-bfriends-post-73.jpg"
+related: ["22-bfriends-post-63","1-bfriends-post-49","11-bfriends-post-42"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bfriends-post-73-kr/"
 originalId: 262

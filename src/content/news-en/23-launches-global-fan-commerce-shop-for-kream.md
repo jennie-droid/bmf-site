@@ -4,6 +4,8 @@ date: "2025-06-23T00:00:00.000Z"
 category: "success-stories"
 excerpt: "Selling tripleS and ATEEZ collaboration products... Expanding use cases for b.stage-based global commerce platform Strengthening brand and product-centric participation design... b.stage expands fandom platform into retail and fashion industries"
 image: "/uploads/news/23-launches-global-fan-commerce-shop-for-kream.jpg"
+cover: "/uploads/news/cover/23-launches-global-fan-commerce-shop-for-kream.jpg"
+related: ["19-bstage-expands-fandom-business-beyond-kpop","13-expands-chinese-fandom-market-wechat-mini","6-strengthen-music-content-fandom-business"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/launches-global-fan-commerce-shop-for-kream-en/"
 originalId: 800

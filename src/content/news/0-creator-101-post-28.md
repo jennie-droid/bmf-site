@@ -4,6 +4,7 @@ date: "2022-06-28T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "크리에이터가 NFT(Non-Fungible Token)와 소셜 토큰(Social Token)에 주목해야 하는 이유는 무엇일까? 두 가지 토큰은 콘텐츠 수익화의 길을 열어줄 뿐만 아니라 팬덤을 키우는 방법을 혁신할 수 있는 디지털 자산 이상의 도구다. NFT와 소셜 토큰이 크리에이터에게 실질적으로 어떤 도움을 줄 수 있는지 알아보자."
 image: "/uploads/news/ko/0-creator-101-post-28.jpg"
+cover: "/uploads/news/ko/cover/0-creator-101-post-28.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/creator-101-post-28-kr/"
 originalId: 78

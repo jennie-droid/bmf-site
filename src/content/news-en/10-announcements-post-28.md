@@ -4,6 +4,8 @@ date: "2022-08-10T00:00:00.000Z"
 category: "announcements"
 excerpt: "Updates include e-commerce support for seamless global sales and a Community feature that allows direct communication between creators and fans New features offer creators tools to directly monetize their work, paving the way for a more sustainable creator economy"
 image: "/uploads/news/10-announcements-post-28.jpg"
+cover: "/uploads/news/cover/10-announcements-post-28.jpg"
+related: ["14-announcements-post-30","23-announcements-post-29","19-announcements-post-32"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-28-en/"
 originalId: 86

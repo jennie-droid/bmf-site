@@ -4,6 +4,8 @@ date: "2023-09-26T00:00:00.000Z"
 category: "success-stories"
 excerpt: "지난 8월 30일 첫 미니앨범 '싱크로니시티(SYNCHRONICITY)'로 컴백한 다국적 걸그룹 ‘엑신(X:IN)’에 대한 전 세계의 관심이 뜨겁다. 컴백과 동시에 ‘비스테이지(b.stage)’로 엑신 공식 홈페이지(xin.bstage.in)를 오픈하고 글로벌 팬덤과 활발히 소통 중이다. 이외에도 가수 ‘에일리’와 신예 아이돌 ‘POW(파우)’ 등 다양한 K-POP 아티스트가 비스테이지로 글로벌 팬덤 소통을 시작했다."
 image: "/uploads/news/ko/26-bstage-owners-97.jpg"
+cover: "/uploads/news/ko/cover/26-bstage-owners-97.jpg"
+related: ["13-bstage-owners-96","31-bstage-owners-94","24-bstage-owners-92"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-owners-97-kr/"
 originalId: 387

@@ -4,6 +4,8 @@ date: "2023-06-05T00:00:00.000Z"
 category: "success-stories"
 excerpt: "오늘(5일), DRX 멤버십 전용 비스테이지 오픈∙∙∙ 전 세계 팬 위한 독점 콘텐츠, 공식 굿즈 제공 DRX, 팬-선수 직접 소통할 수 있는 멤버십 팬덤 플랫폼 예고 비마이프렌즈, 팬덤 비즈니스 토탈 솔루션 제공으로 지속 가능한 비즈니스 모델 확보 적극 지원할 것"
 image: "/uploads/news/ko/5-bstage-owners-81.jpg"
+cover: "/uploads/news/ko/cover/5-bstage-owners-81.jpg"
+related: ["18-bstage-owners-76","0-owner-stories-44","0-fandom-101-post-22"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-owners-81-kr/"
 originalId: 296

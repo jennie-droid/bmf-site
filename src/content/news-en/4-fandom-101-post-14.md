@@ -4,6 +4,8 @@ date: "2022-05-04T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "Each year on May fourth, Star Wars fans around the world celebrate an unofficial holiday inspired by one of the most famous lines in movie history: “May the Force be with you.”"
 image: "/uploads/news/4-fandom-101-post-14.jpg"
+cover: "/uploads/news/cover/4-fandom-101-post-14.jpg"
+related: ["12-fandom-101-post-29","24-fandom-101-post-25","9-fandom-101-post-24"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-101-post-14-en/"
 originalId: 63

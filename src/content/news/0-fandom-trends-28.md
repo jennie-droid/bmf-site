@@ -4,6 +4,8 @@ date: "2023-02-03T00:00:00.000Z"
 category: "fandom-trends"
 excerpt: "그 이유는 커뮤니티를 통해 팬과 신뢰를 구축하고 그들의 반응을 OTT에 반영할 수 있기 때문입니다. 또 요즘의 OTT는 자체 콘텐츠를 확보하려는 점을 의식한 것이기도 합니다. 성공한 자체 IP로 시즌2, 시즌3를 연이어 기획하는데 팬들의 반응이 힘을 실어주기 때문입니다."
 image: "/uploads/news/ko/0-fandom-trends-28.jpg"
+cover: "/uploads/news/ko/cover/0-fandom-trends-28.jpg"
+related: ["0-fandom-trends-27","0-fandom-trends-26","0-fandom-trends-25","0-fandom-trends-24","0-fandom-trends-23","0-fandom-trends-22","0-fandom-trends-21","0-fandom-trends-20","0-fandom-trends-19","0-fandom-trends-18","0-fandom-trends-17","0-fandom-trends-16","0-fandom-trends-15","0-fandom-trends-14","0-fandom-trends-13","0-fandom-trends-12","0-fandom-trends-11","0-fandom-trends-10","0-fandom-trends-9","0-fandom-trends-8","0-fandom-trends-7","0-fandom-trends-6","0-fandom-trends-5","0-fandom-trends-4","0-fandom-trends-3","0-fandom-trends-2","0-fandom-trends-1"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-trends-28-kr/"
 originalId: 436

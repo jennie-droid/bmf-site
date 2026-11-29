@@ -4,6 +4,8 @@ date: "2022-08-18T00:00:00.000Z"
 category: "fandom-trends"
 excerpt: "이제 플랫폼 사업자도, 크리에이터도, 팬도 무엇이 진정한 소통 방법일지 고민해봐야 하는 시점 아닐까요? 콘텐츠의 다양성과 수익화도 중요하지만, 팬덤 플랫폼이 놓치지 말아야 할 가장 중요한 가치는 아마도 사랑하는 누군가와 연결되고자 하는 마음, 그 진정성일 것입니다."
 image: "/uploads/news/ko/0-fandom-trends-10.jpg"
+cover: "/uploads/news/ko/cover/0-fandom-trends-10.jpg"
+related: ["0-fandom-trends-9","0-fandom-trends-8","0-fandom-trends-7","0-fandom-trends-6","0-fandom-trends-5","0-fandom-trends-4","0-fandom-trends-3","0-fandom-trends-2","0-fandom-trends-1"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-trends-10-kr/"
 originalId: 404

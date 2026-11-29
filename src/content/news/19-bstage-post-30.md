@@ -4,6 +4,8 @@ date: "2022-07-11T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "다가오는 웹 3.0 시대, 크리에이터 이코노미 시장은 크리에이터에게 창작의 주도권과 경제적 자유를 주는 방향으로 진화하고 있다. 콘텐츠의 성공이 플랫폼의 알고리즘이 아닌 콘텐츠의 가치에 달려 있고, 소셜 토큰과 NFT를 활용해 팬과 의미 있는 상호작용을 하는 세상. 이 모든 것의 중심에는 ‘오너십’이 있다."
 image: "/uploads/news/ko/19-bstage-post-30.jpg"
+cover: "/uploads/news/ko/cover/19-bstage-post-30.jpg"
+related: ["11-bfriends-post-70","8-announcements-post-60","17-fandom-101-post-55","0-announcements-post-45","0-creator-101-post-28","0-announcement-post-18"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-post-30-kr/"
 originalId: 83

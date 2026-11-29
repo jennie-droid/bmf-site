@@ -4,6 +4,8 @@ date: "2024-10-30T00:00:00.000Z"
 category: "announcements"
 excerpt: "The global fandom business company bemyfriends announced today (October 30) that it has been recognized as a leading company in the “2025 Creator Economy” by New Economies, a media outlet dedicated to global tech and startups."
 image: "/uploads/news/30-the-creator-economy-2025-startup-landscape.jpg"
+cover: "/uploads/news/cover/30-the-creator-economy-2025-startup-landscape.jpg"
+related: ["11-launch-sticker-shop-feature","20-reaches-2million-mau","2-spreads-global-fandom-business"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/the-creator-economy-2025-startup-landscape-en/"
 originalId: 670

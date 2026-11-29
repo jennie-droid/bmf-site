@@ -4,6 +4,8 @@ date: "2026-07-01T00:00:00.000Z"
 category: "success-stories"
 excerpt: "비마이프렌즈 크리에이티브 브랜드 '비비디(BBD)' 협업 통한 팝업 기획·운영 및 상품 개발 팬덤 플랫폼 비스테이지 기반 T1 멤버십 통해 사전 예약·전용 리워드 제공… 현장 수령 사전 구매로 온·오프라인 팬 경험 연결 서울을 시작으로 홍콩·타이페이 등 아시아 주요 도시로 확대… 글로벌 팬 접점 확장 예고"
 image: "/uploads/news/ko/0-bemyfriends-powers-t1-counting-stars-pop-up.jpg"
+cover: "/uploads/news/ko/cover/0-bemyfriends-powers-t1-counting-stars-pop-up.jpg"
+related: ["0-naver-webtoons-maru-the-puppy-pop-up","0-kpop-demon-hunters-one-year-anniversary-official-pop-up-opens","0-bstage-opens-bigbang-official-fan-club-vip-6th-membership"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bemyfriends-powers-t1-counting-stars-pop-up-ko/"
 originalId: 998

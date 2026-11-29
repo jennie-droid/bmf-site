@@ -4,6 +4,8 @@ date: "2024-01-31T00:00:00.000Z"
 category: "success-stories"
 excerpt: "#유키스(UKISS) 15주년, 글로벌 키스미 '비스테이지'로 모여라!, 2023 화제의 드라마 '마스크걸' 특급 조력자가 비스테이지에! #최다니엘, 비스테이지로 글로벌 멤버십 GEM과 함께! #MCND"
 image: "/uploads/news/ko/31-bstage-owners-113.jpg"
+cover: "/uploads/news/ko/cover/31-bstage-owners-113.jpg"
+related: ["28-bstage-owners-107","29-bstage-owners-103","25-bstage-owners-100"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-owners-113-kr/"
 originalId: 521

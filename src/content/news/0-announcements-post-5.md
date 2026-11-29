@@ -4,6 +4,8 @@ date: "2021-08-17T00:00:00.000Z"
 category: "announcements"
 excerpt: "하나로TNS(https://www.htns.com/kor/)는 D2C SaaS 개발 스타트업 비마이프렌즈와 크리에이터 이코노미 구현을 위한 글로벌 물류 협력 업무협약을 체결했다. 이번 업무협약을 통해 하나로TNS는 비마이프렌즈의 D2C 솔루션인 ‘b.stage’를 사용하는 전자 상거래 (E-commerce) 파트너들이 하나로TNS의 4PL 서비스를 통해 글로벌 물류를 원활히 수행할 수 있도록 협력한다."
 image: "/uploads/news/ko/0-announcements-post-5.jpg"
+cover: "/uploads/news/ko/cover/0-announcements-post-5.jpg"
+related: ["0-announcements-post-38","0-announcements-post-37","19-announcements-post-36"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-5-kr/"
 originalId: 32

@@ -4,6 +4,8 @@ date: "2023-04-14T00:00:00.000Z"
 category: "announcements"
 excerpt: "As a startup, bemyfriends has invested in global information security management to accelerate its global business and has a CISO division dedicated to data security. Brice Lee, CEO of bemyfriends, states that “Data ownership is b.stage's unique advantage, and we are committed to strengthening infor"
 image: "/uploads/news/14-announcements-post-71.jpg"
+cover: "/uploads/news/cover/14-announcements-post-71.jpg"
+related: ["8-announcements-post-60","15-announcements-post-54","19-announcements-post-36"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-71-en/"
 originalId: 255

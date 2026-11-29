@@ -4,6 +4,8 @@ date: "2023-03-09T00:00:00.000Z"
 category: "success-stories"
 excerpt: "A concept girl group PIXY opens a b.stage and announces their fourth mini album, \"CHOSEN KARMA.\" Members of PIXY will use their b.stage to post official content and record exclusive \"voice letters\" for fans."
 image: "/uploads/news/9-bstage-owners-61.jpg"
+cover: "/uploads/news/cover/9-bstage-owners-61.jpg"
+related: ["3-bstage-owners-56","10-bstage-owners-52","9-creator-stories-51"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-owners-61-en/"
 originalId: 212

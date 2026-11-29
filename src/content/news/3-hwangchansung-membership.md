@@ -4,6 +4,8 @@ date: "2024-05-03T00:00:00.000Z"
 category: "success-stories"
 excerpt: "가수 겸 배우 황찬성 공식 홈페이지 오픈…비스테이지 멤버십으로 공식 팬클럽 모집 전용 콘텐츠부터 멤버십 키트, 선예매 권한 등 다채로운 멤버십 전용 특전 제공 비스테이지 “K-POP, 배우들의 글로벌 소통 창구로 각광∙∙∙성공적인 글로벌 팬덤 비즈니스 적극 지원할 것”"
 image: "/uploads/news/ko/3-hwangchansung-membership.jpg"
+cover: "/uploads/news/ko/cover/3-hwangchansung-membership.jpg"
+related: ["12-im-popup-store","18-companysoosoo-dohkyungsoo-fanclub","14-daesung-fanday-merchandise"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/hwangchansung-membership-kr/"
 originalId: 586

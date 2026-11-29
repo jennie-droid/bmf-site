@@ -4,6 +4,8 @@ date: "2025-02-24T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "■ b.stage: The only global company capable of executing 360-degree fandom business! ■ Plans to further evolve and develop fandom business model through active utilization of AI technology, including the introduction of AI fandom agents"
 image: "/uploads/news/24-presents-global-fandom-business-market-vision.jpg"
+cover: "/uploads/news/cover/24-presents-global-fandom-business-market-vision.jpg"
+related: ["11-bstage-partners-with-800-stars","16-bstage-leads-fan-tech-industry","30-the-creator-economy-2025-startup-landscape"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/presents-global-fandom-business-market-vision-en/"
 originalId: 732

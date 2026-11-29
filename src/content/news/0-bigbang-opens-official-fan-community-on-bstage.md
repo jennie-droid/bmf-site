@@ -4,6 +4,8 @@ date: "2026-04-22T00:00:00.000Z"
 category: "success-stories"
 excerpt: "그룹 빅뱅 공식 팬 커뮤니티 오픈… 코첼라 무대 이후 첫 그룹 행보 지드래곤·태양·대성, 솔로에 이어 그룹 커뮤니티까지 비스테이지로 팬 경험 통합"
 image: "/uploads/news/ko/0-bigbang-opens-official-fan-community-on-bstage.jpg"
+cover: "/uploads/news/ko/cover/0-bigbang-opens-official-fan-community-on-bstage.jpg"
+related: ["4-gdragon-official-fan-community","15-taeyang-opens-official-fan-community","14-daesung-fanday-merchandise"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bigbang-opens-official-fan-community-on-bstage-ko/"
 originalId: 956

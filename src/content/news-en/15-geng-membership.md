@@ -4,6 +4,8 @@ date: "2024-04-15T00:00:00.000Z"
 category: "success-stories"
 excerpt: "Gen.G begins recruiting for its first official LCK membership program, \"Gen.G Crew,\" starting on-site at the LCK Spring Finals, aiming for its first podium finish. Members of the Gen.G Crew will enjoy exclusive perks, including interactive fan communication, access to exclusive content, and priority"
 image: "/uploads/news/15-geng-membership.jpg"
+cover: "/uploads/news/cover/15-geng-membership.jpg"
+related: ["25-bstage-owners-112","3-announcements-post-108","17-creator-stories-35"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/geng-membership-en/"
 originalId: 572

@@ -4,6 +4,8 @@ date: "2026-09-14T00:00:00.000Z"
 category: "success-stories"
 excerpt: "Scattered updates now gathered in one place — a dedicated channel connecting Sung Hoon and his fans Participation events roll out on both Sung Hoon's and Mingi's b.stage communities From artists to brands, b.stage broadens its IP portfolio and strengthens actor fandom business"
 image: "/uploads/news/0-bstage-expands-actor-lineup-with-sung-hoon.jpg"
+cover: "/uploads/news/cover/0-bstage-expands-actor-lineup-with-sung-hoon.jpg"
+related: ["0-bstage-partners-with-mmusic","0-bstage-sdk-opens-fandom-business-infrastructure","0-bstage-expands-fan-benefits-for-artist"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-expands-actor-lineup-with-sung-hoon-en/"
 originalId: 1031

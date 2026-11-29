@@ -4,6 +4,8 @@ date: "2023-07-27T00:00:00.000Z"
 category: "success-stories"
 excerpt: "올인원 팬덤 솔루션 ‘비스테이지(b.stage)’가 K-POP 뿐만 아니라 e스포츠, 크리에이터, 콘텐츠 등 다양한 산업 분야에서 주목받고 있다. 7월에는 ‘브브걸(BBGIRLS)’, ‘첫사랑(CSR)’ 등 K-POP 아티스트부터 에이스토리 자회사이자 매니지먼트사인 ‘AIMC’ 등이 비스테이지로 팬덤 소통 강화에 나섰다."
 image: "/uploads/news/ko/27-bstage-owners-90.jpg"
+cover: "/uploads/news/ko/cover/27-bstage-owners-90.jpg"
+related: ["25-announcements-post-89","18-announcements-post-87","12-bstage-owners-85"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-owners-90-kr/"
 originalId: 339

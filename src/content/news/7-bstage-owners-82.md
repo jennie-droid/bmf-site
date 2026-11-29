@@ -4,6 +4,8 @@ date: "2023-06-07T00:00:00.000Z"
 category: "success-stories"
 excerpt: "미디어 크리에이터 에버라스트 코리아, 전 세계 K-콘텐츠 팬덤 한 곳에 모으는 비스테이지 신규 오픈&멤버십 서비스 운영 비마이프렌즈, 콘텐츠·이커머스·커뮤니티·멤버십 등 팬덤 비즈니스 모델로 크리에이터의 지속 가능한 비즈니스 전략 강화해 수익화 적극 지원할 것"
 image: "/uploads/news/ko/7-bstage-owners-82.jpg"
+cover: "/uploads/news/ko/cover/7-bstage-owners-82.jpg"
+related: ["5-bstage-owners-81","1-bstage-owners-80","24-bstage-owners-79"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-owners-82-kr/"
 originalId: 300

@@ -4,6 +4,8 @@ date: "2022-11-18T00:00:00.000Z"
 category: "fandom-trends"
 excerpt: "콘텐츠 IP 시장은 변화 속에서 진화하고 있습니다. 최근에는 그 흐름이 방송인・연예인에서 일반인, 즉 '자신만의 콘텐츠를 가진 모든 이들'로 확장 중입니다."
 image: "/uploads/news/ko/0-fandom-trends-22.jpg"
+cover: "/uploads/news/ko/cover/0-fandom-trends-22.jpg"
+related: ["0-fandom-trends-21","0-fandom-trends-20","0-fandom-trends-19","0-fandom-trends-18","0-fandom-trends-17","0-fandom-trends-16","0-fandom-trends-15","0-fandom-trends-14","0-fandom-trends-13","0-fandom-trends-12","0-fandom-trends-11","0-fandom-trends-10","0-fandom-trends-9","0-fandom-trends-8","0-fandom-trends-7","0-fandom-trends-6","0-fandom-trends-5","0-fandom-trends-4","0-fandom-trends-3","0-fandom-trends-2","0-fandom-trends-1"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-trends-22-kr/"
 originalId: 430

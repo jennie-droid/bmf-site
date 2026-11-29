@@ -18,13 +18,14 @@ Claude Code로 이 사이트를 고칠 때 먼저 읽는 파일이다. 기획 �
 |---|---|
 | 화면 문구 바꾸기 | `src/content/ui/<페이지>.md` (영문은 `<페이지>-en.md`) |
 | 뉴스 새로 등록·수정·내리기 | 스킬 `.claude/skills/bmf-news` ("뉴스 올려줘"). `/admin` 으로 올리지 않는다 |
-| 옛 사이트 뉴스 가져오기 (도메인 전환 전까지만) | `node scripts/sync-news.mjs` (미리보기) → `--apply --prune` |
+| 옛 사이트 뉴스 가져오기 (도메인 전환 전까지만) | `node scripts/sync-news.mjs` (미리보기) → `--apply --prune`. 이미지까지 다시 받으려면 `--images` |
+| 기사 이미지 구조 | `image` 목록 썸네일 · `cover` 상단 배너 · `ogImage` 공유용, `related` 연관 기사 3건 (`src/content.config.ts`) |
 | 파트너(IP) 최신화 | `python3 -I scripts/sync_partners.py` (미리보기) → `--apply`. bstage.in/owners 목록 기준 |
 | 뉴스 분류 라벨 | `src/lib/news.ts` (운영 사이트 분류 5종) |
-| 숫자(IP 수, 거래액 등) | `src/content/metrics/` |
+| 숫자(IP 수, 아티스트 수, 누적 가입자 등) | `src/content/metrics/` (영문 표기가 다르면 `valueEn`). 홈에 나오는 4개는 `src/pages/index.astro` 의 목록 |
 | 파트너·투자사·리더·채용 | `src/content/partners|investors|leaders|jobs/` |
-| 성공 사례 카드 | `src/content/case-studies/` (`featured: true`인 것 3개가 홈에 나온다) |
 | 메뉴·푸터 | `src/content/ui/global(-en).md`, 구조는 `src/layouts/BaseLayout.astro` |
+| JA·ZH 자동 번역에서 영어 그대로 둘 곳 | `BaseLayout.astro` 의 `keepEnglish` 목록. 한글이 없는 제목·소제목·메뉴·브랜드명만 번역에서 빠진다. 새 소제목 클래스를 만들면 여기에 넣는다 |
 | 홈 화면 구성·스타일 | `src/pages/index.astro` (스타일도 같은 파일 아래쪽) |
 | 공통 색·글자·버튼 | `public/assets/styles.css` 맨 위 `:root` 토큰 |
 | 옛 주소 → 새 주소 이동 | `vercel.json`의 `redirects` |
@@ -58,11 +59,10 @@ npm run build    # 배포 전에 반드시 통과시킨다
 
 전 화면 공통 틀(2026-11 톤 통일):
 - 상단은 흰 바탕 + 경로 한 줄 + 검정 구분선 + 큰 대문자 제목(`.page-hero`). 배경 사진을 깔지 않는다.
-- 섹션 제목(`.sec-head`)에는 번호 `(01)`과 검정 구분선이 자동으로 붙는다. 회색 띠 섹션은 쓰지 않는다.
+- 섹션 제목(`.sec-head`, 홈은 `.ed-head`) 위에는 검정 구분선이 붙는다. 섹션 번호 `(01)` 은 쓰지 않는다. 회색 띠 섹션은 쓰지 않는다.
 - 이 규칙은 `public/assets/styles.css`에만 둔다. 화면 파일에서 `.page-hero`를 다시 정의하지 않는다.
 
 레퍼런스에서 가져올 수 있는 구성(필요할 때만):
-- 번호 붙인 섹션 `(01)`~`(05)` — 이미 사용 중 (modulify "Metric")
 - 흐르는 공지 띠, 번호 붙은 가로 카드 줄 (modulify "Momentum Slider")
 - 겹쳐 쌓인 카드 히어로 (modulify "Cardwall") — 쓴다면 첫 화면 한 곳에만
 

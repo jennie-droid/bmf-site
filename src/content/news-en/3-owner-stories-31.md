@@ -4,6 +4,8 @@ date: "2023-01-03T00:00:00.000Z"
 category: "success-stories"
 excerpt: "Global fandom business startup bemyfriends’ b.stage solution provides new home for Kim Sung-kyu to communicate with global fandom using content, community, and membership functions bemyfriends will support artists to expand fandom business with their own platform powered-by b.stage, a safe zone for "
 image: "/uploads/news/3-owner-stories-31.jpg"
+cover: "/uploads/news/cover/3-owner-stories-31.jpg"
+related: ["31-creator-stories-39","17-creator-stories-35","24-fandom-101-post-10"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/owner-stories-31-en/"
 originalId: 103

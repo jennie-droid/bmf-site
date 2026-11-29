@@ -4,6 +4,8 @@ date: "2024-07-25T00:00:00.000Z"
 category: "announcements"
 excerpt: "비스테이지, 몰입형 콘텐츠 포털 ‘엑스로메다’ 연동해 비스테이지서 XR 콘텐츠 제공 28일 부터 ‘월드 오브 댄스’ 비스테이지서 XR 콘텐츠 최초 공개···명예의 전당 및 2024 서밋 정보 XR로 만나볼 수 있어 비스테이지, “온라인과 오프라인을 잇는 색다른 팬덤 경험으로 팬덤테크 선도하겠다”"
 image: "/uploads/news/ko/0-xromeda-world-of-dance.jpg"
+cover: "/uploads/news/ko/cover/0-xromeda-world-of-dance.jpg"
+related: ["11-cjenm-musical","14-surpasses-1million-mau","2-spreads-global-fandom-business"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/xromeda-world-of-dance-ko/"
 originalId: 623

@@ -4,6 +4,8 @@ date: "2022-09-30T00:00:00.000Z"
 category: "fandom-trends"
 excerpt: "‘쇼퍼테인먼트’라는 말 들어보셨나요? 쇼핑과 엔터테인먼트를 합성한 신조어로, 콘텐츠와 커뮤니티를 결합해 정보와 재미가 있는 소비 경험을 제공하는 커머스를 뜻하는데요. 쇼퍼테인먼트의 핵심은 ‘콘텐츠, 문화, 커머스를 자연스럽게 연결하는 것’입니다."
 image: "/uploads/news/ko/0-fandom-trends-16.jpg"
+cover: "/uploads/news/ko/cover/0-fandom-trends-16.jpg"
+related: ["0-fandom-trends-15","0-fandom-trends-14","0-fandom-trends-13","0-fandom-trends-12","0-fandom-trends-11","0-fandom-trends-10","0-fandom-trends-9","0-fandom-trends-8","0-fandom-trends-7","0-fandom-trends-6","0-fandom-trends-5","0-fandom-trends-4","0-fandom-trends-3","0-fandom-trends-2","0-fandom-trends-1"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-trends-16-kr/"
 originalId: 420

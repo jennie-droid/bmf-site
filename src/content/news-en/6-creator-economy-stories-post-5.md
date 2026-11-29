@@ -4,6 +4,8 @@ date: "2021-12-06T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "b.stage, the global fandom platform service for creators, announces today the introduction of NFT technology for new value creation to be launched with the global service in 2022. This launch enables fans to showcase, exchange, and sell NFTs on a creator’s b.stage platform."
 image: "/uploads/news/6-creator-economy-stories-post-5.jpg"
+cover: "/uploads/news/cover/6-creator-economy-stories-post-5.jpg"
+related: ["17-creator-stories-24","24-fandom-101-post-10","5-creator-economy-stories-post-7"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/creator-economy-stories-post-5-en/"
 originalId: 42

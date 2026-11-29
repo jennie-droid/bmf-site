@@ -4,6 +4,8 @@ date: "2023-03-22T00:00:00.000Z"
 category: "bfriends"
 excerpt: "2023년 3월 11일(토), 비마이프렌즈(bemyfriends)는 미국에서 개최된 SXSW 2023에서 세계적인 기업인 트립어드바이저(Tripadvisor), 크리에이터 전문 글로벌 미디어 캔들 미디어(Candle Media)와 함께 네트워크 파티의 메인 호스트로 참여했다."
 image: "/uploads/news/ko/22-bfriends-post-63.jpg"
+cover: "/uploads/news/ko/cover/22-bfriends-post-63.jpg"
+related: ["1-bfriends-post-49","11-bfriends-post-42"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bfriends-post-63-kr/"
 originalId: 218

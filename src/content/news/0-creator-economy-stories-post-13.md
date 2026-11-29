@@ -4,6 +4,8 @@ date: "2021-12-06T00:00:00.000Z"
 category: "success-stories"
 excerpt: "글로벌 팬덤 메커니즘과 NFT 기술 연계로 크리에이터 콘텐츠 쇼케이스, 교환, 거래까지 모두 크리에이터의 b.stage 플랫폼에서 가능케 할 예정"
 image: "/uploads/news/ko/0-creator-economy-stories-post-13.jpg"
+cover: "/uploads/news/ko/cover/0-creator-economy-stories-post-13.jpg"
+related: ["0-owner-stories-28","3-fandom-101-post-23","0-fandom-101-post-22"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/creator-economy-stories-post-13-kr/"
 originalId: 41

@@ -4,6 +4,8 @@ date: "2023-09-13T00:00:00.000Z"
 category: "success-stories"
 excerpt: "블랙스완, 비스테이지 오픈하고 글로벌 팬덤과 소통 시작… 미국, 인도, 브라질 등 전 세계 관심 받으며 가입자 수 지속 증가 비마이프렌즈 “블랙스완에 데이터 오너십 제공해 성공적인 글로벌 팬덤 비즈니스 지원할 것”"
 image: "/uploads/news/ko/13-bstage-owners-96.jpg"
+cover: "/uploads/news/ko/cover/13-bstage-owners-96.jpg"
+related: ["31-bstage-owners-94","24-bstage-owners-92","9-announcements-post-91"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-owners-96-kr/"
 originalId: 377

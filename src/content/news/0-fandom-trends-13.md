@@ -4,6 +4,8 @@ date: "2022-09-08T00:00:00.000Z"
 category: "fandom-trends"
 excerpt: "IP 홀더는 시즌제, 스핀오프 외에도 웹툰, 게임, MD 상품 개발 등을 통해 수익 창출을 위한 활로를 개척하고, 지속적인 콘텐츠를 제공해 팬덤을 끈끈하게 만들 수 있습니다. 또한 플랫폼에 휘둘리지 않고 수익 기반도 마련할 수 있죠. 다양한 창작 활동을 보장하고 건강한 콘텐츠 선순환 구조를 만든다는 점에서 IP 오너십은 더욱 중요해질 전망입니다."
 image: "/uploads/news/ko/0-fandom-trends-13.jpg"
+cover: "/uploads/news/ko/cover/0-fandom-trends-13.jpg"
+related: ["0-fandom-trends-12","0-fandom-trends-11","0-fandom-trends-10","0-fandom-trends-9","0-fandom-trends-8","0-fandom-trends-7","0-fandom-trends-6","0-fandom-trends-5","0-fandom-trends-4","0-fandom-trends-3","0-fandom-trends-2","0-fandom-trends-1"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-trends-13-kr/"
 originalId: 407

@@ -4,6 +4,8 @@ date: "2021-08-10T00:00:00.000Z"
 category: "announcements"
 excerpt: "bemyfriends announced that it has raised $2.5 million US dollars as seed investment from Saehan Venture Capital, GS Holdings, and Spark Labs."
 image: "/uploads/news/10-announcements-post-2.jpg"
+cover: "/uploads/news/cover/10-announcements-post-2.jpg"
+related: ["14-announcements-post-30","23-announcements-post-29","19-announcements-post-32"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-2-en/"
 originalId: 31

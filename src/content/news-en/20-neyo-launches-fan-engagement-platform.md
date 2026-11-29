@@ -4,6 +4,8 @@ date: "2024-12-20T00:00:00.000Z"
 category: "success-stories"
 excerpt: "NE-YO partners with b.stage to launch fan engagement platform website as he releases new music b.stage is rapidly expanding in the U.S. and Japan, widely recognized as a leading global platform for artists to engage fans with exclusive experience."
 image: "/uploads/news/20-neyo-launches-fan-engagement-platform.jpg"
+cover: "/uploads/news/cover/20-neyo-launches-fan-engagement-platform.jpg"
+related: ["15-taeyang-opens-official-fan-community","30-the-creator-economy-2025-startup-landscape","30-jacqueline-fernandez-opens-official-website"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/neyo-launches-fan-engagement-platform-en/"
 originalId: 692

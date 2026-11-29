@@ -4,6 +4,8 @@ date: "2024-12-30T00:00:00.000Z"
 category: "success-stories"
 excerpt: "b.stage is set to launch a fan community for the musical “Cyrano” on December 30, marking its fourth collaboration with CJ ENM. The community will maximize IP synergy and enhance immersion through a “Gascon Guard” concept. Fans can look forward to a variety of services, including exclusive content, "
 image: "/uploads/news/30-musical-cyrano-launches-official-fan-community.jpg"
+cover: "/uploads/news/cover/30-musical-cyrano-launches-official-fan-community.jpg"
+related: ["23-hanwha-life-esports-launches-membership-platform","20-neyo-launches-fan-engagement-platform","21-tappytoon-webtoon-fandom-business"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/musical-cyrano-launches-official-fan-community-en/"
 originalId: 700

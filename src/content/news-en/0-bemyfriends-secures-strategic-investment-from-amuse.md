@@ -4,6 +4,8 @@ date: "2026-07-27T00:00:00.000Z"
 category: "announcements"
 excerpt: "Partnership to pursue joint discovery of new IP and support clients' expansion into Japan, combining both companies' business capabilities and networks bemyfriends operates 50+ platforms and 150+ artists in Japan, expanding the local fandom business ecosystem"
 image: "/uploads/news/0-bemyfriends-secures-strategic-investment-from-amuse.jpg"
+cover: "/uploads/news/cover/0-bemyfriends-secures-strategic-investment-from-amuse.jpg"
+related: ["0-bemyfriends-named-startup-of-the-year-at-the-global-startup-awards","26-bemyfriends-at-international-live-music-conference","23-bemyfriends-dreamus-integrate-music-ip-value-chain-with-fandom-business"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bemyfriends-secures-strategic-investment-from-amuse-en/"
 originalId: 1017

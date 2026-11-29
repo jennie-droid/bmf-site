@@ -4,6 +4,8 @@ date: "2023-08-04T00:00:00.000Z"
 category: "fandom-trends"
 excerpt: "팬 찾아 삼만리, 안방까지 찾아오는 유럽축구 명문 구단으로, 축구 열기는 여느 때보다 뜨거워졌습니다. 이 열기를 국내 스포츠 팀이 이어받아 오프라인 경기장에는 팬들의 함성이, 온라인 커뮤니티에는 구단과 팬들의 쌍방향 소통이 가득하길 기대하며 이번 주 뉴스 큐레이션 준비했습니다."
 image: "/uploads/news/ko/0-fandom-trends-54.jpg"
+cover: "/uploads/news/ko/cover/0-fandom-trends-54.jpg"
+related: ["0-fandom-trends-53","0-fandom-trends-52","0-fandom-trends-51","0-fandom-trends-50","0-fandom-trends-49","0-fandom-trends-48","0-fandom-trends-47","0-fandom-trends-46","0-fandom-trends-45","0-fandom-trends-44","0-fandom-trends-43","0-fandom-trends-42","0-fandom-trends-41","0-fandom-trends-40","0-fandom-trends-39","0-fandom-trends-38","0-fandom-trends-37","0-fandom-trends-36","0-fandom-trends-35","0-fandom-trends-34","0-fandom-trends-33","0-fandom-trends-32","0-fandom-trends-31","0-fandom-trends-30","0-fandom-trends-29","0-fandom-trends-28","0-fandom-trends-27","0-fandom-trends-26","0-fandom-trends-25","0-fandom-trends-24","0-fandom-trends-23","0-fandom-trends-22","0-fandom-trends-21","0-fandom-trends-20","0-fandom-trends-19","0-fandom-trends-18","0-fandom-trends-17","0-fandom-trends-16","0-fandom-trends-15","0-fandom-trends-14","0-fandom-trends-13","0-fandom-trends-12","0-fandom-trends-11","0-fandom-trends-10","0-fandom-trends-9","0-fandom-trends-8","0-fandom-trends-7","0-fandom-trends-6","0-fandom-trends-5","0-fandom-trends-4"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-trends-54-kr/"
 originalId: 464

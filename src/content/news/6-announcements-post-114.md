@@ -4,6 +4,8 @@ date: "2024-02-06T00:00:00.000Z"
 category: "announcements"
 excerpt: "비스테이지 고객사 ‘데이터랩스’ 베타 서비스 론칭∙∙∙데이터 기반 팬덤 비즈니스 가능해져 사용자 정보부터 매출∙상품 분석 등 비즈니스 주요 팬덤 데이터 분석∙제공 비스테이지 “팬덤 비즈니스의 디지털전환을 이끄는 최적화된 솔루션으로 자리매김할 것”"
 image: "/uploads/news/ko/6-announcements-post-114.jpg"
+cover: "/uploads/news/ko/cover/6-announcements-post-114.jpg"
+related: ["16-announcements-post-109","3-announcements-post-108","8-bstage-owners-102"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-114-kr/"
 originalId: 525

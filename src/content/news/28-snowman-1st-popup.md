@@ -4,6 +4,8 @@ date: "2025-07-28T00:00:00.000Z"
 category: "success-stories"
 excerpt: "‘한여름 속 한겨울’ 이색 콘셉트로 그룹 정체성 구현… 연동형 팬 경험으로 몰입도 극대화 굿즈는 사전 예약·현장 수령 방식… 플랫폼 기반 운영 효율성 높여"
 image: "/uploads/news/ko/28-snowman-1st-popup.jpg"
+cover: "/uploads/news/ko/cover/28-snowman-1st-popup.jpg"
+related: ["24-bstageplus-pop-voice-actor-special-content","21-partners-with-japanese-idol-cosmosy","8-partners-with-urban-break"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/snowman-1st-popup-ko/"
 originalId: 817

@@ -4,6 +4,8 @@ date: "2024-07-15T00:00:00.000Z"
 category: "success-stories"
 excerpt: "Jung Taek-woon launches his b.stage today, July 15, and releases a greeting video for global fans. The official membership program will soon be available on Jung Taek-woon's b.stage, offering exclusive content and priority benefits for fans."
 image: "/uploads/news/15-jungtaekwoon-vixx-leo.jpg"
+cover: "/uploads/news/cover/15-jungtaekwoon-vixx-leo.jpg"
+related: ["11-bang-jung-yoo-moon","24-evnniz-character-ip-business","19-nainwoo-global-fan-club"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/jungtaekwoon-vixx-leo-en/"
 originalId: 621

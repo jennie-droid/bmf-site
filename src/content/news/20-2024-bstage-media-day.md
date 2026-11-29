@@ -4,6 +4,8 @@ date: "2024-02-20T00:00:00.000Z"
 category: "announcements"
 excerpt: "20일, 비스테이지 첫 미디어 데이 ‘2024 b.stage Media Day: 팬덤 비즈니스의 모든 것’ 개최 이기영∙서우석 공동대표, 배상훈 CSO 겸 일본법인대표 등 연사로 나서 3년 간의 성과 공개 서우석 대표 “비스테이지 IT인프라부터 컨설팅, IP 비즈니스, 데이터랩스 등이 집약된 팬덤 비즈니스 토탈 솔루션…성공적인 글로벌 팬덤 비즈니스의 파트너”"
 image: "/uploads/news/ko/20-2024-bstage-media-day.jpg"
+cover: "/uploads/news/ko/cover/20-2024-bstage-media-day.jpg"
+related: ["13-ab6ix-popup-store","6-announcements-post-114","16-announcements-post-109"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/2024-bstage-media-day-kr/"
 originalId: 535

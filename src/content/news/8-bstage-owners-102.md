@@ -4,6 +4,8 @@ date: "2023-11-08T00:00:00.000Z"
 category: "success-stories"
 excerpt: "비밀보장, 팬덤과의 소통 강화에 초점…비보장지대 플랫폼 재방문율도 60% 넘어 비마이프렌즈의 IP 비즈니스와 함께 출시한 공식 MD도 인기 송은이 대표, 팬들의 반응과 피드백을 실시간으로 확인…콘텐츠로 더 큰 즐거움 선사 예정"
 image: "/uploads/news/ko/8-bstage-owners-102.jpg"
+cover: "/uploads/news/ko/cover/8-bstage-owners-102.jpg"
+related: ["31-announcements-post-101","16-announcements-post-98","1-bstage-owners-80"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-owners-102-kr/"
 originalId: 471

@@ -4,6 +4,8 @@ date: "2023-06-12T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "Recently, we have seen a notable trend of professional creators announcing much-needed breaks to combat burnout. It's also not uncommon to hear about creators with large followings who have created their own platforms to connect with their community of dedicated fans. That begs the question: why are"
 image: "/uploads/news/12-fandom-101-post-84.jpg"
+cover: "/uploads/news/cover/12-fandom-101-post-84.jpg"
+related: ["8-fandom-101-post-83","13-fandom-101-post-53","9-fandom-101-post-24","3-fandom-101-post-23","11-fandom-101-post-16"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-101-post-84-en/"
 originalId: 312

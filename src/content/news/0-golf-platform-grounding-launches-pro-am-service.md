@@ -4,6 +4,8 @@ date: "2026-09-17T00:00:00.000Z"
 category: "success-stories"
 excerpt: "프로와의 라운딩부터 식사·친필 사인 굿즈·기념촬영까지… 론칭 기념 ‘VVIP 팬미팅 패키지’ 제공 임민국·문성모·안예인·김도하 등 프로 골퍼 21인 참여… 원하는 프로 선택해 간편하게 신청 기업 VIP 초청 골프 행사·단체 라운딩 등 법인 수요 대응… 섭외부터 정산까지 절차 일원화"
 image: "/uploads/news/ko/0-golf-platform-grounding-launches-pro-am-service.jpg"
+cover: "/uploads/news/ko/cover/0-golf-platform-grounding-launches-pro-am-service.jpg"
+related: ["0-bstage-expands-fan-benefits-for-artist","0-bstage-launches-official-fan-community-membership-for-heonamjun","0-bstage-opens-bigbang-official-fan-club-vip-6th-membership"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/golf-platform-grounding-launches-pro-am-service-ko/"
 originalId: 1034

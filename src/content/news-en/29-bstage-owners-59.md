@@ -4,6 +4,8 @@ date: "2022-11-29T00:00:00.000Z"
 category: "success-stories"
 excerpt: "The K-Pop group KARA hosts a fan event on b.stage ahead of their comeback. b.stage becomes the official gathering space for fans anticipating the seven-year-awaited reunion."
 image: "/uploads/news/29-bstage-owners-59.jpg"
+cover: "/uploads/news/cover/29-bstage-owners-59.jpg"
+related: ["3-owner-stories-31","25-bstage-owners-57","24-fandom-101-post-10"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-owners-59-en/"
 originalId: 208

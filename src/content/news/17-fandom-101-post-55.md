@@ -4,6 +4,8 @@ date: "2023-02-17T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "팬덤 비즈니스를 새로운 차원으로 끌어올리는 올인원 맞춤형 솔루션 비스테이지! 처음부터 오늘, 베타서비스부터 라이브 스트리밍 기능 오픈까지, 15개월만에 숨가쁘게 그러나 탄탄히 쌓아 올린 솔루션 개발 히스토리와 함께 비마이프렌즈의 비스테이지 전략을 살펴본다."
 image: "/uploads/news/ko/17-fandom-101-post-55.jpg"
+cover: "/uploads/news/ko/cover/17-fandom-101-post-55.jpg"
+related: ["15-announcements-post-54","13-fandom-101-post-53","0-bstage-post-47","0-bstage-post-46","11-bfriends-post-42","0-bstage-post-41","0-announcements-post-37"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-101-post-55-kr/"
 originalId: 193

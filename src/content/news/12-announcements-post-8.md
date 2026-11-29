@@ -4,6 +4,8 @@ date: "2021-10-12T00:00:00.000Z"
 category: "announcements"
 excerpt: "글로벌 팬덤 비즈니스 전문 스타트업 비마이프렌즈는 지난 5일 문화 엔터테인먼트 콘텐츠 허브기업 바른손과 K-콘텐츠 글로벌 확산을 위한 업무협약 (MOU)을 체결했다."
 image: "/uploads/news/ko/12-announcements-post-8.jpg"
+cover: "/uploads/news/ko/cover/12-announcements-post-8.jpg"
+related: ["0-announcements-post-38","0-announcements-post-37","19-announcements-post-36"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-8-kr/"
 originalId: 35

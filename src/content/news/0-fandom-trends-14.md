@@ -4,6 +4,8 @@ date: "2022-09-14T00:00:00.000Z"
 category: "fandom-trends"
 excerpt: "브랜드가 팬덤의 중요성을 인식하면서, 마케팅 전략뿐만 아니라 크리에이터와 일하는 방식도 변하고 있습니다. 단순히 광고나 외주를 주는 방식이 아닌 ‘콜라보레이션’ 형태로 진화하고 있습니다."
 image: "/uploads/news/ko/0-fandom-trends-14.jpg"
+cover: "/uploads/news/ko/cover/0-fandom-trends-14.jpg"
+related: ["0-fandom-trends-13","0-fandom-trends-12","0-fandom-trends-11","0-fandom-trends-10","0-fandom-trends-9","0-fandom-trends-8","0-fandom-trends-7","0-fandom-trends-6","0-fandom-trends-5","0-fandom-trends-4","0-fandom-trends-3","0-fandom-trends-2","0-fandom-trends-1"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-trends-14-kr/"
 originalId: 418

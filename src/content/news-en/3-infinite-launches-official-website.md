@@ -4,6 +4,8 @@ date: "2025-02-03T00:00:00.000Z"
 category: "success-stories"
 excerpt: "INFINITE Company opens official website on b.stage... Creating space for global fandom convergence Plans to offer various benefits for membership fans including pre-sale tickets and exclusive events"
 image: "/uploads/news/3-infinite-launches-official-website.jpg"
+cover: "/uploads/news/cover/3-infinite-launches-official-website.jpg"
+related: ["16-bstage-leads-fan-tech-industry","8-t1-launches-bstage-pop","30-musical-cyrano-launches-official-fan-community"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/infinite-launches-official-website-en/"
 originalId: 718

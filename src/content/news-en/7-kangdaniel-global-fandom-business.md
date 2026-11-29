@@ -4,6 +4,8 @@ date: "2024-08-07T00:00:00.000Z"
 category: "success-stories"
 excerpt: "South Korean singer Daniel Kang will open his own b.stage platform today, August 7. Kang will leverage b.stage’s various communication features, including Star Story and Community."
 image: "/uploads/news/7-kangdaniel-global-fandom-business.jpg"
+cover: "/uploads/news/cover/7-kangdaniel-global-fandom-business.jpg"
+related: ["2-baeinhyuk-actor","15-jungtaekwoon-vixx-leo","11-bang-jung-yoo-moon"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/kangdaniel-global-fandom-business-en/"
 originalId: 634

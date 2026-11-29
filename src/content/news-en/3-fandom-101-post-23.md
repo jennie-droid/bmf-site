@@ -4,6 +4,8 @@ date: "2022-06-03T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "Many might view the life of a creator as symbolic of that saying. And depending on who you asked, many creators would likely agree. After all, you get to make your own hours, profit from your passion, and gain adoring fans who love what you do. To borrow another, more recent, saying, becoming a succ"
 image: "/uploads/news/3-fandom-101-post-23.jpg"
+cover: "/uploads/news/cover/3-fandom-101-post-23.jpg"
+related: ["12-fandom-101-post-29","24-fandom-101-post-25","9-fandom-101-post-24"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-101-post-23-en/"
 originalId: 72

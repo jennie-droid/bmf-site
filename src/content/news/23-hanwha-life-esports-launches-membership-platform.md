@@ -4,6 +4,8 @@ date: "2024-12-23T00:00:00.000Z"
 category: "success-stories"
 excerpt: "창단 이래 최고 성적 기록한 한화생명e스포츠, 30일부터 비스테이지 멤버십 회원 모집 비스테이지 통해 ▲선수-팬 커뮤니티 ▲굿즈 선예매 ▲팬 대상 이벤트 등 다양한 혜택 제공 비스테이지 \"LCK 구단 절반이 비스테이지 사용... 원활한 팬덤 비즈니스 지원할 수 있도록 기능 고도화 해나갈 것\""
 image: "/uploads/news/ko/23-hanwha-life-esports-launches-membership-platform.jpg"
+cover: "/uploads/news/ko/cover/23-hanwha-life-esports-launches-membership-platform.jpg"
+related: ["20-neyo-launches-fan-engagement-platform","21-tappytoon-webtoon-fandom-business","15-taeyang-opens-official-fan-community"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/hanwha-life-esports-launches-membership-platform-ko/"
 originalId: 695

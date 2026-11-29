@@ -4,6 +4,8 @@ date: "2023-12-15T00:00:00.000Z"
 category: "announcements"
 excerpt: "올인원 팬덤 솔루션 ‘비스테이지’를 통한 멤버십 플랫폼 구축, 멤버십 가입 회원들에게 여러 독점 혜택 제공 예정"
 image: "/uploads/news/ko/0-announcements-post-106.jpg"
+cover: "/uploads/news/ko/cover/0-announcements-post-106.jpg"
+related: ["5-announcements-post-104","5-bstage-owners-81","0-owner-stories-44"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-106-kr/"
 originalId: 494

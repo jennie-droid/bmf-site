@@ -4,6 +4,8 @@ date: "2026-01-28T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "- Fan-experience merchandise featuring volleyball legend Kim Yeon-koung and 14 volleyball players' special moments through AR technology - Exclusive launch of variety show IP-based AR merchandise... b.stage+ accelerates commerce strategy to expand fan experiences"
 image: "/uploads/news/28-bstageplus-launches-photocard-merchandise-for-mbcs-the-wonder-coach.jpg"
+cover: "/uploads/news/cover/28-bstageplus-launches-photocard-merchandise-for-mbcs-the-wonder-coach.jpg"
+related: ["17-bstageplus-taggrip-collaboration","25-launches-bstage-account-service","9-bstageplus-plusdeal-launch"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstageplus-launches-photocard-merchandise-for-mbcs-the-wonder-coach-en/"
 originalId: 915

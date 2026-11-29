@@ -4,6 +4,8 @@ date: "2022-06-22T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "“좋아하는 일을 하면 매일 휴가다.” 크리에이터야말로 이 문장에 가장 어울리는 사람일지도 모른다. 자유롭게 시간을 운용하고, 좋아하는 일로 수익을 내고, 자신을 지지하는 열렬한 팬을 얻은 사람. 성공한 크리에이터들은 마치 인생에 숨은 코드를 찾은 행운아처럼 보이기도 한다."
 image: "/uploads/news/ko/0-fandom-101-post-27.jpg"
+cover: "/uploads/news/ko/cover/0-fandom-101-post-27.jpg"
+related: ["0-fandom-101-post-33","0-fandom-101-post-28"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-101-post-27-kr/"
 originalId: 76

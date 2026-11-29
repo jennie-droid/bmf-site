@@ -5,7 +5,7 @@ sections:
   hero:
     breadcrumb: "Partners"
     title: "Our IP Network."
-    subtitle: "350+ global IPs and counting — K-POP, sports, anime, VTubers, actors, creators, and brands."
+    subtitle: "450+ global IPs and counting — K-POP, sports, anime, VTubers, actors, creators, and brands."
     image: "/uploads/sections/partners/hero.jpg"
   spotlight:
     kicker: "Spotlight"

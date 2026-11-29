@@ -4,6 +4,8 @@ date: "2025-05-19T00:00:00.000Z"
 category: "announcements"
 excerpt: "Influx of G-DRAGON and T1 fans accelerates platform growth with surge in visitors and paid users Non-entertainment IPs in sports and brands show increased potential for fandom-based commerce"
 image: "/uploads/news/19-bstage-expands-fandom-business-beyond-kpop.jpg"
+cover: "/uploads/news/cover/19-bstage-expands-fandom-business-beyond-kpop.jpg"
+related: ["14-mpmgmusic-touched-ydbb","14-kwonjinah-recruits-official-membership","6-strengthen-music-content-fandom-business"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-expands-fandom-business-beyond-kpop-en/"
 originalId: 774

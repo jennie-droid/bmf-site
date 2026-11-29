@@ -4,6 +4,8 @@ date: "2024-05-14T00:00:00.000Z"
 category: "announcements"
 excerpt: "b.stage rapidly expands its global client base, acquiring users in Korea, the U.S., Japan, and the U.K., and significantly increasing monthly active users (MAUs). With users spread across 224 countries and a 70% retention rate, b.stage demonstrates strong global loyalty and presence. b.stage reinfor"
 image: "/uploads/news/14-surpasses-1million-mau.jpg"
+cover: "/uploads/news/cover/14-surpasses-1million-mau.jpg"
+related: ["18-sparklabs-demoday-2024","9-achieves-iso27701-certification","2-spreads-global-fandom-business"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/surpasses-1million-mau-en/"
 originalId: 591

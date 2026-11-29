@@ -4,6 +4,8 @@ date: "2023-01-13T00:00:00.000Z"
 category: "fandom-trends"
 excerpt: "누군가 나를 든든하게 지켜주지 않는다면 독립을 준비해야 합니다. 크리에이터 이코노미의 주축인 크리에이터들도 마찬가지로, 자신만의 공간을 마련하는 게 중요해졌습니다."
 image: "/uploads/news/ko/0-fandom-trends-25.jpg"
+cover: "/uploads/news/ko/cover/0-fandom-trends-25.jpg"
+related: ["0-fandom-trends-24","0-fandom-trends-23","0-fandom-trends-22","0-fandom-trends-21","0-fandom-trends-20","0-fandom-trends-19","0-fandom-trends-18","0-fandom-trends-17","0-fandom-trends-16","0-fandom-trends-15","0-fandom-trends-14","0-fandom-trends-13","0-fandom-trends-12","0-fandom-trends-11","0-fandom-trends-10","0-fandom-trends-9","0-fandom-trends-8","0-fandom-trends-7","0-fandom-trends-6","0-fandom-trends-5","0-fandom-trends-4","0-fandom-trends-3","0-fandom-trends-2","0-fandom-trends-1"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-trends-25-kr/"
 originalId: 433

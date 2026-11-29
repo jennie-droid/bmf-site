@@ -4,6 +4,8 @@ date: "2025-06-13T00:00:00.000Z"
 category: "success-stories"
 excerpt: "뮤지컬 배우이자 트로트 가수로 활약 중인 에녹, 공식 팬 커뮤니티 오픈 비스테이지 최초 트로트 아티스트 사례… 팬덤 비즈니스 영역 확장"
 image: "/uploads/news/ko/13-enoch-official-fan-community.jpg"
+cover: "/uploads/news/ko/cover/13-enoch-official-fan-community.jpg"
+related: ["10-wish-launches-official-fan-platform","26-jeonsomi-official-fan-community","21-kai-official-fan-community-open"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/enoch-official-fan-community-ko/"
 originalId: 790

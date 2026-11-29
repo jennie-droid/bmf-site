@@ -4,6 +4,8 @@ date: "2023-08-24T00:00:00.000Z"
 category: "success-stories"
 excerpt: "AB6IX, 타 플랫폼 입점 보다 ‘우리만의 공간’ 비스테이지에서 글로벌 팬덤과 소통… 공식 홈페이지 및 팬카페 비스테이지로 통합 예정 이기영 비마이프렌즈 공동대표 “비스테이지로 팬덤 비즈니스에 필요한 기능 한 번에 제공… AB6IX 팬덤 소통 강화할 수 있는 서비스와 컨설팅 등 전폭 지원 예정”"
 image: "/uploads/news/ko/24-bstage-owners-92.jpg"
+cover: "/uploads/news/ko/cover/24-bstage-owners-92.jpg"
+related: ["9-announcements-post-91","27-bstage-owners-90","25-announcements-post-89"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-owners-92-kr/"
 originalId: 351

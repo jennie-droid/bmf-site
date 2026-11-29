@@ -4,6 +4,8 @@ date: "2022-01-17T00:00:00.000Z"
 category: "announcements"
 excerpt: "비스테이지(b.stage)에 구축한 크리에이터 플랫폼에서 NFT 기반의 디지털 리워드 발행… 수집, 보상, 획득, 교환하며 소통 활성화 그라운드X의 디지털 자산 지갑 ‘클립(Klip)’과 연동해 뛰어난 접근성과 사용성 제공"
 image: "/uploads/news/ko/0-announcement-post-18.jpg"
+cover: "/uploads/news/ko/cover/0-announcement-post-18.jpg"
+related: ["0-announcements-post-38","0-announcements-post-37","19-announcements-post-36"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcement-post-18-kr/"
 originalId: 51

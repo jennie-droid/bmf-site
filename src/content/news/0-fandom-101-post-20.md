@@ -4,6 +4,8 @@ date: "2022-03-07T00:00:00.000Z"
 category: "success-stories"
 excerpt: "팬덤 플랫폼 서비스 비스테이지(b.stage) 활용해 농심 레드포스만의 한정판 멤버십 서비스 구현"
 image: "/uploads/news/ko/0-fandom-101-post-20.jpg"
+cover: "/uploads/news/ko/cover/0-fandom-101-post-20.jpg"
+related: ["0-owner-stories-28","3-fandom-101-post-23","0-fandom-101-post-22"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-101-post-20-kr/"
 originalId: 54

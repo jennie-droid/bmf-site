@@ -4,6 +4,8 @@ date: "2024-02-22T00:00:00.000Z"
 category: "success-stories"
 excerpt: "비스테이지, ‘2024 팬덤 트렌드 리포트’ 공개… 데이터∙트렌드 등 다양한 팬덤 인사이트 담겨 전 세계 224개국 비스테이지 접속… 미국, 한국, 일본, 사우디, 멕시코 등 글로벌 사용자 확인 성공적인 팬덤 비즈니스 전개 위한 ‘글로벌’, ‘멤버십’, ‘브랜딩’, ‘리워드’, ‘팬참여’ 키워드 제시"
 image: "/uploads/news/ko/22-2024-fandom-trend-report.jpg"
+cover: "/uploads/news/ko/cover/22-2024-fandom-trend-report.jpg"
+related: ["20-2024-bstage-media-day","13-ab6ix-popup-store","6-announcements-post-114"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/2024-fandom-trend-report-kr/"
 originalId: 540

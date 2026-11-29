@@ -4,6 +4,8 @@ date: "2023-03-30T00:00:00.000Z"
 category: "announcements"
 excerpt: "비마이프렌즈, 라이브 스트리밍 전문팀 구성해 라이브 이벤트 기획·운영부터 이커머스, 독점 콘텐츠까지 고객사와 팬덤 위한 새로운 가치 제공 비마이프렌즈 “플링크는 글로벌 엔터테인먼트사 고객에게 새로운 가치를 제공하는 독보적인 신규 서비스··· 기술·서비스 지속 강화 예정”"
 image: "/uploads/news/ko/30-announcements-post-65.jpg"
+cover: "/uploads/news/ko/cover/30-announcements-post-65.jpg"
+related: ["8-announcements-post-60","15-announcements-post-54","0-announcements-post-45"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-65-kr/"
 originalId: 228

@@ -4,6 +4,8 @@ date: "2025-04-14T00:00:00.000Z"
 category: "success-stories"
 excerpt: "MPMG Music artists TOUCHED and YdBB launch official websites through b.stage b.stage officially enters the K-band fandom market, creating digital touchpoints for performance-centered bands"
 image: "/uploads/news/14-mpmgmusic-touched-ydbb.jpg"
+cover: "/uploads/news/cover/14-mpmgmusic-touched-ydbb.jpg"
+related: ["14-kwonjinah-recruits-official-membership","6-strengthen-music-content-fandom-business","4-gdragon-official-fan-community"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/mpmgmusic-touched-ydbb-en/"
 originalId: 756

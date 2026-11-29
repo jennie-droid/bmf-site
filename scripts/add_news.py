@@ -11,12 +11,19 @@ spec.json 형식 (영문 en 은 없어도 된다):
   "date": "2026-11-24",
   "category": "success-stories",
   "featured": false,
-  "ko": {"title": "...", "excerpt": "...", "body": "본문 마크다운 또는 .md 파일 경로", "image": "썸네일 이미지 경로"},
-  (body·image 의 상대 경로는 spec.json 이 있는 폴더 기준)
-  "en": {"title": "...", "excerpt": "...", "body": "...", "image": "..."}
+  "related": ["20-neyo-launches-fan-engagement-platform", "..."],
+  "ko": {"title": "...", "excerpt": "...", "body": "본문 마크다운 또는 .md 파일 경로",
+         "thumbnail": "뉴스룸 썸네일", "cover": "최상단 이미지", "og": "국문 OG 이미지"},
+  "en": {"title": "...", "excerpt": "...", "body": "...", "thumbnail": "...", "cover": "...", "og": "..."}
 }
+(body·이미지의 상대 경로는 spec.json 이 있는 폴더 기준. thumbnail 은 꼭 있어야 하고 cover·og 는 없어도 된다)
 
-- 이미지는 기존 기사와 같은 800x600(4:3) JPG 로 바꿔 국문은 public/uploads/news/ko/, 영문은 public/uploads/news/ 에 둔다.
+- 이미지 세 종류 (운영 사이트와 같은 구조):
+    thumbnail → image   목록 카드 썸네일, 가로 800px (운영 사이트 썸네일 800x631 과 같음)
+    cover     → cover   기사 상단 배너, 가로 1400px (없으면 썸네일을 쓴다)
+    og        → ogImage 링크 공유 이미지, 가로 1200px (없으면 썸네일을 쓴다)
+  국문은 public/uploads/news/ko/, 영문은 public/uploads/news/ 아래에 둔다.
+- related 는 연관 기사 파일 이름(확장자 없이) 최대 3개. 그 언어에 없는 기사는 빼고, 모자라면 화면에서 같은 분류 최신 기사로 채운다.
 - sourceUrl 은 쓰지 않는다. scripts/sync-news.mjs --prune 이 이 기사를 지우지 않게 하려는 것이다.
 - 이미 같은 slug 가 있으면 멈춘다. 고쳐 쓰려면 --update 를 붙인다.
 """
@@ -30,8 +37,8 @@ LANGS = {
 }
 CATEGORIES = ('announcements', 'success-stories', 'fandom-business', 'fandom-trends', 'bfriends')
 SLUG_RE = re.compile(r'^[a-z0-9]+(-[a-z0-9]+)*$')
-IMAGE_WIDTH = 800        # 기존 기사 썸네일(운영 사이트에서 가져온 것)과 같은 가로 800px, 4:3
-IMAGE_RATIO = 4 / 3
+# 이미지 종류: spec 이름 → (머리말 이름, 하위 폴더, 가로 px)
+IMAGES = {'thumbnail': ('image', '', 800), 'cover': ('cover', 'cover/', 1400), 'og': ('ogImage', 'og/', 1200)}
 
 
 def fail(msg):
@@ -46,23 +53,16 @@ def body_text(v, base):
     return v
 
 
-def make_image(src, dst):
-    """macOS sips 로 기존 기사와 같은 크기(800x600, 4:3)의 JPG 를 만든다."""
+def make_image(src, dst, width):
+    """macOS sips 로 JPG 를 만든다. 가로가 width 보다 크면 비율을 유지한 채 줄인다."""
     with tempfile.TemporaryDirectory() as tmp:
         jpg = os.path.join(tmp, 'x.jpg')
-        subprocess.run(['sips', '-s', 'format', 'jpeg', '-s', 'formatOptions', '85', src, '--out', jpg],
+        subprocess.run(['sips', '-s', 'format', 'jpeg', '-s', 'formatOptions', '80', src, '--out', jpg],
                        check=True, capture_output=True)
         w = int(re.search(r'pixelWidth: (\d+)', subprocess.run(['sips', '-g', 'pixelWidth', jpg],
                 capture_output=True, text=True).stdout).group(1))
-        h = int(re.search(r'pixelHeight: (\d+)', subprocess.run(['sips', '-g', 'pixelHeight', jpg],
-                capture_output=True, text=True).stdout).group(1))
-        # 4:3 이 아니면 가운데를 기준으로 잘라 4:3 으로 맞춘다
-        if abs(w / h - IMAGE_RATIO) > 0.02:
-            cw, ch = (round(h * IMAGE_RATIO), h) if w / h > IMAGE_RATIO else (w, round(w / IMAGE_RATIO))
-            subprocess.run(['sips', '--cropToHeightWidth', str(ch), str(cw), jpg], check=True, capture_output=True)
-            w, h = cw, ch
-        subprocess.run(['sips', '--resampleHeightWidth', str(round(IMAGE_WIDTH / IMAGE_RATIO)), str(IMAGE_WIDTH), jpg],
-                       check=True, capture_output=True)
+        if w > width:
+            subprocess.run(['sips', '--resampleWidth', str(width), jpg], check=True, capture_output=True)
         os.makedirs(os.path.dirname(dst), exist_ok=True)
         with open(jpg, 'rb') as a, open(dst, 'wb') as b:
             b.write(a.read())
@@ -73,7 +73,7 @@ def frontmatter(d):
     for k, v in d.items():
         if v is None:
             continue
-        lines.append(f'{k}: {json.dumps(v, ensure_ascii=False) if isinstance(v, str) else str(v).lower()}')
+        lines.append(f'{k}: {json.dumps(v, ensure_ascii=False) if isinstance(v, (str, list)) else str(v).lower()}')
     lines.append('---')
     return '\n'.join(lines)
 
@@ -100,36 +100,53 @@ def add(spec_path, apply, update):
         a = spec.get(lang)
         if not a:
             continue
-        for k in ('title', 'excerpt', 'body', 'image'):
+        if a.get('image') and not a.get('thumbnail'):
+            a['thumbnail'] = a['image']          # 예전 spec 이름
+        for k in ('title', 'excerpt', 'body', 'thumbnail'):
             if not a.get(k):
                 fail(f'{lang}.{k} 가 비어 있다')
         body = body_text(a['body'], base).strip()
-        image = os.path.join(base, a['image'])
         if len(a['excerpt']) > 300:
             fail(f'{lang}.excerpt 는 300자 이하 (지금 {len(a["excerpt"])}자)')
         if re.search(r'^#\s*#\s*#', body, re.M) or '추가 제목' in body:
             fail(f'{lang}.body 에 보도자료 꼬리(# # #, 추가 제목)가 남아 있다')
-        if not os.path.exists(image):
-            fail(f'{lang}.image 파일이 없다: {image}')
         md = os.path.join(ROOT, cdir, slug + '.md')
         if os.path.exists(md) and not update:
             fail(f'이미 있는 기사다: {cdir}/{slug}.md (고쳐 쓰려면 --update)')
-        img_rel = f'{iurl}/{slug}.jpg'
+        images, fields = [], {}
+        for key, (field, sub, width) in IMAGES.items():
+            if not a.get(key):
+                continue
+            src = os.path.join(base, a[key])
+            if not os.path.exists(src):
+                fail(f'{lang}.{key} 파일이 없다: {src}')
+            rel = f'{iurl}/{sub}{slug}.jpg'
+            images.append((src, os.path.join(ROOT, idir, sub + slug + '.jpg'), width))
+            fields[field] = rel
+        have = {f[:-3] for f in os.listdir(os.path.join(ROOT, cdir)) if f.endswith('.md')}
+        related = [r for r in spec.get('related', []) if r in have and r != slug][:3]
+        missing = [r for r in spec.get('related', []) if r not in have]
+        if missing and lang == 'ko':
+            fail(f'related 에 없는 기사가 있다: {", ".join(missing)}')
         text = frontmatter({
             'title': a['title'].strip(),
             'date': f'{d.isoformat()}T00:00:00.000Z',
             'category': cat,
             'excerpt': re.sub(r'\s+', ' ', a['excerpt']).strip(),
-            'image': img_rel,
+            **fields,
+            'related': related or None,
             'featured': bool(spec.get('featured', False)),
         }) + '\n\n' + body + '\n'
-        plan.append((lang, md, text, image, os.path.join(ROOT, idir, slug + '.jpg'), img_rel))
+        plan.append((lang, md, text, images, fields))
 
-    for lang, md, text, src, dst, img_rel in plan:
-        print(f'[{lang}] {os.path.relpath(md, ROOT)}  ·  이미지 {img_rel}')
+    for lang, md, text, images, fields in plan:
+        print(f'[{lang}] {os.path.relpath(md, ROOT)}')
         print('     ' + text.split('\n')[1][:90])
+        for field, rel in fields.items():
+            print(f'     {field}: {rel}')
         if apply:
-            make_image(src, dst)
+            for src, dst, width in images:
+                make_image(src, dst, width)
             open(md, 'w', encoding='utf-8').write(text)
     langs = [p[0] for p in plan]
     print(f'주소: /newsroom/{slug}' + (f'  ·  /en/newsroom/{slug}' if 'en' in langs else '  (영문 없음)'))
@@ -155,9 +172,16 @@ def check():
             c = re.search(r'^category:\s*"?([^"\n]+)', head, re.M)
             if c and c.group(1) not in CATEGORIES:
                 problems.append(f'{cdir}/{fn}: 분류 "{c.group(1)}" 는 쓰지 않는 값')
-            im = re.search(r'^image:\s*"([^"]+)"', head, re.M)
-            if im and not os.path.exists(os.path.join(ROOT, 'public', im.group(1).lstrip('/'))):
-                problems.append(f'{cdir}/{fn}: 이미지 없음 {im.group(1)}')
+            for field in ('image', 'cover', 'ogImage'):
+                im = re.search(rf'^{field}:\s*"([^"]+)"', head, re.M)
+                if im and not os.path.exists(os.path.join(ROOT, 'public', im.group(1).lstrip('/'))):
+                    problems.append(f'{cdir}/{fn}: {field} 이미지 없음 {im.group(1)}')
+            rel = re.search(r'^related:\s*(\[.*\])', head, re.M)
+            if rel:
+                ids = {f[:-3] for f in os.listdir(os.path.join(ROOT, cdir)) if f.endswith('.md')}
+                for r in json.loads(rel.group(1)):
+                    if r not in ids:
+                        problems.append(f'{cdir}/{fn}: 연관 기사 없음 {r}')
     print(f'기사 {count}건 점검, 문제 {len(problems)}건')
     for p in problems:
         print(' -', p)

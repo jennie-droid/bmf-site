@@ -4,6 +4,8 @@ date: "2023-11-29T00:00:00.000Z"
 category: "success-stories"
 excerpt: "#Chung Ha Marks Comeback With New Fandom Hub, Going solo! b.stage is rooting for you! #Rocky, Connect with your favorite idols using b.stage POP! #NTX"
 image: "/uploads/news/29-bstage-owners-103.jpg"
+cover: "/uploads/news/cover/29-bstage-owners-103.jpg"
+related: ["25-bstage-owners-100","26-bstage-owners-97","31-bstage-owners-94"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-owners-103-en/"
 originalId: 480

@@ -4,6 +4,8 @@ date: "2022-08-24T00:00:00.000Z"
 category: "bfriends"
 excerpt: "비마이프렌즈 서우석 공동대표, 마케터를 위한 크리에이터 이코노미와 팬덤 생태계 변화의 이해를 위한 통찰력 제공 팬덤 비즈니스∙팬덤 매니지먼트 경험을 토대로 웹3.0 시대의 플랫폼을 직접 소유하는 것의 가치, 마케터와 크리에이터를 위한 새로운 크리에이터 이코노미 방향과 관점을 제시"
 image: "/uploads/news/ko/0-bfriends-post-32.jpg"
+cover: "/uploads/news/ko/cover/0-bfriends-post-32.jpg"
+related: ["8-bfriends-post-31","0-bfriends-post-29","0-announcements-post-25"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bfriends-post-32-kr/"
 originalId: 90

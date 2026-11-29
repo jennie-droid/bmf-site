@@ -4,6 +4,8 @@ date: "2026-04-17T00:00:00.000Z"
 category: "announcements"
 excerpt: "K-POP·e스포츠·축구 넘어 골프까지… 스포츠 팬덤 비즈니스 포트폴리오 강화 '스포츠 인플루언서' 골프 프로-팬 잇는 전용 인프라 제공… 소통 및 수익 모델 다각화 김동휘, 이미지, 임민국 등 스타 골프 프로 대거 참여… 라운딩·레슨 등 차별화된 팬 경험 예고"
 image: "/uploads/news/ko/17-signs-mou-with-pro-golfer-kim-hyung-sung-to-enter-golf-fandom-business.jpg"
+cover: "/uploads/news/ko/cover/17-signs-mou-with-pro-golfer-kim-hyung-sung-to-enter-golf-fandom-business.jpg"
+related: ["26-bemyfriends-at-international-live-music-conference","28-bstageplus-launches-photocard-merchandise-for-mbcs-the-wonder-coach","19-geng-launches-membership-platform-with-bstage"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/signs-mou-with-pro-golfer-kim-hyung-sung-to-enter-golf-fandom-business-ko/"
 originalId: 948

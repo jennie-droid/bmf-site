@@ -14,16 +14,13 @@ sections:
   ipwall:
     kicker: "Our IPs"
     title: "Everyone is a fan of something."
-    ctaLabel: "350+ Global IPs →"
+    ctaLabel: "450+ Global IPs →"
   numbers:
     kicker: "Who we are"
     title: "Where fans are, business follows."
   brands:
     kicker: "Brand Architecture"
     title: "We build the business ecosystem for IP growth."
-  cases:
-    kicker: "Success Stories"
-    title: "Real results, made with Fandom Business 360."
   newsroom:
     kicker: "Newsroom"
     title: "Latest News"

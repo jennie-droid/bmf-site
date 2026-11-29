@@ -4,6 +4,8 @@ date: "2023-07-19T00:00:00.000Z"
 category: "announcements"
 excerpt: "The strategic partnership will allow bemyfriends to provide clients with all-in-one logistics services, including North American fulfilment and worldwide LMD. \"We will do our best to provide stable logistics services to our customers together with Hanjin so that various clients can grow together wit"
 image: "/uploads/news/19-announcements-post-88.jpg"
+cover: "/uploads/news/cover/19-announcements-post-88.jpg"
+related: ["18-announcements-post-87","14-announcements-post-71","8-announcements-post-60"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-88-en/"
 originalId: 331

@@ -4,6 +4,8 @@ date: "2023-02-24T00:00:00.000Z"
 category: "fandom-trends"
 excerpt: "2차 콘텐츠 생산과 더불어 후원을 아끼지 않으며 게임을 e스포츠의 격으로 올려준 팬덤! e스포츠 업계의 팬덤 비즈니스가 더욱 더 고도화되길 바라며 이번 주 뉴스 큐레이션 준비했습니다."
 image: "/uploads/news/ko/0-fandom-trends-31.jpg"
+cover: "/uploads/news/ko/cover/0-fandom-trends-31.jpg"
+related: ["0-fandom-trends-30","0-fandom-trends-29","0-fandom-trends-28","0-fandom-trends-27","0-fandom-trends-26","0-fandom-trends-25","0-fandom-trends-24","0-fandom-trends-23","0-fandom-trends-22","0-fandom-trends-21","0-fandom-trends-20","0-fandom-trends-19","0-fandom-trends-18","0-fandom-trends-17","0-fandom-trends-16","0-fandom-trends-15","0-fandom-trends-14","0-fandom-trends-13","0-fandom-trends-12","0-fandom-trends-11","0-fandom-trends-10","0-fandom-trends-9","0-fandom-trends-8","0-fandom-trends-7","0-fandom-trends-6","0-fandom-trends-5","0-fandom-trends-4","0-fandom-trends-3","0-fandom-trends-2","0-fandom-trends-1"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-trends-31-kr/"
 originalId: 439

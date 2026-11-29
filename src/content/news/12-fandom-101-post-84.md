@@ -4,6 +4,8 @@ date: "2023-06-12T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "최근 번아웃으로 활동을 쉬어가겠다는 프로 크리에이터들의 선언이 심심찮게 들린다. 구독자를 다수 보유하고 있는 크리에이터가, 자체 플랫폼을 통해 커뮤니티를 구축했다는 소식도 빈번하게 접하게 된다. 대형 플랫폼에서 이미 많은 구독자를 보유하고, 거대한 수익까지 창출한 크리에이터들이 왜 활동을 중단하는 걸까? 그리고 다른 대안을 찾고 있는 이유는 무엇일까?"
 image: "/uploads/news/ko/12-fandom-101-post-84.jpg"
+cover: "/uploads/news/ko/cover/12-fandom-101-post-84.jpg"
+related: ["8-fandom-101-post-83","19-bstage-post-30","0-fandom-101-post-27"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-101-post-84-kr/"
 originalId: 311

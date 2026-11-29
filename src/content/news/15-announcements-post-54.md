@@ -4,6 +4,8 @@ date: "2023-02-15T00:00:00.000Z"
 category: "announcements"
 excerpt: "비마이프렌즈, K-POP 아티스트, e스포츠 구단, 크리에이터 등 다양한 비스테이지 오너를 위한 ‘글로벌 라이브 스트리밍’ 기능 제공 실시간 채팅으로 자유로운 글로벌 팬 소통 및 비스테이지 오너에게 귀속되는 라이브 스트리밍 데이터가 강점 비스테이지에 서베이, 커뮤니티, 라이브 스트리밍 외 팬 참여를 높일 수 있는 다양한 추가 기능 지속적으로 업데이트할 예정"
 image: "/uploads/news/ko/15-announcements-post-54.jpg"
+cover: "/uploads/news/ko/cover/15-announcements-post-54.jpg"
+related: ["13-fandom-101-post-53","0-bstage-post-46","0-announcements-post-45"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-54-kr/"
 originalId: 189

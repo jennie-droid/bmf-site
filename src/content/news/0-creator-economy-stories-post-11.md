@@ -4,6 +4,8 @@ date: "2021-11-29T00:00:00.000Z"
 category: "success-stories"
 excerpt: "글로벌 팬덤 비즈니스 전문 스타트업 비마이프렌즈는 크리에이터가 직접 소유하고 팬들과 소통, 서비스 운영, 그리고 수익창출이 한곳에서 모두 가능하게 설계된 신개념 팬덤 플랫폼 구축 소프트웨어 서비스 비스테이지 (b.stage)의 1차 베타를 오늘 공개하고 원활한 서비스 런칭을 위해 공식 베타테스터들을 모집한다고 밝혔다."
 image: "/uploads/news/ko/0-creator-economy-stories-post-11.jpg"
+cover: "/uploads/news/ko/cover/0-creator-economy-stories-post-11.jpg"
+related: ["0-owner-stories-28","3-fandom-101-post-23","0-fandom-101-post-22"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/creator-economy-stories-post-11-kr/"
 originalId: 40

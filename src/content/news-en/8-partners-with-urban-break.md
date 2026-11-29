@@ -4,6 +4,8 @@ date: "2025-07-08T00:00:00.000Z"
 category: "success-stories"
 excerpt: "b.stage+ strengthens K-Culture lifestyle content curation for global fans Beyond traditional art fair format to become a 'hip art playground'... expansion into fan-centered lifestyle platform"
 image: "/uploads/news/8-partners-with-urban-break.jpg"
+cover: "/uploads/news/cover/8-partners-with-urban-break.jpg"
+related: ["23-launches-global-fan-commerce-shop-for-kream","18-launches-yoon-eun-hye-official-fan-community","13-enoch-official-fan-community"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/partners-with-urban-break-en/"
 originalId: 806

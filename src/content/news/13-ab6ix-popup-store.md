@@ -4,6 +4,8 @@ date: "2024-02-13T00:00:00.000Z"
 category: "success-stories"
 excerpt: "비스테이지, AB6IX 팝업 스토어 기획부터 운영, 굿즈 개발 및 판매까지 총괄 운영 오는 17일, 일본 도쿄 마루이 백화점에서도 팝업 스토어 오픈 확정 비스테이지 “IP 사업팀, IP 및 팬덤 비즈니스 전문가로 구성돼 온∙오프라인 어디에서나 고객사의 성공적인 팬덤 비즈니스 지원”"
 image: "/uploads/news/ko/13-ab6ix-popup-store.jpg"
+cover: "/uploads/news/ko/cover/13-ab6ix-popup-store.jpg"
+related: ["16-announcements-post-109","3-announcements-post-108","24-bstage-owners-92"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/ab6ix-popup-store-kr/"
 originalId: 531

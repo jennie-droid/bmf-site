@@ -4,6 +4,8 @@ date: "2025-12-16T00:00:00.000Z"
 category: "success-stories"
 excerpt: "그래미 후보부터 일본 신인까지 글로벌 아티스트 연이어 합류… ‘슈퍼팬 비즈니스’ 파트너로 존재감 확대 미국·일본·아시아 주요 시장 동시 공략, 12월 한 달간 글로벌 아티스트 입점 가속화 멤버십·실시간 소통·커머스 연결하는 ‘팬덤 비즈니스 360’으로 글로벌 확장 기반 강화"
 image: "/uploads/news/ko/16-expands-as-global-superfan-business-partner.jpg"
+cover: "/uploads/news/ko/cover/16-expands-as-global-superfan-business-partner.jpg"
+related: ["4-kpop-demon-hunters-official-bstage-pop-up-opens-in-seoul","28-bemyfriends-dreamus-acquisition","19-bstage-5million-total-users"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/expands-as-global-superfan-business-partner-ko/"
 originalId: 901

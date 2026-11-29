@@ -4,6 +4,8 @@ date: "2023-12-05T00:00:00.000Z"
 category: "announcements"
 excerpt: "After securing the ISO 27001 certification in April, bemyfriends has now achieved the ISMS-P certification, reinforcing the company's advanced capabilities in global information security management. From the initial stages of developing b.stage, the all-in-one fandom solution, bemyfriends has been d"
 image: "/uploads/news/5-announcements-post-104.jpg"
+cover: "/uploads/news/cover/5-announcements-post-104.jpg"
+related: ["31-announcements-post-101","16-announcements-post-98","14-announcements-post-71"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-104-en/"
 originalId: 484
