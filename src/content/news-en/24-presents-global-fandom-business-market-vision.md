@@ -1,7 +1,7 @@
 ---
 title: "b.stage Presents Global Fandom Business Market Vision at U.S. K-Culture & Tech Festival"
-date: 2025-02-23T15:00:00.000Z
-category: "product"
+date: "2025-02-24T00:00:00.000Z"
+category: "fandom-business"
 excerpt: "■ b.stage: The only global company capable of executing 360-degree fandom business! ■ Plans to further evolve and develop fandom business model through active utilization of AI technology, including the introduction of AI fandom agents"
 image: "/uploads/news/24-presents-global-fandom-business-market-vision.jpg"
 featured: false

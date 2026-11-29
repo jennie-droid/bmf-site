@@ -1,7 +1,7 @@
 ---
 title: "Fortena Expands Fandom To 30+ Countries Globally  with High Fandom Loyalty on b.stage"
-date: 2024-03-19T15:00:00.000Z
-category: "ma"
+date: "2024-03-20T00:00:00.000Z"
+category: "success-stories"
 excerpt: "The crossover quartet Fortena has been using b.stage to actively engage with fans ever since their formation in June last year. Leveraging the real-time communication feature b.stage POP, Fortena has achieved a 320% increase in fan sign-ups compared to the time before introducing the tool."
 image: "/uploads/news/20-success-stories-fortena-pop.jpg"
 featured: false

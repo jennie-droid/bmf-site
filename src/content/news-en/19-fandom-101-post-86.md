@@ -1,7 +1,7 @@
 ---
 title: "News Media Seek Direct Relationships with Readers"
-date: 2023-06-18T15:00:00.000Z
-category: "product"
+date: "2023-06-19T00:00:00.000Z"
+category: "fandom-business"
 excerpt: "As the Internet and its platforms continue to evolve, so does the environment for publishing and consuming information. As a result, media organizations face inevitable concerns about their identity and revenue structure. It is now more crucial than ever to forge a path toward a sustainable and thri"
 image: "/uploads/news/19-fandom-101-post-86.jpg"
 featured: false

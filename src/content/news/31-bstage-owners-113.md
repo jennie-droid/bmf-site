@@ -1,30 +1,31 @@
 ---
-title: "UKISS, Daniel Choi, MCND - b.stage Owners’ News"
-date: 2024-01-30T15:00:00.000Z
-category: "ma"
-excerpt: "KissMes from all over the world gather on b.stage on #UKISS’s 15th anniversary, Buzzworthy drama “Mask Girl” has a special assistant on b.stage! #DanielChoi, Join the GEM global membership on b.stage #MCND"
-image: "/uploads/news/31-bstage-owners-113.jpg"
+title: "유키스, 최다니엘, MCND - 비스테이지 오너 소식"
+date: "2024-01-31T00:00:00.000Z"
+category: "success-stories"
+excerpt: "#유키스(UKISS) 15주년, 글로벌 키스미 '비스테이지'로 모여라!, 2023 화제의 드라마 '마스크걸' 특급 조력자가 비스테이지에! #최다니엘, 비스테이지로 글로벌 멤버십 GEM과 함께! #MCND"
+image: "/uploads/news/ko/31-bstage-owners-113.jpg"
 featured: false
-sourceUrl: "https://bemyfriends.com/article/bstage-owners-113-ko/"
-originalId: 522
+sourceUrl: "https://bemyfriends.com/article/bstage-owners-113-kr/"
+originalId: 521
 ---
 
-Heading into 2024, a wide range of K-Pop artists and actors are turning to b.stage to strengthen communication with their fans and build global fandom hubs.  
-**KissMes from all over the world gather on b.stage on #UKISS’s 15th anniversary ([ukiss.bstage.in](http://ukiss.bstage.in))**  
-UKISS, one of the defining second-generation boy groups of the late 2000s, is marking their 15th anniversary with a new official website powered by b.stage ([ukiss.bstage.in](http://ukiss.bstage.in)). After having delighted fans with their mini-album "PLAY LIST" last year, UKISS members are reconnecting with their fandom "KissMe" for the first time in five and a half years. Leveraging the b.stage Star Story feature, members Soohyun, Hoon, Kiseop, Alexander, and Eli are able to engage with fans on a more intimate level by sharing glimpses from their daily lives.  
+2024년 새해에도 다양한 K-POP 아티스트, 배우가 ‘비스테이지(b.stage)’를 통해 팬덤 소통 강화와 글로벌 팬덤 허브 구축에 나서고 있다.  
+  
+**#유키스(UKISS) 15주년, 글로벌 키스미 '비스테이지'로 모여라! ([ukiss.bstage.in](http://ukiss.bstage.in))**  
+2000년대 후반을 장식한 2세대 대표 보이 그룹 '유키스'가 15주년을 맞아 비스테이지 공식 홈페이지([ukiss.bstage.in](http://ukiss.bstage.in))를 오픈했다. 지난해 미니앨범 '플레이리스트(PLAY LIST)'로 팬들과 만난 유키스는 팬덤 '키스미'들과 5년 6개월만에 다시 한 곳에 모여 활발한 소통을 이어가고 있다. 유키스 멤버 수현, 훈, 기섭, 알렉산더, 일라이는 비스테이지의 '스타 스토리' 기능을 활용해 일상을 공유하며 팬들과 친밀하게 소통하고 있다.   
 ![](https://bmf-web-cdn.astage.in/20240130/2c1b4303-4813-4bbb-ad1e-83a66fd62441)  
-In addition to communication, UKISS is using their b.stage to share a wide range of content for global fans. This includes official music videos such as the title track of their 15th anniversary project album, "The Wonderful Escape" and leader Soohyun's first solo track, "The Soju Fairy.” Fans can also enjoy behind-the-scenes videos, vlogs, and exclusive photos of member Kiseop.  
+이외에도 유키스 비스테이지에는 15주년 프로젝트 앨범의 타이틀곡 '갈래!', 리더 수현의 첫 솔로 타이틀곡 '소주의 요정' 등의 뮤직비디오 공식 콘텐츠 부터 비하인드 영상, 브이로그 영상, 기섭의 스페셜 포토 등 글로벌 키스미를 위한 다채로운 콘텐츠가 업로드 되고 있다.   
   
-**Buzzworthy drama “Mask Girl” has a special assistant on b.stage! #DanielChoi ([choidaniel.bstage.in](http://choidaniel.bstage.in))**  
-Actor Daniel Choi, who just launched his own Star Road Company, has opened an official fan communication channel with b.stage ([choidaniel.bstage.in](http://choidaniel.bstage.in)). Choi has built a solid fandom from his time on the sitcom "High Kick Through the Roof" to the drama "Mask Girl"in 2023. By opening his very own b.stage, he is taking a personal approach to connect and give back to his fans from all over the world who've supported him on his journey.  
+**2023 화제의 드라마 '마스크걸' 특급 조력자가 비스테이지에! #최다니엘 ([choidaniel.bstage.in](http://choidaniel.bstage.in))**  
+최근 '스타로드컴퍼니'를 설립하고 새로운 시작을 예고한 배우 최다니엘이 비스테이지로 글로벌 팬덤과의 공식 소통 창구([choidaniel.bstage.in](http://choidaniel.bstage.in))를 오픈했다. 최다니엘은 시트콤 <지붕 뚫고 하이킥>부터, 2023년 화제의 드라마 '마스크걸'에서도 존재감을 드러내며 탄탄한 팬덤을 보유하고 있다. 그동안 한결 같은 사랑을 보내준 팬들에게 보답하기 위해 직접 소통에 나선 것이다.    
 ![](https://bmf-web-cdn.astage.in/20240130/953fa3e8-f046-4452-823d-1d952b1034ba)  
-On January 8, the b.stage launch day, Choi embraced his new platform with enthusiasm. Through b.stage's "Star Story," he welcomed fans with a message: "Hello, welcome ~ let's start talking about anything!" Choi showed his dedication by responding to nearly 100 fan comments with encouraging words like "Always fighting!" and "Thank you! Come back often!" By actively engaging in conversations, he showcases his genuine commitment to interacting with fans.  
+지난 1월 8일 비스테이지 오픈 당일, 최다니엘은 비스테이지 '스타 스토리'를 통해 “안녕! 어서와 ~ 우리 아무 얘기나 시작하자구!”라며 팬들과 활발한 소통을 예고했다. 최다니엘은 100개에 달하는 팬들의 댓글에 “항상 파이팅!”, “고마워! 자주 놀러와!”며 직접 댓글을 달아주며 적극 소통하고 있다.  
   
-**Join the GEM global membership on b.stage #MCND ([mcnd.bstage.in](http://mcnd.bstage.in))**  
-The K-Pop group MCND opened their official platform ([mcnd.bstage.in](http://mcnd.bstage.in)) in October last year. Coinciding with their platform launch, the group also started recruiting members for their global fan club, GEM. By actively leveraging b.stage’s features for fan communication, the group has established itself as a globally trending idol group.  
+**비스테이지로 글로벌 멤버십 GEM과 함께! #MCND ([mcnd.bstage.in](http://mcnd.bstage.in))**  
+지난해 10월 오피셜 플랫폼([mcnd.bstage.in](http://mcnd.bstage.in))을 오픈하고, 공식 글로벌 팬클럽 'GEM(젬)'을 성공적으로 모집한 그룹 'MCND'가 비스테이지의 다양한 기능을 팬덤 소통에 적극 활용하며 글로벌 대세 아이돌로 자리매김했다.  
   
-On January 7 and 14, MCND held the “2024 MCND FANMEETING IN JAPAN ODD-VENTURE” in Osaka and Tokyo, Japan. They met with their global fandom and gave special photo cards to the GEM fans who visited the fan meeting. The photo card giveaway event was conducted conveniently and quickly by using the “Onsite Pickup” feature on b.stage.  
+MCND는 지난 7일과 14일 일본 오사카와 도쿄에서 '2024 MCND FANMEETING IN JAPAN ODD-VENTURE'를 개최해 글로벌 팬덤과 만나며, 팬미팅 현장에 방문한 글로벌 GEM 팬덤에 스페셜 포토카드를 증정하기도 했다. 해당 포토카드 증정 이벤트는 비스테이지의 ‘현장수령’ 기능을 이용해 팬미팅 현장에서 수령 알림 안내에 따라 편리하고 빠르게 진행됐다.   
 ![](https://bmf-web-cdn.astage.in/20240130/fdb4306a-d0b9-432b-a184-30d45a4f4303)  
-All fans who signed up for MCND's official platform during the European tour "ODD-VENTURE TOUR 2024" received digital rewards of unreleased four-cut photos of MCND members. The tour was held in seven countries, including Greece, Hungary, France, England, Germany, Poland, and Turkey.  
+MCND는 그리스 아테네를 시작으로 헝가리 부다페스트, 프랑스 파리와 리옹, 영국 런던, 독일 베를린, 폴란드 바르샤바, 튀르키예 이스탄불까지 총 7개국에서 열린 유럽 투어 'ODD-VENTURE TOUR 2024' 현장에서 MCND의 오피셜 플랫폼에 가입한 모든 팬들에게 MCND 멤버들의 미공개 네컷포토 디지털 리워드를 증정했다.  
   
-b.stage is rapidly becoming a key player in helping artists, from K-POP stars to actors, reach global audiences with its fandom business solutions. #Niel of TEEN TOP, following his third solo single "PARTING EMOTION," has launched his own platform ([niel.bstage.in](http://niel.bstage.in)) to engage with global fans. Likewise, #Gyubin, a rising 17-year-old singer captivating K-POP fans worldwide, is also expanding her global reach through b.stage ([gyubin.bstage.in](http://gyubin.bstage.in)).
+한편, 비스테이지는 팬덤 비즈니스 솔루션으로 K-POP 부터 배우까지 아티스트의 글로벌 진출 교두보 역할을 강화하고 있다. 최근 세 번째 솔로 싱글 앨범 '파팅 이모션(PARTING EMOTION)'을 발매하고 활발히 활동 중인 그룹 틴탑의 #니엘도 비스테이지를 통해 공식 팬덤 플랫폼([niel.bstage.in](http://niel.bstage.in))을 오픈하고 글로벌 팬덤과 활발히 소통하고 있으며, 글로벌 K-POP 팬들의 주목을 받고 있는 '17세 소녀가수' #규빈도 비스테이지([gyubin.bstage.in](http://gyubin.bstage.in))로 글로벌 팬덤을 구축해 나가고 있다.

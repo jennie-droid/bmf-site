@@ -1,7 +1,7 @@
 ---
 title: "bemyfriends Signs MOU with Pro Golfer Kim Hyung-sung to Enter Golf Fandom Business"
-date: 2026-04-16T15:00:00.000Z
-category: "product"
+date: "2026-04-17T00:00:00.000Z"
+category: "announcements"
 excerpt: "Expanding sports fandom business portfolio from K-POP, esports, and football to golf Providing dedicated infrastructure connecting golf pros—now emerging as \"sports influencers\"—with fans, diversifying communication and revenue models Star pros including Kim Dong-hwi, Lee Mi-ji, and Lim Min-guk to j"
 image: "/uploads/news/17-signs-mou-with-pro-golfer-kim-hyung-sung-to-enter-golf-fandom-business.jpg"
 featured: false

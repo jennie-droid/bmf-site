@@ -1,7 +1,7 @@
 ---
 title: "<KPop Demon Hunters> One Year Anniversary Official Pop-Up Opens in Seoul, With Planned Visits Across Nine Asian Cities"
-date: 2026-05-20T15:00:00.000Z
-category: "partnership"
+date: "2026-05-21T00:00:00.000Z"
+category: "success-stories"
 excerpt: "bemyfriends Launches Pop-Up at The Hyundai Seoul, Delivering an Integrated Fan Experience Across Products, Space, and Operations 59 new merchandise items unveiled, including the official HUNTR/X plush, with an expanded kids and family-targeted lineup Strong early interest as advance reservations fil"
 image: "/uploads/news/0-kpop-demon-hunters-one-year-anniversary-official-pop-up-opens.jpg"
 featured: false

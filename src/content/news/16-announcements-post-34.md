@@ -1,26 +1,37 @@
 ---
-title: "bemyfriends and Dreamus Company to Strengthen Strategic Partnership with b.stage-Powered Platform for New Web Show"
-date: 2023-01-15T15:00:00.000Z
-category: "product"
-excerpt: "bemyfriends has partnered with Dreamus company to expand their content-based global fandom businesses, following Dreamus Company’s investment and the signing of an MOU.  In addition to linking services between b.stage and FLO, the partners will strengthen their strategic collaboration by creating a "
-image: "/uploads/news/16-announcements-post-34.jpg"
+title: "CJ올리브네트웍스, 비마이프렌즈와  크리에이터 이코노미 생태계 확장에 나선다"
+date: "2022-09-14T00:00:00.000Z"
+category: "announcements"
+excerpt: "CJ올리브네트웍스의 라이브스트리밍 플랫폼을 비스테이지에 적용, 팬덤 솔루션 다양화 기대 온라인 결제 서비스, CX, 통합마케팅, NFT∙AI기반 솔루션 공동 개발 등 협력 예정"
+image: "/uploads/news/ko/16-announcements-post-34.jpg"
 featured: false
-sourceUrl: "https://bemyfriends.com/article/announcements-post-34-ko/"
-originalId: 116
+sourceUrl: "https://bemyfriends.com/article/announcements-post-34-kr/"
+originalId: 93
 ---
 
-*   **bemyfriends has partnered with Dreamus company to expand their content-based global fandom businesses, following Dreamus Company’s investment and the signing of an MOU.**
-*   **In addition to linking services between b.stage and FLO, the partners will strengthen their strategic collaboration by creating a b.stage-powered platform for the web show, “WET!”.**
+*   **CJ올리브네트웍스의 라이브스트리밍 플랫폼을 비스테이지에 적용, 팬덤 솔루션 다양화 기대** 
+*   **온라인 결제 서비스, CX, 통합마케팅, NFT∙AI기반 솔루션 공동 개발 등 협력 예정**
 
-**![](https://bmf-web-cdn.static.astage.in/20230123/c7df23e1-eed9-44bf-bbb6-3590a6d1f7e9)****SEOUL, Korea – January 16, 2023** – Global fandom business startup bemyfriends has announced the expansion of its strategic partnership with Dreamus Company, which will strengthen the companies’ fandom businesses. The collaboration will see bemyfriends provide a b.stage-powered platform that will serve as the official website of Dreamus Company's self-produced web entertainment show, “World EDM Trend!” (hereinafter referred to as WET!).  
+![bmf\_cjolivenetworks\_revise](https://bmf-web-cdn.static.astage.in/20221229/3fa902ee-1dfa-4a58-a68b-b151f6f25e19)
+
+CJ올리브네트웍스(대표이사 차인혁)가 글로벌 팬덤 비즈니스 전문 스타트업 비마이프렌즈(공동대표 이기영, 서우석)와 함께 크리에이터 이코노미 생태계 확장에 나선다.  
   
-In November 2021, Dreamus Company invested in bemyfriends and signed a memorandum of understanding (MOU) to collaborate closely with the company. Since then, the two companies have continued to strengthen cooperation on technology and services with the goal of advancing the global fandom business. Recently, the companies linked bemyfriends' web-based SaaS solution, b.stage, with Dreamus Company’s open audio platform, FLO, to offer users a richer fan experience.  
+크리에이터 이코노미란 창작자, 개발자, 작가 등 콘텐츠를 생산하는 크리에이터들이 온라인 및 모바일 플랫폼에서 자신의 콘텐츠를 활용해 수익을 올리는 산업으로 시장 규모와 영향력이 빠르게 성장하고 있다.  
   
-WET!, Dreamus Company’s web-based EDM competition show streaming on Wavve, Channel S, and A .tv in Korea, is set to debut at 22:30 PM (KST) on January 11, 2023. It features top Korean DJs and labels going head-to-head. The show’s official website (www.wet22.com) will include content for viewers and EDM fans. As part of the companies’ strategic collaboration, bemyfriends is developing additional functions for the website that will streamline its fan management and business operations.  
+비마이프렌즈는 K팝, 글로벌 브랜드, 콘텐츠 IP 등 다양한 분야에서 팬덤 비즈니스를 성공적으로 이끈 경험을 바탕으로 설립된 국내 최초 글로벌 팬덤 비즈니스 전문 스타트업이다. 현재 크리에이터가 오너십 기반 직접 수익창출과 팬 소통을 할 수 있게 돕는 신개념 비스포크 플랫폼 빌더 ‘비스테이지(b.stage)’를 개발 운영하고 있다.   
   
-“Through this strategic partnership with bemyfriends, we expect artists and creators in FLO to be able to build and grow their fandoms more quickly, and we will continue cooperating to improve usability and strengthen fandom experiences,” said Dong-hun Kim, CEO of Dreamus Company.  
+CJ올리브네트웍스는 지난 5월 미래 혁신성장을 위한 경쟁력 강화 및 사업 시너지 제고를 위해 비마이프렌즈에 CJ 그룹과 공동투자한 바 있다.  
   
-"Thanks to our strategic partnership with Dreamus Company, we will strive to unleash the infinite power of the fandom business in any industry, not just in content and entertainment," said Brice Lee, co-CEO of bemyfriends. "As such, bemyfriends will continue to work with various partners, including Dreamus Company, to provide services that will expand the global fandom business and the creator economy."  
+CJ올리브네트웍스와 비마이프렌즈는 양사의 협력관계를 더욱 공고히 하기 위해 13일, CJ올리브네트웍스 본사에서 차인혁 대표 및 이기영 비마이프렌즈 공동대표가 참석한 가운데 전략적 사업 협약을 맺었다.   
   
+CJ올리브네트웍스와 비마이프렌즈는 양사가 보유한 역량과 기술력을 기반으로 ▲사업 협력 ▲기술 및 솔루션 공동개발 ▲통합 마케팅 등 상호협력하여 크리에이터 이코노미 분야 경쟁력을 확대할 계획이다.  
   
-Meanwhile, bemyfriends continues to expand in the global fandom market with its hero solution, b.stage. b.stage is an all-in-one solution that combines support for five languages, as well as content, memberships, communities, e-commerce, shop operations, tangible product sales, and global logistics in one place.
+CJ 올리브네트웍스는 방송미디어분야 IT 기술과 노하우가 결합된 라이브 스트리밍 플랫폼을 비스테이지에 연결하여 크리에이터와 브랜드가 미팅이나 공연 등 다양한 형태의 이벤트로 팬들과 양방향 소통을 할 수 있는 기회를 넓힌다.   
+  
+또한 온라인 결제 서비스(PG)를 도입해 사용자의 결제 편의를 제공하고, 비스테이지의 신규 오너들의 사이트 개설 및 운영 지원을 위한 사용자경험(CX) 컨설팅을 제공해 차별화된 고객 경험을 선사할 예정이다.   
+  
+이 외에도 양사는 통합 마케팅, NFT∙AI 기반 서비스 구축 및 디지털 솔루션 개발 등 상호협력으로 시너지를 확대할 계획이다.    
+  
+이기영 비마이프렌즈 공동대표는“CJ 올리브네트웍스와의 파트너십으로 비스테이지 서비스 영역을 넓히고 크리에이터의 직접 수익창출과 팬덤 매니지먼트에 다양성을 더할 수 있을 것으로 기대한다” 라고 하며 “양사의 사업 협력을 기반으로 크리에이터 생태계에 조력자 역할을 할 수 있도록 함께 노력할 것”이라고 밝혔다.”  
+  
+차인혁 CJ올리브네트웍스 대표이사는 “양사가 보유한 사업역량 및 IT기술력과 팬덤 플랫폼 경쟁력을 더해 크리에이터 이코노미 혁신을 이끌고 신사업을 개발하는 데 큰 의미가 있다”며 “비마이프렌즈와 함께 IT와 콘텐츠가 융합한 창작자 경제 생태계를 활성화하도록 파트너사로 협력할 것”이라고 말했다.

@@ -1,38 +1,38 @@
 ---
-title: "b.stage Spreads Fandom Business Model Globally,  Strengthening Partnership with World of Dance"
-date: 2024-04-01T15:00:00.000Z
-category: "product"
-excerpt: "b.stage stands out as a leading fandom business solution, serving global clients such as World of Dance, American artists, Japanese idols, and K-Culture communities. b.stage aims to “export its K-POP fandom business expertise, showcasing its successful business model to a global audience.”"
-image: "/uploads/news/2-spreads-global-fandom-business.jpg"
+title: "“글로벌 IP ‘월드 오브 댄스’가 선택한” 비스테이지, 미국·일본으로 팬덤 비즈니스 모델 수출하며 글로벌 사업성 입증"
+date: "2024-04-02T00:00:00.000Z"
+category: "announcements"
+excerpt: "비스테이지, 미국 월드 오브 댄스 비롯한 뮤직 아티스트부터 일본 아이돌, K-컬처 커뮤니티까지 글로벌 고객사의 팬덤 비즈니스 솔루션으로 각광 비스테이지 “K-POP 팬덤 비즈니스 성공 노하우, 전 세계에 비즈니스 모델로 전파할 것”"
+image: "/uploads/news/ko/2-spreads-global-fandom-business.jpg"
 featured: false
-sourceUrl: "https://bemyfriends.com/article/spreads-global-fandom-business-ko/"
-originalId: 561
+sourceUrl: "https://bemyfriends.com/article/spreads-global-fandom-business-kr/"
+originalId: 560
 ---
 
-*   **b.stage stands out as a leading fandom business solution, serving global clients such as World of Dance, American artists, Japanese idols, and K-Culture communities.**
-*   **b.stage aims to “export its K-POP fandom business expertise, showcasing its successful business model to a global audience.”**
+*   **비스테이지, 미국 월드 오브 댄스 비롯한 뮤직 아티스트부터 일본 아이돌, K-컬처 커뮤니티까지 글로벌 고객사의 팬덤 비즈니스 솔루션으로 각광**
+*   **비스테이지 “K-POP 팬덤 비즈니스 성공 노하우, 전 세계에 비즈니스 모델로 전파할 것”**
 
-![](https://bmf-web-cdn.astage.in/20240401/3e641407-d9f3-4384-8574-5c489935538d)  
-**SEOUL, Korea - April 2, 2024** \- b.stage, a fandom business total solution, has announced that it is making significant strides in expanding its global reach by securing new clients from around the world. Alongside its recent partnership with World of Dance, b.stage has forged collaborations with the American content creators Triplett Family Network, up-and-coming hip-hop artist Geo, artist John Mackk, Japanese K-Culture community Tokyo Shin-Okubo, and Japanese idol groups ENJIN-円神 and BananaLemon. With this expansion of its global client base, b.stage is continuing to leverage its IT infrastructure and expertise to spread Korean fandom business strategies to a worldwide audience.  
+![](https://bmf-web-cdn.astage.in/20240401/82624c20-33a5-4ed0-a34a-d06dd8193b10)  
+**2024년 4월 2일 (화)** \- 팬덤 비즈니스 토탈 솔루션 ‘비스테이지(b.stage)’가 성공적으로 글로벌 고객사를 영입하고 있는 가운데, 한국에서 사업화된 ‘팬덤’이 글로벌 비즈니스 전략으로 확장되고 있다고 밝혔다. 비스테이지는 최근 세계 최고 댄스 컴페티션 ‘월드 오브 댄스(World of Dance)’와의 파트너십을 필두로, 미국 유명 크리에이터 ‘트리플렛 패밀리(Triplett Family Network)’, 신인 힙합 뮤지션 ‘지오(Geo)’, 아티스트 ‘존 맥크(John Mackk)’와 일본의 K-컬쳐 커뮤니티 ‘도쿄 신오오쿠보 닷컴’과 일본 아이돌 그룹 ‘엔진(ENJIN)’, ‘바나나레몬(BananaLemon)’ 등 다양한 글로벌 고객사를 빠르게 늘려 나가며, 글로벌 팬덤 비즈니스를 위한 IT 인프라와 한국의 팬덤 비즈니스 전략을 글로벌 시장에 전파하고 있다.  
   
-**■ Building a fandom platform for the global entertainment IP “World of Dance”**  
-World of Dance, the entertainment brand known for the world's premier dance competition, has entered into a strategic partnership with b.stage to expand the program's global fandom business. This collaboration underscores the adaptability of b.stage’s fandom business model, with World of Dance choosing b.stage as their solution to elevate fandom engagement and strengthen brand impact on a global scale. World of Dance is currently actively hosting more than 50 global competitions in 25 countries across the US, Asia and Europe.  
+**■ 글로벌 엔터테인먼트 IP ‘월드 오브 댄스(World of Dance)’의 팬덤 커뮤니티 구축**   
+세계 최고의 댄스 컴페티션으로 유명한 엔터테인먼트 브랜드 ‘월드 오브 댄스(World of Dance)’가 비스테이지와 손잡고 글로벌 팬덤 비즈니스 확장을 위해 전략적 파트너십을 체결했다. 이번 파트너십은 월드 오브 댄스라는 글로벌 IP가 팬덤 비즈니스를 본격화하고 브랜드 영향력을 강화하기 위해 비스테이지를 선택했다는 데 의의가 있다. 월드 오브 댄스는 현재 미국, 아시아, 유럽 등 25개국에서 50회 이상의 글로벌 컴페티션을 활발하게 진행하고 있다.  
    
-World of Dance plans to leverage its major online and offline momentum, including the World of Dance Summit in Los Angeles in 2024, to build a global fan community with b.stage and provide a variety of services including membership, VOD content, and live ticket sales. The two companies expect that b.stage's IT technology and deep expertise in the global fandom business, combined with World of Dance's strong brand recognition and partner network, will drive synergistic growth and expansion on a global scale.  
-   
-**■ Feeling the constraints of traditional social media, US celebrity creator group “The Triplett Family” aims to strengthen interactive communication with fans with b.stage**  
-“The Triplett Family,” an American celebrity creator group, has opened a b.stage ([triplettfamilynetwork.bstage.in](http://triplettfamilynetwork.bstage.in)) to foster more meaningful interactions with their fans. Comprising Joshua Triplett, an actor and singer renowned for his role in CBS's hit series "The Neighborhood," and his daughter Jaidyn Triplett, known for her appearance in the 2021 reboot of Nickelodeon's beloved sitcom "iCarly," the family has been actively engaging with their audience through conventional social media. However, with b.stage, they're now leveraging enhanced communication tools like “Star Story” and “Community” to deepen fan connections. Fans can look forward to a richer experience with exclusive content, including behind-the-scenes looks into the Triplett family's life, music videos from Joshua and Jaidyn, and clips of their performances.  
+월드 오브 댄스는 2024년 미국 로스앤젤레스에서 열리는 ‘월드 오브 댄스 서밋(World of Dance Summit)’을 포함한 주요 온·오프라인 모멘텀을 활용해 비스테이지로 글로벌 팬덤 플랫폼을 구축하고, 멤버십·VOD 콘텐츠·라이브 티켓 판매 등 다양한 서비스를 제공할 계획이다. 양사는 비스테이지의 IT 기술력과 글로벌 팬덤 비즈니스에 대한 풍부한 노하우가 월드 오브 댄스라는 강력한 브랜드 IP 및 파트너 네트워크와 만나 글로벌 비즈니스 확장에 시너지를 발휘할 것으로 기대하고 있다.  
+        
+**■ SNS 한계 느낀 美 셀럽 ‘트리플렛 패밀리’, 비스테이지로 팬덤 마음 사로잡는 양방향 소통 강화 포부**  
+최근 비스테이지를 개설한 미국의 셀럽 크리에이터 그룹 ‘트리플렛 패밀리’는 비스테이지([triplettfamilynetwork.bstage.in](http://triplettfamilynetwork.bstage.in))로 차별화된 팬덤 소통 강화에 나섰다. 트리플렛 패밀리는 미국 CBS의 인기드라마 ‘더 네이버후드(The Neighborhood)’에 출연해 인기를 얻은 배우 겸 가수 ‘조슈아 트리플렛(Joshua Triplett)’과 미국 유명 어린이채널 니켈로디온의 인기 시트콤 '아이칼리(iCarly)'의 2021 리바이벌 시리즈에 출연한 딸 ‘제이든 트리플렛(Jaidyn Triplett)’이 함께하는 가족 크리에이터 그룹이다. 기존 SNS 채널을 통해 콘텐츠 업로드에 집중했다면, 비스테이지로는 ‘스타 스토리’, ‘커뮤니티’ 등 다양한 소통 기능을 적극 활용해 팬덤과 양방향 소통을 꾀한다. 특히 트리플렛 가족의 일상을 담은 비하인드 콘텐츠부터 연기자와 가수로 활발히 활동 중인 조슈아와 딸 제이든의 음원과 뮤직비디오, 출연작의 클립영상 등 다양한 콘텐츠를 비스테이지로 공개해 다채로운 팬덤 경험을 선사할 예정이다.  
   
-b.stage is rapidly establishing itself as the go-to solution for global music artists looking to cultivate a deeper connection with their fandoms. Notably, the up-and-coming hip-hop artist Geo, who debuted in 2023, has chosen b.stage ([geo.bstage.in](http://geo.bstage.in)) to enhance fan engagement ahead of his first EP release, "Leave u behind." Adopting a model similar to K-POP stars, Geo is building a paid fanclub through b.stage Membership, offering exclusive perks to his fans. Additionally, other artists like rapper John Mackk are preparing to launch their own platforms on B.Stage, indicating a growing trend of artists seeking more intimate and rewarding ways to connect with their fans.  
-   
-**■ K-POP fandom business model spreads to Japan**   
-The K-POP fandom business model is making significant inroads into Japan, riding the wave of the ongoing K-Culture craze. Since launching its Japanese operations in January this year, b.stage has been actively acquiring Japanese clients. In Shin-Okubo, Tokyo's largest hub for Korean culture, an online community named "Shin-Okubo.com ([tokyo-shinokubo.com](http://tokyo-shinokubo.com))" was launched in collaboration with b.stage. It serves as a digital haven for Hallyu enthusiasts, offering a diverse range of K-Culture content from K-POP to K-Beauty.  
+이외에도 글로벌 뮤직 아티스트들이 비스테이지를 연이어 찾고 있다. 2023년 싱글로 데뷔한 신인 힙합 뮤지션 ‘지오(Geo)’는 첫 EP 앨범 ‘Leave u behind’ 발매를 앞두고 비스테이지([geo.bstage.in](http://geo.bstage.in))를 통해 활발한 활동을 예고했다. 특히, 지오는 K-POP 아티스트의 멤버십 비즈니스 모델을 도입해, 비스테이지 멤버십으로 유료 팬클럽을 모집하고, 팬덤을 위한 특별 혜택을 제공하고 있다. 또한, 래퍼 ‘존 맥크(John Mackk)’를 비롯해 다양한 아티스트들이 비스테이지로 플랫폼 오픈을 앞두고 있다.    
   
-Moreover, the Japanese idol group ENJIN, which gained prominence at K-CON 2022 Premier in Tokyo, has adopted b.stage ([enjin.bstage.in](http://enjin.bstage.in)) to broaden its fanbase internationally. ENJIN inaugurated its global platform with b.stage earlier this month, leveraging b.stage POP, a feature enabling real-time, two-way fan interaction through live video streams, chat, and private messaging. Going forward, more Japanese artists, including girl group BananaLemon, plan to use b.stage as a springboard for their global expansion.   
+**■ K-POP 팬덤 비즈니스 로직, 일본으로 적극 전파**   
+K-컬처 열풍이 지속되는 일본에서도 팬덤 비즈니스에 대한 높은 관심이 확인됐다. 올해 1월, 일본 비즈니스 본격화에 나선 비스테이지는 공격적으로 일본 고객사를 확보해 나가고 있다. 일본 도쿄 최대 한류 타운 ‘신오오쿠보’는 비스테이지로 온라인 커뮤니티 ‘신오오쿠보 닷컴([tokyo-shinokubo.com](http://tokyo-shinokubo.com))’을 개설하고, 일본 내 한류 팬덤을 위해 K-POP부터 K-뷰티 등 다양한 K-컬처 콘텐츠를 제공하고 있다.   
+  
+또한 ‘케이콘 2022 프리미어 인 도쿄’에 참석해 국내에 이름을 알린 일본 아이돌 그룹 ‘엔진(ENJIN)’도 비스테이지([enjin.bstage.in](http://enjin.bstage.in))를 통해 일본을 넘어 글로벌 팬덤 확장에 나섰다. 엔진은 오는 1일 비스테이지로 글로벌 플랫폼을 오픈하고, 실시간 양방향 팬덤 소통 기능 ‘비스테이지 팝(b.stage POP)’을 활용해 라이브-채팅-프라이빗 메시지 서비스까지 글로벌 팬덤과 다채로운 소통에 나선다. 앞으로 걸그룹 ‘바나나레몬(BananaLemon)’ 등 더 많은 일본 아티스트가 비스테이지로 글로벌 진출을 위한 발판을 마련할 예정이다.    
 ![](https://bmf-web-cdn.astage.in/20240401/218a99a2-3275-448f-9956-a259f82a8dd7)  
-**■ b.stage proves its viability by expanding the domestic fandom business market**   
-In February, b.stage held its first media day, "2024 b.stage Media Day: All About Fandom Business," unveiling its activities, achievements, and global capabilities over the past three years backed by data and client success stories. Just two years post-launch, b.stage has attracted over 100 enterprise clients, a number that surged to 120 by March 2024. In another significant achievement, b.stage has broadened its market reach beyond the fields of K-POP, music, and entertainment, extending into diverse sectors such as esports and content creation, thereby proving the viability of its solution.   
+**■ 비스테이지, 국내 팬덤 비즈니스 시장 영역 확대로 사업성 입증**   
+비스테이지는 지난 2월 첫 번째 미디어 데이 ‘2024 비스테이지 미디어 데이(b.stage Media Day): 팬덤 비즈니스의 모든 것’을 개최하고, 3년간의 사업 활동과 성과, 글로벌 역량 등을 데이터와 고객 사례를 통해 공개했다. 솔루션 출시 2년 만인 2023년, 비스테이지는 100개 이상의 엔터프라이즈 고객사를 확보했고 2024년 3월까지 120개로 고객사 수가 빠르게 증가하고 있다. 특히 K-POP, 음악∙엔터테인먼트 산업을 넘어 e스포츠, 콘텐츠 등 다양한 분야로 팬덤 비즈니스 시장을 확대하며 비스테이지 솔루션의 사업성을 증명했다.   
   
-"IPs with fandom are becoming more and more influential around the world, and the market is growing rapidly," said Steve Wooseok Seo, CEO of bemyfriends. “In addition to the global market trend, the fact that Korea's sophisticated fandom business model is gaining traction in various countries is a great opportunity for us. We will take the lead in spreading the scalability of fandom business beyond the US and Japan to wider international markets.”  
+비마이프렌즈 서우석 대표는 “전 세계적으로 팬덤을 보유한 IP의 영향력이 점점 더 커지고, 시장도 빠르게 성장하고 있다. 글로벌 시장의 흐름에 더해, 한국에서 고도화된 팬덤 비즈니스 모델이 다양한 국가에서 각광받고 있는 상황은 우리에게 매우 큰 기회”라며 “앞으로 비스테이지는 미국, 일본을 넘어 더 다양한 글로벌 시장으로 팬덤 비즈니스의 확장성을 전파하는 데 앞장 설 것이다”고 말했다.  
    
-Further solidifying its market leadership, b.stage has recently established itself as a global fandom business partner for K-Pop artists with large fandoms, including Hwasa ([hwasa.bstage.in](http://hwasa.bstage.in)) and Taemin ([taemin-official.com](http://taemin-official.com)).
+한편, 비스테이지는 최근 화사([hwasa.bstage.in](http://hwasa.bstage.in)), 태민([taemin-official.com](http://taemin-official.com)) 등 대규모 팬덤을 보유한 K-POP 아티스트들의 글로벌 팬덤 비즈니스를 위한 파트너로 자리매김하며, 글로벌 팬덤 비즈니스 시장의 선두 기업으로서 공고한 입지를 다지고 있다.

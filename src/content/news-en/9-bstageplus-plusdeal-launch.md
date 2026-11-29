@@ -1,7 +1,7 @@
 ---
 title: "b.stage+ Launches Fandom-Focused Brand Promotion '+deal' Collaborating with ILWOO and IMIM"
-date: 2025-09-08T15:00:00.000Z
-category: "ma"
+date: "2025-09-09T00:00:00.000Z"
+category: "success-stories"
 excerpt: "First fandom lifestyle-specialized curated promotion debuts… 100-won deals and special price events achieve great success Direct brand-to-fandom connection through data-driven commerce accelerates evolution into fan experience platform"
 image: "/uploads/news/9-bstageplus-plusdeal-launch.jpg"
 featured: false

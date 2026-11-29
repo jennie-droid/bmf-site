@@ -1,7 +1,7 @@
 ---
 title: "b.stage Expands Beyond K-POP as Global 'Superfan Business' Partner Across Entertainment Sectors"
-date: 2025-12-15T15:00:00.000Z
-category: "ma"
+date: "2025-12-16T00:00:00.000Z"
+category: "success-stories"
 excerpt: "Global Artists from Grammy Nominees to Japanese Newcomers Join Platform, Expanding Presence as 'Superfan Business' Partner Simultaneously Targeting Key Markets in the U.S., Japan, and Asia with Accelerated Global Artist Onboarding Throughout December Strengthening Global Expansion Through 'Fandom Bu"
 image: "/uploads/news/16-expands-as-global-superfan-business-partner.jpg"
 featured: false

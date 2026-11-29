@@ -1,7 +1,7 @@
 ---
 title: "bemyfriends Unveils 'BBD,' a New Creative Brand Built on Fandom Business Expertise"
-date: 2026-04-13T15:00:00.000Z
-category: "product"
+date: "2026-04-14T00:00:00.000Z"
+category: "fandom-business"
 excerpt: "bemyfriends officially launches 'BBD,' an in-house creative goods brand powered by its fandom business expertise T1 kicks off the first BBD project with the debut of the 'T1klz' lineup at the April 24 homeground match Proven IP success formula with Netflix, Snow Man, and more to be systematically sc"
 image: "/uploads/news/14-unveils-bbd-a-new-creative-brand-built-on-fandom-business-expertise.jpg"
 featured: false

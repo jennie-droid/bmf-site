@@ -1,12 +1,12 @@
 ---
 title: "비스테이지, 골프 전용 플랫폼 ‘그라운딩’ 론칭… 팬덤 비즈니스 노하우로 골프 시장 정조준"
-date: 2026-05-13T15:00:00.000Z
-category: "product"
+date: "2026-05-14T00:00:00.000Z"
+category: "success-stories"
 excerpt: "팬 소통·멤버십·커머스 한 플랫폼에… 골프 산업 내 팬덤 생태계 구축 라운딩부터 팬사인회까지… 온·오프라인 경계 허무는 입체적 팬 경험 제공 국내외 파트너십 기반 협업으로 골프 대중화 및 글로벌 시장 진출 가속화"
-image: "/uploads/news/0-bstage-launches-grounding-a-golf-specific-fandom-platform.jpg"
+image: "/uploads/news/ko/0-bstage-launches-grounding-a-golf-specific-fandom-platform.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-launches-grounding-a-golf-specific-fandom-platform-ko/"
-originalId: 973
+originalId: 972
 ---
 
 *   **팬 소통·멤버십·커머스 한 플랫폼에… 골프 산업 내 팬덤 생태계 구축**

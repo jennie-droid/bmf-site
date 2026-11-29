@@ -1,7 +1,7 @@
 ---
 title: "CREZL, Baund, ALL(H)HOURS - b.stage Owners' News"
-date: 2023-12-27T15:00:00.000Z
-category: "ma"
+date: "2023-12-28T00:00:00.000Z"
+category: "success-stories"
 excerpt: "Santa CREZL Is Coming to b.stage #CREZL, The Hottest Musicians of Today Gather on #Baund, Stray Kids cousin group #ALL(H)OURS"
 image: "/uploads/news/28-bstage-owners-107.jpg"
 featured: false

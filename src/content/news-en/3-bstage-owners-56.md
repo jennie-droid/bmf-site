@@ -1,7 +1,7 @@
 ---
 title: "The All-round Entertainer Hong Eui Jin (Hezz) Opens b.stage to Enhance Communication with Superfans"
-date: 2023-03-02T15:00:00.000Z
-category: "ma"
+date: "2023-03-03T00:00:00.000Z"
+category: "success-stories"
 excerpt: "Hong Eui Jin, who will take on her first acting role in the upcoming drama \"King of Saju,\" has opened a b.stage to communicate more closely with her fans."
 image: "/uploads/news/3-bstage-owners-56.jpg"
 featured: false

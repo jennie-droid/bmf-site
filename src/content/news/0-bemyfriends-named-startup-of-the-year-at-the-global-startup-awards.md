@@ -1,12 +1,12 @@
 ---
 title: "\"K-팬덤 비즈니스, 유럽도 주목했다” 비마이프렌즈, '글로벌 스타트업 어워드'서 '올해의 스타트업' 선정"
-date: 2026-05-07T15:00:00.000Z
-category: "press"
+date: "2026-05-08T00:00:00.000Z"
+category: "announcements"
 excerpt: "5월 7~8일 몰타서 열린 EU-Startups Summit 2026 본선에서 수상 \"팬덤 비즈니스의 글로벌 표준을 만든 혁신성·확장성 인정받아\""
-image: "/uploads/news/0-bemyfriends-named-startup-of-the-year-at-the-global-startup-awards.jpg"
+image: "/uploads/news/ko/0-bemyfriends-named-startup-of-the-year-at-the-global-startup-awards.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bemyfriends-named-startup-of-the-year-at-the-global-startup-awards-ko/"
-originalId: 963
+originalId: 962
 ---
 
 *   **5월 7~8일 몰타서 열린 EU-Startups Summit 2026 본선에서 수상**

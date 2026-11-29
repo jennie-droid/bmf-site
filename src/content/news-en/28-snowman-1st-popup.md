@@ -1,7 +1,7 @@
 ---
 title: "Snow Man Opens First Domestic Popup Store with b.stage: Japan's National Idol Group Lands in Seongsu"
-date: 2025-07-27T15:00:00.000Z
-category: "ma"
+date: "2025-07-28T00:00:00.000Z"
+category: "success-stories"
 excerpt: "Unique \"Winter in Midsummer\" Concept Embodies Group Identity with Immersive Fan Experience Merchandise Pre-order and On-site Pickup System Enhances Platform-Based Operational Efficiency"
 image: "/uploads/news/28-snowman-1st-popup.jpg"
 featured: false

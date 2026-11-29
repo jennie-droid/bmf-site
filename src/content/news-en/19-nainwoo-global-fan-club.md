@@ -1,8 +1,8 @@
 ---
 title: "Actor Na Inwoo Launches First Global Fan Club with b.stage"
-date: 2024-06-18T15:00:00.000Z
-category: "ma"
-excerpt: "South Korean actor Na Inwoo has begun recruiting members for his global fan club \"Nwoo-rungji\" starting today, June 19. Members will enjoy various benefits, including advance ticket sales for domestic fan meetings. ■   	b.stage supports Na Inwoo's activities, from hosting a contest to choose an offi"
+date: "2024-06-19T00:00:00.000Z"
+category: "success-stories"
+excerpt: "South Korean actor Na Inwoo has begun recruiting members for his global fan club \"Nwoo-rungji\" starting today, June 19. Members will enjoy various benefits, including advance ticket sales for domestic fan meetings. ■ b.stage supports Na Inwoo's activities, from hosting a contest to choose an officia"
 image: "/uploads/news/19-nainwoo-global-fan-club.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/nainwoo-global-fan-club-en/"

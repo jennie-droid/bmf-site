@@ -1,12 +1,12 @@
 ---
 title: "대세 배우 ‘나인우’, 비스테이지로 글로벌 팬클럽 ‘누룽지’ 모집"
-date: 2024-06-18T15:00:00.000Z
-category: "ma"
+date: "2024-06-19T00:00:00.000Z"
+category: "success-stories"
 excerpt: "배우 나인우, 오늘(19일)부터 글로벌 팬클럽 ‘누룽지’ 모집 시작∙∙∙국내 팬미팅 선예매 등 다양한 혜택 제공 비스테이지, 특별한 의미 담은 공식 팬덤명 공모부터 팬클럽 모집까지 배우 활동 전폭 지원"
-image: "/uploads/news/19-nainwoo-global-fan-club.jpg"
+image: "/uploads/news/ko/19-nainwoo-global-fan-club.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/nainwoo-global-fan-club-ko/"
-originalId: 607
+originalId: 605
 ---
 
 *   **배우 나인우, 오늘(19일)부터 글로벌 팬클럽 ‘누룽지’ 모집 시작∙∙∙국내 팬미팅 선예매 등 다양한 혜택 제공**

@@ -1,7 +1,7 @@
 ---
 title: "KARA Opens b.stage To Connect With Fans Across the World"
-date: 2022-11-28T15:00:00.000Z
-category: "ma"
+date: "2022-11-29T00:00:00.000Z"
+category: "success-stories"
 excerpt: "The K-Pop group KARA hosts a fan event on b.stage ahead of their comeback. b.stage becomes the official gathering space for fans anticipating the seven-year-awaited reunion."
 image: "/uploads/news/29-bstage-owners-59.jpg"
 featured: false

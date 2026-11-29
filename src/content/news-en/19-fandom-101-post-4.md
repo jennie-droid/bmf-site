@@ -1,7 +1,7 @@
 ---
 title: "Former Weverse executive is now working on creating a Faker fan platform"
-date: 2021-05-18T15:00:00.000Z
-category: "product"
+date: "2021-05-19T00:00:00.000Z"
+category: "announcements"
 excerpt: "Ex-leaders from Weverse, also known as the world’s largest fan community platform for K-pop artists such as BTS, are now working on similar yet something different - the second Weverse. This time they teamed up with T1, the e-sports team where Faker (the best e-sports player in the world) belongs to"
 image: "/uploads/news/19-fandom-101-post-4.jpg"
 featured: false

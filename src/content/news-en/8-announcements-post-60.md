@@ -1,7 +1,7 @@
 ---
 title: "bemyfriends Receives Strategic US Investment to Amplify the Global Business of Fandom"
-date: 2023-03-07T15:00:00.000Z
-category: "product"
+date: "2023-03-08T00:00:00.000Z"
+category: "announcements"
 excerpt: "bemyfriends has received investment from Cleveland Avenue as an extension of its fully subscribed Series A round resulting in cumulative investments of approx. $29 million (37.9 billion KRW). With help from Cleveland Avenue's network in the United States, bemyfriends will expand the fandom business "
 image: "/uploads/news/8-announcements-post-60.jpg"
 featured: false

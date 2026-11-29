@@ -1,7 +1,7 @@
 ---
 title: "KISS OF LIFE Achieves 300% Increase in Views on b.stage from Fans Across 115 Countries"
-date: 2024-08-26T15:00:00.000Z
-category: "ma"
+date: "2024-08-27T00:00:00.000Z"
+category: "success-stories"
 excerpt: "KISS OF LIFE’s b.stage has been visited by fans in 115 countries worldwide, resulting in a 300% increase in views. The girl group has also launched its first official global membership, \"KISSY,\" with sign-ups available on b.stage until August 30. Highlighting that KISS OF LIFE’s success shows the im"
 image: "/uploads/news/27-kissoflife-official-membership.jpg"
 featured: false

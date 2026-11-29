@@ -1,12 +1,12 @@
 ---
 title: "비스테이지, 개그맨 이상준 스탠드업 코미디쇼 ‘이상준쇼’ 팬 커뮤니티 오픈"
-date: 2025-08-10T15:00:00.000Z
-category: "ma"
-excerpt: "20년 차 개그맨의 첫 스탠드업 코미디 도전… 공연·콘텐츠·굿즈로 팬 경험 확장  비스테이지, 뮤지컬, 트로트, 성우에 이어 코미디까지… 팬덤 비즈니스 저변 확대20년 차 개그맨의 첫 스탠드업 코미디 도전… 공연·콘텐츠·굿즈로 팬 경험 확장  비스테이지, 뮤지컬, 트로트, 성우에 이어 코미디까지… 팬덤 비즈니스 저변 확대"
-image: "/uploads/news/11-leesangjunshow-fan-community-open.jpg"
+date: "2025-08-11T00:00:00.000Z"
+category: "success-stories"
+excerpt: "20년 차 개그맨의 첫 스탠드업 코미디 도전… 공연·콘텐츠·굿즈로 팬 경험 확장 비스테이지, 뮤지컬, 트로트, 성우에 이어 코미디까지… 팬덤 비즈니스 저변 확대20년 차 개그맨의 첫 스탠드업 코미디 도전… 공연·콘텐츠·굿즈로 팬 경험 확장 비스테이지, 뮤지컬, 트로트, 성우에 이어 코미디까지… 팬덤 비즈니스 저변 확대"
+image: "/uploads/news/ko/11-leesangjunshow-fan-community-open.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/leesangjunshow-fan-community-open-ko/"
-originalId: 825
+originalId: 824
 ---
 
 *   **20년 차 개그맨의 첫 스탠드업 코미디 도전… 공연·콘텐츠·굿즈로 팬 경험 확장** 

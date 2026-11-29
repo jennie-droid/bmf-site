@@ -1,28 +1,28 @@
 ---
-title: "Fortena Expands Fandom To 30+ Countries Globally  with High Fandom Loyalty on b.stage"
-date: 2024-03-19T15:00:00.000Z
-category: "ma"
-excerpt: "The crossover quartet Fortena has been using b.stage to actively engage with fans ever since their formation in June last year. Leveraging the real-time communication feature b.stage POP, Fortena has achieved a 320% increase in fan sign-ups compared to the time before introducing the tool."
-image: "/uploads/news/20-success-stories-fortena-pop.jpg"
+title: "포르테나, 비스테이지로 글로벌 30개국↑ 팬덤 확장∙∙∙ 가입자의 80%가 지속 이용"
+date: "2024-03-20T00:00:00.000Z"
+category: "success-stories"
+excerpt: "포르테나, 팀 결성부터 비스테이지 활용해 팬덤과 적극 소통 중 ‘비스테이지 팝’으로 실시간 양방향 소통∙∙∙직전 동기간 대비 가입자 320% 증가해"
+image: "/uploads/news/ko/20-success-stories-fortena-pop.jpg"
 featured: false
-sourceUrl: "https://bemyfriends.com/article/success-stories-fortena-pop-ko/"
-originalId: 554
+sourceUrl: "https://bemyfriends.com/article/success-stories-fortena-pop-kr/"
+originalId: 552
 ---
 
-*   **The crossover quartet Fortena has been using b.stage to actively engage with fans ever since their formation in June last year.**
-*   **Leveraging the real-time communication feature b.stage POP, Fortena has achieved a 320% increase in fan sign-ups compared to the time before introducing the tool.**
+*   **포르테나, 팀 결성부터 비스테이지 활용해 팬덤과 적극 소통 중**
+*   **‘비스테이지 팝’으로 실시간 양방향 소통∙∙∙직전 동기간 대비 가입자 320% 증가해**
 
-![](https://bmf-web-cdn.astage.in/20240319/d8e55d9f-0d0e-4f01-8ccb-d6c90a227deb)  
-**SEOUL, Korea - March 20, 2024** - Fortena, a crossover vocal quartet, is making strides in building their global fandom through the fandom business total solution b.stage. Since the team’s formation in June last year, Fortena has been actively engaged in broadcasting, performing, and releasing music. By leveraging b.stage to build their official platform, they have established a global fandom in more than 30 countries, with more than 80% of registered fans showing high ongoing fan loyalty.  
+![](https://bmf-web-cdn.astage.in/20240319/f61a53c3-4a98-44eb-a65d-406525c0ade9)  
+**2024년 3월 20일 (수)** - 크로스오버 그룹 ‘포르테나’가 팬덤 비즈니스 토탈 솔루션 ‘비스테이지(b.stage)’를 활용해 국내외에서 성공적으로 팬덤을 확장하고 있다. 지난해 6월 팀 결성 직후 방송·공연·음원 발매 등 활발한 활동을 펼치고 있는 포르테나는, 비스테이지로 구축한 공식 플랫폼에 전 세계 30개국 이상에서 글로벌 팬덤을 확보했으며, 가입자의 80% 이상이 지속되는 높은 팬덤 로열티를 기록했다.   
   
-Released on March 5, Fortena's new song "Hard To Say I'm Sorry" quickly climbed to the No. 1 position on the real-time charts of the Korean music site Bugs, showcasing the team’s immense popularity and fan dedication. Since their formation, Fortena's global fandom has been united under one official platform ([fortena.bstage.in](http://fortena.bstage.in)) built with b.stage, serving as a central hub dedicated to strengthening fan communication.   
+지난 5일, 포르테나는 음원 사이트를 통해 신곡 ‘Hard To Say I’m Sorry’ 공개와 동시에 국내 음원 사이트 벅스의 전체 실시간 차트에서 1위를 기록하며 팬덤 화력과 높은 인기를 증명했다. 포르테나의 글로벌 팬덤은 팀 결성 직후부터 비스테이지로 구축된 공식 플랫폼([fortena.bstage.in](http://fortena.bstage.in)) 한 곳에서 결집해, 팬덤 허브의 역할을 할 수 있도록 끈끈한 팬 커뮤니케이션을 이어가고 있다.   
   
-In February, Fortena started using b.stage POP, a real-time fan communication feature that enables live streaming, chat, and private messaging capabilities (1:1 TALK). Members Dongkyu Lee, Austin Kim, Yeongtaek Seo, and Seong-hyeon Kim have been interacting with their fans for an average duration of 20 minutes during each b.stage POP session, experiencing active participation from their audience. This initiative has significantly boosted the official Fortena platform, witnessing a 320% surge in subscriber numbers compared to the period before POP's introduction, alongside an average increase in engagement time of over 94%.  
-![](https://bmf-web-cdn.astage.in/20240319/642bab12-cdcf-453f-b439-56263db2fcf0)  
-An analysis by Showplay Entertainment of Fortena's global fan data reveals that subscribers to the official Fortena platform come from over 30 countries around the globe, such as the United States, Canada, Australia, Japan, France, the United Kingdom, and Korea. In addition, the retention metrics of the official Fortena platform indicate that over 80% of the fans who register continue to engage with content and actively participate in the community. This underscores the high degree of loyalty and popularity within the Fortena fandom.   
+포르테나 공식 플랫폼은 팬덤과의 소통 강화에 중점을 두고 운영 중이다. 특히, 포르테나는 지난 2월 라이브·채팅·프라이빗 메시지(1:1 TALK)가 모두 가능한 비스테이지의 실시간 양방향 팬덤 소통 기능 ‘비스테이지 팝(b.stage POP)’ 서비스를 처음으로 도입했다. 포르테나 멤버 이동규, 오스틴 킴, 서영택과 김성현은 비스테이지 팝을 열 때 마다 평균 20분 정도 팬덤과 양방향 소통을 이어가고 있고 팬덤의 활발한 참여가 따르고 있다. 그 결과 포르테나 공식 플랫폼은 팝 도입 직전 동기간 대비 가입자 수가 320% 증가했으며, 체류 시간도 평균 94% 이상 증가했다.  
+![](https://bmf-web-cdn.astage.in/20240319/07f1a165-148f-46c5-a1a0-8e45167dba72)  
+쇼플레이엔터테인먼트가 비스테이지로 분석한 포르테나 글로벌 팬덤 데이터에 따르면, 포르테나 공식 플랫폼 가입자는 한국 뿐만 아니라 미국, 캐나다, 호주, 일본, 프랑스, 영국을 포함한 전 세계 30개 국가 이상으로 분포해있다. 또, 포르테나 공식 플랫폼의 리텐션(사용자 유지율)은 가입한 팬의 80% 이상이 지속적으로 콘텐츠를 소비하고 있으며, 커뮤니티에서 적극적으로 소통하는 것으로 확인돼 높은 팬덤 로열티와 인기를 증명했다.   
   
-"Fortena has a highly loyal fandom that sold out all seats for two concerts within two minutes of ticket opening during the first solo concert, 'Empire in Seoul,'” states a representative from Showplay Entertainment. "We are planning various activities to cultivate a new fandom experience on b.stage, in gratitude for the fans' enthusiastic support and encouragement from the very beginning of the team's journey."  
+쇼플레이엔터테인먼트 관계자는 “포르테나는 첫 단독 콘서트 ‘엠파이어 인 서울’ 당시 티켓 오픈 2분 만에 2회 공연 전석이 매진될 정도로 높은 충성도를 가진 팬덤이 함께하고 있다”며 “팀 결성부터 항상 열렬한 지지와 성원을 보내준 팬들을 위해 비스테이지에서 새로운 팬덤 경험을 선사할 수 있는 다채로운 활동을 전개할 것이다”고 밝혔다.   
   
-"Fortena is an example of how important 'fan engagement' is in the fandom business,” states a representative from b.stage. “It is important to note how Fortena, with their existing loyal fandom, has expanded and solidified the reach of their fandom globally through authentic and more intimate communication. Leveraging our expertise and insights gained from successfully growing fandom businesses across diverse sectors, b.stage is committed to supporting Fortena's efforts to expand its global fandom."  
+비스테이지 관계자는 “포르테나는 팬덤 비즈니스에서 ‘팬덤 소통’이 얼마나 중요한지를 보여주는 사례다. 기존 충성도 높은 팬덤을 보유한 포르테나가 진정성 있는, 더 친밀한 소통을 통해 전 세계로 팬덤을 확장하고, 팬덤을 공고히 하고 있는 과정에 주목해야 한다”며 “비스테이지는 다양한 분야에서 성공적으로 팬덤 비즈니스를 전개해온 노하우와 인사이트를 활용해 포르테나의 글로벌 팬덤 확장을 지원할 계획이다”고 전했다.   
   
-b.stage has successfully expanded the reach of the fandom business across various fields, from K-POP to esports, entertainment, culture and arts, and content. In February, the company launched the beta version of datalabs, a data analysis tool designed to optimize fandom growth, marking b.stage's rapid progression as a key partner in fostering global fandom expansion.
+한편, 비스테이지는 K-POP부터 e스포츠, 엔터테인먼트, 문화∙예술, 콘텐츠 등 다양한 분야에서 성공적으로 팬덤 비즈니스를 확장해 나가고 있다. 지난 2월, 비스테이지는 팬덤 성장에 최적화된 데이터 분석 도구 ‘데이터랩스(datalabs)’를 베타 론칭하고 글로벌 팬덤 성장을 위한 파트너로 빠르게 사업을 확장하고 있다.

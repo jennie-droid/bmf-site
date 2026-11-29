@@ -1,8 +1,8 @@
 ---
 title: "bemyfriends Completes Dreamus Company Acquisition,  Sets New Standard for Global Music Fandom Business"
-date: 2025-11-27T15:00:00.000Z
-category: "product"
-excerpt: "Stable acquisition completed through combination with profitable company Dreamus and trust of global investors  Builds 'music + fandom + commerce + live events' ecosystem by integrating b.stage and FLO  Presents global music industry standard with 5 million cumulative users and fandom ecosystem acro"
+date: "2025-11-28T00:00:00.000Z"
+category: "fandom-business"
+excerpt: "Stable acquisition completed through combination with profitable company Dreamus and trust of global investors Builds 'music + fandom + commerce + live events' ecosystem by integrating b.stage and FLO Presents global music industry standard with 5 million cumulative users and fandom ecosystem across"
 image: "/uploads/news/28-bemyfriends-dreamus-acquisition.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bemyfriends-dreamus-acquisition-en/"

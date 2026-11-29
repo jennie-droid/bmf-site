@@ -1,7 +1,7 @@
 ---
 title: "b.stage Launches Mark Tuan’s Official Fan Community"
-date: 2025-10-23T15:00:00.000Z
-category: "ma"
+date: "2025-10-24T00:00:00.000Z"
+category: "success-stories"
 excerpt: "Official launch of 'remark.marktuan.com' on October 3 (local time)... Providing global fandom experiences including membership, exclusive content, and fan events b.stage accelerates global fandom platform expansion through partnership with Mark's US management"
 image: "/uploads/news/24-bstage-launches-mark-tuan-fan-community.jpg"
 featured: false

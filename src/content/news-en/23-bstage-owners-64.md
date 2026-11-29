@@ -1,8 +1,8 @@
 ---
 title: "Kansong Art Museum Opens the First Museum Fan Community for Art Lovers"
-date: 2023-03-22T15:00:00.000Z
-category: "ma"
-excerpt: "bemyfriends applies an IT solution to the culture and art scene to enrichen the community experience as Kansong Museum hosts live streams and sells digital tickets on its b.stage. "
+date: "2023-03-23T00:00:00.000Z"
+category: "success-stories"
+excerpt: "bemyfriends applies an IT solution to the culture and art scene to enrichen the community experience as Kansong Museum hosts live streams and sells digital tickets on its b.stage."
 image: "/uploads/news/23-bstage-owners-64.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-owners-64-en/"

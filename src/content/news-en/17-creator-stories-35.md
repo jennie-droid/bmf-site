@@ -1,8 +1,8 @@
 ---
 title: "KT Rolster Opens b.stage To Communicate with Global Esports Fans"
-date: 2023-01-16T15:00:00.000Z
-category: "ma"
-excerpt: "KT Rolster launches its b.stage-powered membership platform today, January 17, providing exclusive content and direct communication between fans and players.  By using b.stage to communicate with its global fanbase, KT Rolster joins the ranks of other esports teams like T1 and NS RedForce.  bemyfrie"
+date: "2023-01-17T00:00:00.000Z"
+category: "success-stories"
+excerpt: "KT Rolster launches its b.stage-powered membership platform today, January 17, providing exclusive content and direct communication between fans and players. By using b.stage to communicate with its global fanbase, KT Rolster joins the ranks of other esports teams like T1 and NS RedForce. bemyfriend"
 image: "/uploads/news/17-creator-stories-35.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/creator-stories-35-en/"

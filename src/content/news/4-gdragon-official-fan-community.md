@@ -1,12 +1,12 @@
 ---
 title: "G-DRAGON, 첫 공식 팬 커뮤니티 오픈… 글로벌 팬덤 소통 나선다!"
-date: 2025-02-03T15:00:00.000Z
-category: "ma"
+date: "2025-02-04T00:00:00.000Z"
+category: "success-stories"
 excerpt: "‘G-DRAGON 남다른 팬사랑’ 2월 3일 공식 소통 창구 오픈 이어 공식 멤버십 추후 모집 예능 출격→팬 커뮤니티 오픈까지…G-DRAGON 2025년 활동 기대↑"
-image: "/uploads/news/4-gdragon-official-fan-community.jpg"
+image: "/uploads/news/ko/4-gdragon-official-fan-community.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/gdragon-official-fan-community-ko/"
-originalId: 720
+originalId: 719
 ---
 
 *   **‘G-DRAGON 남다른 팬사랑’ 2월 3일 공식 소통 창구 오픈 이어 공식 멤버십 추후 모집**

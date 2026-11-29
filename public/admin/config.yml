@@ -673,23 +673,20 @@ collections:
         - name: all
           label: All
           widget: string
-        - name: ma
-          label: M&A
+        - name: announcements
+          label: Announcements
           widget: string
-        - name: product
-          label: Product
+        - name: success-stories
+          label: Success Stories
           widget: string
-        - name: partnership
-          label: Partnership
+        - name: fandom-business
+          label: Fandom Business
           widget: string
-        - name: global
-          label: Global
+        - name: fandom-trends
+          label: Fandom Trends
           widget: string
-        - name: investment
-          label: Investment
-          widget: string
-        - name: press
-          label: Press
+        - name: bfriends
+          label: bfriends
           widget: string
   - name: partners
     label: Partners
@@ -1336,23 +1333,20 @@ collections:
         - name: all
           label: All
           widget: string
-        - name: ma
-          label: M&A
+        - name: announcements
+          label: Announcements
           widget: string
-        - name: product
-          label: Product
+        - name: success-stories
+          label: Success Stories
           widget: string
-        - name: partnership
-          label: Partnership
+        - name: fandom-business
+          label: Fandom Business
           widget: string
-        - name: global
-          label: Global
+        - name: fandom-trends
+          label: Fandom Trends
           widget: string
-        - name: investment
-          label: Investment
-          widget: string
-        - name: press
-          label: Press
+        - name: bfriends
+          label: bfriends
           widget: string
   - name: partners-en
     label: Partners (EN)
@@ -1455,20 +1449,16 @@ collections:
     label: Category
     widget: select
     options:
-    - label: M&A
-      value: ma
-    - label: Product
-      value: product
-    - label: Partnership
-      value: partnership
-    - label: Global
-      value: global
-    - label: Investment
-      value: investment
-    - label: Press
-      value: press
-    - label: Etc
-      value: etc
+    - label: Announcements
+      value: announcements
+    - label: Success Stories
+      value: success-stories
+    - label: Fandom Business
+      value: fandom-business
+    - label: Fandom Trends
+      value: fandom-trends
+    - label: bfriends
+      value: bfriends
   - name: excerpt
     label: Excerpt
     widget: text
@@ -1522,20 +1512,16 @@ collections:
     label: Category
     widget: select
     options:
-    - label: M&A
-      value: ma
-    - label: Product
-      value: product
-    - label: Partnership
-      value: partnership
-    - label: Global
-      value: global
-    - label: Investment
-      value: investment
-    - label: Press
-      value: press
-    - label: Etc
-      value: etc
+    - label: Announcements
+      value: announcements
+    - label: Success Stories
+      value: success-stories
+    - label: Fandom Business
+      value: fandom-business
+    - label: Fandom Trends
+      value: fandom-trends
+    - label: bfriends
+      value: bfriends
   - name: excerpt
     label: Excerpt
     widget: text

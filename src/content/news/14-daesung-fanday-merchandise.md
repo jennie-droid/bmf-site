@@ -1,27 +1,27 @@
 ---
-title: "Singer Daesung Showcases Official Merchandise with b.stage at First Solo Fan Meeting in Korea"
-date: 2024-03-13T15:00:00.000Z
-category: "ma"
-excerpt: "The South Korean singer Daesung will host a fan meeting called “'DAESUNG FAN DAY: D's ROAD in SEOUL” at Mastercard Hall in Blue Square, Seoul on March 16 and 17. The event site will feature on-site sales of official merchandise, planned and produced in collaboration with RND Company and b.stage. b.s"
-image: "/uploads/news/14-daesung-fanday-merchandise.jpg"
+title: "가수 대성, 국내 첫 솔로 팬미팅 개최…공식 MD 현장 판매 진행"
+date: "2024-03-14T00:00:00.000Z"
+category: "success-stories"
+excerpt: "대성, 16-17일 양일간 블루스퀘어 마스터카드 홀에서 팬미팅 ‘DAESUNG FAN DAY : D's ROAD in SEOUL’ 개최 알앤디컴퍼니-비스테이지 협업으로 기획·제작한 공식 MD 상품 현장 판매로 이벤트 현장 꾸밀 예정 비스테이지, 솔로 아티스트 대성의 팬덤 소통과 글로벌 팬덤 비즈니스 확장을 위한 맞춤형 솔루션 제시할 것"
+image: "/uploads/news/ko/14-daesung-fanday-merchandise.jpg"
 featured: false
-sourceUrl: "https://bemyfriends.com/article/daesung-fanday-merchandise-ko/"
-originalId: 546
+sourceUrl: "https://bemyfriends.com/article/daesung-fanday-merchandise-kr/"
+originalId: 544
 ---
 
-*   **The South Korean singer Daesung will host a fan meeting called “'DAESUNG FAN DAY: D's ROAD in SEOUL” at Mastercard Hall in Blue Square, Seoul on March 16 and 17.**
-*   **The event site will feature on-site sales of official merchandise, planned and produced in collaboration with RND Company and b.stage.**
-*   **b.stage will provide customized solutions for Daesung's fan communication and global fandom business expansion as a solo artist.**
+*   **대성, 16-17일 양일간 블루스퀘어 마스터카드 홀에서 팬미팅 ‘DAESUNG FAN DAY : D's ROAD in SEOUL’ 개최**
+*   **알앤디컴퍼니-비스테이지 협업으로 기획·제작한 공식 MD 상품 현장 판매로 이벤트 현장 꾸밀 예정**
+*   **비스테이지, 솔로 아티스트 대성의 팬덤 소통과 글로벌 팬덤 비즈니스 확장을 위한 맞춤형 솔루션 제시할 것** 
 
-![](https://bmf-web-cdn.astage.in/20240313/cc46818e-a4ec-4313-8a78-dc39ed832249)  
-**SEOUL, Korea - March 14, 2024** - Daesung, a South Korean singer, has announced his first-ever fan meeting as a solo artist. Titled "DAESUNG FAN DAY : D's ROAD in SEOUL," the event is set to take place in the  Mastercard Hall in Blue Square, Seoul, on March 16 and 17. For the first time, fans will have the opportunity to purchase official merchandise, designed in collaboration with the total fandom business solution b.stage, to commemorate the special occasion.  
+![](https://bmf-web-cdn.astage.in/20240313/bfd5f1fd-96a1-4d81-8781-fecf29a66156)  
+**2024년 3월 14일 (목)** \- 가수 대성이 솔로 아티스트로서 첫 단독 팬미팅을 개최하고 팬들을 만난다. 오는 16일부터 17일 양일간 진행되는 대성의 첫 솔로 팬미팅 ‘DAESUNG FAN DAY : D's ROAD in SEOUL’은 서울 블루스퀘어 마스터카드 홀에서 진행되며, 팬덤 비즈니스 토탈 솔루션 ‘비스테이지(b.stage)’와 협업해 제작한 팬미팅 기념 공식 MD 상품이 최초로 판매될 예정이다.  
   
-During the fan meeting, Daesung will share insights into his recent solo achievements and musical journey, including his new song "Falling Slowly.” As the event will mark his first fan meeting as a solo artist, Daesung aims to engage in meaningful, direct communication with his fans who have supported him over the years.  
+대성은 이번 팬미팅을 통해 솔로 아티스트로서 성공적인 활동을 펼치고 있는 근황과 신곡 ‘폴링 슬로우리’(Falling Slowly)’를 포함한 자신만의 음악 여행길을 소개할 예정이다. 특히 솔로로서 첫 팬미팅인만큼 오랜 시간 지지와 응원을 보내준 팬덤과 직접 만나 소통하는데 중점을 뒀다.   
   
-On March 11, Daesung took to official social media to reveal the special merchandise that fans can look forward to at the fan meeting. Since its reveal, the merchandise has received positive feedback from fans worldwide, praised for design that authentically reflects Daesung's brand identity. This range was developed in partnership with RND Company and b.stage, encompassing everything from logo conception to design and production. The merchandise collection includes a variety of items such as T-shirts, fortune bags, name tags, and passport cases. These previewed merchandise products will be available at the fan meeting site. For further details about Daesung's premiere fan meeting in Korea and the official merchandise, fans are encouraged to visit Daesung's official website.  
+대성은 지난 11일 공식 SNS를 통해 이번 팬미팅에서 선보일 특별한 MD 상품을 공개해 이목을 끌었다. 대성의 브랜드 아이덴티티가 잘 반영된 디자인으로 공개 직후 글로벌 팬덤에게 긍정적인 반응을 얻고 있는 이번 MD 상품은 소속사 알앤디컴퍼니와 비스테이지가 협업해 로고 기획부터 디자인, MD 제작까지 진행됐으며, 티셔츠와 복주머니, 네임택, 여권 케이스 등 다양한 품목으로 제작됐다. 선공개된 MD 상품은 팬미팅 현장에서 만나볼 수 있으며, 대성의 국내 첫 팬미팅 및 공식 MD 상품에 대한 자세한 정보는 대성 공식 홈페이지를 통해 확인할 수 있다.   
   
-A special gift awaits fans who attend the fan meeting in person. By scanning a QR code near the merchandise booth, they will gain access to Daesung's official website. Upon successful login, these fans will be treated to an exclusive, unreleased photo of Daesung, serving as a memorable souvenir from the event.  
+팬미팅 오프라인 현장에 방문한 글로벌 팬덤을 위해 특별한 선물도 마련됐다. 팬미팅 현장 MD 부스 근처에 위치한 QR 코드 스캔을 통해 대성 공식 홈페이지에 로그인 하고, 대성의 미공개 사진을 받아볼 수 있는 디지털 리워드 이벤트가 진행될 예정이다.     
   
-"We are dedicated to providing customized solutions for artists to expand their global fandom business across online and offline channels," states a representative from b.stage. "This includes offering a platform for Daesung to easily connect with fans worldwide as a solo artist on b.stage, as well as supporting his commercial ventures at offline events such as fan meetings."  
+비스테이지 관계자는 “가수 대성이 솔로 아티스트로서 비스테이지로 전 세계 팬들과 편안하게 소통할 수 있는 공간을 제공하고, 팬미팅 등 오프라인 현장에서는 커머스 비즈니스를 지원하는 등 온·오프라인 모든 방면에서 아티스트가 글로벌 팬덤 비즈니스를 확장할 수 있도록 맞춤형 솔루션을 제공할 것이다”고 말했다.   
   
-Last August, Daesung launched his official website ([daesung.b.stage.in](http://daesung.b.stage.in)) through b.stage, offering a variety of official content including music videos, behind-the-scenes videos, album jacket images, and schedules. He has also been actively engaging with his fans by sharing moments from his daily life through photos and texts using the Star Story feature on b.stage.
+한편, 대성은 지난해 8월 비스테이지로 공식 홈페이지([daesung.bstage.in](http://daesung.bstage.in))를 오픈하고 뮤직비디오, 비하인드 영상, 앨범 자켓 이미지 등 다양한 공식 콘텐츠와 스케줄 등을 공유하고 있다. 또한 비스테이지의 ‘스타 스토리’ 기능을 활용해 사진과 텍스트로 자신의 일상을 자유롭게 팬들과 공유하는 등 활발한 팬 소통을 이어가고 있다.

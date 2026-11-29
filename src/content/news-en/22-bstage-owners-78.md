@@ -1,8 +1,8 @@
 ---
 title: "Classical Crossover Group LA POEM Calls Their Fans to the New Official Platform Designed by bemyfriends"
-date: 2023-05-21T15:00:00.000Z
-category: "ma"
-excerpt: "LA POEM opens an official platform for fan engagement and live streaming by using the all-in-one solution, b.stage. bemyfriends will provide full technology and service support to help artists from the classical art scene, including LA POEM, expand their fandom businesses. "
+date: "2023-05-22T00:00:00.000Z"
+category: "success-stories"
+excerpt: "LA POEM opens an official platform for fan engagement and live streaming by using the all-in-one solution, b.stage. bemyfriends will provide full technology and service support to help artists from the classical art scene, including LA POEM, expand their fandom businesses."
 image: "/uploads/news/22-bstage-owners-78.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-owners-78-en/"

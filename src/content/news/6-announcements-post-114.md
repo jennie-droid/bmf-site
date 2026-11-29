@@ -1,29 +1,28 @@
 ---
-title: "b.stage Launches Beta of datalabs for Data Analysis and Marketing, Unveiling A New Era of Fandom Tech"
-date: 2024-02-05T15:00:00.000Z
-category: "product"
-excerpt: "b.stage has launched the beta version of datalabs, enabling owners to run data-driven fandom businesses. The new service gives fandom business owners on b.stage access to critical information such as user information, sales trends, and product analysis. b.stage intends to position itself as an optim"
-image: "/uploads/news/6-announcements-post-114.jpg"
+title: "비스테이지, 데이터 분석·마케팅 캠페인 가능한 ‘데이터랩스’ 베타 론칭∙∙∙”디지털전환으로 ‘팬덤테크’ 시대 만들 것\""
+date: "2024-02-06T00:00:00.000Z"
+category: "announcements"
+excerpt: "비스테이지 고객사 ‘데이터랩스’ 베타 서비스 론칭∙∙∙데이터 기반 팬덤 비즈니스 가능해져 사용자 정보부터 매출∙상품 분석 등 비즈니스 주요 팬덤 데이터 분석∙제공 비스테이지 “팬덤 비즈니스의 디지털전환을 이끄는 최적화된 솔루션으로 자리매김할 것”"
+image: "/uploads/news/ko/6-announcements-post-114.jpg"
 featured: false
-sourceUrl: "https://bemyfriends.com/article/announcements-post-114-ko/"
-originalId: 526
+sourceUrl: "https://bemyfriends.com/article/announcements-post-114-kr/"
+originalId: 525
 ---
 
-*   **b.stage has launched the beta version of datalabs, enabling owners to run data-driven fandom businesses.**
-*   **The new service gives fandom business owners on b.stage access to critical information such as user information, sales trends, and product analysis.**
-*   **b.stage intends to position itself as an optimized solution that leads the digital transformation of the fandom business.**
+*   **비스테이지 고객사 ‘데이터랩스’ 베타 서비스 론칭∙∙∙데이터 기반 팬덤 비즈니스 가능해져**
+*   **사용자 정보부터 매출∙상품 분석 등 비즈니스 주요 팬덤 데이터 분석∙제공**
+*   **비스테이지 “팬덤 비즈니스의 디지털전환을 이끄는 최적화된 솔루션으로 자리매김할 것”**
 
-![](https://bmf-web-cdn.astage.in/20240205/1a5399bd-dfa6-4c7f-a34b-34391416a014)  
-**SEOUL, Korea - February 6, 2024** \- The fandom business total solution b.stage has announced the beta launch of datalabs, a data analysis service that helps owners enhance platform operations and maximize fandom marketing performance. As the digital transformation of the entertainment industry through IT continues to gain momentum, datalabs emerges as an innovative tool in the era of “Fandom Tech,” catering to a wide range of customers venturing into the fandom business.  
+![](https://bmf-web-cdn.astage.in/20240205/38c15038-9c89-4b87-8e30-1a78ac07518d)  
+**2024년 2월 6일 (화)** \- 팬덤 비즈니스 토탈 솔루션 ‘비스테이지(b.stage)’가 고객사의 효율적인 플랫폼 운영과 팬덤 마케팅 성과 극대화를 돕는 데이터 분석 서비스 ‘데이터랩스(datalabs)’를 신규 론칭했다. 최근 엔터테인먼트 산업의 IT 접목을 통한 디지털전환이 주요 이슈로 떠오르는 만큼, 팬덤 비즈니스를 전개하는 다양한 고객사에 특화된 데이터 분석 도구로써 ‘팬덤테크(Fandom-tech)’ 시대를 이끌 전망이다.   
   
-datalabs, launched by b.stage, is a service that helps clients track and analyze fandom trends and reactions on their b.stage platforms. With these data-driven insights, owners can navigate their strategies and grow their business more effectively. "We are launching datalabs to help our customers develop a successful fandom business by building, validating, and supplementing hypotheses based on data obtained from b.stage," states JunKi Kim, CPO of bemyfriends.  
-![](https://bmf-web-cdn.astage.in/20240205/c1042fa7-fe84-4cf8-b199-ab8a11fd58bf)  
-b.stage's datalabs service goes beyond basic analytics by offering comprehensive data on user metrics, including active users (fans) and memberships, alongside crucial business insights like total sales, average payments, and sales rankings. This tool helps customers understand fandom activities through detailed analyses of user acquisition, engagement and retention, sales trends, and product performance. More specifically, datalabs delves into granular data such as 'time of visit,' 'visit by country,' 'acquisition routes,' 'engagement time per visit,' and 'preferred content.' With this knowledge, customers can identify the desires and characteristics of their fandoms on b.stage, ensuring their content offerings resonate with their target audience.  
+비스테이지가 론칭한 데이터랩스는 고객사가 비스테이지에서 일어나는 팬덤의 흐름과 반응을 데이터로 확인하고 인사이트를 얻어 비즈니스를 간편하게 고도화하도록 돕는 서비스다. 김준기 CPO는 “고객사가 비스테이지에서 확보한 데이터를 기반으로 가설을 세우고, 검증 및 보완하면서 성공적인 팬덤 비즈니스를 전개할 수 있도록 데이터랩스를 론칭하게 됐다”고 설명했다.![](https://bmf-web-cdn.astage.in/20240205/e56f0e71-e1c4-4611-aed5-16b444ed13f1)  
+실제 비스테이지 데이터랩스는 활성 사용자(팬), 멤버십 회원 등 사용자 통계와 전체 매출액, 평균 결제액, 매출 순위 등 비즈니스 주요정보 부터 ▲사용자 유입 분석 ▲사용자 참여도 및 리텐션 ▲매출 통계 ▲상품 분석 등 상세 데이터를 모두 제공해 고객사가 팬덤 활동을 데이터로 이해할 수 있도록 돕는다. 특히 고객사는 ‘방문 시간대’, ‘방문 국가’, ‘유입 경로’, ‘체류 시간’, ‘선호 콘텐츠’ 등 상세 데이터를 분석해 비스테이지에서 활동하는 팬덤의 취향, 특성 등을 파악해 팬덤이 원하는 맞춤 콘텐츠 기획∙제작할 수 있다.  
   
-In addition to fandom insights, datalabs provides data focused on helping customers optimize their businesses for growth. In the sales statistics and product analysis section, customers can check the sales of various products sold on b.stage, such as memberships, digital vouchers, and merchandise. This helps businesses manage their online sales more effectively by offering insights into sales trends by product, preferred payment methods, rankings of product sales, the geographical distribution of purchases, and tracking subscription cancellations. Additionally, datalabs users benefit from real-time insights provided by the b.stage development and operations team who have years of experience in running successful fandom businesses.  
+또, 고객사의 효율적인 팬덤 비즈니스 운영 및 성장 지원에 초점을 맞춘 데이터도 제공된다. 고객사는 매출 통계와 상품 분석 섹션에서 멤버십, 디지털 이용권, 굿즈 등 비스테이지에서 판매하는 다양한 상품의 매출을 확인할 수 있으며, 상품 유형별 매출이나 결제 수단, 상품 판매 랭킹, 결제 국가, 정기결제 상품 해지자 수 등 데이터를 통해 효율적으로 이커머스를 운영할 수 있다. 이외에도 성공적인 팬덤 비즈니스 운영 경험과 노하우를 지닌 비스테이지 개발·운영자들이 제공하는 ‘추천 리포트’도 받아볼 수 있다.  
   
-Insights from datalabs can also be used to support advertising and marketing efforts. Owners can create targeted campaigns in datalabs to segment fans based on their content preferences, survey participation, or likelihood to purchase products. They can then reach out to these groups by email, and track the effectiveness of these campaigns through detailed reporting on mailing results and performance. Initially focusing on email, this feature is set to expand to include app push notifications and text (SMS) messaging. This allows customers to streamline their advertising and marketing initiatives directly within datalabs, eliminating the need for separate CRM and advertising tools.  
+데이터랩스로 분석한 인사이트를 마케팅·프로모션에도 직접 활용할 수 있게 된다. 데이터랩스에서 캠페인을 생성해 특정 콘텐츠를 소비하거나 서베이에 참여한 팬, 잠재적으로 상품 구매 가능성이 높은 팬 등을 분류한 뒤 메일을 발송할 수 있게 되며, 캠페인별 성과도 실시간으로 확인할 수 있다. 해당 기능은 메일 발송을 시작으로 앱푸시, 문자(SMS) 발송 등으로 확대될 예정이며, 고객사는 별도의 CRM, 광고 도구를 사용할 필요없이 데이터랩스에서 편리하게 마케팅·프로모션 활동을 전개할 수 있다.  
   
-"The key to a successful fandom business is to accurately identify the needs of the fandom through engagement and providing the right content," said Kiyoung Lee, co-CEO of bemyfriends. “With the launch of datalabs, we are making it easier for our customers to strengthen fan loyalty based on data. We are committed to continuously enhancing our solutions and services to position b.stage as an optimized solution that leads the digital transformation of the fandom business."  
+이기영 비마이프렌즈 공동대표는 “성공적인 팬덤 비즈니스의 핵심은 팬덤과의 상호작용을 통해 팬덤의 니즈를 정확히 파악하고, 알맞은 콘텐츠를 제공해 나가는 데 있다. 이번 데이터랩스 론칭으로 고객사가 데이터를 기반으로 팬덤 로열티를 보다 쉽고 편리하게 강화할 수 있게 됐다”며 “비스테이지가 팬덤 비즈니스의 디지털전환을 이끄는 최적화된 솔루션으로 자리매김할 수 있도록 솔루션 및 서비스를 지속적으로 강화해 나가겠다”고 말했다.  
   
-Following its entry into the U.S. early last year, b.stage entered the Japanese market in January of this year, accelerating its global business expansion. Leveraging its expertise in the IP business, fandom consulting, and eCommerce, b.stage offers a total solution to help clients succeed in the fandom business.
+한편, 비스테이지는 작년 미국 진출에 이어 올해 1월 일본 현지 시장에 진출하며 글로벌 팬덤 비즈니스 확장에 박차를 가하는 동시에, 고객사의 성공적인 팬덤 비즈니스를 지원하기 위해 IP 비즈니스, 팬덤 컨설팅, 이커머스 등 비스테이지만의 노하우가 담긴 토탈 솔루션을 제공하고 있다.

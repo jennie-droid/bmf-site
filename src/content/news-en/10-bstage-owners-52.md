@@ -1,7 +1,7 @@
 ---
 title: "TRI.BE Opens b.stage To Enhance Global Fan Engagement"
-date: 2023-02-09T15:00:00.000Z
-category: "ma"
+date: "2023-02-10T00:00:00.000Z"
+category: "success-stories"
 excerpt: "The girl group TRI.BE has announced that they will open a b.stage as an exclusive platform for their fandom TRUE, strengthening communication with global fans. b.stage provides all of the technology and services needed to increase fan engagement worldwide in one place."
 image: "/uploads/news/10-bstage-owners-52.jpg"
 featured: false

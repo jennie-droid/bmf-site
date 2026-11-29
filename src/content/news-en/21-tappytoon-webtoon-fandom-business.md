@@ -1,7 +1,7 @@
 ---
 title: "b.stage and Tappytoon Partner to Strengthen K-Webtoons’ Global Fandom Business"
-date: 2024-11-20T15:00:00.000Z
-category: "ma"
+date: "2024-11-21T00:00:00.000Z"
+category: "success-stories"
 excerpt: "b.stage and Tappytoon enter into a strategic partnership to grow the global fandom for K-Webtoons. b.stage will provide Tappytoon with end-to-end support, including global e-commerce setup, logistics infrastructure, and fandom engagement tools. Recognized as a leading fandom platform in South Korea,"
 image: "/uploads/news/21-tappytoon-webtoon-fandom-business.jpg"
 featured: false

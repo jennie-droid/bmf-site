@@ -1,12 +1,12 @@
 ---
 title: "비스테이지플러스, 태그그립과 첫 브랜드 커머스 협업…  NFC 교통카드 내장 포토 홀더 3종 공동 출시"
-date: 2025-11-16T15:00:00.000Z
-category: "product"
+date: "2025-11-17T00:00:00.000Z"
+category: "fandom-business"
 excerpt: "제품 기획·생산부터 유통까지 전 과정 참여한 첫 브랜드 협업 사례 교통카드 기능 탑재한 아크릴 홀더 굿즈… 실용성·디자인·팬덤 감성 모두 갖춰 비스테이지플러스 단독 론칭, 오늘(17일) 자정까지만 특별 혜택가 제공"
-image: "/uploads/news/17-bstageplus-taggrip-collaboration.jpg"
+image: "/uploads/news/ko/17-bstageplus-taggrip-collaboration.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstageplus-taggrip-collaboration-ko/"
-originalId: 882
+originalId: 881
 ---
 
 *   **제품 기획·생산부터 유통까지 전 과정 참여한 첫 브랜드 협업 사례**

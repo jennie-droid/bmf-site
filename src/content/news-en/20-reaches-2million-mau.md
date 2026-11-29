@@ -1,8 +1,8 @@
 ---
 title: "b.stage Reaches 2 Million MAUs by Providing Global Fandom Business Essentials"
-date: 2024-08-19T15:00:00.000Z
-category: "product"
-excerpt: "b.stage has surpassed 180 domestic and international clients, including leading global artists, reflected in  the rapid growth of user engagement and monthly active users (MAUs). Emerging as a “must-have” platform for fandom businesses, b.stage is committed to continuously enhancing its solutions to"
+date: "2024-08-20T00:00:00.000Z"
+category: "announcements"
+excerpt: "b.stage has surpassed 180 domestic and international clients, including leading global artists, reflected in the rapid growth of user engagement and monthly active users (MAUs). Emerging as a “must-have” platform for fandom businesses, b.stage is committed to continuously enhancing its solutions to "
 image: "/uploads/news/20-reaches-2million-mau.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/reaches-2million-mau-en/"

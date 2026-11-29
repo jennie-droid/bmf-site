@@ -1,12 +1,12 @@
 ---
 title: "비마이프렌즈, 김형성 프로와 MOU 체결… 골프 팬덤 비즈니스 시장 진출"
-date: 2026-04-16T15:00:00.000Z
-category: "product"
+date: "2026-04-17T00:00:00.000Z"
+category: "announcements"
 excerpt: "K-POP·e스포츠·축구 넘어 골프까지… 스포츠 팬덤 비즈니스 포트폴리오 강화 '스포츠 인플루언서' 골프 프로-팬 잇는 전용 인프라 제공… 소통 및 수익 모델 다각화 김동휘, 이미지, 임민국 등 스타 골프 프로 대거 참여… 라운딩·레슨 등 차별화된 팬 경험 예고"
-image: "/uploads/news/17-signs-mou-with-pro-golfer-kim-hyung-sung-to-enter-golf-fandom-business.jpg"
+image: "/uploads/news/ko/17-signs-mou-with-pro-golfer-kim-hyung-sung-to-enter-golf-fandom-business.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/signs-mou-with-pro-golfer-kim-hyung-sung-to-enter-golf-fandom-business-ko/"
-originalId: 949
+originalId: 948
 ---
 
 *   **K-POP·e스포츠·축구 넘어 골프까지… 스포츠 팬덤 비즈니스 포트폴리오 강화**

@@ -1,7 +1,7 @@
 ---
 title: "VIVO TV Reaches 1 Million Page Views on Their Own Platform Powered by b.stage"
-date: 2023-11-07T15:00:00.000Z
-category: "ma"
+date: "2023-11-08T00:00:00.000Z"
+category: "success-stories"
 excerpt: "Committed to strengthening fan communication, VIVO TV's b.stage enjoys a repeat visit rate surpassing 60%. The official merchandise released in collaboration with bemyfriends' IP business team has also gained popularity. Song Eun-i, CEO of Content Lab VIVO, values the ability to observe fans' reacti"
 image: "/uploads/news/8-bstage-owners-102.jpg"
 featured: false

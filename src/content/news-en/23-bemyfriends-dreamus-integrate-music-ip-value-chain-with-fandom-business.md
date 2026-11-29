@@ -1,7 +1,7 @@
 ---
 title: "bemyfriends and Dreamus Company Integrate Music IP Value Chain with Fandom Business to Target the Global Super Fan Market"
-date: 2026-02-22T15:00:00.000Z
-category: "product"
+date: "2026-02-23T00:00:00.000Z"
+category: "announcements"
 excerpt: "bemyfriends and Dreamus Company to unveil super fan-focused business strategy at press conference on Monday, February 23 Building a full music IP value chain connecting release, distribution, fandom, commerce, live performances tour, and global expansion 51 million global fans across both companies "
 image: "/uploads/news/23-bemyfriends-dreamus-integrate-music-ip-value-chain-with-fandom-business.jpg"
 featured: false

@@ -1,8 +1,8 @@
 ---
 title: "Pop Artist Jamie Miller Connects with Global Fans on Official Fan Platform Powered by b.stage"
-date: 2023-10-18T15:00:00.000Z
-category: "ma"
-excerpt: "Jamie Miller, a British pop artist, has launched a fan platform powered by b.stage to offer a global fan membership service.  Fans attending his U.S. tour can sign up via QR codes at concert venues, while global fans can look forward to post-show live interactions via the b.stage POP feature. bemyfr"
+date: "2023-10-19T00:00:00.000Z"
+category: "success-stories"
+excerpt: "Jamie Miller, a British pop artist, has launched a fan platform powered by b.stage to offer a global fan membership service. Fans attending his U.S. tour can sign up via QR codes at concert venues, while global fans can look forward to post-show live interactions via the b.stage POP feature. bemyfri"
 image: "/uploads/news/19-bstage-owners-99.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-owners-99-en/"

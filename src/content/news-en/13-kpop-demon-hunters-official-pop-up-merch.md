@@ -1,7 +1,7 @@
 ---
 title: "“KPop Demon Hunters” Official b.stage Pop-up Merchandise Unveiled"
-date: 2025-11-12T15:00:00.000Z
-category: "ma"
+date: "2025-11-13T00:00:00.000Z"
+category: "success-stories"
 excerpt: "Official “KPop Demon Hunters” merchandise debuts at Seoul pop-up… Online pre-sale starts November 25 Pop-up & merchandise global sales operations through official merchandise partner 'b.stage' Select limited-edition merchandise to be exclusively released at Seoul pop-up"
 image: "/uploads/news/13-kpop-demon-hunters-official-pop-up-merch.jpg"
 featured: false

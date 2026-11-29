@@ -1,7 +1,7 @@
 ---
 title: "Live Streaming’s Potential to Bring a Win-Win Situation to the Fandom Business"
-date: 2023-02-12T15:00:00.000Z
-category: "product"
+date: "2023-02-13T00:00:00.000Z"
+category: "fandom-business"
 excerpt: "If today’s limitations can be overcome, the live streaming market will continue to grow, creating to a win-win situation for service providers, users and fans in each industry. And so will the fandom business grow as well."
 image: "/uploads/news/13-fandom-101-post-53.jpg"
 featured: false

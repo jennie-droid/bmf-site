@@ -3,6 +3,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import NewsCard from '../../components/NewsCard.astro';
 import { getCollection } from 'astro:content';
 import { getUI, pageLocale } from '../../lib/ui';
+import { NEWS_CATEGORIES, NEWS_CATEGORY_LABEL } from '../../lib/news';
 
 const loc = pageLocale(Astro.currentLocale);
 const ui = await getUI('newsroom', loc);
@@ -11,8 +12,8 @@ const all = (await getCollection(loc === 'en' ? 'news-en' : 'news')).sort((a, b)
 const featured = all.find((n) => n.data.featured) ?? all[0];
 const rest = all.filter((n) => n.id !== featured?.id);
 
-const categories = ['all', 'ma', 'product', 'partnership', 'global', 'investment', 'press'];
-const catLabel: Record<string, string> = ui.filterLabels;
+const categories = ['all', ...NEWS_CATEGORIES];
+const catLabel: Record<string, string> = { ...NEWS_CATEGORY_LABEL, ...ui.filterLabels };
 ---
 
 <BaseLayout title="Newsroom — bemyfriends" active="newsroom" lang={loc}>

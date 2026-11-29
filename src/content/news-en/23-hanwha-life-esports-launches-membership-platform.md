@@ -1,8 +1,8 @@
 ---
 title: "Hanwha Life Esports Launches Membership Platform on b.stage to Strengthen Global Fandom"
-date: 2024-12-22T15:00:00.000Z
-category: "ma"
-excerpt: "Hanwha Life Esports to start recruiting for their membership program on b.stage on December 30, following their best performance since the team’s founding. Members will enjoy various benefits, such as opportunities to pre-order official merchandise, a player-fan community, and fan events.  Half of L"
+date: "2024-12-23T00:00:00.000Z"
+category: "success-stories"
+excerpt: "Hanwha Life Esports to start recruiting for their membership program on b.stage on December 30, following their best performance since the team’s founding. Members will enjoy various benefits, such as opportunities to pre-order official merchandise, a player-fan community, and fan events. Half of LC"
 image: "/uploads/news/23-hanwha-life-esports-launches-membership-platform.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/hanwha-life-esports-launches-membership-platform-en/"

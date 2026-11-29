@@ -1,12 +1,12 @@
 ---
 title: "비스테이지, 일본 아이돌 ‘코스모시’ 글로벌 팬덤 플랫폼 구축"
-date: 2025-07-20T15:00:00.000Z
-category: "ma"
+date: "2025-07-21T00:00:00.000Z"
+category: "success-stories"
 excerpt: "전원 일본인 글로벌 걸그룹 ‘코스모시’, 한국 데뷔 후 글로벌 활동 본격화 팬 소통 중심의 비스테이지 통해 코스모시 세계관과 연결되는 몰입형 글로벌 팬 경험 제공"
-image: "/uploads/news/21-partners-with-japanese-idol-cosmosy.jpg"
+image: "/uploads/news/ko/21-partners-with-japanese-idol-cosmosy.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/partners-with-japanese-idol-cosmosy-ko/"
-originalId: 810
+originalId: 809
 ---
 
 *   **전원 일본인 글로벌 걸그룹 ‘코스모시’, 한국 데뷔 후 글로벌 활동 본격화**

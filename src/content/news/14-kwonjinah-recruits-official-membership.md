@@ -1,12 +1,12 @@
 ---
 title: "가수 권진아, 비스테이지 멤버십 오픈… 팬들과 함께 소통하며 소중한 일상을 나누고 싶어"
-date: 2025-03-13T15:00:00.000Z
-category: "ma"
+date: "2025-03-14T00:00:00.000Z"
+category: "success-stories"
 excerpt: "가수 권진아 글로벌 팬들과의 소통을 강화하기 위해 ‘비스테이지(b.stage)’ 멤버십 오픈 멤버십 가입자 다양한 혜택 제공 올해 정규 앨범 발매 및 단독 콘서트 등 활발한 활동 예정"
-image: "/uploads/news/14-kwonjinah-recruits-official-membership.jpg"
+image: "/uploads/news/ko/14-kwonjinah-recruits-official-membership.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/kwonjinah-recruits-official-membership-ko/"
-originalId: 741
+originalId: 742
 ---
 
 *   **가수 권진아 글로벌 팬들과의 소통을 강화하기 위해 ‘비스테이지(b.stage)’ 멤버십 오픈**

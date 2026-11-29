@@ -1,7 +1,7 @@
 ---
 title: "b.stage+ Exclusively Launches AR Photocard Merchandise for MBC's <The Wonder Coach>"
-date: 2026-01-27T15:00:00.000Z
-category: "product"
+date: "2026-01-28T00:00:00.000Z"
+category: "fandom-business"
 excerpt: "- Fan-experience merchandise featuring volleyball legend Kim Yeon-koung and 14 volleyball players' special moments through AR technology - Exclusive launch of variety show IP-based AR merchandise... b.stage+ accelerates commerce strategy to expand fan experiences"
 image: "/uploads/news/28-bstageplus-launches-photocard-merchandise-for-mbcs-the-wonder-coach.jpg"
 featured: false

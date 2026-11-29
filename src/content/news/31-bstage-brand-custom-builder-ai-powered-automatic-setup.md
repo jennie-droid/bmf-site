@@ -1,12 +1,12 @@
 ---
 title: "비스테이지, '브랜드 커스텀 빌더'로 디자인 제약 허물어… AI 기반 팬덤 플랫폼 자동 구축까지 예고"
-date: 2026-03-30T15:00:00.000Z
-category: "product"
+date: "2026-03-31T00:00:00.000Z"
+category: "announcements"
 excerpt: "노코드 기반 메인 페이지 전체 자유 설계…외부 디자인 소스도 그대로 적용 가능 커뮤니티·멤버십·커머스·CRM에 디자인까지…팬덤 비즈니스 풀스택 솔루션 완성 350개 이상 글로벌 고객사 기반, AI 활용한 IP 최적화 플랫폼 자동 구축도 준비"
-image: "/uploads/news/31-bstage-brand-custom-builder-ai-powered-automatic-setup.jpg"
+image: "/uploads/news/ko/31-bstage-brand-custom-builder-ai-powered-automatic-setup.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-brand-custom-builder-ai-powered-automatic-setup-ko/"
-originalId: 940
+originalId: 941
 ---
 
 *   **노코드 기반 메인 페이지 전체 자유 설계…외부 디자인 소스도 그대로 적용 가능**

@@ -1,43 +1,39 @@
 ---
-title: "b.stage Supports Alipay+ to Expand eCommerce Capabilities for Global Fandom"
-date: 2023-04-19T15:00:00.000Z
-category: "product"
-excerpt: "bemyfriends has announced the introduction of Alipay+ support to b.stage, a SaaS bespoke platform builder that enables creators, artists, and brands to build sustainable fandom businesses. Currently, Alipay+ connects more than 1 billion consumers around the world. Several Korean firms have also star"
-image: "/uploads/news/20-fandom-101-post-74.jpg"
+title: "비스테이지, 글로벌 결제시스템 추가로 이커머스 커버리지 확대하다"
+date: "2023-04-20T00:00:00.000Z"
+category: "fandom-business"
+excerpt: "비마이프렌즈는 크리에이터, 아티스트, 브랜드의 팬덤 비즈니스를 지원하는 대표 솔루션인 비스테이지(b.stage)에 글로벌 간편 결제 서비스 ‘알리페이플러스(Alipay+)’를 추가 도입했다. 현재 알리페이플러스는 전 세계 50여 개국, 10억 명 이상의 고객과 연결할 수 있으며, 국내에서도 다양한 기업이 중국·동남아 고객을 확보하기 위해 알리페이플러스 간편 결제를 도입하고 있다."
+image: "/uploads/news/ko/20-fandom-101-post-74.jpg"
 featured: false
-sourceUrl: "https://bemyfriends.com/article/fandom-101-post-74-ko/"
-originalId: 265
+sourceUrl: "https://bemyfriends.com/article/fandom-101-post-74-kr/"
+originalId: 264
 ---
 
-eCommerce is the key to monetization for a fandom business. When running a global business, it's especially important to support a diverse range of payment methods to ensure the products reach fans worldwide.  
-bemyfriends, the fandom business experts, has introduced a new global payment system to enable our clients (owners) to expand their businesses to a wider range of countries and regions.  
+팬덤 비즈니스에서 직접적인 수익을 창출할 수 있는 ‘이커머스’는 가히 필수라 할 수 있다. 또한, 글로벌 비즈니스에 있어 결제수단의 확대는 브랜드가 전 세계 시장을 대상으로 비즈니스를 전개할 수 있는 기반이 된다.   
+팬덤 비즈니스 전문 기업 비마이프렌즈는 고객사(이하 ‘오너’)의 고객을 위해 새로운 글로벌 결제시스템을 도입했다. 이번 결제수단 확대를 통해 글로벌 팬덤을 보유한 오너가 보다 다양하고 넓은 국가와 지역을 대상으로 비즈니스를 전개하는 데 큰 도움이 될 것이다.   
   
- **b.stage supports the global payment service Alipay+,  
-giving owners the power to take their businesses to the world stage**  
-bemyfriends has announced the introduction of Alipay+ support to b.stage, a SaaS bespoke platform builder that enables creators, artists, and brands to build sustainable fandom businesses.  
+ **비스테이지, 글로벌 간편 결제 서비스 ‘알리페이플러스(Alipay+)’ 도입,  
+알리페이플러스의 영향력을 비스테이지 오너의 영향력으로!**  
+비마이프렌즈는 크리에이터, 아티스트, 브랜드의 팬덤 비즈니스를 지원하는 대표 솔루션인 비스테이지(b.stage)에 글로벌 간편 결제 서비스 ‘알리페이플러스(Alipay+)’를 추가 도입했다.   
+엑심베이가 지원하는 알리페이플러스는 아시아태평양 지역을 커버하는 크로스보더 디지털 결제 솔루션으로 ‘알리페이(alipay)’, 필리핀의 ‘지캐시(GCash)’, 인도네시아의 ‘다나(Dana)’ 및 말레이시아의 ‘터치앤고(Touch'n Go eWallet)’ 등 아시아 주요 국가의 간편 결제와 연동돼 편리한 결제가 가능하다. 현재 알리페이플러스는 전 세계 50여 개국, 10억 명 이상의 고객과 연결할 수 있으며, 국내에서도 다양한 기업이 중국·동남아 고객을 확보하기 위해 알리페이플러스 간편 결제를 도입하고 있다. 이번 결제 수단 추가는 아시아태평양 지역별 사용자에 이미 친숙하고 습관화된 결제 시스템을 도입으로 국가별 사용성이 증대되고 결제 중 이탈을 방지해 매출이 상승할 것으로 보인다. 비마이프렌즈는 알리페이플러스가 소화하는 국가 및 지역별 영향력을 비스테이지 오너가 온전히 흡수하는 것을 기대하고 있다.  
   
-Powered by Eximbay, Alipay+ is a cross-border payment solution covering the Asia-Pacific region. Alipay+ is supported by the digital payment methods of major countries in Asia, including Alipay, GCash in the Philippines, Dana in Indonesia, and Touch'n Go eWallet in Malaysia. Currently, Alipay+ connects more than 1 billion consumers around the world. Several Korean firms have also started accepting Alipay+ payments in order to target customers in China and Southeast Asia.   
-  
-Support for Alipay+ is expected to enhance sales significantly by providing a payment method that is already familiar and widely used in the Asia-Pacific country and region. The new payment system integration will improve country-specific usability, lowering the risk of checkout abandonment and enhancing the overall consumer experience. bemyfriends looks forward to witnessing the positive impact this will have on our b.stage owners' businesses.  
-  
-![](https://bmf-web-cdn.astage.in/20230420/65d2d9b0-920a-4064-bdde-967de1adec14)  
-**What has changed, and why?**  
-bemyfriends has previously signed agreements with Eximbay and PayPal to support domestic and international payments such as KakaoPay, PAYCO, NaverPay, and TOSS, to make it easy and convenient for our customers to develop a global eCommerce business. With the recent introduction of Alipay+ payment support by Eximbay, b.stage will also be able to support Alipay+ to increase the user experience for fans in China and South East Asia. The expansion of payment system support is expected to further increase the usability of b.stage for companies and brands, artists, and creators who want to expand their global fandom business.  
+![](https://bmf-web-cdn.astage.in/20230420/d69939b5-65e5-4f74-9df8-c96a4d5d7380)  
+ **변화의 이유,   
+기존과 달라진 점은 무엇일까?**  
+비마이프렌즈는 고객사가 글로벌 이커머스 비즈니스를 쉽고 편리하게 전개할 수 있도록 엑심베이(Eximbay), 페이팔(PayPal)과 업무 협약을 맺고, 카카오페이나 페이코, 네이버페이, 토스 등의 국내외 간편 결제를 지원해 왔다. 여기에 최근 엑심베이가 알리페이플러스 결제를 도입하면서 비스테이지도 알리페이플러스를 추가 지원하게 됐고, 이를 통해 중국과 동남아시아 지역 팬덤의 사용 편리성이 높아질 것으로 기대되고 있다. 글로벌 팬덤 비즈니스를 확장하고자 하는 기업·브랜드와 아티스트, 크리에이터 등의 비스테이지 사용성이 더욱 증대될 것으로 보인다.  
   
   
-**Leverage global delivery and payment systems on b.stage   
-to diversify revenue streams for your fandom business!**  
-b.stage, the hero solution developed by bemyfriends, provides all the features and services needed for a successful global fandom business. With the full range of features for membership, content, eCommerce, and community, owners can build their own platforms with b.stage and monetize fan activities in far more versatile ways compared to traditional social media.  
+**글로벌 배송∙간편 결제 시스템 제공,  
+팬덤 비즈니스의 다양한 수익원 확보는 비스테이지에서!**  
+비마이프렌즈의 대표 솔루션인 비스테이지는 성공적인 글로벌 팬덤 비즈니스에 필요한 모든 기능과 서비스를 제공한다. 비스테이지에는 멤버십·콘텐츠·이커머스·커뮤니티 부문에 필요한 기능이 총체 돼 있어, 비스테이지로 자체 플랫폼을 만든 오너는 기존 소셜미디어보다 훨씬 다양한 수익화를 전개할 수 있다.  
+대형 플랫폼에서의 크리에이터는 ‘광고’가 주 수입원이라면 비스테이지를 도입한 오너의 수익원은 특정 콘텐츠의 열람 권한을 주는 멤버십, 굿즈와 같은 유형 상품, 티켓과 같은 디지털 상품 등으로 여러 갈래에서 글로벌 이커머스를 진행할 수 있다.  
+비스테이지는 오너의 글로벌 이커머스에서의 수익화를 위해 배송 시스템과 간편 결제 시스템을 완비해 나가고 있다.  
   
-While the main source of revenue for creators on large platforms is advertising, b.stage owners can engage in global eCommerce with multiple revenue streams, including memberships that provide access to exclusive content, physical products such as merchandise, and digital products such as tickets.  
+**1) 글로벌 판매 및 배송 시스템**  
+비스테이지의 ‘글로벌 이커머스’는 한국, 미국, 중국, 일본 등 전 세계 208개국을 대상으로 판매 및 배송을 진행할 수 있어 e스포츠 구단부터 엔터테인먼트사, 기업 브랜드 등 다양한 분야의 고객사의 글로벌 활용 사례가 증가하고 있다.   
   
-To support owners in monetizing through global eCommerce, b.stage has continuously worked to enhance its service offers with complete support for delivery and payments.  
-  
-**1) Global sales and delivery**   
-Global eCommerce on b.stage supports selling and shipping products to 208 countries worldwide, including South Korea, the US, China, and Japan. A rapidly increasing number of owners from a wide range of industries, including esports teams, corporate brands, and entertainment companies, have adopted b.stage as their go-to fandom business solution.  
-  
-**2) Global payments**  
-From the start, b.stage has provided worldwide coverage for global eCommerce through business agreements with Eximbay and PayPal. Expanding support further to the most common payment systems in each country and region helps owners enhance the customer experience and increase revenue by preventing customer churn.  
+**2) 글로벌 간편 결제 시스템**  
+비스테이지의 ‘글로벌 간편 결제 시스템’은 엑심베이(Eximbay), 페이팔(PayPal)과 업무 협약을 시작으로, 이미 전 세계를 커버하지만 나라별 주 사용 결제시스템을 보완해 나가고 있다. 이는 좋은 결제 경험으로 나라 별 고객 이탈을 방지해 오너의 매출을 올리는데 기여한다.  
   
   
-Ever since the company's foundation, bemyfriends has targeted the global market and strived to make our solutions and services more accessible. Last year, our research discovered that global fans in more than 170 countries had accessed b.stage. Going forward, we will continue to expand our technology and services to help more fans around the world connect with their favorite brands and artists, enjoy unique experiences, and purchase merchandise easily and conveniently through b.stage.
+비마이프렌즈는 처음부터 글로벌 시장을 목표로 솔루션 및 서비스의 사용성 제고에 박차를 가하고 있다. 실제 지난해 비스테이지 접속 국가를 분석한 결과 170개국 이상의 글로벌 팬덤이 비스테이지를 이용하는 것으로 나타났다. 비스테이지를 통해 전 세계의 팬들이 자신이 좋아하는 브랜드, 아티스트와 소통하고 특별한 경험을 누리며, 굿즈 등의 상품도 쉽고 편리하게 구매할 수 있도록 기술 및 서비스 지원을 지속적으로 확대할 계획이다.

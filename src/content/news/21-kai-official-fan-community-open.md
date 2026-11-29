@@ -1,12 +1,12 @@
 ---
 title: "비스테이지, 뮤지컬 배우 카이 공식 팬 커뮤니티 오픈"
-date: 2025-05-20T15:00:00.000Z
-category: "ma"
+date: "2025-05-21T00:00:00.000Z"
+category: "success-stories"
 excerpt: "뮤지컬 팬덤 디지털 소통 영역 확장... 공연예술 분야로 팬덤 플랫폼 활용 범위 넓혀 통합적 팬 경험 제공... 글로벌 팬덤과 더 깊은 소통 기대"
-image: "/uploads/news/21-kai-official-fan-community-open.jpg"
+image: "/uploads/news/ko/21-kai-official-fan-community-open.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/kai-official-fan-community-open-ko/"
-originalId: 778
+originalId: 776
 ---
 
 *   **뮤지컬 팬덤 디지털 소통 영역 확장... 공연예술 분야로 팬덤 플랫폼 활용 범위 넓혀**

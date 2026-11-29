@@ -1,33 +1,32 @@
 ---
-title: "Chung Ha, Rocky, NTX - b.stage Owners' News"
-date: 2023-11-28T15:00:00.000Z
-category: "ma"
-excerpt: "#Chung Ha Marks Comeback With New Fandom Hub, Going solo! b.stage is rooting for you! #Rocky, Connect with your favorite idols using b.stage POP! #NTX"
-image: "/uploads/news/29-bstage-owners-103.jpg"
+title: "청하, 라키, NTX - 비스테이지 오너 소식"
+date: "2023-11-29T00:00:00.000Z"
+category: "success-stories"
+excerpt: "새로운 팬덤 허브에 춤신춤왕의 귀환 #청하, 홀로서기! 비스테이지가 응원해요! #라키, 비스테이지 팝으로 ‘최애’ 아이돌과 소통하세요! #NTX"
+image: "/uploads/news/ko/29-bstage-owners-103.jpg"
 featured: false
-sourceUrl: "https://bemyfriends.com/article/bstage-owners-103-ko/"
-originalId: 480
+sourceUrl: "https://bemyfriends.com/article/bstage-owners-103-kr/"
+originalId: 479
 ---
 
-**#Chung Ha Marks Comeback With New Fandom Hub ([chungha-official.com](http://chungha-official.com))**  
-Chung Ha, a solo artist known for her powerful vocals and unique performances, has built and launched her official platform ([chungha-official.com](http://chungha-official.com)) with b.stage. Following her recent signing of an exclusive contract with MORE VISION, this platform serves as her global hub for fan communication. Chungha has also linked her social media channels, including Instagram, YouTube, and X (formerly Twitter), to her platform's main page, making it easier for fans worldwide to stay connected with her.  
-   
-On 20 November, Chung Ha launched a fandom name contest on her official platform leveraging the b.stage Survey feature. Fans have until November 30 to submit their name suggestions and shape the identity of her global fandom.  
+**새로운 팬덤 허브에 춤신춤왕의 귀환 #청하 ([chungha-official.com](http://chungha-official.com))**  
+탄탄한 보컬과 독보적인 퍼포먼스를 겸비한 솔로 아티스트 ‘청하’가 비스테이지로 공식 웹사이트([chungha-official.com](http://chungha-official.com))를 오픈했다. 최근 모어비전(MORE VISION)과 전속계약을 맺고 새로운 행보에 나선 청하가 글로벌 팬덤 소통 허브로 ‘비스테이지’를 선택했다. 청하는 인스타그램, 유튜브, 엑스(구 트위터) 등 새롭게 개설한 다양한 소셜미디어 채널을 공식 웹사이트 메인 홈에 연결해 전 세계 팬들이 보다 쉽고 편리하게 청하의 소식을 확인할 수 있게 했다.   
+  
+20일 청하는 공식 웹사이트 오픈과 동시에 ‘서베이’ 기능을 활용해 새로운 팬 네임 공모도 시작했다. 청하 공식 웹사이트에서는 30일까지 전 세계에서 접수된 팬 네임 후보 중 1개를 선정해 공식 ‘팬 네임’으로 활용할 계획이다.  
 ![](https://bmf-web-cdn.astage.in/20231128/a56d9344-065f-4797-8a1f-b59b18648caa)  
-In a Star Story posted on the launch day, Chung Ha wrote, "From now on, let’s share our stories and connect more closely here."  
-   
-**Going solo! b.stage is rooting for you! #Rocky ([rockyofficial.com](http://rockyofficial.com))**  
-Rocky, formerly of ASTRO and now a solo artist with his debut mini album ROCKYST, has launched his official website ([rockyofficial.com](http://rockyofficial.com)) using b.stage. This platform serves as his primary channel for engaging with fans globally, fostering a closer connection with his audience.  
-   
-Rocky has been expressing his affection for his fans by sharing personalized greeting videos and updates on his official website, while engaging with fans through Star Stories with photos and messages. He has also released exclusive black-and-white versions of his profile image on his website.  
-![](https://bmf-web-cdn.astage.in/20231128/86d5638d-c539-4ed0-9896-5a7f7225d3ae)  
-Since its launch, Rocky's official website has seen a surge in global interest, attracting signups from diverse countries including Japan, Mexico, South Korea, the Philippines, and the United States. To cater to this international audience, the website is available in Korean, English, and Japanese, enhancing the fandom experience. It serves as a one-stop hub for official schedules, announcements, and broadcast participations, simplifying engagement for fans worldwide.  
-   
-**Connect with your favorite idols using b.stage POP! #NTX ([ntx.bstage.in](http://ntx.bstage.in))**  
-NTX, the idol group making waves with their hit album ODD HOUR, has started engaging with their fanbase known as NTFUL using b.stage POP. This real-time, two-way communication feature fosters a stronger connection between NTX and their fandom.  
-![](https://bmf-web-cdn.astage.in/20231128/8cb02c47-18c8-43eb-a239-60f74861c8af)  
-To mark the release of ODD HOUR, NTX integrated b.stage POP into their official b.stage community platform ([ntx.bstage.in](http://ntx.bstage.in)), a move aimed at enhancing their interaction with fans. b.stage POP, which includes real-time live video and text chats along with private messaging through 1:1 TALK, allows NTX to switch between different modes of communication. To increase fan participation, NTX launched a two-week free subscription to b.stage POP, followed by a one-month free trial, before transitioning the service into a paid model from December.  
+청하는 공식 웹사이트 오픈 당일 ‘스타 스토리’ 기능을 통해 “우리 이제 여기서 도란도란 이야기 나눠요”라고 직접 글을 남기며 팬들과 더욱 긴밀히 소통할 것을 예고하기도 했다.  
+ **홀로서기! 비스테이지가 응원해요! #라키 ([rockyofficial.com](http://rockyofficial.com))**  
+최근 미니 1집 ‘라키스트(ROCKYST)’를 공개하고 홀로서기에 나선 그룹 아스트로 출신 ‘라키’도 글로벌 팬덤과의 소통 창구로 ‘비스테이지’를 선택했다. 라키는 비스테이지로 공식 웹사이트(rockyofficial.com)를 오픈하고, 전 세계 팬덤과 긴밀한 관계를 구축하기 위해 활발히 소통하고 있다.   
   
-As they prepare for their upcoming concert in Japan this December, NTX is set to maintain active engagement with their global fandom on b.stage.  
+라키는 공식 웹사이트에 직접 촬영한 인사 영상을 올리고, ‘스타 스토리’로 사진과 메시지 등을 남기며 글로벌 팬들에게 무한한 애정을 표현하고 있다. 라키는 공식 웹사이트를 방문한 팬덤을 위한 특별한 선물로, 화이트/블랙 버전의 프로필 이미지를 단독으로 공개하기도 했다.   
+![](https://bmf-web-cdn.astage.in/20231128/86d5638d-c539-4ed0-9896-5a7f7225d3ae)   
+라키 공식 웹사이트는 오픈 직후 전 세계에서 폭발적인 관심을 받으며 일본, 멕시코, 한국, 필리핀, 미국 등 다양한 국가에서 가입이 이어지고 있다. 라키 공식 웹사이트는 글로벌 팬덤에게 보다 편리한 팬덤 경험을 제공하고자 한국어, 영어, 일본어 3개 국어로 운영 언어 서비스를 지원하고 있다. 이외에도 공식 스케줄과 공지, 방송 참여 등 다양한 소식을 공식 웹사이트를 통해 제공하며 글로벌 팬덤이 더욱 편리하게 라키의 팬 활동을 할 수 있도록 돕고 있다.   
   
-Several other K-POP artists, including Queenz Eye ([queenzeye.bstage.in](http://queenzeye.bstage.in)), TRENDZ ([trendz.kr](http://trendz.kr)), and X:IN ([xin.bstage.in](http://xin.bstage.in)), are actively leveraging b.stage POP for two-way communication with their global fanbases, enhancing fan interaction and engagement.
+**비스테이지 팝으로 ‘최애’ 아이돌과 소통하세요! #NTX ([ntx.bstage.in](http://ntx.bstage.in))**  
+첫 번째 앨범 ‘ODD HOUR(오드 아워)’로 화제를 모으고 있는 아이돌그룹 ‘NTX’는 비스테이지의 실시간 양방향 팬덤 소통 기능 ‘비스테이지 팝(b.stage POP)’을 통해 ‘NTFUL(팬덤명)’과 활발히 소통하고 있다.   
+![](https://bmf-web-cdn.astage.in/20231128/8cb02c47-18c8-43eb-a239-60f74861c8af)   
+비스테이지로 공식 커뮤니티(ntx.bstage.in)를 개설하고 글로벌 팬덤과 활발히 소통해온 NTX는 신보 ‘ODD HOUR’ 발매를 기념해 보다 다양한 방식으로 팬덤과 소통하기 위해 ‘비스테이지 팝’ 서비스를 글로벌 팬덤에 제공하게 됐다. 비스테이지 팝은 실시간 라이브, 텍스트 채팅 및 1:1TALK 등 다채로운 대화 방식을 지원하는 실시간 양방향 팬덤 소통 기능으로, NTX는 비스테이지 팝을 통해 라이브 팝과 텍스트를 자유자재로 넘나들며 글로벌 팬덤과 소통하며, 더 긴밀한 관계를 구축하고 있다. NTX는 더 많은 팬들과 소통하고자 2주간 특별 무료 팝 구독 프로모션을 열고 1개월 무료 체험권을 증정했으며, 12월 부터 유료로 이용할 수 있다.   
+  
+12월 일본 콘서트를 앞두고 있는 NTX는 비스테이지를 통해 더욱 활발히 글로벌 팬덤과 소통해 나갈 계획이다.  
+  
+이외에도 **#퀸즈아이([queenzeye.bstage.in](http://queenzeye.bstage.in))**, **#트렌드지([trendz.](http://trendz.bstage.in)[kr](http://trendz.kr))**, **#엑신([xin.bstage.in](http://xin.bstage.in))** 등 다양한 신인 K-POP 아티스트들이 비스테이지 팝을 이용해 글로벌 팬덤과 활발히 양방향 소통을 진행하고 있다.

@@ -1,7 +1,7 @@
 ---
 title: "b.stage Opens BIGBANG Official Fan Club ‘V.I.P’ 6th Membership"
-date: 2026-05-17T15:00:00.000Z
-category: "product"
+date: "2026-05-18T00:00:00.000Z"
+category: "success-stories"
 excerpt: "BIGBANG’s official fan club V.I.P 6th term membership goes on sale today (May 18) at 12:00 PM KST First fan club recruitment in approximately 11 years since the 5th term in 2015, conducted through BIGBANG’s official fan community on b.stage From solo to group fan club, b.stage brings it all together"
 image: "/uploads/news/0-bstage-opens-bigbang-official-fan-club-vip-6th-membership.jpg"
 featured: false

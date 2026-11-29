@@ -1,7 +1,7 @@
 ---
 title: "PIXY Opens b.stage to Engage with Global Fans"
-date: 2023-03-08T15:00:00.000Z
-category: "ma"
+date: "2023-03-09T00:00:00.000Z"
+category: "success-stories"
 excerpt: "A concept girl group PIXY opens a b.stage and announces their fourth mini album, \"CHOSEN KARMA.\" Members of PIXY will use their b.stage to post official content and record exclusive \"voice letters\" for fans."
 image: "/uploads/news/9-bstage-owners-61.jpg"
 featured: false

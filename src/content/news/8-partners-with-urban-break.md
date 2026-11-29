@@ -1,12 +1,12 @@
 ---
 title: "비스테이지플러스, 아시아 최대 어반&스트리트 아트 페스티벌  ‘어반브레이크’와 파트너십 체결"
-date: 2025-07-07T15:00:00.000Z
-category: "ma"
+date: "2025-07-08T00:00:00.000Z"
+category: "success-stories"
 excerpt: "비스테이지플러스, 글로벌 팬 위한 K-컬쳐 라이프스타일 콘텐츠 큐레이션 강화 기존 아트페어 형식 넘어선 ‘힙한 예술 놀이터’… 팬 중심 라이프스타일 플랫폼으로의 확장"
-image: "/uploads/news/8-partners-with-urban-break.jpg"
+image: "/uploads/news/ko/8-partners-with-urban-break.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/partners-with-urban-break-ko/"
-originalId: 806
+originalId: 805
 ---
 
 *   **비스테이지플러스, 글로벌 팬 위한 K-컬쳐 라이프스타일 콘텐츠 큐레이션 강화**

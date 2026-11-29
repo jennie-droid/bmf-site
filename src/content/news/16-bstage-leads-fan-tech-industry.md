@@ -1,12 +1,12 @@
 ---
 title: "비스테이지, 전년 대비 3배 이상 성장, 글로벌 팬 테크(Fan–Tech) 선두 견인"
-date: 2025-01-15T15:00:00.000Z
-category: "product"
-excerpt: "■  K-POP 넘어 e-스포츠 • 뮤지컬까지, 다각화된 사업 포트폴리오로 성장  ■ 7개 기관으로부터 시리즈 B라운드 187억원 규모 투자 유치■  K-POP 넘어 e-스포츠 • 뮤지컬까지, 다각화된 사업 포트폴리오로 성장  ■ 7개 기관으로부터 시리즈 B라운드 187억원 규모 투자 유치 ■ 엔터프라이즈 파트너 및 글로벌 팬덤 비즈니스 확장 엔터프라이즈 파트너 및 글로벌 팬덤 비즈니스 확장"
-image: "/uploads/news/16-bstage-leads-fan-tech-industry.jpg"
+date: "2025-01-16T00:00:00.000Z"
+category: "announcements"
+excerpt: "■ K-POP 넘어 e-스포츠 • 뮤지컬까지, 다각화된 사업 포트폴리오로 성장 ■ 7개 기관으로부터 시리즈 B라운드 187억원 규모 투자 유치■ K-POP 넘어 e-스포츠 • 뮤지컬까지, 다각화된 사업 포트폴리오로 성장 ■ 7개 기관으로부터 시리즈 B라운드 187억원 규모 투자 유치 ■ 엔터프라이즈 파트너 및 글로벌 팬덤 비즈니스 확장 엔터프라이즈 파트너 및 글로벌 팬덤 비즈니스 확장"
+image: "/uploads/news/ko/16-bstage-leads-fan-tech-industry.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-leads-fan-tech-industry-ko/"
-originalId: 710
+originalId: 709
 ---
 
 *   **K-POP 넘어 e-스포츠 • 뮤지컬까지, 다각화된 사업 포트폴리오로 성장**

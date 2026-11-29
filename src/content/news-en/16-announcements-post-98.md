@@ -1,7 +1,7 @@
 ---
 title: "b.stage Enhances Real-time Communication Experience with New Updates on ‘b.stage POP’"
-date: 2023-10-15T15:00:00.000Z
-category: "product"
+date: "2023-10-16T00:00:00.000Z"
+category: "announcements"
 excerpt: "b.stage POP, a real-time communication feature on b.stage, expands beyond live video and text chats to include 1:1 interactions, delivering a new fandom experience. Fans highlight \"direct communication, friendliness, and focused attention\" as key benefits of private messaging. bemyfriends \"will cont"
 image: "/uploads/news/16-announcements-post-98.jpg"
 featured: false

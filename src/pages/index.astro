@@ -2,6 +2,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { getCollection } from 'astro:content';
 import { getUI, pageLocale } from '../lib/ui';
+import { NEWS_CATEGORY_LABEL as catLabel } from '../lib/news';
 
 // Centralized UX writing — edit src/content/ui/home(-en).md to update all copy
 const loc = pageLocale(Astro.currentLocale);
@@ -32,10 +33,6 @@ const ipRowB = partnersAll.slice(14, 28);
 
 const fmtDate = (d: Date) =>
   `${d.getFullYear()}.${String(d.getMonth() + 1).padStart(2, '0')}.${String(d.getDate()).padStart(2, '0')}`;
-const catLabel: Record<string, string> = {
-  ma: 'M&A', product: 'Product', partnership: 'Partnership', global: 'Global',
-  investment: 'Investment', press: 'Press', etc: 'News',
-};
 ---
 
 <BaseLayout title="bemyfriends — Global Fandom Business Group" active="home" lang={loc}>
@@ -45,7 +42,7 @@ const catLabel: Record<string, string> = {
     <div class="container">
       <div class="edhero-top">
         <span>{ui.hero.eyebrow}</span>
-        <span class="edhero-loc">{ui.hero.location}</span>
+        {ui.hero.location && <span class="edhero-loc">{ui.hero.location}</span>}
       </div>
       <h1 class="edhero-h">
         {(ui.hero.headline?.lines ?? ['Make More', 'Of It.']).map((line: string, i: number) => (

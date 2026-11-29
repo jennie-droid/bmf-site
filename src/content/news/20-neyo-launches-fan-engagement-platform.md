@@ -1,12 +1,12 @@
 ---
 title: "비스테이지, 美 R&B 스타 '니요' 합류···팬 소통 플랫폼 오픈 신곡 'Show Me' 발매와 함께 글로벌 팬덤과의 소통 강화"
-date: 2024-12-19T15:00:00.000Z
-category: "ma"
+date: "2024-12-20T00:00:00.000Z"
+category: "success-stories"
 excerpt: "니요, 비스테이지 통해 다양한 콘텐츠 공유하며 글로벌 팬덤 소통 강화 비스테이지, 미국·일본 등서 글로벌 고객사 잇달아 확보하며 대표 글로벌 팬덤 플랫폼 자리매김"
-image: "/uploads/news/20-neyo-launches-fan-engagement-platform.jpg"
+image: "/uploads/news/ko/20-neyo-launches-fan-engagement-platform.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/neyo-launches-fan-engagement-platform-ko/"
-originalId: 692
+originalId: 690
 ---
 
 *   **니요, 비스테이지 통해 다양한 콘텐츠 공유하며 글로벌 팬덤 소통 강화**

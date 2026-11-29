@@ -1,7 +1,7 @@
 ---
 title: "Lee Kyung-Kyu, Korean Legendary Comedian, Launches His Fandom Platform with bemyfriends"
-date: 2023-05-23T15:00:00.000Z
-category: "ma"
+date: "2023-05-24T00:00:00.000Z"
+category: "success-stories"
 excerpt: "Lee Kyung-kyu has created a fan platform using b.stage to interact with fans directly, while offering exclusive content for 950 KRW ($0.72) a month. Going forward, Lee Kyung-kyu's agency intends to use the platform as a space to showcase the celebrity’s human side."
 image: "/uploads/news/24-bstage-owners-79.jpg"
 featured: false

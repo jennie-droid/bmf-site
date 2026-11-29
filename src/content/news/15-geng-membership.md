@@ -1,27 +1,27 @@
 ---
-title: "Gen.G Launches Membership Program “Gen.G Crew” with b.stage,  Strengthening Global Fandom"
-date: 2024-04-14T15:00:00.000Z
-category: "ma"
-excerpt: "Gen.G begins recruiting for its first official LCK membership program, \"Gen.G Crew,\" starting on-site at the LCK Spring Finals, aiming for its first podium finish. Members of the Gen.G Crew will enjoy exclusive perks, including interactive fan communication, access to exclusive content, and priority"
-image: "/uploads/news/15-geng-membership.jpg"
+title: "젠지, 비스테이지로 첫 멤버십 ‘Gen.G Crew’ 모집…젠지 팬 소통 강화"
+date: "2024-04-15T00:00:00.000Z"
+category: "success-stories"
+excerpt: "LCK 최초 포핏에 도전하는 스프링 결승전 현장에서 첫 공식 멤버십 ‘Gen.G Crew’ 모집 시작 젠지 롤팀 선수단 - 팬 양방향 소통∙전용 콘텐츠∙굿즈 우선 판매 등 멤버십 독점 혜택 제공 비스테이지 “이스포츠 구단의 성공적인 팬덤 비즈니스 파트너, 멤버십 플랫폼 각광”"
+image: "/uploads/news/ko/15-geng-membership.jpg"
 featured: false
-sourceUrl: "https://bemyfriends.com/article/geng-membership-ko/"
-originalId: 572
+sourceUrl: "https://bemyfriends.com/article/geng-membership-kr/"
+originalId: 573
 ---
 
-*   **Gen.G begins recruiting for its first official LCK membership program, "Gen.G Crew," starting on-site at the LCK Spring Finals, aiming for its first podium finish.**
-*   **Members of the Gen.G Crew will enjoy exclusive perks, including interactive fan communication, access to exclusive content, and priority in merchandise sales.**
-*   **b.stage is recognized as a “successful business partner in the esports market, focusing on membership platforms that enhance fan engagement.”**
+*   **LCK 최초 포핏에 도전하는 스프링 결승전 현장에서 첫 공식 멤버십 ‘Gen.G Crew’ 모집 시작**
+*   **젠지 롤팀 선수단 - 팬 양방향 소통∙전용 콘텐츠∙굿즈 우선 판매 등 멤버십 독점 혜택 제공** 
+*   **비스테이지 “이스포츠 구단의 성공적인 팬덤 비즈니스 파트너, 멤버십 플랫폼 각광”**
 
-![](https://bmf-web-cdn.astage.in/20240414/8019b02a-085a-4d30-8bcb-a8e8ca26b00d)  
-**SEOUL, Korea - Monday, April 15, 2024** \- Gen.G Esports, a global esports organization, has launched its official membership platform in collaboration with b.stage, a fandom business total solution. Leveraging b.stage’s Membership feature, the organization has opened recruitment for its first official membership program, Gen.G Crew.  
+![](https://bmf-web-cdn.astage.in/20240414/4603cac2-e5ed-4273-ac64-2cfcc1645272)  
+**2024년 4월 15일 (월)** - 글로벌 이스포츠 기업 ‘젠지 이스포츠(Gen.G Esports, 이하 젠지)’가 팬덤 비즈니스 토탈 솔루션 ‘비스테이지(b.stage)’로 롤팀 공식 멤버십 플랫폼을 오픈하고 첫 글로벌 멤버십 ‘Gen.G Crew’를 모집한다.   
   
-Gen.G is a global esports organization managing world-class teams across multiple game leagues, including League of Legends (LoL), VALORANT, and PUBG: Battlegrounds. Notably, the Gen.G LoL team achieved a historic victory in the 2024 LCK (League of Legends Champions Korea) Spring by securing their fourth consecutive championship — the first team ever to accomplish this feat in LCK history.   
+젠지는 ‘리그 오브 레전드(LoL)’를 비롯해 ‘발로란트’, ‘배틀그라운드’ 등 다양한 게임 리그에서 세계 정상급 이스포츠팀을 운영하는 글로벌 이스포츠 전문 기업이다. 특히, 젠지를 대표하는 롤팀은 이번 2024 LCK (리그 오브 레전드 챔피언스 코리아) 스프링 역시 챔피언십을 거머쥐며, LCK 역사상 최초 4연승 우승을 달성한 역사적인 팀이 되었다.   
   
-On April 14, during the 2024 LCK Spring Finals, Gen.G began on-site recruitment for "Gen.G Crew," a membership program designed for fans of the Gen.G LoL team. Members will have the opportunity to directly interact with star players like Kim "Kiin" Gi-in, Kim "Canyon" Geon-bu, Jung "Chovy" Ji-hoon, Kim "Peyz" Soo-hwan, and Son "Lehends" Si-u via the b.stage. They will also enjoy exclusive benefits, including a welcome kit, access to the fan zone at domestic meetings and matches, and exclusive content. Going forward, Gen.G plans to enhance the membership experience with opportunities for pre-purchasing exclusive merchandise and earning digital rewards through b.stage, further fostering a sense of loyalty and community among its global fan base.  
+젠지는 지난 14일, 2024 LCK 스프링 결승전 현장에서 ‘Gen.G Crew’ 모집을 시작했다. 젠지 롤팀을 좋아하는 마음으로 모인 공통 집단을 뜻하는 ‘Gen.G Crew(젠지 크루)’는 비스테이지 플랫폼([geng.fan](http://geng.fan))을 통해 ‘기인’ 김기인, ‘캐니언’ 김건부, ‘쵸비’ 정지훈, ‘페이즈’ 김수환, ‘리헨즈’ 손시우 등 선수들과 직접 소통할 수 있으며, 웰컴 키트와 국내 팬미팅 및 경기 진행 시 팬 존 티켓 구매권, 독점 콘텐츠 등 다양한 멤버십 전용 혜택을 제공받는다. 향후 젠지는 글로벌 팬덤의 소속감과 로열티를 높이기 위해 비스테이지를 통한 한정 상품 선구매와 디지털 리워드 혜택 또한 추가할 계획이다.  
   
-“For a long time, we have been considering various methods like social media and community platforms to more closely connect our players, clubs, and global fans," states Lee Ji-hoon, Director of Gen.G Esports. "We chose to adopt b.stage as our membership-based service because it offers unique features that set it apart from other platforms, enhancing our global fandom business. By providing more benefits to the Gen.G LoL Team fandom, we aim to increase fan loyalty and foster a positive fan culture.”  
+이지훈 젠지 이스포츠 단장은 “젠지는 오래 전 부터 선수, 구단과 글로벌 팬덤이 더 긴밀히 소통하기 위해 SNS, 커뮤니티 등 다양한 방법들을 고민하고 시도해왔다”며 “비스테이지는 타 플랫폼들과 차별화된 멤버십 기반 서비스로, 젠지의 글로벌 팬덤 비즈니스 강화를 위해 서비스 도입을 선택하게 됐다. 젠지 롤팀 팬덤에 더 많은 혜택 제공을 통해 팬덤 로열티를 높일 예정이며, 건강한 팬 문화의 장으로 발전되길 바란다.”고 밝혔다.  
   
-"As a successful fandom business partner of domestic and overseas eSports teams, b.stage has been recognized as a membership platform that strengthens the unity of fans with players and teams," states Kiyoung Lee, co-CEO of bemyfriends. "Leveraging b.stage's extensive fandom business experience and technology, we are committed to helping Gen.G expand its global fan base and develop a sustainable, diversified revenue model for the organization."  
+이기영 비마이프렌즈 공동대표는 “비스테이지는 국내외 이스포츠 구단의 성공적인 팬덤 비즈니스 파트너로서, 선수 및 구단과 팬덤의 결집을 강화하는 멤버십 플랫폼으로 각광받고 있다”며 “비스테이지가 가진 풍부한 팬덤 비즈니스 경험과 기술을 바탕으로 젠지가 글로벌 팬들과 함께 성장하고 보다 다각화된 수익 모델로 젠지의 지속가능한 비즈니스 전개를 위해 노력하겠다”고 말했다.   
   
-To mark the pre-opening of the membership platform, Gen.G is offering exclusive, unreleased behind-the-scenes footage from the LoL Team documentary series "Change The Game" at no cost.
+한편, 젠지는 멤버십 플랫폼 프리 오픈을 기념해 롤팀 다큐멘터리 시리즈 ‘체인지 더 게임(Change The Game)’의 미공개 비하인드 영상을 무료 공개하고 있다.

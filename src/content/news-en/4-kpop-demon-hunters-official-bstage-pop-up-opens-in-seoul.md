@@ -1,7 +1,7 @@
 ---
 title: "‘KPop Demon Hunters’ Official Pop-Up Opens in Seoul with Immersive Fan Experience"
-date: 2025-12-03T15:00:00.000Z
-category: "ma"
+date: "2025-12-04T00:00:00.000Z"
+category: "success-stories"
 excerpt: "Immersive fan experience across three floors featuring worldview exploration and merchandise customization Official partner b.stage enables on-site pickup commerce with mobile QR verification and pager system for enhanced fan convenience"
 image: "/uploads/news/4-kpop-demon-hunters-official-bstage-pop-up-opens-in-seoul.jpg"
 featured: false

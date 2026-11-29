@@ -1,12 +1,12 @@
 ---
 title: "비스테이지, 통합 계정 서비스 출시… 팬 편의성 높여 글로벌 팬덤 생태계 진화 주도"
-date: 2025-09-24T15:00:00.000Z
-category: "product"
+date: "2025-09-25T00:00:00.000Z"
+category: "fandom-business"
 excerpt: "하나의 계정으로 모든 비스테이지 연결…팬 경험 편의성 ·연결성 극대화 ISMS-P, ISO 27001 등 국제 보안 인증 기반 안전한 팬덤 데이터 관리 팬덤 데이터 기반 비즈니스 모델 창출·글로벌 확장 가속화"
-image: "/uploads/news/25-launches-bstage-account-service.jpg"
+image: "/uploads/news/ko/25-launches-bstage-account-service.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/launches-bstage-account-service-ko/"
-originalId: 854
+originalId: 853
 ---
 
 *   **하나의 계정으로 모든 비스테이지 연결…팬 경험 편의성 ·연결성 극대화**

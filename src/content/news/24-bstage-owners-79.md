@@ -1,26 +1,26 @@
 ---
-title: "Lee Kyung-Kyu, Korean Legendary Comedian, Launches His Fandom Platform with bemyfriends"
-date: 2023-05-23T15:00:00.000Z
-category: "ma"
-excerpt: "Lee Kyung-kyu has created a fan platform using b.stage to interact with fans directly, while offering exclusive content for 950 KRW ($0.72) a month. Going forward, Lee Kyung-kyu's agency intends to use the platform as a space to showcase the celebrity’s human side."
-image: "/uploads/news/24-bstage-owners-79.jpg"
+title: "‘예능대부’ 이경규, 비마이프렌즈와 함께 팬과 직접 소통하는 온라인 플랫폼 오픈"
+date: "2023-05-24T00:00:00.000Z"
+category: "success-stories"
+excerpt: "‘이경규 비스테이지’에서 팬과 직접 만나 소통, 월 950원에 특전 콘텐츠 제공하는 멤버십 운영 이경규 소속사, 앞으로 비스테이지에서 방송인 이경규의 인간적인 면모 선보일 예정"
+image: "/uploads/news/ko/24-bstage-owners-79.jpg"
 featured: false
-sourceUrl: "https://bemyfriends.com/article/bstage-owners-79-ko/"
-originalId: 288
+sourceUrl: "https://bemyfriends.com/article/bstage-owners-79-kr/"
+originalId: 286
 ---
 
-*   **Lee Kyung-kyu has created a fan platform using b.stage to interact with fans directly, while offering exclusive content for 950 KRW ($0.72) a month.**
-*   **Going forward, Lee Kyung-kyu's agency intends to use the platform as a space to showcase the celebrity’s human side.**
+*   **‘이경규 비스테이지’에서 팬과 직접 만나 소통, 월 950원에 특전 콘텐츠 제공하는 멤버십 운영**
+*   **이경규 소속사, 앞으로 비스테이지에서 방송인 이경규의 인간적인 면모 선보일 예정**
 
-**![](https://bmf-web-cdn.astage.in/20230525/374a820f-6665-4622-b8aa-85b70fa80c22)**  
-**SEOUL, Korea - May 24, 2023 (WED)** \- bemyfriends, a global fandom business company, announced today that Lee Kyung-kyu has opened a fan platform using b.stage, an all-in-one fandom business solution. Famously referred to as the "entertainment legend," Lee Kyung-kyu is a Korean entertainer with a career spanning 40 years since his debut. In the future, Lee's b.stage will support the entertainer in running a successful fandom business through a variety of content and services.   
+![](https://bmf-web-cdn.astage.in/20230524/22f29c00-d3d5-49fc-bae8-126f159265ee)  
+**2023년 5월 24일 (수)** - 글로벌 팬덤 비즈니스 기업 ‘비마이프렌즈(bemyfriends)’는 데뷔 40년차 예능대부 ‘이경규’가 비마이프렌즈의 팬덤 솔루션 ‘비스테이지(b.stage)’를 활용해 팬 소통 공간을 열었다고 밝혔다. 이경규만의 단독 공간에서 다양한 콘텐츠 및 자체 서비스를 통해 성공적인 팬덤 비즈니스를 전폭 지원한다.   
   
-Lee Kyung-kyu's b.stage (anglee.bstage.in) is a space for content management and community building that allows for direct communication between the entertainer and his fans. Using b.stage's wide range of features, such as Star Stories and Memberships, Lee will be able to engage actively with fans who have supported him for a long time. With a 950 won ($0.72) membership tier, he will be able to monetize his platform by providing content such as behind-the-scenes videos and previously unreleased content. Going forward, Lee intends to provide his fans who gather on b.stage with a variety of exclusive content and merchandise.  
+‘이경규 비스테이지(anglee.bstage.in)’는 이경규와 팬의 양방향 소통을 지원하는 커뮤니티, 콘텐츠 중심 공간이다. 이경규는 ‘스타 스토리’ 등, 비스테이지의 여러 기능을 직접 활용해 오랫동안 본인을 사랑해준 팬들과 적극 소통에 나섰다. 또한 비스테이지의 ‘멤버십’ 기능 기반 월 950원의 멤버십을 운영하며 촬영장의 생생한 비하인드 영상부터 미공개 영상 콘텐츠 등 전용 콘텐츠도 제공할 예정이다. 나아가, 비스테이지에 모인 팬을 위해 더 많은 단독 콘텐츠와 상품 판매도 예정하고 있다.  
   
-"We found it necessary to create a space for Lee Kyung-kyu's fans who have supported him over the past 40 years to communicate with him directly," says a representative from Lee's agency, ADG Company. "We chose b.stage as the solution to build a platform to showcase our gratitude and enhance Lee's fandom through providing special benefits for fans. Going forward, b.stage will serve as a space to showcase Lee's human side, such as moments from his daily life and his participation in content planning and production."  
+이경규 소속사 에이디지컴퍼니는 “40년 이상 방송인 이경규를 사랑해 주신 팬들과 직접 만날 공간이 필요했다. 직접 감사의 마음을 전하는 한편, 팬을 위한 특전을 제공해 이경규 팬덤을 굳건히 하고자 올인원 솔루션인 비스테이지를 선택했다”라며, 이어 “앞으로 비스테이지에서는 방송인 이경규의 자연스러운 일상생활, 콘텐츠 기획과 제작에 직접 참여하는 모습 등 인간적인 면모를 팬들에게 선보일 예정이다”고 말했다.  
   
-"A broadcaster and businessman with an active presence in various fields, Lee Kyung-kyu is Korea's 'entertainment legend' with several fans who have longed for a space to directly communicate with him," says Brice Lee, co-CEO of bemyfriends. "As a company that provides the ultimate solutions and services for global fandom businesses, bemyfriends looks forward to supporting Lee Kyung-kyu in building stronger relationships with his fans and strengthening his fandom by leveraging b.stage's tickets, global eCommerce, and other features."   
+이기영 비마이프렌즈 공동대표는 “방송인이자 사업가로서 다방면에서 활약을 펼치고 있는 이경규씨는 진성 팬층이 두터운 한국의 예능 대부로서 많은 팬들이 활발한 소통을 바라 왔다”라며,  “비마이프렌즈는 글로벌 팬덤 비즈니스를 위한 토탈 솔루션을 제공하는 기업으로서, 이경규씨가 팬과 비스테이지에서 더욱 두터운 관계를 형성하고 비스테이지의 글로벌 이커머스ㆍ디지털 티켓 등 다양한 기능을 활용해 비즈니스도 강화할 수 있도록 지속적으로 지원하겠다” 라고 말했다.   
   
-b.stage is a software-as-a-service (SaaS) platform builder developed by bemyfriends. It offers an all-in-one solution for content management, fan community building, global eCommerce, live streaming, and a wide range of other features to help owners build a bespoke platform for their fandom business. bemyfriends is constantly improving its services and adding new features to b.stage to continue supporting owners to increase fan engagement and build a successful business.  
+비스테이지는 비마이프렌즈가 자체 개발한 SaaS(Software-as-a-service, 서비스형 소프트웨어) 솔루션으로, △콘텐츠 관리 △팬 커뮤니티 구축 △글로벌 이커머스 △라이브 스트리밍 등 다양한 기능을 올인원으로 제공해 고객사 맞춤형 팬덤 비즈니스를 전개하도록 지원한다. 비스테이지로 팬의 자발적인 참여를 높이고 고객사의 성공적인 비즈니스를 돕도록, 비마이프렌즈는 지속적인 서비스 개선 및 신규 기능 업데이트에 박차를 가하고 있다.   
   
-Several other owners in the entertainment industry have adopted b.stage to communicate with fans all over the world, including the Korean drama "Extraordinary Attorney Woo," the OTT platform "TVING," actress Joo Hyunyoung, and the music program "Phantom Singer 4."
+한편, 드라마 ‘이상한 변호사 우영우’부터 OTT 플랫폼 ‘티빙’, 배우 ‘주현영’, 프로그램 ‘팬텀싱어4’ 등 엔터테인먼트 업계도 ‘비스테이지’를 이용해 글로벌 팬덤과 활발히 소통하고 있다.

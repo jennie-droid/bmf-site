@@ -1,12 +1,12 @@
 ---
 title: "비스테이지, MAU 200만 돌파···글로벌 팬덤 비즈니스 필수재 등극"
-date: 2024-08-19T15:00:00.000Z
-category: "product"
+date: "2024-08-20T00:00:00.000Z"
+category: "announcements"
 excerpt: "비스테이지, 정상급 아티스트 포함한 국내외 고객사 180개 돌파···전 세계 230개 국가 접속 미국, 인도, 일본 등 글로벌 아티스트 IP도 합류 예정…글로벌 사용성 및 MAU 급속 성장 전망 비스테이지 “팬덤 비즈니스를 위한 ‘필수재’로 자리잡아…솔루션 지속 고도화로 차별화된 팬덤 경험 제공하겠다”"
-image: "/uploads/news/20-reaches-2million-mau.jpg"
+image: "/uploads/news/ko/20-reaches-2million-mau.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/reaches-2million-mau-ko/"
-originalId: 641
+originalId: 640
 ---
 
 *   **비스테이지, 정상급 아티스트 포함한 국내외 고객사 180개 돌파···전 세계 230개 국가 접속**

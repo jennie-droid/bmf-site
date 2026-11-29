@@ -1,12 +1,12 @@
 ---
 title: "넷플릭스 <케이팝 데몬 헌터스> 공식 팝업 굿즈 출시… K-POP 팬덤 비즈니스 노하우로 탄생"
-date: 2025-11-12T15:00:00.000Z
-category: "ma"
-excerpt: "넷플릭스 공식 굿즈, 서울 팝업에서 최초 공개… 11월 25일 온라인 사전 판매 시작 공식 파트너 ‘비스테이지’ 통해 팝업 & 굿즈 판매 운영 일부 한정판 굿즈 상품,  서울 팝업 단독 출시 예정"
-image: "/uploads/news/13-kpop-demon-hunters-official-pop-up-merch.jpg"
+date: "2025-11-13T00:00:00.000Z"
+category: "success-stories"
+excerpt: "넷플릭스 공식 굿즈, 서울 팝업에서 최초 공개… 11월 25일 온라인 사전 판매 시작 공식 파트너 ‘비스테이지’ 통해 팝업 & 굿즈 판매 운영 일부 한정판 굿즈 상품, 서울 팝업 단독 출시 예정"
+image: "/uploads/news/ko/13-kpop-demon-hunters-official-pop-up-merch.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/kpop-demon-hunters-official-pop-up-merch-ko/"
-originalId: 876
+originalId: 878
 ---
 
 *   **넷플릭스 공식 굿즈, 서울 팝업에서 최초 공개… 11월 25일 온라인 사전 판매 시작**

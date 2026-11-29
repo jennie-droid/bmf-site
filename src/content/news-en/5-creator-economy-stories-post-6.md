@@ -1,8 +1,8 @@
 ---
 title: "bemyfriends launches b.stage beta Inviting Creators Around the Globe To Build Their Own Platform"
-date: 2022-01-04T15:00:00.000Z
-category: "product"
-excerpt: "An All-In-One Software Service Designed For Creators To Create Their Own Platform, Harnessing The Power of The K-Pop Fandom Mechanism With Monetization Solutions  After Securing Over $10 Million In Funding in Less Than a Year Since Its Inception, bemyfriends Is Now Accepting Applications For Their b"
+date: "2022-01-05T00:00:00.000Z"
+category: "announcements"
+excerpt: "An All-In-One Software Service Designed For Creators To Create Their Own Platform, Harnessing The Power of The K-Pop Fandom Mechanism With Monetization Solutions After Securing Over $10 Million In Funding in Less Than a Year Since Its Inception, bemyfriends Is Now Accepting Applications For Their b."
 featured: false
 sourceUrl: "https://bemyfriends.com/article/creator-economy-stories-post-6-en/"
 originalId: 44

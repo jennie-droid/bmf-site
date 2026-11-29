@@ -1,7 +1,7 @@
 ---
 title: "b.stage Leads Global Fan Tech with Rapid Growth, Partnering with 800 Stars"
-date: 2025-02-10T15:00:00.000Z
-category: "product"
+date: "2025-02-11T00:00:00.000Z"
+category: "announcements"
 excerpt: "■ Global Stars Join Across Genres: From T1, G-DRAGON to Son Heung-min ■ Differentiation Through Diversified Portfolio: K-POP, Sports, Musical Theater ■ Increasing Global Fandom Service Usage in New Memberships and POP Features"
 image: "/uploads/news/11-bstage-partners-with-800-stars.jpg"
 featured: false

@@ -1,8 +1,8 @@
 ---
 title: "VIVO TV, Popular Korean Podcast, Opens a New Home for Their Fans with bemyfriends"
-date: 2023-05-31T15:00:00.000Z
-category: "ma"
-excerpt: "VIVO TV's fan platform will allow for deeper interaction between the creators and their fans through two-way communication and exclusive content. b.stage provides monetization opportunities for content creators concerned about the sustainability of their businesses. "
+date: "2023-06-01T00:00:00.000Z"
+category: "success-stories"
+excerpt: "VIVO TV's fan platform will allow for deeper interaction between the creators and their fans through two-way communication and exclusive content. b.stage provides monetization opportunities for content creators concerned about the sustainability of their businesses."
 image: "/uploads/news/1-bstage-owners-80.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-owners-80-en/"

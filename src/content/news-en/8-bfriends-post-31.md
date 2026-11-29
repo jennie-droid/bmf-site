@@ -1,8 +1,8 @@
 ---
 title: "Top 5 Takeaways From bemyfriends’ CMS 2022 Keynote"
-date: 2022-09-07T15:00:00.000Z
-category: "etc"
-excerpt: "On August 23 at the 2022 Content Marketing Summit in Seoul, bemyfriends’ co-CEO, Steve Seo, discussed how Web3 technologies are opening up the creator economy by empowering brands and creators to own their platform.  But what does owning your platform really mean, why is it becoming so important now"
+date: "2022-09-08T00:00:00.000Z"
+category: "bfriends"
+excerpt: "On August 23 at the 2022 Content Marketing Summit in Seoul, bemyfriends’ co-CEO, Steve Seo, discussed how Web3 technologies are opening up the creator economy by empowering brands and creators to own their platform. But what does owning your platform really mean, why is it becoming so important now,"
 image: "/uploads/news/8-bfriends-post-31.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bfriends-post-31-en/"

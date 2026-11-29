@@ -1,12 +1,12 @@
 ---
 title: "비스테이지플러스, MBC <신인감독 김연경> AR 포토카드 굿즈 단독 출시"
-date: 2026-01-27T15:00:00.000Z
-category: "product"
+date: "2026-01-28T00:00:00.000Z"
+category: "fandom-business"
 excerpt: "배구 레전드 김연경과 14인 배구선수의 특별한 순간을 AR 기술로 소장하는 팬 경험형 굿즈 공개 예능 IP 기반 AR 굿즈 단독 론칭… 팬 경험 확장하는 비스테이지플러스 커머스 전략 가속"
-image: "/uploads/news/28-bstageplus-launches-photocard-merchandise-for-mbcs-the-wonder-coach.jpg"
+image: "/uploads/news/ko/28-bstageplus-launches-photocard-merchandise-for-mbcs-the-wonder-coach.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstageplus-launches-photocard-merchandise-for-mbcs-the-wonder-coach-ko/"
-originalId: 915
+originalId: 914
 ---
 
 *   **배구 레전드 김연경과 14인 배구선수의 특별한 순간을 AR 기술로 소장하는 팬 경험형 굿즈 공개**

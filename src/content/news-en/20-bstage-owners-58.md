@@ -1,7 +1,7 @@
 ---
 title: "Popular Webtoon Creator 3woosil Opens Fan Platform With b.stage"
-date: 2022-10-19T15:00:00.000Z
-category: "ma"
+date: "2022-10-20T00:00:00.000Z"
+category: "success-stories"
 excerpt: "3woosil, the office worker turned webtoon writer with 200,000 followers on Instagram, has opened a b.stage to connect more closely with fans of her content. To celebrate the opening of her b.stage, 3woosil will host exclusive events on the platform."
 image: "/uploads/news/20-bstage-owners-58.jpg"
 featured: false

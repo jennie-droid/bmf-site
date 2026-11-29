@@ -1,7 +1,7 @@
 ---
 title: "b.stage Presents at SparkLabs Demo Day, Highlighting Global Fandom Business Scalability"
-date: 2024-04-17T15:00:00.000Z
-category: "product"
+date: "2024-04-18T00:00:00.000Z"
+category: "announcements"
 excerpt: "On April 18, during SparkLabs Demo Day 2024, b.stage announced its global vision while showcasing the fandom business model. Kiyoung Lee, co-CEO of bemyfriends, emphasized the potential of targeting the global music market, which is 25 times larger than the K-Pop market, and the company’s aim to spr"
 image: "/uploads/news/18-sparklabs-demoday-2024.jpg"
 featured: false

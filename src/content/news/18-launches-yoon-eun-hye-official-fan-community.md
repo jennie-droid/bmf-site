@@ -1,12 +1,12 @@
 ---
 title: "비스테이지, 윤은혜 공식 팬 커뮤니티 오픈...첫 단독 팬 플랫폼으로 글로벌 소통 본격화"
-date: 2025-06-17T15:00:00.000Z
-category: "ma"
+date: "2025-06-18T00:00:00.000Z"
+category: "success-stories"
 excerpt: "국내 팬 밋업 소식, 비스테이지 통해 최초 공개 드라마·예능·무대 넘나드는 스타성으로 글로벌 팬덤 결집 기대"
-image: "/uploads/news/18-launches-yoon-eun-hye-official-fan-community.jpg"
+image: "/uploads/news/ko/18-launches-yoon-eun-hye-official-fan-community.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/launches-yoon-eun-hye-official-fan-community-ko/"
-originalId: 796
+originalId: 795
 ---
 
 *   **국내 팬 밋업 소식, 비스테이지 통해 최초 공개**

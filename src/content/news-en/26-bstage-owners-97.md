@@ -1,7 +1,7 @@
 ---
 title: "How a Rising K-POP Group Captivated the World with a Fandom Platform"
-date: 2023-09-25T15:00:00.000Z
-category: "ma"
+date: "2023-09-26T00:00:00.000Z"
+category: "success-stories"
 excerpt: "On August 30, a rising K-POP girl group X:IN marked their comeback with their first mini-album \"SYNCHRONICITY.\" To celebrate their comeback, the group also launched their official website with b.stage, as their avenue to foster active communication with fans. Additionally, a range of K-Pop artists, "
 image: "/uploads/news/26-bstage-owners-97.jpg"
 featured: false

@@ -1,12 +1,12 @@
 ---
 title: "비스테이지 서우석 대표 미국 K-Culture & Tech 포럼에서 글로벌 팬덤 비즈니스 시장 전망 발표"
-date: 2025-02-23T15:00:00.000Z
-category: "product"
-excerpt: "■ 팬덤 비즈니스 360 비즈니스를 수행할 수 있는 유일한 글로벌 기업, 비스테이지!  ■ 향후 AI 팬덤 에이전트 도입 등 AI 기술을 적극 활용한 팬덤 비즈니스 모델을 더욱 진화, 발전시킬 것"
-image: "/uploads/news/24-presents-global-fandom-business-market-vision.jpg"
+date: "2025-02-24T00:00:00.000Z"
+category: "fandom-business"
+excerpt: "■ 팬덤 비즈니스 360 비즈니스를 수행할 수 있는 유일한 글로벌 기업, 비스테이지! ■ 향후 AI 팬덤 에이전트 도입 등 AI 기술을 적극 활용한 팬덤 비즈니스 모델을 더욱 진화, 발전시킬 것"
+image: "/uploads/news/ko/24-presents-global-fandom-business-market-vision.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/presents-global-fandom-business-market-vision-ko/"
-originalId: 732
+originalId: 731
 ---
 
 *   **팬덤 비즈니스 360 비즈니스를 수행할 수 있는 유일한 글로벌 기업, 비스테이지!** 

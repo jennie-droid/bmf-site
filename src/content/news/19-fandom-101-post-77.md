@@ -1,90 +1,86 @@
 ---
-title: "How Fandom Drives Self-Sustaining Growth For Esports Teams"
-date: 2023-05-18T15:00:00.000Z
-category: "product"
-excerpt: "Esports is growing in popularity worldwide—but how do esports teams that participate in leagues make money? Well, sponsorships are a big part of it. In the long term, it will be critical for esports teams to view themselves as companies in need of revenue. Considering the market’s wide appeal and un"
-image: "/uploads/news/19-fandom-101-post-77.jpg"
+title: "성장하는 e스포츠 산업, 팬덤으로 자생력 키우는 e스포츠 구단"
+date: "2023-05-19T00:00:00.000Z"
+category: "fandom-business"
+excerpt: "전 세계적으로 인기를 끌고 있는 e스포츠 산업, 리그에 참여하는 e스포츠 구단은 어떻게 수익을 낼까? 가장 큰 비중을 차지하는 것은 기업 후원이다. 하지만 장기적인 관점에서 e스포츠 구단은 스스로 기업이라는 인식을 갖고 수익을 창출하는 것이 중요할 것으로 보인다. e스포츠의 산업의 인기와 특징으로 새로운 비즈니스 모델을 모색해 보자."
+image: "/uploads/news/ko/19-fandom-101-post-77.jpg"
 featured: false
-sourceUrl: "https://bemyfriends.com/article/fandom-101-post-77-ko/"
-originalId: 279
+sourceUrl: "https://bemyfriends.com/article/fandom-101-post-77-kr/"
+originalId: 278
 ---
 
-Esports is growing in popularity worldwide—but how do esports teams that participate in leagues make money? Well, sponsorships are a big part of it. Gaming is a huge part of youth culture, so there is no lack of sponsorships from companies targeting this demographic. In fact, as of 2022, sponsorships account for 64% of revenue in the global esports market. However, even with corporate sponsorships, major esports teams are running their finances into the red year after year.  
-   
-The average cost of running an esports team in South Korea, the birthplace of esports, is between $2.6 and $3.4 million, according to KDN Research's "Current State of the Esports Market." However, the operational profit is often less than $750,000. As player salaries account for more than 80% of a club's budget and continue to rise yearly, teams are under growing pressure as their profitability deteriorates.  
-   
-Despite its popularity, most stakeholders in the esports industry agree that the market lacks a clear monetization model. The dependence on corporate sponsorships has resulted in teams serving as company PR vehicles, with their income influenced by the circumstances and decisions of their parent businesses. Because few esports organizations are self-sustaining, esports teams' long-term survival prospects are in jeopardy.  
-   
-In the long term, it will be critical for esports teams to view themselves as companies in need of revenue. Only then will they be able to break free from their reliance on sponsorships and grow without external funding. Considering the market’s wide appeal and unique characteristics, it's time to get creative and explore new business strategies.  
+전 세계적으로 인기를 끌고 있는 e스포츠 산업, 리그에 참여하는 e스포츠 구단은 어떻게 수익을 낼까? 가장 큰 비중을 차지하는 것은 기업 후원이다. 게임이 젊은 층의 문화로 자리 잡은 만큼 이들을 타깃으로 하는 기업들의 후원이 끊이지 않고 있다. 이를 반영하듯 전 세계 e스포츠 산업 매출의 64%가 후원을 통한 매출로 이루어져 있다(2022년 기준). 그러나 대기업의 후원을 받고 있더라도 구단들의 재정은 매년 적자를 고민하는 것으로 알려져 있다.  
+  
+케이디앤리서치의 ‘e스포츠 실태 산업 현황’에 따르면 2021년 기준 e스포츠의 종주국인 한국 내 e스포츠 구단 운영비로 평균 35억~45억 원이 드는 반면 영업 이익은 10억 원 이하가 대부분이다. 여기에 구단 예산 중 선수 연봉이 차지하는 비중은 80% 이상을 차지하며 해마다 증가하고 있다. 이에 구단의 부담은 가중되고 수익성은 악화되고 있다.  
+  
+e스포츠 업계는 e스포츠의 인기에 비해 이 시장에 확실한 수익화 모델이 없다는 것에 대부분 동의하고 있다. 기업 후원에 의존하다 보니 구단이 기업의 홍보 수단의 하나로 쓰이고, 모기업의 상황과 판단에 따라 구단의 재정이 결정되고 있다. 이것의 진짜 위기는 구단의 존속 여부와 직결되기 때문이다. 이런 상황에도 지금 e스포츠 구단 중 자생력을 가진 곳이 적다는 것이 현실이다.  
+  
+장기적인 관점에서 e스포츠 구단은 스스로 기업이라는 인식을 갖고 수익을 창출하는 것이 중요할 것으로 보인다. 그래야만 후원이 주는 의존적인 상황을 타개하고 독립적으로 성장할 수 있다. e스포츠의 산업의 인기와 특징으로 새로운 비즈니스 모델을 모색해 보자.  
+  
+ **e스포츠 산업의 매출이 일어나는 곳**  
+e스포츠 구단이 기업으로써 성공하려면 수익원을 다양화하는 것이 필수이다. 이를 위해 현 e스포츠 산업에서 매출이 일어나는 곳을 살펴볼 필요가 있다.  
+  
+![](https://bmf-web-cdn.astage.in/20230518/339be1e2-ddab-4fe7-9828-898578ce908b)  
+글로벌 e스포츠 시장조사업체 뉴주(Newzoo)에 따르면 e스포츠의 수익을 만들어 내는 세부항목은 2022년 기준 ▲ 기업 후원(Sponsorship) ▲ 중계권(Media Rights) ▲ 게임 퍼블리싱 수수료(Game Publisher Fees) ▲ 관련 상품 및 입장권(Merchandise & Tickets) ▲ 디지털 상품(Digital) ▲ 스트리밍(Streaming) 순이다.  
+  
+e스포츠 구단은 대부분 구단의 기업 후원으로 수익이 구성되어 있었고, 미디어는 광고와 수신료, 판권 수입, 비용은 제작비가 대부분을 소진한다. 오프라인의 현장 티켓 가격이 낮고, 산업에 큰 영향을 줄 정도로 객석이 많지 않다. 또한 토너먼트에서 지속적으로 좋은 성과를 낼 수 있다면 상품을 받을 수 있는데, 이는 일부에 지나지 않는다. 이렇다 보니 적자 구조에 처해있는 구단이 적지 않다. 그러나 다행인 것은 글로벌 e스포츠 산업이 커지고 있다는 점이다. 이것은 적자 산업에 해당하는 e스포츠에는 기회로 작용할 여지가 있다.   
   
   
-**Sources of revenue in the esports industry**  
-Diversification of revenue sources is essential for the financial stability and eventual success of an esports team. With that in mind, what are the biggest sources of revenue in the esports industry today?  
+**커지는 e스포츠 산업**  
+e스포츠의 위상이 전 세계적으로 상승 곡선을 타고 있다. 인기 프로스포츠 종목으로 자리 잡은 e스포츠 산업은 미래 유망산업으로도 지목받고 있다. 마케팅 시장에서도 가치를 인정받으며 기업 브랜드들이 e스포츠를 활용한 마케팅에 열을 올리고 있다. 또한 알파세대\*의 장래희망에 프로게이머가 TOP10에 해마다 포함될 만큼 미래 세대를 중심으로 선풍적인 인기를 끌고 있다. e스포츠는 세계적으로도 높은 인기를 구사하고 있는데 이는 데이터로도 증명되고 있다. 글로벌 e스포츠 시장조사업체 뉴주(Newzoo)의 <e스포츠 실태조사서>에 따른 ‘전 세계 e스포츠 산업 규모’, ‘전 세계 e스포츠 시청자 규모’가 증가 추이를 보이고 있다.  
+\* 알파 세대(Alpha Generation): 2010년대 초반에서 2020년대 중반에 태어난 세대를 이르는 말  
+![](https://bmf-web-cdn.astage.in/20230518/e8c75279-7e1e-47ac-bbc1-afa03f7b62c7)  
+e스포츠 산업은 주요 브랜드, 미디어 회사 및 벤처 투자자들의 투자가 급증했고 이는 새로운 리그, 토너먼트, 이벤트의 개발과 산업 전반의 성장으로 이어졌다. 전 세계 e스포츠 산업 규모는 2022년 13억 8400만 달러로 집계됐다. 2025년에는 18억 6620만 달러로 연평균 13.4% 성장할 것으로 전망된다.   
   
-![](https://bmf-web-cdn.astage.in/20230518/2a957f32-5a25-4a6c-b11d-8811d710b201)  
-According to Newzoo, a global esports market research firm, the top sources of revenue are as follows: ▲ Sponsorships ▲ Media Rights ▲ Game Publisher Fees ▲ Merchandise and Tickets ▲ Digital products ▲ and Streaming.  
- While corporate sponsorships are the most common source of funding for esports teams, they can also generate media revenue via advertising, subscription fees, and publication rights. Production costs, on the other hand, account for the majority of their expenses. The price of offline tickets is low, and attendance is insufficient to have any significant impact. Teams can receive prizes for consistently performing well in tournaments, but that is only part of the story—many teams are also ending up with financial losses. But the global esports industry is expanding, which is good news for those who suffer from lack of profitability. Opportunities are out there for those ready to grab them.  
+전반적으로 e스포츠에 대한 투자는 더 많은 시청자를 끌어들임에 따라 전 세계 e스포츠 시청자 수는 지속적으로 증가하고 있다.  
   
-  
-**The growing esports market**  
-The global popularity of esports is promising for the industry’s growth prospects, as more companies recognize the potential of leveraging esports in their marketing. Professional gaming as an occupation has also grown in popularity particularly among the younger generation—a significant number of Alpha Generation\* members list it among their top ten career aspirations. Notably, data compiled by Newzoo indicates a steady increase in both market size and audience size.  
-\* Alpha Generation: A term referring to the generation born between the early 2010s and the mid-2020s.  
-![](https://bmf-web-cdn.astage.in/20230518/4dec92aa-1dc2-40bb-adde-8b43cc9bd65c)The esports industry has witnessed a surge in investment from major brands, media companies, and venture capitalists, leading to the emergence of fresh leagues, tournaments, and events. As a result, the industry has experienced significant growth. By 2022, the global esports market had reached a valuation of $1.384 million, and it is projected to rise to $1.866 million by 2025, with a compound annual growth rate (CAGR) of 13.4%.   
-  
-More and more people worldwide are tuning in to watch esports competitions, thanks to the increasing popularity of these events and the money being poured into them.  
- ![](https://bmf-web-cdn.astage.in/20230518/845bd2f7-504b-4200-9010-ed316c6dbabd)  
- From a projected 435.7 million in 2020, to 489.5 million in 2021, and then to 532 million in 2022, the global esports audience has grown steadily each year. Projections indicate that the audience will continue to grow, reaching an estimated 648 million by 2025, with a compound annual growth rate (CAGR) of 8.1%. This growth encompasses both Occasional Viewers and Esports Enthusiasts, who are super fans of the sport. In 2021, young people (between the ages of 10 and 35) made up the majority of these two categories, accounting for approximately 70% of the total share.  
+![](https://bmf-web-cdn.astage.in/20230518/80d299b1-6ebc-4456-86bc-2f19ec97298b)  
+글로벌 e스포츠 시청자 수는 2020년 4억 3570만명에서 2021년 4억 8950만명, 2022년 5억 3200만명으로 꾸준히 증가했으며 2025년에는 6억 4800만명으로 연평균 8.1% 성장할 것으로 예측된다. 이는 비정기적 시청자(Occasional Viewers)와 팬에 해당하는 열정적인 애호가(Esports Enthusiasts), 모두 증가한 수치에 해당한다. 비정기적 시청자, 열정적인 애호가 모두 2021년 기준, 만 10-35세 사이의 젊은 층이 거의 70%를 차지한다.  
   
   
-**Esports are going mainstream**  
-The growth potential of the industry has catapulted esports out of the niches and into the mainstream; it is now recognized as a sport at the Asian Games. It was also selected as a demonstration sport at the 2018 Jakarta-Palembang Asian Games, and an official sport at the 2022 Hangzhou Asian Games\*. It is still under consideration for the 2024 Olympic in Paris, France— indicating that esports may flourish worldwide, especially when linked to major events and world championships.  
-\* The 2022 Hangzhou Asian Games were postponed due to the COVID-19 situation in China and will be held in September 2023.  
-   
-There are many reasons to be optimistic about the future of esports, given the incredible market growth, surging global audience size, prominence at global sporting events, and the interest shown by younger viewers. But how can esports leagues worldwide increase their revenue?  
-Let’s take a look at the characteristics of the esports industry, as well as how esports teams can develop monetization strategies.  
+**e스포츠 주류 문화로의 정착**  
+이 산업의 전망에 따라 e스포츠는 주류의 영역으로 자리 잡게 하고, e스포츠는 아시안 게임 정식 종목에 채택되기도 했다. 2018년 자카르타-팔렘방 아시안게임 시범종목으로 채택됐던 e스포츠가 2022년 항저우 아시안 게임\* 정식 종목으로 채택된 것이다. 더불어 2024년 프랑스 파리 올림픽에서도 e스포츠의 정식 종목 채택 여부가 계속 거론되고 있다. 이는 e스포츠가 세계 대회와 같은 커뮤니티로 묶일 때 전 세계적으로 발전할 가능성을 보고 있다고 해석된다.  
+\* 2022 항저우 아시안 게임은 중국 내부의 코로나19 상황으로 인해 연기돼 2023년 9월 개최 예정  
+  
+전 세계 e스포츠 산업 규모와 전망, 전 세계 e스포츠 시청자 수, 세계 스포츠 대회 정식 종목 채택, 그밖에 만 10-35세 사이의 젊은 시청자 확보 등을 미루어볼 때 e스포츠 산업의 전망은 밝다. 이렇듯 커지는 e스포츠 산업에서 전 세계 e스포츠 구단은 어떻게 수익을 개선할 수 있을까? e스포츠의 특징을 살펴 보고, 수익화를 이룰 수 있는 전략을 알아보자.  
   
   
-**Characteristics of the esports industry**  
-**1\. Information technology has shaped the esports market as it is today.**  
-Esports emerged at the convergence of gaming and network infrastructure, with the development of IT technologies fueling its expansion. Since games are such prominent examples of digital content, the growth of esports is inextricably linked to that of the IT sector as a whole.  
+**e스포츠 산업의 특징**  
+**1\. IT 기술의 발달과 밀접한 연관성이 있다.**   
+e스포츠는 게임이 네트워크 인프라와 만나면서 탄생하였고, 네트워크 및 ICT 기술의 발전은 성장의 촉매제 역할을 했다. 이처럼 e스포츠는 IT 각 산업의 발전과 상관관계가 높은 분야이며, 게임은 대표적인 디지털 콘텐츠이다.  
   
-**2\. Esports caters to the digital native\* MZ generation.**  
-The incorporation of real-world sports rules and regulations into video games has given rise to esports, which have become a major part of Generation Z's popular culture. Because of this, players and fans can engage in a wide range of in-game activities together, bridging the gap between them.  
-\* Digital Native: The generation that has grown up surrounded by digital devices since birth; refers to those born between 1980 and 2000.  
+**2. 디지털 네이티브\*인 MZ 세대에 친화적이다.**   
+e스포츠는 MZ 세대의 대표적인 놀이문화인 게임에 스포츠적 요소가 가미되며 형성된 것으로, 온∙오프라인으로 경기를 관전하며 프로 선수와 팀에 팬덤이 발생하고 팬클럽이 생기기도 한다. 그를 통해 다양한 게임 커뮤니티 활동이 이루어지고, 선수와 팬이 게임에서 만날 수 있는 등 선수와 팬의 거리가 가깝다.  
+\* 디지털 네이티브(Digital Native): 태어날 때부터 디지털 기기에 둘러싸여 성장한 세대로, 1980년에서 2000년 사이에 태어난 세대를 이르는 말  
   
-**3\. Esports is a global industry.**  
-In esports, games are played online or dedicated esports venues. This makes it possible for games to reach players and fans all over the world and drive online engagement.  
+**3. 전 세계에 걸친 글로벌한 산업이다.**  
+e스포츠에서는 경기가 온라인 또는 전용 e스포츠 경기장에서 열린다. 이를 통해 e스포츠는 전 세계 시청자를 확보하고 온라인 참여를 촉진하여 전 세계 플레이어와 팬들이 이용할 수 있다.  
   
-**4\. Esports have a natural mix of sports and entertainment.**  
-Esports, like conventional sports, have competitions and regulations with clear winners and losers. But esports also incorporates entertainment value from other cultural arts such as theater, movies, webtoons, and books—including music, narrative, and worldview—making it enjoyable for fans to consume.  
+**4\. 스포츠와 엔터테인먼트적 요소가 유기적 조화를 이룬다.**  
+e스포츠는 스포츠처럼 ‘경쟁과 규칙성’을 토대로 미션을 수행하고, 승자와 패자가 존재한다. 여기에 재미와 즐거움을 선사하는 음악, 드라마, 영화, 웹툰, 소설(세계관) 등과 같은 문화예술과도 잘 접목시킬 수 있다는 점에서 엔터테인먼트적 요소가 합일돼 있다.   
   
-**5\. Esports has a culture of watching as well as a culture of playing.**  
-The rise of esports can be attributed to the popularity of live streaming, where individuals actively watch professional gamers competing on various media platforms. Even if they don't actively participate in playing the games themselves, these viewers have become passionate fans, forming dedicated fandoms. This trend has further intensified during the COVID-19 pandemic, with the improvement of online gaming infrastructure.  
-   
-In summary, the esports market is characterized by several key factors contributing to its growth and success. These include the advancement of IT technology, its appeal to the MZ generation, the globalization of the industry, the integration of sports and entertainment elements, and the prevalence of online viewing culture. With these distinct traits, esports can become self-sustaining as long as online fans actively foster communities, and as communities and teams continue to grow together.  
+**5. 하는 문화(Playing) 외에도 보는 문화(Watching)가 발달돼 있다.**   
+e스포츠는 ‘중계방송’을 통해 성장했다. 각종 동영상 플랫폼을 통해 게임을 직접 하지 않더라도, 프로선수의 경기에 열광하며 팬덤을 형성한다. 이는 코로나19 때 온라인 게임 인프라를 보강하면서 더욱 심화되었다.   
   
-   
-**The fandom business can accelerate the profitability of esports teams**  
-To ensure sustainability, esports organizations must go beyond relying solely on corporate sponsorships and explore additional avenues for direct monetization. Given that esports organizations and professional athletes already have passionate fandoms, leveraging the fandom business can help them achieve a more balanced revenue structure. This necessitates an active transition from sponsorships reliance to establishing a self-sustaining business model.  
-   
-One of the initial steps for esports teams to take is **uniting their scattered global fandom under one roof—an owned space online.** With the sport's immense popularity among the tech-savvy younger generation, they have a remarkable opportunity to forge a community that connects teams and fans on a deeper level. If building from scratch isn't possible, they can use a SaaS platform builder to create a dedicated fandom community quickly and easily. Once the global fandom is gathered together, they can leverage technology to elevate the fan experience. This includes offering streaming tickets, facilitating communication beyond the game, and presenting exclusive merchandise or digital products tailored to their fans.  
-   
-Fandom community **memberships** are a prime example of how esports teams can monetize relationships with fans. By offering valuable benefits, memberships build loyalty and enable stable business operations. Data from memberships allow for personalized benefits and fan segmentation. Memberships also foster a sense of belonging and identity with the esports organization, while also providing more opportunities for fan engagement to establish stronger relationships and generate predictable recurring revenue. In South Korea, several esports teams have adopted the fandom platform builder b.stage to create online communities for their superfans—a clear sign of the industry's acknowledgement of the need for monetization.  
-   
-Once they have established a fandom business, they can **move on to the IP business, which is how they can brand and monetize their IP to increase competitiveness.** They can trademark and brand a player or create a character for their squad. They can develop products, manage pop-up businesses, and earn revenue outside of the game—it’s all possible. Esports teams can also generate their own content based on their IPs to engage with their worldwide followers in a number of ways.  
-   
-By leveraging intellectual property, they may encourage fans to unite and take action online, therefore strengthening their team's brand. A dedicated membership community that offers loyal fans specific perks and rewards can help them successfully tap into this global audience. This not only deepens their relationship with the esports team, but also provides a consistent source of revenue for the organization. In other words, by leveraging IP-driven strategies, they can mobilize and monetize their fan base to take their esports venture to new heights.  
-   
-In addition, the commercial competitiveness of esports organizations will improve by cutting unnecessary expenditures and focusing on player development in order to win competitions and attract more fans.  
-   
+e스포츠 산업의 특징은 IT 기술의 발달, MZ 세대에 친화적, 글로벌, 스포츠와 엔터테인먼트 요소 조화, 온라인을 통한 보는 문화로 요약될 수 있다. 이러한 특징으로 온라인에서 형성된 팬덤을, 커뮤니티에 모아, 커뮤니티와 구단이 함께 성장한다면 e스포츠도 자생력을 가지는 방안을 모색할 수 있다.  
   
-Businesses need to be able to diversify their revenue with stable sources of income—and esports teams are no exception. For an esports team to become sustainable, it must remain independent of sponsors and market conditions. Esports organizations need to evolve into profitable entities, continually exploring innovative structures to monetize their fandom, such as subscription models and IP businesses. By adapting and embracing these strategies, esports can secure their financial sustainability while nurturing a thriving community of fans.  
-   
-The good news is that as the esports market grows, so too will the number of corporate sponsorships designed to attract younger viewers. With more sponsorships, esports organizations can get the momentum they need to diversify their earnings, stop acting as passive marketers for their sponsors, and start making money on their own. The ultimate winners will not only be the market as a whole—but also the delighted fans across the world. **![:반짝임:](https://a.slack-edge.com/production-standard-emoji-assets/14.0/google-medium/2728@2x.png)**Esports teams **[T1 (Korea)](https://t1.fan/), [KT Rolster (Korea)](https://rolster.bstage.in/), [NS RedForce (Korea)](https://ns-esports.fan/), [Sentinels (USA)](https://sensociety.gg/), and [DRX(Korea)](https://fan.drx.gg/) are building their own fan platforms on b.stage, inviting global fandom to come together. Each team operates memberships and develops IP merchandise on b.stage, bringing them closer to fans all over the world.****\[Reference\]**2022 Newzoo Global Esports Live Streaming Market Report  
-KOCCA 2020 e스포츠 비즈니스 모델 연구(Esports Business Model Research)  
-[방송영상콘텐츠 시장, e스포츠 시장을 잡아라](https://www.kocca.kr/trend/vol21/sub/s32.html)  
-[글로벌 e스포츠 위상 우뚝 섰는데…‘종주국’ 한국은 갈 길 멀다](https://www.skyedaily.com/news/news_view.html?ID=151939)  
-[\[김재훈의 e스포비즈\] 높아진 선수 연봉 만큼 커지는 e스포츠 구단 적자](http://www.sporbiz.co.kr/news/articleView.html?idxno=601971)  
-[\[이재명의 e스포츠 돋보기\] 한국 e스포츠 산업은 발전하고 있다](https://sports.news.naver.com/news.nhn?oid=347&aid=0000171356)  
-[프로 스포츠 구단'이 돈이 된다고?](https://www.mk.co.kr/economy/view.php?sc=50000001&year=2021&no=154942)  
-[위기의 프로스포츠 산업, 이대로 괜찮은가](https://post.naver.com/viewer/postView.naver?volumeNo=33895495&memberNo=1322423)
+  
+**e스포츠 구단의 흑자 전환을 위한 팬덤 비즈니스**  
+기업 후원(Sponsorship)에 대한 의존도가 높은 e스포츠는 보다 직접적인 형태의 수익 창출을 통해 수익원을 다양화하는 것이 필수적이다. e스포츠 구단과 프로 선수들이 젊고 열성적인 팬층을 이미 보유하고 있는 만큼 팬덤을 기반으로 한 비즈니스가 e스포츠 구단의 수익 균형의 대안이 될 수 있을 것으로 보인다. 후원을 받아 기업을 홍보하는 구단에서 스스로 이익을 내는 비즈니스로의 적극적인 전환이 요구되는 이유다.  
+  
+그중 가장 우선으로 해야 할 일은 흩어져 있는 **글로벌 팬들을 구단이 직접 관리할 수 있는 자체 온라인 공간에 모으는 일**이다. IT 친화적인 세대에 인기 있는 스포츠인만큼 구단과 팬 사이의 커뮤니티도 온라인에 마련할 수 있다. 꼭 직접 구축하지 않더라도 SaaS 기반의 플랫폼 빌더를 통해 팬덤 플랫폼을 만드는 것도 가능하다. 이렇게 온라인 팬덤 플랫폼에서 글로벌 팬덤을 한 자리에 군집해 두면 스트리밍을 위한 티켓 판매나 경기 외 소통으로  IT 기술을 이용해 팬 경험을 향상시킬 수 있다. 또한 팬들을 대상으로 특별한 굿즈(Merchandise)나 디지털 상품(Digital)을 제공할 수 있다.   
+  
+그 대표적인 사례가 팬덤 커뮤니티 내 **멤버십을 운영**하는 것이다. 가치 있는 멤버십 혜택을 통한 팬들의 만족도는 록인 효과(Lock-in effect)를 불러일으켜 안정적인 비즈니스 운영을 현실화시킨다. 또한 멤버십을 운영할 때마다 누적된 데이터를 통해 팬을 이해할 수 있고, 이 팬들을 세분화해 팬 각각에 개인화된 혜택을 제공할 수 있다. 팬들은 멤버십에 특화된 혜택을 통해 e스포츠 구단에서 소속감을 느끼고 정체성을 부여받을 수 있다. 또한 멤버십 가입을 통해 더 많은 팬 활동 기회를 부여받을 수 있다. 멤버십으로 e스포츠 구단/선수가 팬들과 유대관계를 늘려나가는 동시에, 이를 통해 고정 매출로 수익을 예측할 수 있게 된다. e스포츠 종주국인 한국의 e스포츠 구단은 팬덤 플랫폼 빌더 비스테이지를 통해 팬덤의 온라인 공간을 구축했는데, 모든 e스포츠 구단이 멤버십을 운영하고 있다는 건 그만큼 e스포츠 산업에서 팬덤과의 긴밀한 연결을 통한 이익 창출이 필요했음을 시사하고 있다.   
+  
+이렇게 팬덤을 기반으로 비즈니스가 활성화되면 **구단이 소유하고 있는 IP를 브랜드화하여 경쟁력을 키우는 방법, 즉 IP 비즈니스를 진행**할 수 있다. 선수를 IP화 하여 브랜딩 하거나 구단의 캐릭터를 개발할 수도 있다. 굿즈 상품을 개발하고, 팝업 스토어를 상시 운영하며 게임과 별개의 매출을 발생시키는 방법이다. 여기에 e스포츠 구단은 IP를 전제한 자체 콘텐츠 제작으로 글로벌 팬덤과의 소통을 다양하게 시도할 수 있다.  
+  
+IP를 통해 구단 자체 브랜드를 구심점 삼아 팬들이 온라인으로 모이고 행동하도록 유도할 수 있다. 이렇게 온라인으로 모인 글로벌 팬들을 대상으로 멤버십 제도를 운영해, 찐팬들에게 전용 혜택을 제공한다면 e스포츠 구단에 예측할 수 있는 수익을 가져다줄 것이다.  
+  
+그 밖에도 불필요한 비용을 줄이거나, 플레이어 개발에 집중해 토너먼트에서 우승해 더 많은 팬을 유치함으로써 e스포츠 구단의 비즈니스 경쟁력은 늘어날 것이다.  
+  
+  
+비즈니스는 고정적 수익을 늘려나가며 예측할 수 있어야 한다. 이는 후원으로 유지되는 e스포츠 구단에도 예외는 아니다. e스포츠 구단이 비즈니스를 하기 위해서는, 후원 기업과 시장 상황에 흔들리지 않는 독립성을 유지해야 한다. 결국 e스포츠 구단도 기업이 되어 흑자 전환하려는 노력이 필요하고, 팬덤 기반으로 멤버십, IP 비즈니스처럼 수익을 낼 수 있는 구조를 계속 발굴해야 한다.   
+  
+다행인 점은 e스포츠 산업이 성장하고 있는 만큼 젊은 층을 공략하기 위해 기업들이 후원은 계속될 것이라는 것이다. 산업의 성장세와 기업의 후원을 업고 e스포츠 구단은 수익 다양화를 모색할 수 있다. 기업의 존재 이유는 후원 기업의 ‘간접 홍보’가 아니라 독자적인 ‘이익 창출’이다. e스포츠 구단의 독립적 성장은 산업에도, 팬들에게도 이익으로 돌아갈 것이다. ![:반짝임:](https://a.slack-edge.com/production-standard-emoji-assets/14.0/google-medium/2728@2x.png) **e스포츠 구단 [T1(한국)](https://t1.fan/), [KT 롤스터(한국)](https://rolster.bstage.in/), [농심 레드포스(한국)](https://ns-esports.fan/), [센티널즈(미국)](https://sensociety.gg/), [DRX(한국)](https://fan.drx.gg/)은** 비스테이지로 **자체 팬 플랫폼**을 구축해 **글로벌 팬덤**을 한 자리에 초대하고 있다. 각 구단은 비스테이지에서 모두 **멤버십을 운영**하고 **IP 상품을 개발하는 등** 글로벌 팬덤과의 거리를 좁히고 있다.  
+**\[참고 자료\]**2022 Newzoo Global Esports Live Streaming Market Report  
+KOCCA 2020 e스포츠 비즈니스 모델 연구(Esports Business Model Research)[방송영상콘텐츠 시장, e스포츠 시장을 잡아라](https://www.kocca.kr/trend/vol21/sub/s32.html)[글로벌 e스포츠 위상 우뚝 섰는데…‘종주국’ 한국은 갈 길 멀다](https://www.skyedaily.com/news/news_view.html?ID=151939)[\[김재훈의 e스포비즈\] 높아진 선수 연봉 만큼 커지는 e스포츠 구단 적자](http://www.sporbiz.co.kr/news/articleView.html?idxno=601971)[\[이재명의 e스포츠 돋보기\] 한국 e스포츠 산업은 발전하고 있다](https://sports.news.naver.com/news.nhn?oid=347&aid=0000171356)[프로 스포츠 구단'이 돈이 된다고?](https://www.mk.co.kr/economy/view.php?sc=50000001&year=2021&no=154942)[위기의 프로스포츠 산업, 이대로 괜찮은가](https://post.naver.com/viewer/postView.naver?volumeNo=33895495&memberNo=1322423)

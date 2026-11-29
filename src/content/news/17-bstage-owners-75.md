@@ -1,23 +1,23 @@
 ---
-title: "I.M Kicks Off Solo Career with b.stage Memberships for Global Fans"
-date: 2023-05-16T15:00:00.000Z
-category: "ma"
-excerpt: "I.M, a South Korean rapper with a solo career in full swing, has launched b.stage memberships for global fans. I.M plans to use his b.stage to interact directly with fans and build deeper relationships under a branded logo that emphasizes his solo artist identity."
-image: "/uploads/news/17-bstage-owners-75.jpg"
+title: "I.M(아이엠), 글로벌 팬 위한 비스테이지 멤버십 오픈… 솔로 활동 본격 신호탄"
+date: "2023-05-17T00:00:00.000Z"
+category: "success-stories"
+excerpt: "아이엠 비스테이지 16일 오후 7시 전 세계 오픈, 글로벌 팬 누구나 무료로 멤버십 가입 가능. 솔로 아티스트 정체성 가득 담은 로고로 브랜딩 된 아이엠 비스테이지, 팬덤과 직접 소통해 관계 강화 예정"
+image: "/uploads/news/ko/17-bstage-owners-75.jpg"
 featured: false
-sourceUrl: "https://bemyfriends.com/article/bstage-owners-75-ko/"
-originalId: 272
+sourceUrl: "https://bemyfriends.com/article/bstage-owners-75-kr/"
+originalId: 270
 ---
 
-*   I.M, a South Korean rapper with a solo career in full swing, has launched b.stage memberships for global fans.
-*   I.M plans to use his b.stage to interact directly with fans and build deeper relationships under a branded logo that emphasizes his solo artist identity.
+*   **아이엠 비스테이지 16일 오후 7시 전 세계 오픈, 글로벌 팬 누구나 무료로 멤버십 가입 가능**
+*   **솔로 아티스트 정체성 가득 담은 로고로 브랜딩 된 아이엠 비스테이지, 팬덤과 직접 소통해 관계 강화 예정**
 
-![](https://bmf-web-cdn.astage.in/20230516/e8cea172-69c8-47a1-a198-beb995ee00ce)  
+![](https://bmf-web-cdn.astage.in/20230516/4f86076f-e250-46f1-99d3-e2e35062f62a)  
   
-17 May 2023 - Today, bemyfriends announced that rapper and Monsta X member I.M has opened a b.stage to provide membership services for his global fans, while also receiving fandom business support to advance his solo career.  
+2023년 5월 17일 - 비마이프렌즈가 그룹 몬스타엑스(MONSTA X)의 멤버 ‘I.M(아이엠)’의 비스테이지를 오픈하고 글로벌 팬덤을 위한 멤버십 서비스를 비롯해 아이엠의 성공적인 솔로 활동을 위한 팬덤 비즈니스를 지원한다고 17일 밝혔다.  
   
-I.M's b.stage ([http://www.imnameim.com/](http://www.imnameim.com/)) officially launched yesterday evening at 7 PM (May 16), heralding the start of his full-fledged solo career with the announcement of his solo album release date to the world. As his b.stage launched, I.M also opened for free membership registrations. Anyone who is a fan of I.M can join his b.stage to receive a wide range of benefits, including member-exclusive exclusive content.   
+아이엠 비스테이지([http://www.imnameim.com](http://www.imnameim.com))는 어제(16일) 오후 7시에 정식 오픈돼, 아이엠의 솔로 앨범 발매 일정을 전 세계에 공개하며 본격적인 솔로 활동의 신호탄을 쏘아 올렸다. 아이엠 비스테이지는 오픈과 동시에 글로벌 팬덤을 위한 ‘무료 멤버십’도 모집을 시작했다. 아이엠의 글로벌 팬은 누구나 무료로 비스테이지 멤버십에 가입할 수 있고, 멤버십 팬들을 위한 독점 콘텐츠 등 다양한 혜택을 제공한다.  
   
-After taking the lead in creating the logo for his first solo venture, I.M's new branding will be applied to his b.stage to display his own personal philosophy and style. Going forward, I.M. will enhance his relationships with global fans through direct communication on b.stage, which will serve as a space for him to establish his identity as a solo artist.  
+특히 아이엠은 이번 첫 솔로 활동을 위해 직접 로고 제작 과정에도 주도적으로 참여했으며, 이는 아이엠 비스테이지에도 브랜딩이 적용되어 아이엠의 철학과 스타일을 드러내고 있다. 앞으로 아이엠은 솔로 아티스트로서의 정체성을 느낄 수 있는 비스테이지에서 글로벌 팬덤과 직접 소통하며 팬덤과의 관계를 더욱 강화할 예정이다.   
   
-Developed by bemyfriends, b.stage is an all-in-one solution that provides all the features needed to run a successful fandom business in one place. I.M's global fandom will be able to easily enjoy the artist's official content on b.stage via both desktop and mobile apps for iOS and Android.
+비마이프렌즈가 개발하는 ‘비스테이지(b.stage)’는 팬덤 비즈니스를 성공적으로 운영하는데 필요한 모든 기능을 한곳에서 제공하는 올인원(all-in-one) 솔루션이다. 아이엠의 글로벌 팬덤은 PC와 모바일 앱을 통해 비스테이지로 제공되는 아티스트의 공식 콘텐츠를 손쉽게 즐길 수 있다.

@@ -1,7 +1,7 @@
 ---
 title: "bemyfriends Achieves ISMS-P Certification For Top-Tier Global Information Security Management"
-date: 2023-12-04T15:00:00.000Z
-category: "product"
+date: "2023-12-05T00:00:00.000Z"
+category: "announcements"
 excerpt: "After securing the ISO 27001 certification in April, bemyfriends has now achieved the ISMS-P certification, reinforcing the company's advanced capabilities in global information security management. From the initial stages of developing b.stage, the all-in-one fandom solution, bemyfriends has been d"
 image: "/uploads/news/5-announcements-post-104.jpg"
 featured: false

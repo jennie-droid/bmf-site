@@ -1,7 +1,7 @@
 ---
 title: "b.stage Launches Official Fan Community for LIV Golf's Korean Golf Club, Ushering in the Era of Fan Platforms for Golf Clubs"
-date: 2026-04-27T15:00:00.000Z
-category: "partnership"
+date: "2026-04-28T00:00:00.000Z"
+category: "success-stories"
 excerpt: "Partnership with KGC, LIV Golf's first all-Korean team, brings K-culture-driven fan experiences to global golf Community designed as a participatory fan platform centered on direct athlete-to-fan engagement On-site fan experiences to expand around the May Busan stop of LIV Golf Korea, featuring a Pe"
 image: "/uploads/news/0-stage-launches-official-fan-community-for-liv-golfs-korean-golf-club.jpg"
 featured: false

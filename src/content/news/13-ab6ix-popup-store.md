@@ -1,29 +1,29 @@
 ---
-title: "b.stage Strengthens IP Business for K-POP With Launch of AB6IX Pop-up Store in Japan"
-date: 2024-02-12T15:00:00.000Z
-category: "ma"
-excerpt: "b.stage will oversee the entire management of the AB6IX pop-up store, including planning, operation, merchandise development, and sales. The pop-up store is set to open at Marui Department Store in Tokyo, Japan on February 17. b.stage’s IP business team, composed of experts in IP and fandom business"
-image: "/uploads/news/13-ab6ix-popup-store.jpg"
+title: "비스테이지, K-POP 고객사 위한 IP 비즈니스 강화…  日 대형 백화점 AB6IX 팝업 오픈 확정"
+date: "2024-02-13T00:00:00.000Z"
+category: "success-stories"
+excerpt: "비스테이지, AB6IX 팝업 스토어 기획부터 운영, 굿즈 개발 및 판매까지 총괄 운영 오는 17일, 일본 도쿄 마루이 백화점에서도 팝업 스토어 오픈 확정 비스테이지 “IP 사업팀, IP 및 팬덤 비즈니스 전문가로 구성돼 온∙오프라인 어디에서나 고객사의 성공적인 팬덤 비즈니스 지원”"
+image: "/uploads/news/ko/13-ab6ix-popup-store.jpg"
 featured: false
-sourceUrl: "https://bemyfriends.com/article/ab6ix-popup-store-ko/"
-originalId: 532
+sourceUrl: "https://bemyfriends.com/article/ab6ix-popup-store-kr/"
+originalId: 531
 ---
 
-*   **b.stage will oversee the entire management of the AB6IX pop-up store, including planning, operation, merchandise development, and sales.**
-*   **The pop-up store is set to open at Marui Department Store in Tokyo, Japan on February 17.**
-*   **b.stage’s IP business team, composed of experts in IP and fandom business, is committed to helping clients thrive in their online and offline fandom business activities.**
+*   **비스테이지, AB6IX 팝업 스토어 기획부터 운영, 굿즈 개발 및 판매까지 총괄 운영** 
+*   **오는 17일, 일본 도쿄 마루이 백화점에서도 팝업 스토어 오픈 확정**
+*   **비스테이지 “IP 사업팀, IP 및 팬덤 비즈니스 전문가로 구성돼 온∙오프라인 어디에서나 고객사의 성공적인 팬덤 비즈니스 지원”**
 
-![](https://bmf-web-cdn.astage.in/20240208/d31a97c1-2396-4570-903d-5defb23551fd)  
-**SEOUL, Korea - February 13, 2024** - AB6IX, a K-POP boy group affiliated with Brand New Music, has partnered with b.stage, a fandom business total solution, to elevate their fans’ experience in both online and offline spaces. As part of the partnership, the group is showcasing b.stage’s IP-based business solution at the pop-up store "Yepi Lost & Found.” The AB6IX pop-up store, planned and operated by b.stage, delighted domestic and international fans in Seongsu-dong, Seoul from January 25 to 31. Building on this success, the store will extend its reach to global fans with a K-POP pop-up event at the Marui Department Store in Tokyo, Japan, starting February 17.  
+![](https://bmf-web-cdn.astage.in/20240208/9722d256-6c5f-4c31-87d3-18331ad025da)  
+**2024년 2월 13일 (화)** - 브랜뉴뮤직 소속 K-POP 보이그룹 ‘AB6IX(에이비식스)’가 팬덤 비즈니스 토탈 솔루션 ‘비스테이지(b.stage)’와 손잡고 팝업 스토어 ‘예삐분실물센터’에서 온·오프라인 팬덤 경험을 제고하고 아티스트 IP 기반의 비즈니스 솔루션을 성공적으로 선보였다. 비스테이지가 기획·운영한 AB6IX 팝업 스토어는 지난 1월 25일부터 31일까지는 서울 성수동에서 국내외 팬들과 만났으며, 오는 17일부터는 일본 마루이 백화점에서 글로벌 팬을 위한 K-POP 팝업 이벤트로 열린다.   
   
-Leveraging its extensive expertise in leading the K-POP global fandom business, bemyfriends helps customers successfully expand their fandom businesses. The company develops and operates b.stage, a total fandom business solution, offering a suite of services including IT solutions, consulting, eCommerce, and IP management. Since August 2023, AB6IX has adopted b.stage to engage with their global fandom by launching a membership program and providing an exclusive space([ab6ix-official.com](http://ab6ix-official.com)) for communication. This digital engagement was further augmented by b.stage to enhance the offline fan experience, celebrating the release of their album 'THE FUTURE IS OURS:FOUND'.  
+K-POP 글로벌 팬덤 비즈니스를 이끈 풍부한 경험을 바탕으로 고객사의 성공적인 팬덤 비즈니스 확장을 돕는 ‘비마이프렌즈(bemyfriends)’는 팬덤 비즈니스 토탈 솔루션인 비스테이지를 개발·운영하며, IT 솔루션을 비롯해 컨설팅, 이커머스, IP 비즈니스 등을 제공한다. AB6IX는 2023년 8월 부터 비스테이지를 통해 글로벌 멤버십 팬덤을 모집하고 온라인에서 팬덤 소통 공간([ab6ix-official.com](http://ab6ix-official.com))을 제공한 데 이어, ‘THE FUTURE IS OURS : FOUND’ 앨범 컴백을 기념해 비스테이지로 오프라인 팬덤 경험 확장에 나선 바 있다.    
 ![](https://bmf-web-cdn.astage.in/20240208/13d96c17-2b3a-4830-8dbc-4572687b30bc)  
-The AB6IX pop-up store, held in partnership with b.stage, was an interactive event that bridged the gap between online and offline fan interactions. Designed to immerse fans in the AB6IX universe, the pop-up offered an opportunity for fans to engage with the brand by signing up for the AB6IX b.stage and participating in interactive activities such as crossword puzzles, social media challenges, and a unique lost and found mailbox feature, with the sequence of experiences varying for participants. Participants who completed these missions were entered into a Lucky Draw, standing a chance to win exclusive rewards like signed albums and special photo cards. For seven days, fans from across the globe gathered at the Lost and Found Center, bonding over their shared love for AB6IX through a series of engaging fandom activities.  
+비스테이지와 손잡고 열린 이번 AB6IX 팝업 스토어는 온∙오프라인 팬덤 경험을 잇는 참여형 이벤트로 진행됐다. 팝업 스토어에 방문한 팬들이 체험 순서에 따라 AB6IX 비스테이지 가입 후 낱말 찾기, SNS 공유, 분실물 우체통 등 참여형 미션을 수행할 수 있게 설계됐다. 미션을 완료한 팬들은 사인 앨범, 미공개 포토카드 등 특전이 제공되는 럭키드로우 이벤트를 즐겼다. 전 세계 팬들이 방문한 ‘예삐분실물센터’에서 AB6IX 팬들은 7일간 온∙오프라인을 연결하며 다양한 팬덤 활동을 경험했다.   
   
-The b.stage IP business team, responsible for the planning, production, and operation of the pop-up store, came up with the concept and perfected the details based on their deep understanding of the artists and fandom. The space was designed to allow AB6IX and their fans, 'ABNEW,' to reminisce over five years of shared memories. Merchandise such as hoodies, caps, and name tags, tailored to the fandom's tastes and characteristics, received widespread acclaim. On the eve of the opening, AB6IX members made a special visit to showcase their personal favorites, including glasses, ski gloves, and cameras. Additionally, the members' autographs were cleverly hidden throughout the store, offering fans an exciting opportunity to discover these hidden treasures.  
+팝업 스토어를 기획·제작·운영한 비스테이지 IP 사업팀은 아티스트와 팬덤에 대한 높은 이해도를 바탕으로 컨셉을 기획하고 디테일한 완성도를 높였다. 특히 AB6IX와 ‘ABNEW(에비뉴)’가 5년 간의 추억을 되짚어 볼 수 있도록 꾸며진 공간 컨셉 부터, 팬덤의 취향 및 특성을 고려한 후디, 캡 모자, 네임택 등의 MD 상품이 많은 팬들의 호응을 얻었다. AB6IX 멤버들도 팝업 스토어 오픈 전날, 현장에 방문해 직접 준비한 안경, 스키장갑, 카메라 등 애장품을 전시했으며, 팝업 스토어 구석구석 멤버들의 사인을 숨겨놔 팬들에게 숨겨진 사인을 찾아내는 재미를 선사했다.   
   
-The AB6IX pop-up store, which is scheduled to open in Japan on February 17, will be held at Marui Department Store, one of Japan's busiest and most trend-setting neighborhoods. This move comes in response to the strong demand from the global fandom, enabling members to personally visit, connect with international fans, and participate in various events at the Japanese pop-up store.  
+오는 17일 일본 현지에 오픈될 예정인 AB6IX 팝업 스토어는 일본 내 유동 인구가 가장 많고 트렌드를 선도하는 도쿄 번화가 유명 백화점 ‘마루이 백화점’에서 열린다. 글로벌 팬덤의 강력한 요청으로 진행되는 일본 팝업 스토어에서는 멤버들이 직접 방문해 글로벌 팬들과 만나고 이벤트를 즐기는 시간도 마련될 예정이다.   
   
-"Expanding into a wider range of businesses, including pop-up stores, is only possible with an accurate understanding of IP and fandom," states Sejeong Ha, CIPO, who manages the integration of IP business in b.stage. "Our team, composed of IP and fandom business experts, has years of experience and know-how in developing fandom businesses. We are dedicated to supporting our clients in achieving success with their fandom businesses, both online and offline. We will continue to diversify our solutions and business domains to create unique fandom experiences that both artists and fans can enjoy."   
+비스테이지 내 IP 사업을 통합 관리하는 하세정 CIPO는 “IP와 팬덤을 정확히 이해하는 작업이 선행되어야만 팝업 스토어를 비롯한 더 넓은 비즈니스 확장이 가능하다”며 “IP 및 팬덤 비즈니스 전문가로 구성된 IP 사업팀은 다년 간의 팬덤 비즈니스 전개 경험과 노하우를 바탕으로 온∙오프라인 어디에서나 고객사의 성공적인 팬덤 비즈니스를 전폭 지원한다. 아티스트와 팬덤이 모두 즐거워할 수 있는 특별한 팬덤 경험을 선사하기 위해 지속적으로 솔루션 및 사업 영역을 다각화해 나가겠다”고 말했다.   
   
-bemyfriends, a global fandom business company, established a Japanese subsidiary in January this year and is taking the lead in spreading the fandom business model to Japan following its efforts in the United States. Demonstrating its business viability in the Japanese market, the company has secured tangible outcomes, including a strategic partnership with Kobunsha, a major Japanese publisher, and the launch of a global fandom platform, NMB48, which will be opened as a b.stage by the Japanese entertainment firm, Prismer.
+한편, 글로벌 팬덤 비즈니스 전문 기업 ‘비마이프렌즈(bemyfriends)’는 올해 1월 일본 법인을 설립하고 미국에 이어 일본에도 팬덤 비즈니스 모델 전파를 위해 앞장서고 있다. 비마이프렌즈는 일본 대형 출판사 ‘코분샤’와의 업무 협약, 일본 엔터테인먼트사 ‘프리즈머’가 비스테이지로 오픈할 ‘NMB48’ 글로벌 팬덤 플랫폼 등의 직접적인 성과로 일본 사업성을 입증하고 있다.

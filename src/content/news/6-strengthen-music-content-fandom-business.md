@@ -1,12 +1,12 @@
 ---
 title: "비스테이지 X 딩고, 음악 콘텐츠 팬덤 비즈니스 위한 전략적 파트너십 체결"
-date: 2025-03-05T15:00:00.000Z
-category: "ma"
+date: "2025-03-06T00:00:00.000Z"
+category: "success-stories"
 excerpt: "■ 최대 규모 팬덤 플랫폼과 최고 수준 음악 IP 갖춘 디지털 콘텐츠 채널 만나 ■ 아티스트-팬 소통 강화를 통한 시너지 극대화 효과 기대"
-image: "/uploads/news/6-strengthen-music-content-fandom-business.jpg"
+image: "/uploads/news/ko/6-strengthen-music-content-fandom-business.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/strengthen-music-content-fandom-business-ko/"
-originalId: 738
+originalId: 737
 ---
 
 *   **최대 규모 팬덤 플랫폼과 최고 수준 음악 IP 갖춘 디지털 콘텐츠 채널 만나**

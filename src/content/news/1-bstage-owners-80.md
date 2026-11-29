@@ -1,25 +1,27 @@
 ---
-title: "VIVO TV, Popular Korean Podcast, Opens a New Home for Their Fans with bemyfriends"
-date: 2023-05-31T15:00:00.000Z
-category: "ma"
-excerpt: "VIVO TV's fan platform will allow for deeper interaction between the creators and their fans through two-way communication and exclusive content. b.stage provides monetization opportunities for content creators concerned about the sustainability of their businesses. "
-image: "/uploads/news/1-bstage-owners-80.jpg"
+title: "송은이 김숙의 비밀보장, 팬덤 소통 공간 ‘비보장지대’ 오픈··· 커뮤니티·콘텐츠·이커머스 등 비즈니스 다각화"
+date: "2023-06-01T00:00:00.000Z"
+category: "success-stories"
+excerpt: "비보장지대, 사연 신청 및 비하인드 콘텐츠 제공…기존 홈페이지와 달리 팬과 스타의 양방향 소통 가능 콘텐츠 크리에이터의 지속가능한 비즈니스 위한 고민… 비스테이지로 수익화 방안 제시"
+image: "/uploads/news/ko/1-bstage-owners-80.jpg"
 featured: false
-sourceUrl: "https://bemyfriends.com/article/bstage-owners-80-ko/"
-originalId: 293
+sourceUrl: "https://bemyfriends.com/article/bstage-owners-80-kr/"
+originalId: 292
 ---
 
-*   **VIVO TV's fan platform will allow for deeper interaction between the creators and their fans through two-way communication and exclusive content.**
-*   **b.stage provides monetization opportunities for content creators concerned about the sustainability of their businesses.** 
+*   **비보장지대, 사연 신청 및 비하인드 콘텐츠 제공…기존 홈페이지와 달리 팬과 스타의 양방향 소통 가능**
+*   **콘텐츠 크리에이터의 지속가능한 비즈니스 위한 고민… 비스테이지로 수익화 방안 제시**
 
-![](https://bmf-web-cdn.astage.in/20230531/2941929d-e3a3-4975-bf4a-1312c3c64e12)**SEOUL, Korea - June 1, 2023** - Song Eun-i and Kim Sook, creators and hosts of the popular Korean podcast VIVO TV, have created a new fan community using b.stage, a SaaS fandom platform builder developed by bemyfriends. Following the construction and unveiling of their new building earlier this year, the creators are now focusing on improving their online presence in order to connect with the podcast’s fans.    
+![](https://bmf-web-cdn.astage.in/20230531/ac5229bf-b4e4-4c05-bfa6-37601bdbfc0e)**2023년 6월 1일 (목)** - 인기 팟캐스트 콘텐츠 ‘송은이 김숙의 비밀보장’이 ‘비마이프렌즈(bemyfriends)’의 팬덤 솔루션 ‘비스테이지(b.stage)’를 활용해 새로운 팬덤 둥지를 마련했다. 올해 신사옥을 구축 및 공개한 데 이어, 온라인 공간도 업그레이드하며 비보를 사랑해주는 팬에게 더욱 가깝게 다가갈 예정이다.  
   
-Called Vivozangzidae, VIVO TV's b.stage ([vivozangzidae.com](http://vivozangzidae.com)) is a platform for the podcast's fandom (also known as "Ddaeng-ddaengi") that centers on community and content. Unlike the official homepage, b.stage enables two-way communication between fans and stars, allowing for the creation of more dynamic and in-depth content.   
+‘비보장지대([vivozangzidae.com](http://vivozangzidae.com))’는 청취자(‘땡땡이’) 커뮤니티 및 콘텐츠 중심으로 운영된다. 기존 비밀보장 홈페이지와 달리, 비보장지대에서는 팬과 스타의 양방향 소통이 가능해져 이를 기반으로 더욱 활발하고 풍부한 콘텐츠를 제작할 수 있게 됐다.   
   
-Fans who visit Vivozangzidae will be able to interact with the creators in various ways, such as by submitting stories for the podcast, participating in surveys, and consuming behind-the-scenes content. The podcast hosts will also sell merchandise such as towels, socks, and key rings directly from their SHOP on b.stage, which supports shipping to 208 countries around the world. As b.stage is an all-in-one solution, fans are able to enjoy a more convenient and richer fandom experience with the fan community and shop all in one place. VIVO TV has also relied on the expertise of bemyfriends' IP business team in the development of official merchandise. ![](https://bmf-web-cdn.astage.in/20230531/c50cd21f-a68f-4540-aefc-38daad26b845)To celebrate the opening of the new fandom platform, the creators will host a fan event lasting from today, June 1, to June 14. Fans who sign up for Vivozangzidae will receive two tickets per person to the "VIVO Show - Original 2023" performance.  
+비보장지대를 방문하는 땡땡이들은 팟캐스트 사연 신청은 물론 설문 참여, 비하인드 콘텐츠 등 보다 다양해진 방식으로 비밀보장을 만날 수 있다. 또한, 비스테이지에서 이커머스 숍도 직접 운영해, 비보장지대 오픈을 기념한 비보의 공식 MD (타월·양말·벽돌키링) 를 최대 전 세계 208개국까지 판매 및 배송한다. 땡땡이들은 올인원 솔루션 비스테이지에서 한 번에 제공되는 팬 커뮤니티와 숍을 두루 이용하며 더욱 쉽고 풍부해진 팬덤 경험을 즐길 수 있다. 비마이프렌즈의 IP 전문팀이 비보의 공식 굿즈 개발을 지원하기도 했다.   
+![](https://bmf-web-cdn.astage.in/20230531/c50cd21f-a68f-4540-aefc-38daad26b845)  
+비보장지대에서는 새로운 팬덤 소통 공간 오픈을 기념해 특별한 팬 이벤트를 진행한다. 오늘(1일)부터 14일까지 비보장지대에 가입한 팬을 대상으로 1명을 추첨해 ‘비보쇼-오리지널2023’ 공연 티켓(1인 2매)을 제공한다.  
   
-"VIVO TV has been able to grow for over eight years thanks to the love and support of our fans," says Song Eun-i, CEO of Content Lab VIVO. "We are delighted to have a space to communicate more closely with our fans via b.stage, and we will work hard to keep them entertained through more active communication and other fun plans."  
+송은이 컨텐츠랩 비보 대표는 “많은 팬들이 사랑해준 덕분에 8년이 넘는 긴 시간동안 ‘비보’가 성장해 올 수 있었다”며 “비스테이지를 통해 땡땡이 팬 여러분과 더 가깝게 소통할 수 있는 공간이 생겨 기쁘다. 앞으로 더 활발한 소통과 재미있는 기획으로 즐거움을 드릴 수 있도록 노력할테니 기대해 달라"고 밝혔다.  
   
-"Content creators are constantly looking for new ways to increase their revenue in order to improve the quality of their content and build a sustainable business," says Brice Lee, co-CEO of bemyfriends.  "b-stage, the all-in-one fandom solution developed by bemyfriends, provides a solution to their struggles. Based on our expertise and know-how in the fandom business, we will actively support VIVO TV in building deeper relationships with fans through b.stage and successfully monetize their IP."   
+이기영 비마이프렌즈 공동대표는 “콘텐츠 크리에이터들은 콘텐츠의 질적 향상과 지속 가능한 비즈니스를 위해 늘 수익 확대안을 고민한다. 비마이프렌즈가 개발하는 올인원 팬덤 솔루션 비스테이지는 이런 콘텐츠 크리에이터의 고민을 해결할 수 있는 방안을 제시한다” 라고 말하며, “비마이프렌즈가 보유한 팬덤 비즈니스 전문성과 노하우를 바탕으로 비밀보장이 비스테이지를 통해 팬과 더 깊은 관계를 구축하고, 자체 IP를 활용해 다양한 비즈니스를 성공적으로 전개할 수 있도록 적극 지원하겠다”고 말했다.   
   
-b.stage, a SaaS solution developed by bemyfriends, offers a wide range of features such as content management, fan community building, global eCommerce, and live streaming in one place. As it is an all-in-one solution, b.stage owners can pick and choose which features suit their business needs when creating their own bespoke fandom platform. Several owners from various fields including music, entertainment, esports, media, and content have chosen b.stage as their go-to fandom business solution.
+한편, 비마이프렌즈가 자체 개발한 SaaS(Software-as-a-service, 서비스형 소프트웨어) 솔루션으로, △콘텐츠 관리 △팬 커뮤니티 구축 △글로벌 이커머스 △라이브 스트리밍 등 다양한 기능이 올인원으로 제공돼 비즈니스 목적에 따라 맞춤형으로 사용할 수 있다. 현재 K-POP부터 음악ㆍ엔터테인먼트, e스포츠, 미디어ㆍ콘텐츠 등 다양한 분야에서 활발히 활용되고 있다.

@@ -1,7 +1,7 @@
 ---
 title: "b.stage Secures Strategic Investment from Mitsubishi Estate's CVC 'BRICKS FUND TOKYO' to Establish Japan-Korea Fandom Business Bridgehead"
-date: 2025-09-15T15:00:00.000Z
-category: "product"
+date: "2025-09-16T00:00:00.000Z"
+category: "announcements"
 excerpt: "First investment case in Korean company... Strengthens credibility in Japan and accelerates global business expansion Enhances fan experience by combining urban space and cultural infrastructure... Creates synergy with local Japanese projects including 'Snow Man' case"
 image: "/uploads/news/16-bstage-investment-from-mitsubishi.jpg"
 featured: false

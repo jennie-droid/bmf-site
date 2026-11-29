@@ -1,7 +1,7 @@
 ---
 title: "b.stage Launches Beta of datalabs for Data Analysis and Marketing, Unveiling A New Era of Fandom Tech"
-date: 2024-02-05T15:00:00.000Z
-category: "product"
+date: "2024-02-06T00:00:00.000Z"
+category: "announcements"
 excerpt: "b.stage has launched the beta version of datalabs, enabling owners to run data-driven fandom businesses. The new service gives fandom business owners on b.stage access to critical information such as user information, sales trends, and product analysis. b.stage intends to position itself as an optim"
 image: "/uploads/news/6-announcements-post-114.jpg"
 featured: false

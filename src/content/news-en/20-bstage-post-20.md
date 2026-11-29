@@ -1,8 +1,8 @@
 ---
 title: "6 Tips for a Successful Platform Launch"
-date: 2022-05-19T15:00:00.000Z
-category: "product"
-excerpt: "So you know you’ve got what it takes to become a successful creator, you understand that building your own platform will be key to unlocking the force of your fans, and you’ve read all about how bemyfriends’ bespoke platform builder, b.stage, helps you do just that. Now you’ve built yourself a shiny"
+date: "2022-05-20T00:00:00.000Z"
+category: "fandom-business"
+excerpt: "So you know you’ve got what it takes to become a successful creator, you understand that building your own platform will be key to unlocking the force of your fans, and you’ve read all about how bemyfriends’ bespoke platform builder, b.stage, helps you do just that. Now you’ve built yourself a shiny"
 image: "/uploads/news/20-bstage-post-20.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-post-20-en/"

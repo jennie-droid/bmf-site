@@ -1,7 +1,7 @@
 ---
 title: "Esports Powerhouse Gen.G Becomes First Korean VALORANT Team to Launch Membership Platform with b.stage"
-date: 2026-01-18T15:00:00.000Z
-category: "ma"
+date: "2026-01-19T00:00:00.000Z"
+category: "success-stories"
 excerpt: "Gen.G VALORANT, 2024 VCT Pacific Champions, launches Korea's first membership-based fandom business Membership benefits and POP service available from 2 PM today (19th) b.stage strengthens position as sustainable fandom business partner for esports organizations"
 image: "/uploads/news/19-geng-launches-membership-platform-with-bstage.jpg"
 featured: false

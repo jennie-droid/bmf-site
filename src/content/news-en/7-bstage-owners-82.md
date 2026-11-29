@@ -1,7 +1,7 @@
 ---
 title: "bemyfriends Supports the Fandom Business of EVERLAST KOREA, a US-based K-content Media Creator"
-date: 2023-06-06T15:00:00.000Z
-category: "ma"
+date: "2023-06-07T00:00:00.000Z"
+category: "success-stories"
 excerpt: "EVERLAST KOREA is proud to announce its official partnership with global fandom business startup, bemyfriends! Although the fandom business has been common in fields such as K-Pop, bemyfriends has emphasized the universality of fan experiences, while working to expand the fandom business beyond ente"
 image: "/uploads/news/7-bstage-owners-82.jpg"
 featured: false

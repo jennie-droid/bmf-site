@@ -1,12 +1,12 @@
 ---
 title: "<케이팝 데몬 헌터스>, 서울 팝업 본격 오픈…  글로벌 팬덤의 열기를 담은 공간으로 기대감 고조"
-date: 2025-12-03T15:00:00.000Z
-category: "ma"
+date: "2025-12-04T00:00:00.000Z"
+category: "success-stories"
 excerpt: "‘혼문’ 세계관 체험부터 굿즈 커스터마이징까지, 3개 층을 연결한 몰입형 팬 경험 제공 공식 파트너 ‘비스테이지’ 기반 ‘현장 수령 커머스’ 적용… 모바일 QR 인증 & 진동벨 시스템으로 팬 편의 극대화"
-image: "/uploads/news/4-kpop-demon-hunters-official-bstage-pop-up-opens-in-seoul.jpg"
+image: "/uploads/news/ko/4-kpop-demon-hunters-official-bstage-pop-up-opens-in-seoul.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/kpop-demon-hunters-official-bstage-pop-up-opens-in-seoul-ko/"
-originalId: 897
+originalId: 896
 ---
 
 *   **‘혼문’ 세계관 체험부터 굿즈 커스터마이징까지, 3개 층을 연결한 몰입형 팬 경험 제공**

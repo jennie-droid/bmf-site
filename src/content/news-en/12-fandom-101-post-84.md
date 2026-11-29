@@ -1,7 +1,7 @@
 ---
 title: "Why Are Popular Creators Building Their Own Platforms?"
-date: 2023-06-11T15:00:00.000Z
-category: "product"
+date: "2023-06-12T00:00:00.000Z"
+category: "fandom-business"
 excerpt: "Recently, we have seen a notable trend of professional creators announcing much-needed breaks to combat burnout. It's also not uncommon to hear about creators with large followings who have created their own platforms to connect with their community of dedicated fans. That begs the question: why are"
 image: "/uploads/news/12-fandom-101-post-84.jpg"
 featured: false

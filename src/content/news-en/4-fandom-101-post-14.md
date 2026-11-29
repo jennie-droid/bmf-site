@@ -1,7 +1,7 @@
 ---
 title: "May the Force Be With You, Creators"
-date: 2022-05-03T15:00:00.000Z
-category: "product"
+date: "2022-05-04T00:00:00.000Z"
+category: "fandom-business"
 excerpt: "Each year on May fourth, Star Wars fans around the world celebrate an unofficial holiday inspired by one of the most famous lines in movie history: “May the Force be with you.”"
 image: "/uploads/news/4-fandom-101-post-14.jpg"
 featured: false

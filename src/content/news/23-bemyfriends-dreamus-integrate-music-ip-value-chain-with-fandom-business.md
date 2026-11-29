@@ -1,12 +1,12 @@
 ---
 title: "비마이프렌즈-드림어스컴퍼니, 팬덤과 음악 IP 밸류체인 통합해  글로벌 슈퍼팬 시장 공략"
-date: 2026-02-22T15:00:00.000Z
-category: "product"
+date: "2026-02-23T00:00:00.000Z"
+category: "announcements"
 excerpt: "비마이프렌즈-드림어스컴퍼니 23일(월) 기자간담회서 슈퍼팬 중심 사업 전략 공개 발매부터 유통, 팬덤, 커머스, 공연, 글로벌 확장까지 연결하는 음악 IP 풀 밸류체인 구축 양사 보유 5,100만 글로벌 팬 연결… IP 글로벌 성장 파트너 전략 본격화"
-image: "/uploads/news/23-bemyfriends-dreamus-integrate-music-ip-value-chain-with-fandom-business.jpg"
+image: "/uploads/news/ko/23-bemyfriends-dreamus-integrate-music-ip-value-chain-with-fandom-business.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bemyfriends-dreamus-integrate-music-ip-value-chain-with-fandom-business-ko/"
-originalId: 925
+originalId: 924
 ---
 
 *   **비마이프렌즈-드림어스컴퍼니 23일(월) 기자간담회서 슈퍼팬 중심 사업 전략 공개**

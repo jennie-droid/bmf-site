@@ -1,7 +1,7 @@
 ---
 title: "bemyfriends Accelerates Global Service Expansion by Naming Woo-seok Seo Co-CEO"
-date: 2022-01-10T15:00:00.000Z
-category: "etc"
+date: "2022-01-11T00:00:00.000Z"
+category: "bfriends"
 excerpt: "The former CEO of Weverse Company will oversee bemyfriends' expansion of its b.stage service, which will cement its position as a leader in the creator economy."
 image: "/uploads/news/11-announcements-post-10.jpg"
 featured: false

@@ -1,27 +1,27 @@
 ---
-title: "Hwang Chansung Connects with Fans Worldwide on b.stage, Launches Membership Program"
-date: 2024-05-02T15:00:00.000Z
-category: "product"
-excerpt: "Singer and actor Hwang Chansung has launched his official website and plans to open registrations for his official fan club using b.stage Membership. Membership will include exclusive benefits such as access to special content, membership kits, and priority ticketing. b.stage aims to be a “global co"
-image: "/uploads/news/3-hwangchansung-membership.jpg"
+title: "황찬성, 비스테이지로 글로벌 팬덤 소통 나선다… 멤버십 팬클럽 모집 예정"
+date: "2024-05-03T00:00:00.000Z"
+category: "success-stories"
+excerpt: "가수 겸 배우 황찬성 공식 홈페이지 오픈…비스테이지 멤버십으로 공식 팬클럽 모집 전용 콘텐츠부터 멤버십 키트, 선예매 권한 등 다채로운 멤버십 전용 특전 제공 비스테이지 “K-POP, 배우들의 글로벌 소통 창구로 각광∙∙∙성공적인 글로벌 팬덤 비즈니스 적극 지원할 것”"
+image: "/uploads/news/ko/3-hwangchansung-membership.jpg"
 featured: false
-sourceUrl: "https://bemyfriends.com/article/hwangchansung-membership-ko/"
-originalId: 587
+sourceUrl: "https://bemyfriends.com/article/hwangchansung-membership-kr/"
+originalId: 586
 ---
 
-*   **Singer and actor Hwang Chansung has launched his official website and plans to open registrations for his official fan club using b.stage Membership.**
-*   **Membership will include exclusive benefits such as access to special content, membership kits, and priority ticketing.**
-*   **b.stage aims to be a “global communication channel for K-POP artists and actors, dedicated to supporting the success of fandom businesses.”**
+*   **가수 겸 배우 황찬성 공식 홈페이지 오픈…비스테이지 멤버십으로 공식 팬클럽 모집**
+*   **전용 콘텐츠부터 멤버십 키트, 선예매 권한 등 다채로운 멤버십 전용 특전 제공**
+*   **비스테이지 “K-POP, 배우들의 글로벌 소통 창구로 각광∙∙∙성공적인 글로벌 팬덤 비즈니스 적극 지원할 것”**
 
-![](https://bmf-web-cdn.astage.in/20240502/696d559e-dccd-48d2-9c8a-822572297b83)  
-**SEOUL, Korea - May 3, 2024** - 2PM member and actor Hwang Chansung has announced the launch of his official website powered by b.stage, a fandom business total solution. Along with the website launch, he will begin accepting worldwide membership registrations for his all-new membership program. Recently acclaimed for his lead role in the Japanese drama "Junkissa Inyeon (純喫茶イニョン)," this initiative underscores Hwang's commitment to strengthening communication with his international fans.  
+![](https://bmf-web-cdn.astage.in/20240502/44a11e9d-ef8c-4436-b902-3ef771310162)  
+**2024년 5월 3일 (금)** \- 그룹 2PM 멤버 겸 배우 황찬성이 팬덤 비즈니스 토탈 솔루션 ‘비스테이지(b.stage)’로 공식 홈페이지를 오픈하고, 글로벌 멤버십을 모집할 예정이다. 최근 일본 드라마 ‘준킷사인연(純喫茶イニョン)’에서 남자 주인공 ‘시우’역을 맡아 현지에서 많은 사랑을 받고 있는 황찬성이 글로벌 팬덤 소통 강화에 나선 것이다.   
   
-Hwang’s official website ([hwangchansung.bstage.in](http://hwangchansung.bstage.in)), built with b.stage, will open to fans around the world at 2 PM today (May 3). To celebrate the launch, the artist shared a personal video greeting with his fans and posted messages on the “CHAN SUNG” bulletin board and “Star Story” sections. The official website will feature various content including his schedule, biographical details, official profile photos, and exclusive behind-the-scenes videos.  
+비스테이지로 구축된 황찬성 공식 홈페이지([hwangchansung.bstage.in](http://hwangchansung.bstage.in))는 오늘(3일) 오후 2시(2PM)에 전 세계 팬덤에게 오픈 예정이다. 황찬성은 공식 홈페이지 오픈을 기념해 직접 팬들에게 영상으로 인사를 전하며, ‘From. CHANSUNG’ 게시판과 ‘스타 스토리’로 활발한 소통을 예고했다. 이외에도 공식 홈페이지를 통해 스케줄을 포함한 공지사항부터 배우 필모그래피 등의 아티스트 정보와 함께 공식 프로필 이미지, 비하인드 영상 등 다양한 콘텐츠를 제공할 계획이다.     
   
-In May, Hwang Chansung's official website will also open registrations for his fan club using the b.stage Membership feature. Fans who sign up for the membership program will enjoy a host of exclusive benefits, including access to special content, membership kits, fan meetings, and priority ticketing for concerts. Detailed information about membership tiers, benefits, registration procedures, and the sales period will be released gradually in announcements on the official website.  
+5월 중, 황찬성 공식 홈페이지에서는 비스테이지 멤버십 서비스를 통해 글로벌 팬클럽도 모집한다. 멤버십에 가입한 팬들에게는 멤버십 전용 콘텐츠를 비롯해 멤버십 키트, 팬 미팅 및 콘서트 진행 시 선예매 권한 등 다채로운 멤버십 특전이 제공된다. 멤버십 구성 및 혜택, 구매 방법 및 판매 기간 등 보다 자세한 내용은 공식 홈페이지 공지를 통해 순차적으로 공개 될 예정이다.    
   
-“We chose b.stage to strengthen communication with Hwang Chansung's strong global fandom and to provide additional benefits to his fans,” states Lee July, CEO of L’ July Entertainment. "L' July Entertainment is committed to an active collaboration with b.stage to manage our artists' fandoms effectively and develop and offer diverse advantages for fans domestically and internationally."  
+엘줄라이엔터테인먼트 이주래 대표는 “전 세계 무대로 활발히 활동 중인 황찬성의 탄탄한 글로벌 팬덤과의 소통을 강화하고, 팬들에게 보다 많은 혜택을 제공하고자 비스테이지를 선택하게 됐다”며 “엘줄라이엔터테인먼트는 향후 소속 아티스트의 팬덤을 효율적으로 관리하고 국내외 팬들을 위한 다양한 혜택을 개발 및 제공하기 위해 비스테이지와 적극 협업하고자 한다”고 밝혔다.   
   
-"Not only K-POP artists but also actors and actresses have solid global fandoms, and the demand for enhanced fan communication is growing,” states a representative from b.stage. “b.stage offers a comprehensive suite of features for fandom engagement, including stories, community, one-on-one communication, and content uploading, enabling artists to connect with their fans in diverse ways. We are committed to actively supporting Hwang Chansung as he scales his fandom business."  
+비스테이지 관계자는 “K-POP 아티스트 뿐만 아니라 배우들 역시 글로벌로 두터운 팬덤을 보유하면서 팬덤 소통에 대한 니즈가 증가하고 있다. 비스테이지는 콘텐츠 업로드 뿐만 아니라 스토리, 커뮤니티, 1:1 소통 등 팬덤 소통을 위한 모든 기능을 갖춘 만큼, 아티스트가 다방면으로 팬덤과 만날 수 있도록 돕는다”며 “앞으로 황찬성이 성공적으로 팬덤 비즈니스를 전개할 수 있도록 적극 지원할 것이다”고 말했다.   
   
-Since its launch, b.stage has become the go-to solution for fandom communication for more than 130 domestic and international clients, including actor Nine Woo, solo artist Hwasa, and global esports team T1. Originally established in South Korea, b.stage expanded into the U.S. and continued its growth by establishing a subsidiary in Japan this January. These strategic expansions have significantly enhanced its leadership in the global fandom business market, with its Japanese operations now in full swing.
+한편, 비스테이지는 배우 ‘나인우’, 솔로 아티스트 ‘화사’, e스포츠 구단 ‘T1’을 포함해 약 130개 이상의 국내외 고객사의 팬덤 소통을 위한 솔루션으로 각광받고 있다. 또한, 비스테이지는 한국, 미국에 이어 올해 1월 일본에 현지 법인을 설립하고 일본 사업을 본격화하며 글로벌 팬덤 비즈니스 시장을 선도하고 있다.

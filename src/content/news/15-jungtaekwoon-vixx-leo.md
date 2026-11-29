@@ -1,12 +1,12 @@
 ---
 title: "비스테이지, 정택운(빅스 레오) 글로벌 팬덤 비즈니스 지원 나선다"
-date: 2024-07-14T15:00:00.000Z
-category: "ma"
+date: "2024-07-15T00:00:00.000Z"
+category: "success-stories"
 excerpt: "정택운, 오늘 (15일) 비스테이지 오픈… 글로벌 팬덤 위한 인사 영상 공개 추후 정택운 비스테이지에서 공식 멤버십 모집 예정… 독점 콘텐츠와 우선 혜택 제공"
-image: "/uploads/news/15-jungtaekwoon-vixx-leo.jpg"
+image: "/uploads/news/ko/15-jungtaekwoon-vixx-leo.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/jungtaekwoon-vixx-leo-ko/"
-originalId: 621
+originalId: 620
 ---
 
 *   **정택운, 오늘 (15일) 비스테이지 오픈… 글로벌 팬덤 위한 인사 영상 공개**

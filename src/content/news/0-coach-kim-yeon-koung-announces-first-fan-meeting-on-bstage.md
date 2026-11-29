@@ -1,12 +1,12 @@
 ---
 title: "'신인감독 김연경' 첫 단독 팬미팅, 공식 팬페이지 '원더독스 비스테이지'에서 일정 공개"
-date: 2026-05-25T15:00:00.000Z
-category: "product"
+date: "2026-05-26T00:00:00.000Z"
+category: "success-stories"
 excerpt: "팬미팅 일정·티켓 정보 등 핵심 소식, 공식 팬페이지 통해 단독 공개 백상예술대상 예능 작품상 수상 직후 첫 오프라인 팬 이벤트 '원더독스 비스테이지' 내 공식 굿즈 판매도 동시 진행 중"
-image: "/uploads/news/0-coach-kim-yeon-koung-announces-first-fan-meeting-on-bstage.jpg"
+image: "/uploads/news/ko/0-coach-kim-yeon-koung-announces-first-fan-meeting-on-bstage.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/coach-kim-yeon-koung-announces-first-fan-meeting-on-bstage-ko/"
-originalId: 987
+originalId: 986
 ---
 
 *   **팬미팅 일정·티켓 정보 등 핵심 소식, 공식 팬페이지 통해 단독 공개**

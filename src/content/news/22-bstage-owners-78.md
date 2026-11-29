@@ -1,25 +1,27 @@
 ---
-title: "Classical Crossover Group LA POEM Calls Their Fans to the New Official Platform Designed by bemyfriends"
-date: 2023-05-21T15:00:00.000Z
-category: "ma"
-excerpt: "LA POEM opens an official platform for fan engagement and live streaming by using the all-in-one solution, b.stage. bemyfriends will provide full technology and service support to help artists from the classical art scene, including LA POEM, expand their fandom businesses. "
-image: "/uploads/news/22-bstage-owners-78.jpg"
+title: "비마이프렌즈, ‘라포엠’ 비스테이지 오픈 전격 지원…올인원 솔루션에서 팬을 위한 라이브 스트리밍도 원스톱 제공"
+date: "2023-05-22T00:00:00.000Z"
+category: "success-stories"
+excerpt: "비마이프렌즈, 올인원 솔루션 ‘비스테이지’ 활용 라포엠 팬 소통 강화 및 팬 라이브 중계 지원 문화예술 장르 팬덤 비즈니스 확대 위해 경험과 노하우 바탕의 기술 및 서비스 전폭 지원 예정"
+image: "/uploads/news/ko/22-bstage-owners-78.jpg"
 featured: false
-sourceUrl: "https://bemyfriends.com/article/bstage-owners-78-ko/"
-originalId: 283
+sourceUrl: "https://bemyfriends.com/article/bstage-owners-78-kr/"
+originalId: 282
 ---
 
-*   **LA POEM opens an official platform for fan engagement and live streaming by using the all-in-one solution, b.stage.**
-*   **bemyfriends will provide full technology and service support to help artists from the classical art scene, including LA POEM, expand their fandom businesses.** 
+*   **비마이프렌즈, 올인원 솔루션 ‘비스테이지’ 활용 라포엠 팬 소통 강화 및 팬 라이브 중계 지원**
+*   **문화예술 장르 팬덤 비즈니스 확대 위해 경험과 노하우 바탕의 기술 및 서비스 전폭 지원 예정**
 
-![](https://bmf-web-cdn.astage.in/20230519/f0b90818-3d1d-475d-ac00-d12bb4a5607d)**SEOUL, Korea - May 22, 2023 (Mon)** \- bemyfriends, a global fandom business company, has announced it is supporting the fandom business of the crossover vocal group LA POEM. Leveraging the company's all-in-one fandom business solution, b.stage, LA POEM has built their own platform ([lapoem.bstage.in](http://lapoem.bstage.in)) as a space for direct fan communication. Going forward, LA POEM will continue to provide special benefits for super fans who join them on b.stage, including exclusive access to live streams.   
+![](https://bmf-web-cdn.astage.in/20230519/10f27bd3-aa1c-487a-9f0f-365cf08927cb)  
   
-Developed by bemyfriends, b.stage is an all-in-one SaaS solution that offers features such as content management, fan community building, eCommerce, and live streaming in one place. It helps business owners (b.stage owners) meet and communicate with their fans and operate a fandom business on a fully owned platform, picking and choosing only the features that meet their business needs. b.stage owners maintain the ownership and full usage rights of the data generated on their platforms, enabling them to build data-driven and sustainable business strategies.   
+**2023년 5월 22일 (월)** \- 글로벌 팬덤 비즈니스 기업 ‘비마이프렌즈(bemyfriends)’가 크로스오버 그룹 ‘라포엠(LA POEM)’의 팬덤 비즈니스를 전격 지원한다. 라포엠은 비마이프렌즈의 올인원 팬덤 비즈니스 솔루션 ‘비스테이지(b.stage)’를 활용해 구축한 ‘라포엠 비스테이지([lapoem.bstage.in](http://lapoem.bstage.in))’에서 팬과 직접 만나고 소통하는 한편, 단독 라이브 스트리밍 등 비스테이지 팬을 위한 특별한 혜택을 지속 제공할 예정이다.   
   
-LA POEM plans to engage actively with fans by sharing content such as photos and videos from the members' daily lives on b.stage. Starting at 8PM on Tuesday, May 23, the group will host a live stream for fans using b.stage's global live streaming feature. Due to b.stage's ability to seamlessly integrate all aspects of the fan experience, from announcements to ticket purchases and the live stream itself, LA POEM can ensure convenience and accessibility for their fans. Fans who have joined LA POEM’s b.stage can acquire free tickets from the Tickets section in the b.stage Shop. Leveraging the wide range of features available on b.stage, LA POEM intends to use the platform actively to communicate with fans in diverse and innovative ways.   
+비마이프렌즈가 자체 개발한 SaaS(Software-as-a-service, 서비스형 소프트웨어) 솔루션 비스테이지는 비즈니스 주체(이하 ‘비스테이지 오너’)와 팬이 ‘우리만의 플랫폼’에서 독립적으로 만나 소통하고 팬덤 비즈니스를 영위할 수 있도록, 콘텐츠 운영·팬 커뮤니티 구축·이커머스·라이브 스트리밍 등 제반 기능을 올인원으로 제공한다. 비스테이지 오너는 각 비즈니스 니즈에 맞는 기능만을 조합해, 맞춤형으로 단독 플랫폼을 구축하고 운영할 수 있다. 또한 비스테이지 오너는 비스테이지에서 발생한 데이터를 소유 및 활용할 수 있어, 데이터 기반의 지속 가능한 비즈니스 전략을 수립할 수 있다.   
   
-"We selected b.stage as our all-in-one fandom business solution because we want to create a more special fan experience and increase engagement," states LA POEM. "With b.stage's vast array of features, including live streaming, we will continue to provide special services for our fans and reward them for their unwavering support."   
+라포엠은 비스테이지에 모이는 팬을 위해 멤버들의 일상 이미지·영상 등 콘텐츠를 공개하며 팬들과 적극 소통할 예정이다. 오는 23일(화) 저녁 8시에는 비스테이지로 팬 라이브를 개최한다. 팬 라이브는 비스테이지의 ‘글로벌 라이브 스트리밍’ 기능을 통해 생중계되며, 라이브 공지부터 티켓 구매, 실제 라이브 스트리밍까지 모두 라포엠 비스테이지에서 진행돼 이용 편리성을 높였다. 라포엠 비스테이지에 가입한 팬은 현재 비스테이지 숍의 ‘티켓’ 메뉴에서 무료로 티켓을 구매할 수 있다. 라포엠은 앞으로 팬들과 여러 방법으로 소통할 수 있는 비스테이지의 다양한 기능을 활용해 더 적극적으로 팬과의 소통 활동을 이어 나갈 예정이다.   
   
-"Similar to other art and culture genres, the crossover fandom emphasizes offline fandom experiences in performance venues," says Brice Lee, co-CEO of bemyfriends. "With the technology provided on b.stage, we intend to expand the arts and culture fandom experience to online spaces, thereby supporting owners in scaling their businesses and providing fans with experiences unrestricted by space and time."    
+라포엠은 “라포엠을 사랑해 주시는 팬들에게 더욱 특별한 경험을 선사하고 팬덤의 온도를 높이고자 올인원 팬덤 비즈니스 솔루션 비스테이지를 선택하게 됐다”며 “라이브 스트리밍 등 라포엠 비스테이지에서 제공하는 다양한 기능으로, 저희 팬들만을 위한 특별한 서비스를 지속 제공해 팬들의 응원에 보답하겠다”고 밝혔다.   
   
-Several owners from various industries including K-Pop, esports, OTT, arts and culture have adopted b.stage as their go-to fandom business solution. Kansong Art Museum, Korea's first private art museum, and famous Korean vocalist Jang Sa-ik have recently opened b.stages as testament to the applicability of the fandom business in the cultural sector.
+이기영 비마이프렌즈 공동대표는 “일반적인 문화예술 장르처럼 크로스오버 팬덤도 공연장 등 오프라인을 중심으로 한 팬덤 경험에 초점이 맞춰져 있다”라고 말하며, “비스테이지를 중심으로 한 비마이프렌즈의 기술력으로 문화예술 팬덤의 경험을 온라인으로 확대해 비즈니스 주체에게는 ‘비즈니스의 확대’, 팬덤에게는 ‘시공간에 제약받지 않는 편리한 팬덤 경험’을 제공하겠다” 라고 말했다.    
+  
+한편, K-POP, e스포츠, 방송 콘텐츠, OTT, 문화예술 등 다양한 장르에서 비스테이지로 팬덤 비즈니스를 운영하고 있다. 최근 국내 최초의 사립 미술관 ‘간송미술관’과 국내 최정상 소리꾼 장사익 등이 비스테이지를 오픈하며 문화예술 분야에도 팬덤 비즈니스가 적용 가능함을 입증했다.

@@ -1,7 +1,7 @@
 ---
 title: "KQ Entertainment Launches Their Own App ‘TOKTOQ’ by Strengthening Partnership with bemyfriends"
-date: 2023-07-17T15:00:00.000Z
-category: "product"
+date: "2023-07-18T00:00:00.000Z"
+category: "announcements"
 excerpt: "KQ Entertainment selects bemyfriends as its global fandom business partner. bemyfriends partners with KQ entertainment to drive business growth and foster synergistic outcomes in global markets."
 image: "/uploads/news/18-announcements-post-87.jpg"
 featured: false

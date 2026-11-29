@@ -1,28 +1,26 @@
 ---
-title: "b.stage Presents at SparkLabs Demo Day, Highlighting Global Fandom Business Scalability"
-date: 2024-04-17T15:00:00.000Z
-category: "product"
-excerpt: "On April 18, during SparkLabs Demo Day 2024, b.stage announced its global vision while showcasing the fandom business model. Kiyoung Lee, co-CEO of bemyfriends, emphasized the potential of targeting the global music market, which is 25 times larger than the K-Pop market, and the company’s aim to spr"
-image: "/uploads/news/18-sparklabs-demoday-2024.jpg"
+title: "비스테이지, ‘스파크랩 2024년 상반기 데모데이’서 글로벌 팬덤 비즈니스 확장성 강조"
+date: "2024-04-19T00:00:00.000Z"
+category: "announcements"
+excerpt: "어제(18일) ‘스파크랩 2024년 상반기 데모데이’서 비스테이지의 팬덤 비즈니스 모델 및 글로벌 비전 발표 이기영 대표 “K-POP 시장보다 25배 더 큰 글로벌 뮤직 시장 타깃…전 세계로 팬덤 비즈니스 시장 확대해 나갈 것”"
+image: "/uploads/news/ko/18-sparklabs-demoday-2024.jpg"
 featured: false
-sourceUrl: "https://bemyfriends.com/article/sparklabs-demoday-2024-ko/"
-originalId: 577
+sourceUrl: "https://bemyfriends.com/article/sparklabs-demoday-2024-kr/"
+originalId: 576
 ---
 
-*   **On April 18, during SparkLabs Demo Day 2024, b.stage announced its global vision while showcasing the fandom business model.**
-*   **Kiyoung Lee, co-CEO of bemyfriends, emphasized the potential of targeting the global music market, which is 25 times larger than the K-Pop market, and the company’s aim to spread the fandom business model globally.**
+*   **어제(18일) ‘스파크랩 2024년 상반기 데모데이’서 비스테이지의 팬덤 비즈니스 모델 및 글로벌 비전 발표**
+*   **이기영 대표 “K-POP 시장보다 25배 더 큰 글로벌 뮤직 시장 타깃…전 세계로 팬덤 비즈니스 시장 확대해 나갈 것”**
 
-![](https://bmf-web-cdn.astage.in/20240418/793e65e1-b3e0-4151-9d8a-20d5530e5f5a)  
-**SEOUL, Korea - Friday, April 19, 2024** - At the Spring 2024 SparkLabs Demo Day, Kiyoung Lee, co-CEO of bemyfriends, showcased b.stage, the company’s fandom business total solution. Addressing over 500 international participants, Lee underscored the scalability of the fandom business model and outlined his strategic goals for global expansion in 2024.  
+![](https://bmf-web-cdn.astage.in/20240418/86a3094d-c458-4a78-b946-7cdd9530fddd)  
+**2024년 4월 19일 (금) -** 팬덤 비즈니스 토탈 솔루션 ‘비스테이지(b.stage)’를 제공하는 글로벌 팬덤 비즈니스 기업 ‘비마이프렌즈(bemyfriends)’의 이기영 공동대표가 ‘스파크랩 2024년 상반기 데모데이’에 참여해 비스테이지가 생각하는 팬덤 비즈니스 모델과 비스테이지의 글로벌 비전을 발표했다. 이기영 대표는 행사에 참여한 전 세계 500명 이상을 대상으로 팬덤 비즈니스 모델의 글로벌 확장성을 강조하며 2024년도 글로벌 사업 성장에 대한 포부를 밝혔다.   
   
-The Spring 2024 SparkLabs Demo Day, held yesterday, April 18, at the COEX conference room, is a biannual private event organized by the global startup accelerator SparkLabs. The event attracts leading investors from both domestic and international markets. This year, it was attended by approximately 500 participants, including major domestic VCs and international investors from Saudi Arabia and Taiwan. Alongside bemyfriends, other selected participants of SparkLabs' 22nd batch program—Lancode, and Livit—as well as existing portfolio companies like Accurie Bio, Wity, Inogenix, and LucentBlock showcased their business models and visions to a global audience of investors and industry stakeholders.  
+어제(18일) 코엑스 컨퍼런스룸에서 진행된 스파크랩 데모데이는 글로벌 스타트업 액셀러레이터 스파크랩이 매년 두 차례 개최하는 비공개 데모데이로서, 국내외 유수의 투자자가 참석하는 행사다. 올해는 국내 주요 VC 및 사우디아라비아, 대만 등에서 참석한 해외 투자자 등 약 500여 명이 참석했다. 발표 기업으로는 비마이프렌즈 외에도 스파크랩 22기 배치(batch) 프로그램 참가 기업으로 선발된 랭코드, 리빗과 스파크랩 기존 포트폴리오인 에큐리바이오, 위티, 이노제닉스, 루센트블록이 참여해 국내외 투자자 및 업계 관계자를 대상으로 사업 및 비전 발표를 진행했다.   
   
-"Everyone is a fan of something," said Kiyoung Lee, co-CEO of bemyfriends. He noted that fandom, which started in the K-Pop industry, has spread to other sectors like content creation and sports, crossing national borders. He addressed the challenge faced by artists and brands in capitalizing on their fandoms, which are often dispersed across fragmented channels. Lee explained that b.stage, developed and provided by bemyfriends, presents a scalable solution for expanding fandom businesses effectively.  
+이기영 공동대표는 “우리는 모두 누군가 또는 무언가의 팬이다”고 서두를 던지며, K-POP에서 시작한 팬덤이 크리에이터, 스포츠, 콘텐츠 분야로 확산하면서 그 영향력도 국경을 넘어 전 세계로 나아가고 있다고 말했다. 또, 팬덤이 파편화된 채널에 흩어져 있기 때문에 아티스트와 브랜드가 팬덤을 효과적으로 비즈니스에 활용하지 못하는 시장의 문제점을 언급하며, 비마이프렌즈가 개발∙제공 중인 비스테이지가 팬덤 비즈니스 스케일업에 대한 해결책을 제시한다고 설명했다.   
   
-"b.stage is a white-labeled SaaS solution that enables anyone with a fandom to build their own platform that reflects their unique identity," said Lee. "With b.stage, you can unify your global fandom and establish a structured fandom business that integrates membership, commerce, live events, and more.”   
+이기영 대표는 “비스테이지는 화이트 라벨링 SaaS 솔루션으로 팬덤을 가진 누구나 자신만의 아이덴티티를 반영한 자체 플랫폼을 구축할 수 있도록 돕는다”며 “비스테이지에서 글로벌 팬덤을 결집시키고, 멤버십, 커머스, 라이브 등을 결합해 체계적인 팬덤 비즈니스를 전개할 수 있다”고 말했다. 특히 팬덤 성장에 최적화된 데이터 분석 도구 ‘데이터랩스(datalabs)’를 통해, 고객사가 사용자 유입, 리텐션, 매출 순위 등을 확인할 수 있어 데이터 기반의 효율적인 비즈니스도 가능하다고 덧붙였다.  실제 비스테이지는 K-POP 부터 엔터테인먼트, e스포츠 등 다양한 분야에서 팬덤 비즈니스 솔루션으로 각광받고 있으며, 현재 국내외 130개 이상의 고객사가 비스테이지를 도입했다.   
   
-Notably, b.stage’s data analysis tool, datalabs, is optimized for fandom growth. It allows customers to monitor user inflow, retention, sales rankings, and other key metrics, facilitating an efficient data-driven approach to business. b.stage is rapidly becoming the go-to solution in various sectors—from K-Pop to entertainment and esports—with over 130 domestic and international customers having adopted the solution.  
+올해 글로벌 사업 성장에 대한 높은 자신감도 비쳤다. 이기영 대표는 “비스테이지는 한국, 미국, 일본을 기반으로 글로벌 팬덤 비즈니스를 빠르게 확장하고 있다”고 밝혔다. 이어 “팬덤을 이해하는 IT 전문가가 모인 비마이프렌즈는 팬덤 비즈니스 노하우와 기술력을 바탕으로 K-POP부터 e스포츠, 엔터테인먼트 등 다양한 고객사의 성공을 이끌고 있다”며 “비스테이지는 IT 인프라와 다각화된 팬덤 비즈니스 솔루션을 포괄하는 유니크한 사업 모델을 기반으로 글로벌 시장 확대에 박차를 가하겠다”고 강조했다.  
   
-Lee also expressed confidence in the company's global business growth this year. "We are rapidly expanding our global fandom business across Korea, the U.S., and Japan," he stated. "As a team of IT professionals well-versed in fandom, we are driving the success of a diverse range of clients, from K-Pop to esports and entertainment, leveraging our expertise in fandom business and technology," Lee elaborated. "We plan to accelerate our global expansion by utilizing our unique business model that combines robust IT infrastructure with diversified fandom business solutions."  
-  
-Following its successful launch in the U.S., b.stage expanded into the Japanese market in January of this year. It has since forged partnerships with prominent entities such as the world-renowned dance competition "World of Dance," the popular American creators "Triplett Family Network," along with the artists Geo and John Mackk. Additionally, b.stage has collaborated with key players in the Japanese K-Culture scene, including Tokyo-shinokubo.com, and idol groups ENJIN and BananaLemon, among others. These partnerships underscore the global scalability and broad appeal of the fandom business model.
+실제로 미국에 이어 올해 1월 일본 현지 시장 공략에 나선 비스테이지는 세계 최고 댄스 경연대회 ‘월드 오브 댄스(World of Dance)’와 미국 유명 크리에이터 ‘트리플렛 패밀리(Triplett Family Network)’, 신인 힙합 뮤지션 ‘지오(Geo)’, 아티스트 ‘존 맥크(John Mackk)’와 일본의 K-컬처 커뮤니티 ‘도쿄 신오오쿠보 닷컴’, 일본 아이돌 그룹 ‘엔진(ENJIN)’, ‘바나나레몬(BananaLemon)’ 등 다양한 글로벌 고객사를 성공적으로 영입하며, 팬덤 비즈니스의 글로벌 확장성을 입증해 나가고 있다.

@@ -1,12 +1,12 @@
 ---
 title: "비스테이지, 강다니엘 글로벌 팬덤 비즈니스 지원"
-date: 2024-08-06T15:00:00.000Z
-category: "ma"
+date: "2024-08-07T00:00:00.000Z"
+category: "success-stories"
 excerpt: "강다니엘, 오늘(7일) 비스테이지로 공식 플랫폼 오픈 비스테이지, 스타 스토리·커뮤니티 등 다양한 커뮤니케이션 기능 제공"
-image: "/uploads/news/7-kangdaniel-global-fandom-business.jpg"
+image: "/uploads/news/ko/7-kangdaniel-global-fandom-business.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/kangdaniel-global-fandom-business-ko/"
-originalId: 634
+originalId: 632
 ---
 
 *   **강다니엘, 오늘(7일) 비스테이지로 공식 플랫폼 오픈**

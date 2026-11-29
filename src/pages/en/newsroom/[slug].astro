@@ -1,4 +1,5 @@
 ---
+import { NEWS_CATEGORY_LABEL } from '../../../lib/news';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import { getCollection, render } from 'astro:content';
 
@@ -42,7 +43,7 @@ const articleLd = {
     <div class="article-hero">
       <div class="container">
         <div class="breadcrumb"><a href="/en/">Home</a><span>/</span><a href="/en/newsroom">Newsroom</a></div>
-        <div class="article-cat">{entry.data.category}</div>
+        <div class="article-cat">{NEWS_CATEGORY_LABEL[entry.data.category] ?? entry.data.category}</div>
         <h1>{entry.data.title}</h1>
         <div class="article-date">{dateStr}</div>
       </div>

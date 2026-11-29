@@ -1,7 +1,7 @@
 ---
 title: "UKISS, Daniel Choi, MCND - b.stage Owners’ News"
-date: 2024-01-30T15:00:00.000Z
-category: "ma"
+date: "2024-01-31T00:00:00.000Z"
+category: "success-stories"
 excerpt: "KissMes from all over the world gather on b.stage on #UKISS’s 15th anniversary, Buzzworthy drama “Mask Girl” has a special assistant on b.stage! #DanielChoi, Join the GEM global membership on b.stage #MCND"
 image: "/uploads/news/31-bstage-owners-113.jpg"
 featured: false

@@ -1,8 +1,8 @@
 ---
 title: "How to Turn Fans Into Superfans"
-date: 2022-05-23T15:00:00.000Z
-category: "product"
-excerpt: "As social media expands and creators compete for consumers’ attention, one group in particular is becoming more important by the day: superfans.   While all fans are important, what separates these particular fans from the rest is the fact that they go above and beyond to support what you do. They’r"
+date: "2022-05-24T00:00:00.000Z"
+category: "fandom-business"
+excerpt: "As social media expands and creators compete for consumers’ attention, one group in particular is becoming more important by the day: superfans. While all fans are important, what separates these particular fans from the rest is the fact that they go above and beyond to support what you do. They’re "
 image: "/uploads/news/24-fandom-101-post-21.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-101-post-21-en/"

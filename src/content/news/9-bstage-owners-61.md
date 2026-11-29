@@ -1,25 +1,25 @@
 ---
-title: "PIXY Opens b.stage to Engage with Global Fans"
-date: 2023-03-08T15:00:00.000Z
-category: "ma"
-excerpt: "A concept girl group PIXY opens a b.stage and announces their fourth mini album, \"CHOSEN KARMA.\" Members of PIXY will use their b.stage to post official content and record exclusive \"voice letters\" for fans."
-image: "/uploads/news/9-bstage-owners-61.jpg"
+title: "그룹 픽시(PIXY), 비스테이지 오픈해 글로벌 팬덤 소통 예고"
+date: "2023-03-09T00:00:00.000Z"
+category: "success-stories"
+excerpt: "컨셉돌 픽시, 비스테이지 오픈하고 네 번째 미니 앨범 ‘CHOSEN KARAM’ 활동 예고 공식 콘텐츠와 더불어 멤버들이 팬들을 위해 직접 녹음한 ‘보이스 레터’ 비스테이지 단독 공개"
+image: "/uploads/news/ko/9-bstage-owners-61.jpg"
 featured: false
-sourceUrl: "https://bemyfriends.com/article/bstage-owners-61-ko/"
-originalId: 212
+sourceUrl: "https://bemyfriends.com/article/bstage-owners-61-kr/"
+originalId: 211
 ---
 
-*   **A concept girl group PIXY opens a b.stage and announces their fourth mini album, "CHOSEN KARMA."**
-*   **Members of PIXY will use their b.stage to post official content and record exclusive "voice letters" for fans.**
+*   **컨셉돌 픽시, 비스테이지 오픈하고 네 번째 미니 앨범 ‘CHOSEN KARAM’ 활동 예고**
+*   **공식 콘텐츠와 더불어 멤버들이 팬들을 위해 직접 녹음한 ‘보이스 레터’ 비스테이지 단독 공개**
 
   
-![](https://bmf-web-cdn.static.astage.in/20230309/82acfae5-49e5-452d-ba53-c5e03fd377c3)  
-**SEOUL, Korea - March 9, 2023** – PIXY, a concept doll group set to release their fourth mini album, "CHOSEN KARMA", has opened a b.stage to communicate and engage actively with their global fans. b.stage is a bespoke platform builder developed by the global fandom business company bemyfriends.  
+![](https://bmf-web-cdn.static.astage.in/20230309/6244d097-5b53-41d0-992a-58e598dc21a5)  
+**2023년 3월 9일** – 네 번째 미니 앨범 ‘‘CHOSEN KARMA’로 컴백을 앞둔 컨셉돌 픽시(PIXY)가 글로벌 팬덤 비즈니스 전문 기업 ‘비마이프렌즈(bemyfriends)’의 비스포크 플랫폼 빌더 ‘비스테이지(b.stage)’를 통해 활발한 활동과 팬덤 소통을 예고했다.  
   
-PIXY's b.stage ([pixy.bstage.in](http://pixy.bstage.in)) is set to open on March 9. It will feature a wide range of content for fans, including official music videos, teaser videos and images, album jacket images, track lists, and more. Exclusive to b.stage, fans will also be able to listen to "voice letters" from PIXY members Dia, Lola, Sua, Dajeong and Rinji.  
+9일 오픈하는 픽시 비스테이지([pixy.bstage.in](http://pixy.bstage.in))에서는 공식 뮤직비디오와 티저 영상&이미지, 앨범 재킷 이미지, 트랙리스트 등 팬들을 위한 다양한 콘텐츠가 제공된다. 특히 비스테이지만의 독점 콘텐츠로 픽시 멤버 디아, 로라, 수아, 다정, 린지가 직접 녹음한 보이스 레터도 확인할 수 있다.   
   
-Allart Entertainment has used its official channels to publish the timeline and tracklist for PIXY's fourth mini album, drawing the attention of global fans. Going forward, PIXY plans to use their b.stage actively to communicate with global fans (Winxy) in the community, which enables direct communication through sharing photos and tidbits from the members' daily lives.  
+올라트엔터테인먼트는 공식 채널을 통해 픽시의 네 번째 미니 앨범 활동의 타임 테이블과 트랙리스트를 공개하며 글로벌 팬덤의 관심을 모으기도 했다. 픽시는 앞으로 비스테이지를 통해 글로벌 팬덤 ‘윈시(winxy)’와 직접 소통할 수 있는 커뮤니티 공간에서 사진과 일상 등을 공유하며 활발히 소통할 계획이다.   
   
-b.stage, a bespoke platform builder, is the hero solution developed by bemyfriends that provides  artists and brands with all the services necessary to manage their global fandom businesses. b.stage owners can customize their platform by picking and choosing among a variety of features like content management and membership services. A wide range of owners from different fields use b.stage to strengthen communication with fans. This includes K-Pop idols such as KARA, Kim Sungkyu, and TRENDZ, esports teams such as T1, KT Rolster, and NS Redforce, OTT media such as TVING, and sports teams such as FC Seoul.  
+비마이프렌즈의 대표 솔루션인 비스포크 플랫폼 빌더 ‘비스테이지(b.stage)’는 아티스트 및 기업 브랜드가 글로벌 팬덤 비즈니스에 필요한 모든 서비스를 올인원으로 제공하는 솔루션이다. 비스테이지로 플랫폼을 구축한 비스테이지 오너는 콘텐츠 관리, 멤버십 서비스 운영 등 팬덤 비즈니스에 필요한 다양한 기능을 맞춤형으로 활용할 수 있다. 현재 ‘카라(KARA)’, ‘김성규’, ‘트렌드지(TRENDZ)’ 등 K-POP 아이돌부터 ‘T1’, ‘농심 레드포스’, ‘KT 롤스터’ 등 e스포츠 구단과 ‘티빙(TVING)’, ‘FC 서울’ 등 다양한 분야에서 비스테이지를 통해 팬덤과 소통을 강화하고 있다.   
   
-On February 15, bemyfriends added a global live streaming feature to enhance real-time fan communication. In the future, bemyfriends will continue to update b.stage with additional features to strengthen fan engagement.
+한편, 비마이프렌즈는 지난 2월 15일 비스테이지에 글로벌 라이브 스트리밍 기능을 추가하며 실시간 팬 소통 강화에 나섰다. 앞으로 비마이프렌즈는 팬 참여를 더욱 활성화할 수 있는 다양한 추가 기능을 순차적으로 비스테이지에 업데이트할 예정이다.

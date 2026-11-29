@@ -1,12 +1,12 @@
 ---
 title: "비스테이지, ‘케데헌 사자보이즈’ 케빈 우 공식 팬 커뮤니티 오픈"
-date: 2026-03-26T15:00:00.000Z
-category: "ma"
+date: "2026-03-27T00:00:00.000Z"
+category: "success-stories"
 excerpt: "오스카 2관왕 <케이팝 데몬 헌터스> 주역 케빈 우, 글로벌 흥행 속 팬덤 소통 본격화 향후 멤버십·POP 등 참여형 기능으로 팬 경험 강화 예고 비스테이지, 글로벌 IP 잇단 확보… 팬덤 비즈니스 확장 가속"
-image: "/uploads/news/27-launches-official-fan-community-for-kevin-woo.jpg"
+image: "/uploads/news/ko/27-launches-official-fan-community-for-kevin-woo.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/launches-official-fan-community-for-kevin-woo-ko/"
-originalId: 937
+originalId: 936
 ---
 
 *   **오스카 2관왕 <케이팝 데몬 헌터스> 주역 케빈 우, 글로벌 흥행 속 팬덤 소통 본격화**

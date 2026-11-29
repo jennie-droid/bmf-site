@@ -1,12 +1,12 @@
 ---
 title: "비스테이지, K-POP 넘어 배우로 나아가는 팬덤 비즈니스··· 대세 배우 배인혁 비스테이지 오픈"
-date: 2024-08-01T15:00:00.000Z
-category: "ma"
+date: "2024-08-02T00:00:00.000Z"
+category: "success-stories"
 excerpt: "비스테이지, 배우 ‘배인혁’ 공식 홈페이지 구축 및 글로벌 팬덤 소통 강화 지원 비스테이지, 글로벌 멤버십 서비스부터 MD 기획·판매, 팬미팅 기획·진행 등 팬덤 비즈니스 토탈 서비스 제공 “K-POP 팬덤 비즈니스 모델 배우로 확장돼…더 다양한 분야로 팬덤 비즈니스 확장해 나갈 것”"
-image: "/uploads/news/2-baeinhyuk-actor.jpg"
+image: "/uploads/news/ko/2-baeinhyuk-actor.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/baeinhyuk-actor-ko/"
-originalId: 630
+originalId: 628
 ---
 
 *   **비스테이지, 배우 ‘배인혁’ 공식 홈페이지 구축 및 글로벌 팬덤 소통 강화 지원**

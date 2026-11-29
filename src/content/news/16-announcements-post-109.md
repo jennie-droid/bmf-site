@@ -1,29 +1,29 @@
 ---
-title: "b.stage Brings The Fandom Business to Japan With Localized Solution"
-date: 2024-01-15T15:00:00.000Z
-category: "product"
-excerpt: "b.stage acts as a bridge for K-Content to enter Japan, with plans for a wide range of activities to capture the Japanese market.  The localization strategy has seen immediate results, evidenced by the acquisition of new clients and the establishment of MOUs. b.stage “will make moves to establish the"
-image: "/uploads/news/16-announcements-post-109.jpg"
+title: "비스테이지, 일본으로 팬덤 비즈니스 전파...\"현지 맞춤 팬덤 비즈니스로 성과 입증\""
+date: "2024-01-16T00:00:00.000Z"
+category: "announcements"
+excerpt: "비스테이지, K-콘텐츠의 일본 진출 교두보 역할하며, 일본 시장 공략위한 다양한 활동 진행 비스테이지, 맞춤형 현지화 전략 즉각적 성과로… 고객사 확보 및 MOU 체결 비스테이지 “일본 내 K-콘텐츠에 대한 열기 높아…일본 내 ’팬덤 비즈니스’ 안착시킬 것”"
+image: "/uploads/news/ko/16-announcements-post-109.jpg"
 featured: false
-sourceUrl: "https://bemyfriends.com/article/announcements-post-109-ko/"
-originalId: 510
+sourceUrl: "https://bemyfriends.com/article/announcements-post-109-kr/"
+originalId: 509
 ---
 
-*   **b.stage acts as a bridge for K-Content to enter Japan, with plans for a wide range of activities to capture the Japanese market.**
-*   **The localization strategy has seen immediate results, evidenced by the acquisition of new clients and the establishment of MOUs.**
-*   **b.stage “will make moves to establish the fandom business in Japan in response to increasing local enthusiasm for K-Content."**
+*   **비스테이지, K-콘텐츠의 일본 진출 교두보 역할하며, 일본 시장 공략위한 다양한 활동 진행**
+*   **비스테이지, 맞춤형 현지화 전략 즉각적 성과로… 고객사 확보 및 MOU 체결**
+*   **비스테이지 “일본 내 K-콘텐츠에 대한 열기 높아…일본 내 ’팬덤 비즈니스’ 안착시킬 것”**
 
-![](https://bmf-web-cdn.astage.in/20240115/7a072a9d-d165-4743-be77-00d54b6ac707)  
-**SEOUL, Korea - January 16, 2024** - b.stage, a global fandom business solution which has become a "must-have” for K-POP artists, is expanding into the Japanese entertainment market, the world's third-largest content market and a hub of K-POP enthusiasm. This strategic move follows the establishment of a Japanese subsidiary by bemyfriends, the developer and operator of b.stage. The expansion is a testament to b.stage’s successful track record in supporting K-POP artists in building successful global fandom businesses. With b.stage, both local and global fans of K-POP artists in Japan will be able to engage directly with their favorite K-POP idols.  
+![](https://bmf-web-cdn.astage.in/20240115/a3dd2f7b-8e40-40d7-aad4-06f51edfcc3a)  
+**2024년 1월 16일 (화)** \- ‘K-POP 아티스트의 글로벌 팬덤 비즈니스 필수템’으로 자리매김 한  비스테이지(b.stage)가 일본 엔터테인먼트 시장으로도 사용성이 확대된다. 비스테이지를 개발·운영하는 비마이프렌즈(bemyfriends)가 K-POP 아티스트의 성공적인 글로벌 팬덤 비즈니스를 이끈 성과를 바탕으로 최근 세계 3위 콘텐츠 시장이자 K-POP 열기로 뜨거운 일본에 법인을 설립하고 사업 확장을 본격화했기 때문이다. 일본 내 아티스트의 글로벌 팬덤 소통은 물론 현지 팬덤 역시 비스테이지로 K-POP 아티스트들과 더 편리하게 소통할 수 있게 됐다.   
   
-A major benefit of b.stage is that it enhances the convenience of Japanese entertainment providers who run fandom businesses. With the introduction of Japanese language services on the b.stage admin page, they can set up, manage and view fandom data and activities on b.stage in their language. This also makes the various features of b.stage more accessible to Japanese fans, who frequently purchase artist merchandise. Moreover, Yen has been added as a payment option in the b.stage Shop, expanding beyond the previous currencies of KRW and USD. When entering a shipping address, b.stage automatically selects a local Japanese address for added convenience. Additionally, b.stage has partnered with the global payment service Stripe, offering features like payments at convenience stores, a popular payment method in Japan.  
+우선 비스테이지로 팬덤 비즈니스를 운영하는 일본 엔터테인먼트 사업자의 편의성을 높였다. 비스테이지 관리자 페이지에 일본어 서비스가 신규 도입 돼, 일본어로 비스테이지를 설정하고 팬덤 데이터나 활동 등을 원활하게 확인할 수 있다. 또한 아티스트 굿즈 구매가 활발한 일본 현지 팬덤의 접근성도 높였다. 기존 원화나 달러로 결제 가능하던 비스테이지 ‘숍’에 엔화가 결제 통화로 추가됐으며, 배송지 입력시에도 일본 현지 주소가 자동으로 적용된다. 더불어 비스테이지는 글로벌 간편결제 서비스 ‘스트라이프(Stripe)’를 활용해, 일본 현지에서 주로 사용되는 편의점 결제 등의 기능도 제공된다.  
   
-As b.stage has partnered with Hanjin, a company with a strong global fulfillment network and logistics expertise, it is also able to offer all-in-one logistics services by securing a domestic base in Japan. b.stage will leverage the logistics infrastructure of Hanjin's logistics partner in Japan, Sagawa Global Logistics under 'SG Holdings', for faster and more convenient merchandise delivery. The infrastructure is designed to make it easy for customers who operate fandom businesses in Japan to communicate with their fans, sell memberships or merchandise, and implement all of these processes seamlessly using the localized version of b.stage.  
+비스테이지는 글로벌 풀필먼트 거점과 물류 서비스 노하우를 보유한 ㈜한진과 파트너십을 맺고 있는 만큼, 일본 내 현지 물류 거점 확보를 통한 올인원 물류 서비스도 제공된다. 비스테이지는 한진의 일본 내 물류 파트너이자 일본을 대표하는 종합물류 기업 ‘SG홀딩스’에서 로지스틱스 사업을 전개하는 ‘사가와 글로벌 로지스틱스’의 물류 인프라를 활용해 보다 빠르고 편리한 굿즈 배송까지 지원한다. 일본 현지에서 비스테이지로 팬덤 비즈니스를 전개하는 고객사들이 팬덤과 소통하고 멤버십이나 자체 상품을 판매 및 배송하는 등의 모든 과정을 일본 현지화 된 비스테이지로 간편하게 진행할 수 있도록 인프라를 설계했다.   
   
-b.stage's entry into the Japanese market has seen immediate results in terms of MOUs and customer acquisition. Notably, b.stage has signed a memorandum of understanding (MOU) with Kobunsha, a major Japanese publishing company, to simultaneously distribute content from both companies through their respective channels. Through this agreement, the two companies will work together to increase the exposure and global spread of their content. To achieve this, the collaboration will see the two companies leverage their channels and existing members, including Kobunsha's lifestyle magazine "JJ" and “K-POP MEMBER”, which has more than 130,000 members.    
+비스테이지의 일본 비즈니스는 MOU체결, 고객사 확보 등 즉각적인 성과로 확인되고 있다. 비스테이지는 일본 대형 출판사 ‘코분샤(光文社)’와 양사가 보유한 콘텐츠를 양사의 채널에서 동시 확산하는 업무 협약(MOU)를 체결했다. 이번 협약을 통해 코분샤의 라이프스타일 매거진 ‘JJ’와 13만 명 이상의 회원을 보유한 ‘K-POP MEMBER’ 등 채널 및 회원을 기반으로 양사의 콘텐츠 노출 및 글로벌 확산 증대를 위해 협력해 나갈 예정이다.    
   
-The first b.stage in Japan is already in the planning stages. PRISM.ER, a Japanese entertainment company, will use b.stage to launch a fandom platform for the group NMB48. The primary objective is to enhance communication with their global fans and foster more active engagement. In the future, PRISM.ER plans to open more fandom platforms for its artists through b.stage to accelerate their global business expansion.  
+일본 내 첫 비스테이지 개설도 예정돼있다. 일본의 엔터테인먼트사 ‘프리즈머(PRISM.ER)’가 비스테이지를 활용해 아티스트 ‘NMB48’이 팬덤 플랫폼을 오픈 할 예정이며 글로벌 팬덤과 활발히 소통할 계획이다. 향후 프리즈머는 비스테이지를 통해 더 많은 소속 아티스트들의 팬덤 플랫폼을 개설하고 글로벌 비즈니스 확장을 위해 박차를 가할 계획이다.  
   
-"Japan is one of the countries with the highest interest and popularity of K-content, particularly K-POP, and the need for an IT solution like b.stage that enables artists and fandom to communicate closely was very high," said Bae Sang-hoon, CEO of bemyfriends Japan. "Drawing upon our experience and expertise in supporting the successful fandom businesses of various K-POP artists, we will contribute to solidifying the fandom business model in Japan by incorporating the leading K-POP fandom culture and trends, solidifying b.stage’s position as the no. 1 fandom business solution.”  
+비마이프렌즈 일본 법인 배상훈 대표는 “일본은 K-POP을 포함한 K-콘텐츠에 대한 관심과 인기가 가장 높은 국가 중 하나로, 비스테이지처럼 아티스트와 팬덤이 긴밀히 소통할 수 있는 IT 솔루션에 대한 니즈가 굉장히 높았다”며 “지금까지 다양한 K-POP 아티스트의 성공적인 팬덤 비즈니스를 지원한 경험과 노하우를 바탕으로 앞서나가는 K-POP 팬덤 문화와 트렌드 등을 접목해 ‘팬덤 비즈니스’의 모델을 안착시키고, 비스테이지가 팬덤 비즈니스를 위한 No.1 솔루션으로서 입지를 다지는 데 기여하겠다”고 말했다.  
   
-Over the past two years, b.stage has shown steadfast commitment to improving its solutions and offerings. This has included the addition of b.stage POP, a real-time interactive fan communication feature, along with significant enhancements to the Custom Branding feature, with the goal of providing customers and fans with a more sophisticated fandom experience. Currently, various global customers such as global esports organization T1 and British singer-songwriter Jamie Miller are leveraging b.stage to successfully develop their fandom business.
+한편, 비스테이지는 고객사와 팬덤에게 보다 고도화된 팬덤 경험을 제공하기 위해 실시간 양방향 팬덤 소통 기능 ‘비스테이지 팝(b.stage POP)’을 추가하고, ‘브랜드 커스텀’ 기능을 대폭 강화하는 등 솔루션을 지속 업데이트하고 있다. 현재 글로벌 e스포츠 구단 ‘T1’, 영국 싱어송라이터 ‘제이미 밀러(Jamie Miller)’ 등 다양한 글로벌 고객사가 비스테이지를 통해 성공적으로 팬덤 비즈니스를 전개하고 있다.

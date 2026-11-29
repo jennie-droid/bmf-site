@@ -1,12 +1,12 @@
 ---
 title: "비스테이지, K-POP 넘어 글로벌 엔터테인먼트 전방위 ‘슈퍼팬 비즈니스’ 파트너로 확장"
-date: 2025-12-15T15:00:00.000Z
-category: "ma"
+date: "2025-12-16T00:00:00.000Z"
+category: "success-stories"
 excerpt: "그래미 후보부터 일본 신인까지 글로벌 아티스트 연이어 합류… ‘슈퍼팬 비즈니스’ 파트너로 존재감 확대 미국·일본·아시아 주요 시장 동시 공략, 12월 한 달간 글로벌 아티스트 입점 가속화 멤버십·실시간 소통·커머스 연결하는 ‘팬덤 비즈니스 360’으로 글로벌 확장 기반 강화"
-image: "/uploads/news/16-expands-as-global-superfan-business-partner.jpg"
+image: "/uploads/news/ko/16-expands-as-global-superfan-business-partner.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/expands-as-global-superfan-business-partner-ko/"
-originalId: 900
+originalId: 901
 ---
 
 *   **그래미 후보부터 일본 신인까지 글로벌 아티스트 연이어 합류… ‘슈퍼팬 비즈니스’ 파트너로 존재감 확대**

@@ -1,7 +1,7 @@
 ---
 title: "bemyfriends and TREASURE HUNTER Join Forces to Drive Shift from Creators to Entrepreneurs"
-date: 2023-08-28T15:00:00.000Z
-category: "product"
+date: "2023-08-29T00:00:00.000Z"
+category: "announcements"
 excerpt: "bemyfriends teams up with TREASURE HUNTER to build the next generation of the creator business model and drive entrepreneurship among creators in the fandom business. \"True growth in the creator economy will come from creators' self-driven business development,\" says Brice Lee, co-CEO of bemyfriends"
 image: "/uploads/news/29-announcements-post-93.jpg"
 featured: false

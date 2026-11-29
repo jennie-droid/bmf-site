@@ -8,7 +8,7 @@ image: "/uploads/partners/bigbang.jpg"
 nameFontColor: "#000000"
 maskColor: "#FF5839"
 maskType: "S"
-stageIdx: 364
 isSpotlight: true
-order: 1
+stageIdx: 364
+order: 40
 ---

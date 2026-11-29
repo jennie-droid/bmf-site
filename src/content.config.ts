@@ -84,7 +84,7 @@ const partners = defineCollection({
 const newsSchema = z.object({
   title: z.string(),
   date: z.coerce.date(),
-  category: z.enum(['ma', 'product', 'partnership', 'global', 'investment', 'press', 'etc']),
+  category: z.enum(['announcements', 'success-stories', 'fandom-business', 'fandom-trends', 'bfriends']),
   excerpt: z.string(),
   image: z.string().optional(),
   featured: z.boolean().default(false),

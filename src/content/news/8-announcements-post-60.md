@@ -1,32 +1,30 @@
 ---
-title: "bemyfriends Receives Strategic US Investment to Amplify the Global Business of Fandom"
-date: 2023-03-07T15:00:00.000Z
-category: "product"
-excerpt: "bemyfriends has received investment from Cleveland Avenue as an extension of its fully subscribed Series A round resulting in cumulative investments of approx. $29 million (37.9 billion KRW). With help from Cleveland Avenue's network in the United States, bemyfriends will expand the fandom business "
-image: "/uploads/news/8-announcements-post-60.jpg"
+title: "비마이프렌즈, 미국 투자 유치로 글로벌 팬덤 비즈니스 가능성 입증"
+date: "2023-03-08T00:00:00.000Z"
+category: "announcements"
+excerpt: "비마이프렌즈, 글로벌 성장성 및 사업 확장성 인정 받아 美 벤처캐피털(VC) ‘클리블랜드 애비뉴(Cleveland Avenue)’ 해외 투자 유치, 시리즈 A 누적투자액 379억 달성 서우석 대표 “클리블랜드 애비뉴의 현지 네트워크 활용해 미국 내 엔터테인먼트·스포츠·라이프스타일 등 다양한 분야에서 팬덤 비즈니스 확대하고 글로벌 입지 굳힐 것”"
+image: "/uploads/news/ko/8-announcements-post-60.jpg"
 featured: false
-sourceUrl: "https://bemyfriends.com/article/announcements-post-60-ko/"
-originalId: 209
+sourceUrl: "https://bemyfriends.com/article/announcements-post-60-kr/"
+originalId: 210
 ---
 
-*   **bemyfriends has received investment from Cleveland Avenue as an extension of its fully subscribed Series A round resulting in cumulative investments of approx. $29 million (37.9 billion KRW).**
-*   **With help from Cleveland Avenue's network in the United States, bemyfriends will expand the fandom business across various industries such as entertainment, sports, and lifestyle.**
+*   **비마이프렌즈, 글로벌 성장성 및 사업 확장성 인정 받아 美 벤처캐피털(VC) ‘클리블랜드 애비뉴(Cleveland Avenue)’ 해외 투자 유치, 시리즈 A 누적투자액 379억 달성**
+*   **서우석 대표 “클리블랜드 애비뉴의 현지 네트워크 활용해 미국 내 엔터테인먼트·스포츠·라이프스타일 등 다양한 분야에서 팬덤 비즈니스 확대하고 글로벌 입지 굳힐 것”**
 
-![](https://bmf-web-cdn.static.astage.in/20230307/72193934-7583-4989-819e-815ddab6ceef)  
-**SEOUL, Korea - 8 March, 2023** - The South Korea-based global fandom business startup bemyfriends announced today that it raised a new investment from the United States venture capital firm Cleveland Avenue, LLC.  
+![](https://bmf-web-cdn.static.astage.in/20230307/d48f304d-e647-4783-835e-fca74efb52a2)  
+**2023년 3월 8일** - 글로벌 팬덤 비즈니스 전문 기업 ‘비마이프렌즈(bemyfriends)’가 미국 벤처캐피털 ‘클리블랜드 애비뉴(Cleveland Avenue)’로부터 해외 투자 유치를 성공했다. 비마이프렌즈의 글로벌 성장성 및 사업 확장성을 인정받은 결과다.  
   
-Founded in January 2021 by fandom business experts, bemyfriends’ partnership with Cleveland Avenue is expected to catalyze the global fandom business through expansion into the United States market. Following the first closing of the Series A round last year, which included industry-leading Korean companies like CJ Group, GS Corp, and Dreamus Company, the company has received this investment as an extension of its fully subscribed Series A round. The funding from Cleveland Avenue brings the total amount of capital raised by the company to approximately $29 million (37.9 billion KRW) in two years and one month since its foundation.   
+창립 1년여 만에 CJ(주)· CJ 올리브네트웍스·새한창업투자·주식회사 GS·드림어스컴퍼니 등 국내 대기업 및 투자사로부터 330억원의 투자를 유치했던 비마이프렌즈는 이번 신규 투자를 통해 총 379억원 규모의 시리즈A 투자를 달성했다.   
   
-Founded by Don Thompson, the former President & CEO of McDonald’s Corporation, Cleveland Avenue is a Chicago-based venture capital firm that invests in lifestyle consumer brands and technology companies that positively disrupt large and growing markets. Cleveland Avenue’s investment in bemyfriends is underpinned by the value creation of the company's fandom business expertise including a b2b platform building solution, the outsized opportunity of optimal fan engagement across the entertainment, sports and lifestyle industries, and the unique expertise of bemyfriends' founders and leadership team.    
+이번 투자를 진행한 ‘클리블랜드 애비뉴’는 맥도날드 CEO를 역임한 ‘돈 톰슨(Don Thompson)’이 2015년 설립한 미국 시카고 기반의 벤처캐피털이다. 주로 식음료·푸드테크·엔터테인먼트 업계에 투자 포트폴리오를 보유하고 있으며, 최근 라이프스타일 스타트업으로 포트폴리오를 확대하고 있다. 클리블랜드 애비뉴는 비마이프렌즈의 사업 모델인 ‘팬덤 비즈니스’의 잠재적 가치와 기술력, 경영진의 역량 등을 종합적으로 판단해 투자를 결정한 것으로 알려졌다.   
   
-The expertise and know-how of the leadership team at bemyfriends, including co-CEOs Steve Seo and Brice Lee, draws from years of experience in the fandom business market. Seo led the global launch of Weverse, a fandom platform used by numerous worldwide K-Pop stars, while Lee has extensive experience in building platform business infrastructure from his time at SK Telecom and Dreamus Company. Although the fandom business has been common in fields such as K-Pop, bemyfriends has emphasized the universality of fan experiences while working to expand the fandom business beyond entertainment to other countries and industries.  
+팬덤 플랫폼 ‘위버스’로 글로벌 시장에서 성공을 거둔 ‘서우석’ 공동대표와 SKT·드림어스컴퍼니 등을 거친 팬덤 에코시스템 전문가 ‘이기영’ 공동대표가 이끄는 비마이프렌즈는 K-POP을 넘어 글로벌 팬덤 시장을 선도하는 것이 목표다. 이를 위해 팬덤 비즈니스 인프라를 구축하는 SaaS형 플랫폼 빌더 ‘비스테이지(b.stage)’를 자체 개발해 글로벌 론칭한 이후 빠른 속도로 고객사를 확보하고 있다. 지난 1월에는 미국 대형 탤런트 에이전시 ‘UTA(United Talent Agency)’와 전략적 파트너십을 체결하고 비마이프렌즈가 보유한 팬덤 비즈니스 노하우를 글로벌로 전파하고 있다. 이번 투자와 함께 비마이프렌즈는 클리블랜드 애비뉴가 보유한 현지 네트워크를 바탕으로 엔터테인먼트·스포츠·라이프스타일 등 다양한 분야로 파트너십을 확대하며 미국 기반 글로벌 사업에 더욱 박차를 가할 예정이다.   
   
-In 2022, bemyfriends developed b.stage, a bespoke platform builder and all-in-one SaaS solution, to provide features to help corporate and personal brands, creators, and artists run their fandom businesses and increase fan engagement. b.stage enables users to monetize their work and maintain full ownership of all data generated on the platform. K-Pop artists, brands, esports teams, sports clubs, broadcast media, and content producers use b.stage as a solution for content, community, global eCommerce, live streaming, and more. As its global usage grows, bemyfriends expects that b.stage can become a core engine of the global fandom business in various industries.  
+돈 톰슨 클리블랜드 애비뉴 대표는 “비마이프렌즈의 글로벌 성장성과 사업 확장성을 인정해 이번 투자를 단행하게 됐다”며 “글로벌 시장을 향한 비마이프렌즈의 비전과 주 사업 영역인 팬덤 비즈니스가 클리블랜드 애비뉴의 포트폴리오와 상호 시너지를 창출할 것으로 기대한다”고 전했다.   
   
-"bemyfriends demonstrates significant potential for global growth and scalability," says Don Thompson. "We look forward to creating synergies between bemyfriends' vision for the global market and  Cleveland Avenue network, including portfolio businesses with fandom at their core."  
+이민구 클리블랜드 애비뉴 매니징 파트너는 “팬덤 비즈니스는 엔터테인먼트뿐 아니라 유통·게임·IT 등 다양한 업계에서 주목받고 있다”며 “폭넓은 경험과 노하우를 바탕으로 신개념 솔루션을 출시해 글로벌 팬덤 비즈니스를 선도하고 있는 비마이프렌즈와 함께할 수 있어 기쁘다. 투자를 넘어 적극적인 파트너십을 통해 비마이프렌즈와 전 세계로 팬덤 비즈니스를 성공적으로 알리겠다”고 전했다.   
   
-"The fandom business is gaining traction not only in entertainment, but also in a wide range of other industries like retail, gaming, and technology," says Mingu Lee, Managing Partner at Cleveland Avenue. "We are thrilled to partner with bemyfriends, a trend-setting company in the global fandom business with a novel approach to a solution informed by the team’s extensive and comprehensive experience and know-how. Through an active partnership that goes beyond investment, we look forward to working with bemyfriends to promote successful fandom businesses around the world."  
+서우석 비마이프렌즈 공동대표는 “클리블랜드 애비뉴의 투자는 비마이프렌즈의 차세대 사업 모델과 잠재력이 글로벌에서 인정받았다는 의미다”며 “비마이프렌즈는 IT기술부터 팬덤 비즈니스 전략과 기획 수립, 컨설팅 등 사업 확장을 통한 고부가가치 창출에 능한 전문가들로 구성돼 있다. 이번 투자를 시작으로 미국 내 다양한 업계의 고객을 확보해 글로벌 팬덤 비즈니스를 선도하는 기업 입지를 굳히겠다”라고 말했다.   
   
-"This investment shows that our fandom business and potential is being recognized as a next-generation business model globally," says Steve Seo, co-CEO of bemyfriends. "bemyfriends is an ambitious startup made up of members skilled in creating added value through business expansion, IT technology, fandom business strategy, and consulting. With this investment, we will secure clients from various industries in the United States and solidify our position as the global fandom business company."  
-  
-As of January 2023, bemyfriends has signed a strategic partnership with the major US talent agency UTA (United Talent Agency) and has been actively communicating with industry leaders around the world through global events such as the Sundance Film Festival in Utah, the United States. More recently, on February 15, bemyfriends updated b.stage with a Global Live Streaming Feature to expand the features and services it offers for fandom businesses.
+한편, 비마이프렌즈는 지난 1월 미국에서 개최된 ‘선댄스 영화제(Sundance Film Festival)’를 시작으로 다양한 글로벌 행사에 참여하며 글로벌 업계 리더들과 활발히 비즈니스를 추진 중이다. 또한 비스테이지에 ‘글로벌 라이브 스트리밍’ 기능을 업데이트 하는 등 팬덤 비즈니스를 위한 기능과 서비스를 지속적으로 출시하고 있다.

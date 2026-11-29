@@ -1,7 +1,7 @@
 ---
 title: "Follow These Top TikTok Food Creators’ Recipes for Success"
-date: 2022-06-16T15:00:00.000Z
-category: "product"
+date: "2022-06-17T00:00:00.000Z"
+category: "fandom-business"
 excerpt: "Hello and welcome to the first entry in our ongoing series of creator stories! Here, we’ll show you how creators from around the world are reaching new levels of success by taking control of their platform and connecting with their fans on a more meaningful level."
 image: "/uploads/news/17-creator-stories-24.jpg"
 featured: false

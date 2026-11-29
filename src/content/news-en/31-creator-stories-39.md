@@ -1,8 +1,8 @@
 ---
 title: "b.stage Enables TVING to Enhance the Content Fandom Business with its New Platform"
-date: 2023-01-30T15:00:00.000Z
-category: "ma"
-excerpt: "bemyfriends takes its fandom business to the next level with OTT (over-the-top) media, expanding beyond K-Pop, esports, broadcast media, and creators.  Brice Lee, co-CEO of bemyfriends, states that \"in the era of fandoms forming around content, we will use our know-how to provide the best fan experi"
+date: "2023-01-31T00:00:00.000Z"
+category: "success-stories"
+excerpt: "bemyfriends takes its fandom business to the next level with OTT (over-the-top) media, expanding beyond K-Pop, esports, broadcast media, and creators. Brice Lee, co-CEO of bemyfriends, states that \"in the era of fandoms forming around content, we will use our know-how to provide the best fan experie"
 image: "/uploads/news/31-creator-stories-39.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/creator-stories-39-en/"

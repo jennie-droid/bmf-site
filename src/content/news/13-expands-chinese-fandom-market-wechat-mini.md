@@ -1,12 +1,12 @@
 ---
 title: "비스테이지플러스, ‘위챗 미니프로그램’ 통해 중국 팬덤 시장 본격 확대"
-date: 2025-05-12T15:00:00.000Z
-category: "product"
-excerpt: "위챗 11억 사용자 대상 팬덤 커머스 본격화… 중국 팬들의 구매 접근성 대폭 강화 K-POP 중심 중국 팬덤 소비 시장 공략… 신규 유통 채널 확보 "
-image: "/uploads/news/13-expands-chinese-fandom-market-wechat-mini.jpg"
+date: "2025-05-13T00:00:00.000Z"
+category: "fandom-business"
+excerpt: "위챗 11억 사용자 대상 팬덤 커머스 본격화… 중국 팬들의 구매 접근성 대폭 강화 K-POP 중심 중국 팬덤 소비 시장 공략… 신규 유통 채널 확보"
+image: "/uploads/news/ko/13-expands-chinese-fandom-market-wechat-mini.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/expands-chinese-fandom-market-wechat-mini-ko/"
-originalId: 768
+originalId: 767
 ---
 
 *   **위챗 11억 사용자 대상 팬덤 커머스 본격화… 중국 팬들의 구매 접근성 대폭 강화**

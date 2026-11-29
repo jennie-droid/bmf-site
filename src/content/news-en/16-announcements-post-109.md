@@ -1,8 +1,8 @@
 ---
 title: "b.stage Brings The Fandom Business to Japan With Localized Solution"
-date: 2024-01-15T15:00:00.000Z
-category: "product"
-excerpt: "b.stage acts as a bridge for K-Content to enter Japan, with plans for a wide range of activities to capture the Japanese market.  The localization strategy has seen immediate results, evidenced by the acquisition of new clients and the establishment of MOUs. b.stage “will make moves to establish the"
+date: "2024-01-16T00:00:00.000Z"
+category: "announcements"
+excerpt: "b.stage acts as a bridge for K-Content to enter Japan, with plans for a wide range of activities to capture the Japanese market. The localization strategy has seen immediate results, evidenced by the acquisition of new clients and the establishment of MOUs. b.stage “will make moves to establish the "
 image: "/uploads/news/16-announcements-post-109.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-109-en/"

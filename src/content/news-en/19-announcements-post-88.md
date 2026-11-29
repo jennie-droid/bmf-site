@@ -1,7 +1,7 @@
 ---
 title: "bemyfriends and Hanjin Strengthen the Global  Logistics Business in the US"
-date: 2023-07-18T15:00:00.000Z
-category: "product"
+date: "2023-07-19T00:00:00.000Z"
+category: "announcements"
 excerpt: "The strategic partnership will allow bemyfriends to provide clients with all-in-one logistics services, including North American fulfilment and worldwide LMD. \"We will do our best to provide stable logistics services to our customers together with Hanjin so that various clients can grow together wit"
 image: "/uploads/news/19-announcements-post-88.jpg"
 featured: false

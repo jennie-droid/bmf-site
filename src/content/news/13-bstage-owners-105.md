@@ -1,26 +1,26 @@
 ---
-title: "Spring Company Launches “2024 Season's Greetings” Merchandise on b.stage, Shipping to Over 210 Countries Worldwide"
-date: 2023-12-12T15:00:00.000Z
-category: "ma"
-excerpt: "Ji Chang Wook’s \"2024 Season's Greetings\" will be available for purchase at Spring Company’s official shop until December 18.  Spring Company's official shop opening merchandise sold out, attracting buyers from over 30 countries including Japan, the US, and France."
-image: "/uploads/news/13-bstage-owners-105.jpg"
+title: "지창욱 소속사 ‘스프링 컴퍼니’, 비스테이지서 ‘2024 시즌그리팅’ 공개…글로벌 210개국 판매∙배송 가능"
+date: "2023-12-13T00:00:00.000Z"
+category: "success-stories"
+excerpt: "스프링 컴퍼니, 오는 18일까지 비스테이지로 구축한 공식 숍에서 배우 지창욱 ‘2024 시즌그리팅’ 판매 비스테이지 오픈 기념 출시한 MD도 완판…일본, 미국, 프랑스 등 전 세계 30개국 이상 판매"
+image: "/uploads/news/ko/13-bstage-owners-105.jpg"
 featured: false
-sourceUrl: "https://bemyfriends.com/article/bstage-owners-105-ko/"
-originalId: 490
+sourceUrl: "https://bemyfriends.com/article/bstage-owners-105-kr/"
+originalId: 489
 ---
 
-*   **Ji Chang Wook’s "2024 Season's Greetings" will be available for purchase at Spring Company’s official shop until December 18.** 
-*   **Spring Company's official shop opening merchandise sold out, attracting buyers from over 30 countries including Japan, the US, and France.**
+*   **스프링 컴퍼니, 오는 18일까지 비스테이지로 구축한 공식 숍에서 배우 지창욱 ‘2024 시즌그리팅’ 판매** 
+*   **비스테이지 오픈 기념 출시한 MD도 완판…일본, 미국, 프랑스 등 전 세계 30개국 이상 판매**
 
-![](https://bmf-web-cdn.astage.in/20231212/4411803b-256b-4de0-bcaa-91bf31a53c97)  
-**SEOUL, Korea - December 13, 2023** - Spring Company, the agency representing actor Ji Chang Wook, has released the merchandise collection "2024 Season's Greetings" on their official shop built with the all-in-one fandom solution, b.stage.  
+![](https://bmf-web-cdn.astage.in/20231212/99ac2b6c-3061-4512-a557-45a9db355571)  
+**2023년 12월 13일 (수)** - 배우 지창욱 소속사 ‘스프링 컴퍼니’가 올인원 팬덤 솔루션 ‘비스테이지(b.stage)’로 구축한 ‘공식 숍’에서 2024 시즌그리팅을 선보였다.   
   
-Known for his role in JTBC's Saturday drama ‘Welcome to Samdal-ri’,  Ji Chang Wook is offering his ‘2024 Season's Greetings’ collection exclusively at Spring Company's official shop ([springcompany.bstage.in/shop](http://springcompany.bstage.in/shop)) until midnight on December 18. Themed "Time Passing and Flowing," pre-orders kicked off at 6 p.m. on December 5. The special event for the first 500 buyers concluded in less than a day due to overwhelming demand.  
+JTBC 토일드라마 ‘웰컴투삼달리’로 시청자와 만나고 있는 배우 지창욱의 ‘2024 시즌그리팅’은 스프링 컴퍼니의 공식 숍([springcompany.bstage.in/shop](http://springcompany.bstage.in/shop))에서 오는 18일 자정까지 문을 연다. ‘시간이 흐르고 흘러’를 주제로 5일 오후 6시 부터 예약 판매가 시작됐으며, 선착순 구매자 500명을 대상으로 진행된 특전 이벤트는 하루도 되지 않아 마감됐다.   
   
-The official Spring Company shop debuted in October, leveraging the b.stage solution to enhance accessibility and convenience for fans worldwide. Following the shop's launch, the official Ji Chang Wook merchandise series quickly sold out, driven by intense interest. This led to additional sales rounds to meet the high demand. The merchandise was purchases from over 30 countries, including Japan, Hong Kong, the United States, France, Thailand, and the United Kingdom, underscoring the actor's global popularity. Furthermore, the shop's interactive fan engagement strategies, like offering digital rewards with exclusive unreleased photos for preview events, have generated enthusiastic participation from fans across the globe.  
+배우 지창욱의 ‘2024 시즌그리팅’을 만날 수 있는 스프링 컴퍼니 공식 숍은 글로벌 팬덤의 접근성 및 편의성 제고를 위해 지난 10월 비스테이지를 활용해 개설됐다. 공식 숍 개설 이후 발매된 지창욱 공식 MD 시리즈는 많은 관심 속에 완판 됐으며, 요청에 힘입어 추가 판매가 진행되기도 했다. 일본, 홍콩, 미국, 프랑스, 태국, 영국 등 30개국 이상에서 구매가 이뤄지며 배우 지창욱의 높은 글로벌 인기를 증명했다. 또 사전 기대평 이벤트에 미공개 포토를 활용한 ‘디지털 리워드’를 제공하는 등 다양한 양방향 팬 참여 이벤트 전개로 글로벌 팬들의 열띤 호응을 이끌어내기도 했다.   
   
-Spring Company plans to further enhance the experience for Ji Chang Wook's global fandom by leveraging a range of features like b.stage community, content, and e-commerce. In doing so, they aim to streamline the purchase and delivery of official merchandise for fans worldwide, facilitate communication during various events, and develop a business model centered around its own intellectual property. This initiative promises to add value and convenience for the fans while fostering a more interactive and engaging community.  
+스프링 컴퍼니는 전 세계 팬들의 공식 MD 구매와 배송에 편의성을 더하고, 여러 이벤트로 소통하기 위한 비스테이지 내 커뮤니티∙콘텐츠∙이커머스 등 여러 기능을 활용해 배우 지창욱의 글로벌 팬덤에 다양한 혜택을 제공하며 자체 IP를 활용한 비즈니스를 전개할 계획이다.   
   
-"b.stage was always designed to enter the global market, with a focus on communication and convenience to help our clients in the entertainment industry and beyond engage with their fans and successfully build their global fandom business with b.stage," states a representative from b.stage. "We are committed to actively supporting actor Ji Chang Wook and Spring Company, who have captivated fans worldwide with remarkable talents in diverse areas like OTT platforms, dramas, movies, musicals, and music. Our goal is to help them successfully expand their fandom business, leveraging their widespread appeal and unique charm."  
+비스테이지 관계자는 “비스테이지는 처음부터 글로벌 시장을 겨냥해 개발됐다. 엔터테인먼트 고객사가 비스테이지로 글로벌 팬덤과 소통하며, 성공적으로 팬덤 비즈니스를 전개할 수 있도록 커뮤니케이션과 편의성에 중점을 두고 설계했다”며 “OTT 플랫폼, 드라마, 영화, 뮤지컬, 음원 등 다양한 분야를 넘나들며 탁월한 매력으로 글로벌 팬들을 사로잡고 있는 지창욱 배우와 스프링 컴퍼니의 성공적인 팬덤 비즈니스 전개를 위해 적극 지원할 계획이다”고 말했다.   
   
-b.stage, a SaaS (Software-as-a-Service) tool developed by bemyfriends, offers an all-in-one fandom solution with features such as content management, fan community building, global e-commerce, and live streaming. Tailored to meet diverse fandom business needs, it provides customization options to align with various goals. Currently, b.stage is widely used across multiple sectors, including K-POP, music, entertainment, eSports, media, and content creation, as the go-to tool for building bespoke fan community platforms.
+한편, 비스테이지는 비마이프렌즈가 자체 개발한 SaaS(Software-as-a-service, 서비스형 소프트웨어) 솔루션으로 △콘텐츠 관리 △팬 커뮤니티 구축 △글로벌 이커머스 △라이브 스트리밍 등 다양한 기능이 올인원으로 제공돼 비즈니스 목적에 따라 맞춤형으로 사용할 수 있다. 현재 K-POP부터 음악∙엔터테인먼트, e스포츠, 미디어∙콘텐츠 등 다양한 분야의 자체 팬덤 플랫폼 구축에 활발히 활용되고 있다.

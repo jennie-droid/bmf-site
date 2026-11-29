@@ -1,12 +1,12 @@
 ---
 title: "비마이프렌즈 서우석 대표, 세계 최대 라이브 음악 컨퍼런스 ILMC서 ‘K-POP 팬덤 비즈니스 모델’ 공유 "
-date: 2026-02-25T15:00:00.000Z
-category: "product"
+date: "2026-02-26T00:00:00.000Z"
+category: "announcements"
 excerpt: "세계 최대 라이브 음악 산업 컨퍼런스 ’ILMC 38(International Live Music Conference)’에서 K-POP 팬덤 비즈니스 모델 공유 “K-POP은 이제 글로벌 팬덤 비즈니스의 표준, 비스테이지가 전 세계 음악 시장을 이끌 것”"
-image: "/uploads/news/26-bemyfriends-at-international-live-music-conference.jpg"
+image: "/uploads/news/ko/26-bemyfriends-at-international-live-music-conference.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bemyfriends-at-international-live-music-conference-ko/"
-originalId: 929
+originalId: 928
 ---
 
 ![](https://bmf-web-cdn.astage.in/20260226/87b43acc-26dc-444d-861f-43a527a453a0)  

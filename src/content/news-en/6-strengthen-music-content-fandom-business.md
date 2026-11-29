@@ -1,7 +1,7 @@
 ---
 title: "b.stage and dingo Strengthen Music Content Fandom Business through Fan Tech and Content Collaboration"
-date: 2025-03-05T15:00:00.000Z
-category: "ma"
+date: "2025-03-06T00:00:00.000Z"
+category: "success-stories"
 excerpt: "Meeting of the largest fandom platform and top-level music IP digital content channel Maximizing synergy through enhanced artist-fan communication"
 image: "/uploads/news/6-strengthen-music-content-fandom-business.jpg"
 featured: false

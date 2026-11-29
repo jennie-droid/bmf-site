@@ -1,26 +1,27 @@
 ---
-title: "b.stage Introduces Seamless Fandom Experiences with Onsite Pickup, Marks Successful First Launch at T1CON"
-date: 2024-01-02T15:00:00.000Z
-category: "product"
-excerpt: "b.stage has updated its eCommerce solution with the all-new “Onsite Pickup” feature, bridging the gap between online and offline fandom experiences. T1CON 2023 was the first to leverage the feature to its fullest, earning enthusiastic responses from its fandom and customers. b.stage \"will continue t"
-image: "/uploads/news/3-announcements-post-108.jpg"
+title: "비스테이지, 이커머스에 ‘현장수령’더해 팬덤 편의성 높였다∙∙∙ T1CON서 성공적 첫 선"
+date: "2024-01-03T00:00:00.000Z"
+category: "announcements"
+excerpt: "비스테이지, 온∙오프라인 팬 경험 연결하는 신규 기능 ‘현장수령’ 업데이트 T1CON 2023 현장에서 처음으로 선봬…고객사 및 팬덤 긍정적 반응 확인 비스테이지 “고객사와 팬 모두에게 고도화된 팬덤 경험 제공 위해 서비스 지속 강화할 것”"
+image: "/uploads/news/ko/3-announcements-post-108.jpg"
 featured: false
-sourceUrl: "https://bemyfriends.com/article/announcements-post-108-ko/"
-originalId: 502
+sourceUrl: "https://bemyfriends.com/article/announcements-post-108-kr/"
+originalId: 501
 ---
 
-*   **b.stage has updated its eCommerce solution with the all-new “Onsite Pickup” feature, bridging the gap between online and offline fandom experiences.**
-*   **T1CON 2023 was the first to leverage the feature to its fullest, earning enthusiastic responses from its fandom and customers.**
-*   **b.stage "will continue to enhance its services to provide advanced fandom experiences for both clients and fans."**
+*   **비스테이지, 온∙오프라인 팬 경험 연결하는 신규 기능 ‘현장수령’ 업데이트**
+*   **T1CON 2023 현장에서 처음으로 선봬…고객사 및 팬덤 긍정적 반응 확인** 
+*   **비스테이지 “고객사와 팬 모두에게 고도화된 팬덤 경험 제공 위해 서비스 지속 강화할 것”**
 
-![](https://bmf-web-cdn.astage.in/20240102/4d8789ad-c99c-4666-a720-6e35cde06859)  
-**SEOUL, Korea - January 3, 2024 (Wed)** \- b.stage, a fandom business solution, has introduced the “Onsite Pickup” feature to its global eCommerce solution. The feature is designed to improve the efficiency of fandom activities by providing increased convenience and a more sophisticated level of service.  
+![](https://bmf-web-cdn.astage.in/20240102/3e77b47c-692a-42d4-bcb2-f2c3a4aaff2c)  
+**2023년 1월 3일 (수)** \- 팬덤 비즈니스 솔루션 ‘비스테이지(b.stage)’가 고객사의 팬덤 비즈니스 운영 효율을 높이고 팬들에게 한층 더 고도화된 팬덤 경험과 편의성을 제공하기 위해 ‘글로벌 이커머스’에 온∙오프라인 팬 경험을 잇는 ‘현장수령’ 기능을 추가했다.   
   
-The “Onsite Pickup” feature allows fans to pre-order merchandise sold at offline fan events hosted by b.stage owners, such as concerts, festivals, pop-up stores, and fan meetings. Fans can place their orders in advance through the b.stage Shop and then collect the merchandise directly at the event site. Upon ordering and paying for their selected product on the Onsite Pickup product page in the b.stage Shop, they will receive an Onsite Pickup Voucher QR Code. The QR code can be exchanged for the merchandise at the event. The customers will then receive a ”Receipt Notification” via the b.stage app, which contains detailed instructions on how to locate the collection booth at the venue where the voucher QR code can be scanned to claim the items.  
-![](https://bmf-web-cdn.astage.in/20240102/26c2972e-dde6-48c6-92f4-79db443067b2)  
-With the “Onsite Pickup” feature update, fans can fully enjoy the event without the inconvenience of long waits to purchase merchandise. Fandom business owners will also be able assess fan demand before the event, check sales and inventory in real time, and improve sales efficiency, resulting in more robust and stable business growth.![](https://bmf-web-cdn.astage.in/20240102/c20adab9-3ab8-428a-86af-79563d281e5b)  
-T1, a global esports team, successfully sold merchandise at their large-scale fan meeting event, T1CON 2023, by leveraging the “Onsite Pickup” feature. On December 22, T1 started selling official T1CON merchandise such as cheering kits, hoodies, and beanies through its b.stage membership platform (t1.fan). The merchandise was made available to all members, both paying and non-paying, and experienced such high demand that some items were sold out within just an hour of becoming available. At the T1CON event held at Dongdaemun DDP on December 30, fans were enthusiastic about the “Onsite Pickup” feature as it enabled them to receive their merchandise by simply following the instructions provided in the pickup notifications.  
-![](https://bmf-web-cdn.astage.in/20240102/be5d9287-2b3e-4822-a696-c9249397fa04)![](https://bmf-web-cdn.astage.in/20240102/be9ac593-7e00-44f6-9cbe-ac1cf53e95b5)![](https://bmf-web-cdn.astage.in/20240102/8420a9af-c5de-4fa6-aecc-457236a36915)  
-"The ‘Onsite Pickup’ feature connects online and offline fandom activities to increase convenience for fans,” states a representative from b.stage. “Its success has not only been evident at T1CON, but also at events such as TIOT fan concerts. We have received positive responses from fans who appreciated the ease of purchasing products in advance using Onsite Pickup and receiving them at the event. Going forward, we will continue to develop our services and solutions to elevate the fandom experience for both our clients and their fans who engage with b.stage."  
+‘현장수령’ 기능은 콘서트, 페스티벌, 팝업스토어, 팬미팅 등 고객사가 개최하는 오프라인 팬 이벤트에서 판매하는 굿즈를 비스테이지 ‘숍’을 통해 사전에 주문하고 이벤트 현장에서 직접 상품을 수령하는 기능이다. 팬이 비스테이지 숍 내 ‘현장수령’ 상품 페이지에서 원하는 굿즈를 주문∙결제하면, 현장에서 주문 상품으로 교환할 수 있는 ‘현장수령 교환권 QR코드’가 제공된다. 오프라인 이벤트 현장에 도착하면 비스테이지 앱을 통해 ‘수령 알림’이 전송되며, 안내에 따라 현장수령 부스에 방문해 교환권 QR코드를 제시한 뒤 구매한 상품을 받을 수 있다.   
+![](https://bmf-web-cdn.astage.in/20240102/5c08f105-09e3-41ab-a7af-78dfd5bada88)  
+이번 ‘현장수령’ 기능 업데이트로 팬들은 굿즈를 구매하기 위해 이벤트 당일 오픈런을 하는 등 오랜 시간 기다리는 번거로움이 없어져 온전히 이벤트를 즐길 수 있고, 고객사는 행사 전 미리 팬들의 수요를 파악하고 매출∙재고 등을 실시간으로 확인해 판매 효율을 제고할 수 있어 한층 안정적인 비즈니스 전개가 가능하다.   
+![](https://bmf-web-cdn.astage.in/20240102/5b7f7c0f-9e34-4707-9254-c483f909fb66)  
+실제 e스포츠 팀 T1은 대규모 팬미팅 이벤트 ‘T1CON 2023’에서 ‘현장수령’ 기능을 활용해 성공적으로 굿즈를 판매했다. 지난 22일 T1은 비스테이지로 구축한 멤버십 플랫폼(t1.fan)을 통해 치어링 키트, 후드, 비니 등 T1CON 공식 굿즈 판매를 시작했고, 해당 굿즈 중 일부는 오픈 1시간 만에 품절되는 등 큰 인기를 끌었다.. 특히 이번 굿즈는 기존 멤버십에 가입한 팬 이외에 모든 일반 회원들도 구매할 수 있도록 해 더 많은 팬들의 주목을 받았다. 30일 동대문 DDP ‘T1CON’ 현장에서 팬들은 수령 알림 안내에 따라 편리하고 빠르게 상품을 수령하며 ‘현장수령’ 기능에 대한 높은 만족도를 보였다.   
+![](https://bmf-web-cdn.astage.in/20240102/2122963f-1948-469f-b255-cecab9f76f65)![](https://bmf-web-cdn.astage.in/20240102/2e9ba1d2-17b1-4c70-a80f-3329f6dd7c55)![](https://bmf-web-cdn.astage.in/20240102/8ffeb271-77e1-484c-b5d2-a1bb7b496adc)  
+비스테이지 관계자는 “’현장수령’ 기능은 온∙오프라인을 연결해 보다 편리한 팬덤 경험을 제공할 수 있는 기능이다. T1CON 현장에서 ‘현장수령’ 기능으로 제품을 미리 구매하고 현장에서 수령한 팬들로부터 긍정적인 반응을 확인했다”며 “앞으로도 비스테이지를 활용하는 고객사와 팬 모두에게 고도화된 팬덤 경험을 제공할 수 있도록 서비스 및 솔루션을 계속 발전시킬 계획이다.”고 말했다.   
   
-Over the past year, b.stage has rapidly advanced its solutions and offerings to support the success of its clients’ fandom businesses. Key enhancements include the integration of innovative fan communication tools like 1:1 TALK and ASK into its real-time, two-way communication feature, b.stage POP. Additionally, substantial improvements have been made to the Custom Branding feature, granting clients with more freedom and flexibility in managing their platforms.
+한편, 비스테이지는 고객사의 성공적인 팬덤 비즈니스를 지원하기 위해 실시간 양방향 팬덤 소통 기능 ‘비스테이지 팝(b.stage POP)’에 ‘1:1 TALK(1:1톡)’과 ‘ASK(애스크)’ 등 새로운 팬 커뮤니케이션 방식을 추가하고, 더 많은 플랫폼 운영 자유도를 제공하기 위해 ‘브랜드 커스텀’ 기능을 대폭 강화하는 등 솔루션을 지속 업데이트하고 있다.

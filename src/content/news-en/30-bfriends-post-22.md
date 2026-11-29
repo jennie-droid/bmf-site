@@ -1,7 +1,7 @@
 ---
 title: "Interview: The Creator Economy Meets Next-Generation Technology"
-date: 2022-05-29T15:00:00.000Z
-category: "etc"
+date: "2022-05-30T00:00:00.000Z"
+category: "bfriends"
 excerpt: "Once dominated by entertainment and gaming companies, the creator economy, which enables skilled individuals to earn revenue from their creations online, is in the middle of a technological revolution."
 image: "/uploads/news/30-bfriends-post-22.jpg"
 featured: false

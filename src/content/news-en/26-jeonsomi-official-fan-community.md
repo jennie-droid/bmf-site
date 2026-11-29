@@ -1,7 +1,7 @@
 ---
 title: "b.stage Launches Jeon Somi's Official Fan Community to Activate Global Fan Communication"
-date: 2025-05-25T15:00:00.000Z
-category: "ma"
+date: "2025-05-26T00:00:00.000Z"
+category: "success-stories"
 excerpt: "Real-time communication and exclusive content provided through b.stage… Integrated operation of all fandom activities"
 image: "/uploads/news/26-jeonsomi-official-fan-community.jpg"
 featured: false

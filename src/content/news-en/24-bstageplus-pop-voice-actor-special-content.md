@@ -1,7 +1,7 @@
 ---
 title: "b.stage+ Launches 'b+POP Voice Actor Special’ Delivering Podcast Content To Connect Voice Actors and Fans"
-date: 2025-07-23T15:00:00.000Z
-category: "ma"
+date: "2025-07-24T00:00:00.000Z"
+category: "success-stories"
 excerpt: "Voice actors Eom Sang-hyun, Jang Ye-na, and Sim Gyu-hyuk participate… Provides real-time immersive experience through fandom-specialized audio content b.stage+ evolves into content-centered platform, expanding beyond commerce to fan experience design"
 image: "/uploads/news/24-bstageplus-pop-voice-actor-special-content.jpg"
 featured: false

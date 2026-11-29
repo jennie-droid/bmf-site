@@ -1,65 +1,69 @@
 ---
-title: "Top brand leaders and bemyfriends at Sundance 2023"
-date: 2023-01-31T15:00:00.000Z
-category: "etc"
-excerpt: "Top brand leaders and bemyfriends at Sundance 2023"
-image: "/uploads/news/1-bfriends-post-49.jpg"
+title: "스타트업 비마이프렌즈, 전 세계 브랜드 리더와 글로벌 팬덤 비즈니스 성공 전략을 논하다"
+date: "2023-02-01T00:00:00.000Z"
+category: "bfriends"
+excerpt: "2023년 1월 20일(금), 미국에서 개최된 선댄스 영화제에서 스타트업 비마이프렌즈가 UTA(United Talent Agency, 이하 UTA)가 주관하는 브랜드 리더스 디너(Brand Leaders Dinner)에 호스트로 참여했다."
+image: "/uploads/news/ko/1-bfriends-post-49.jpg"
 featured: false
-sourceUrl: "https://bemyfriends.com/article/bfriends-post-49-ko/"
-originalId: 168
+sourceUrl: "https://bemyfriends.com/article/bfriends-post-49-kr/"
+originalId: 167
 ---
 
-On Friday, January 20, bemyfriends hosted a Brand Leaders Dinner with United Talent Agency (UTA) at the Sundance Film Festival. More than 80 well-known brand leaders from media, art, business, and culture were in attendance. At the dinner, bemyfriends emphasized the importance of the fandom business while sharing accumulated insights about how vital it is for businesses to maintain ownership of their content and data. bemyfriends also introduced the solutions and services that the company provides for fandom businesses, which will serve as game-changers for the next generation of fandom businesses.  
+2023년 1월 20일(금), 미국에서 개최된 선댄스 영화제에서 스타트업 비마이프렌즈가 UTA(United Talent Agency, 이하 UTA)가 주관하는 브랜드 리더스 디너(Brand Leaders Dinner)에 호스트로 참여했다. 이 행사에서 비마이프렌즈는 미디어, 예술, 상업, 문화 분야의 세계적인 브랜드 리더 80여 명과 함께 팬덤 비즈니스의 중요성을  전달하는 한편, 팬덤 비즈니스의 주체가 콘텐츠, 데이터 등을 소유하는 것이 비즈니스에 얼마나 중요한 요소인지에 대해 지금까지 쌓아 온 인사이트를 공유했다. 더불어, 차세대 팬덤 비즈니스의 판도를 완전히 바꿀(Game-changer), 비마이프렌즈의 솔루션 및 다양한 팬덤 비즈니스 관련 서비스를 소개했다.  
   
-bemyfriends is a South Korean startup that just celebrated its second anniversary. Even though the company has only been around for a short time, it has distinguished itself as an industry leader for the next generation by giving advice on strategies for the global fandom business and sharing success stories with global brand leaders.  
-In 2023, bemyfriends plans to take its global fandom business to the next level, starting with the United States. By networking with top brand leaders, the company is taking concerted steps to spread its wings in the global market and lay the groundwork for the fandom business worldwide.  
+비마이프렌즈는 한국에서 시작한 창립기념일 2주년이 갓 지난 스타트업이지만, 이 곳에서는 세계적인 브랜드 리더들에게 팬덤 비즈니스의 성공 경험을 공유하고 글로벌 팬덤 비즈니스를 위한 전략에 조언을 하는, 그야말로 준비된 차기 업계 리더였다.  
+  
+더불어, 업계 선두를 달리는 각 초대객과의 네트워킹을 통해 2023년부터 미국을 중심으로 본격적인 글로벌 시장에 날개를 뻗는 비마이프렌즈의 글로벌 팬덤 비즈니스의 초석을 다지며, 글로벌 비즈니스의 화려한 서막을 올렸다.    
   
   
-**What is UTA?**   
-United Talent Agency (UTA) is a large-scale talent agency in the United States. UTA has built strong networks across industries with clients in esports, sports, and brands, as well as world-famous entertainers like Benedict Cumberbatch and James McAvoy. Currently, UTA is expanding the scope of its business areas to include Ethereum-based Non-Fungible Tokens (NFT) and intellectual property (IP).  
+**UTA란?**  
+UTA(United Talent Agency)는 미국 대형 탤런트 에이전시로, 베네딕트 컴버배치, 제임스 맥어보이 등 세계 유수의 엔터테인먼트 아티스트와 더불어 스포츠, 이(e)스포츠, 브랜드 기업 등 폭넓은 산업 분야에 네트워크를 확보하고 있으며 최근에는 이더리움 기반 대체불가능토큰(NFT) 및 지적 재산권(IP) 산업 등 그 비즈니스 영역을 더욱 확대하고 있다  
+  
+올해 1월 비마이프렌즈와 체결한 전략적 파트너십을 기반으로 향후 양사는 엔터테인먼트, 스포츠, 이(e)스포츠, 브랜드 기업, 크리에이터 및 Web3 등의 업계에서 적극적으로 협업해 나갈 것으로 예상된다.  
+  
+**▶관련 기사:**   
+[비마이프렌즈, 글로벌 팬덤 비즈니스 본격 공략… 시작은 ‘미국’](https://www.bemyfriends.com/article/announcements-post-45-kr)  
+  
+  
+**선댄스 UTA 브랜드 리더스 디너의 글로벌 위상과 목표**  
+선댄스 영화제(Sundance Film Festival)는 매년 미국 서부에 위치한 유타주에서 열리는, 독립 영화와 다큐멘터리 영화를 위한 국제 영화제이다. 이 영화제에는 엔터테인먼트, 스포츠, 음악 고객 및 파트너, 영화 제작자, 브랜드 리더 등 업계 종사자가 많이 방문한다.   
+해당 영화제 기간에 맞춰 UTA가 UTA 하우스라 불리는 공간에서 브랜드 리더 디너를 통해 업계 인사 간의 네트워킹을 주관한다. 이 행사에는 브랜드 CMO, 마케팅 및 광고 리더, 엔터테인먼트 경영진, 영화 제작자, 유명 인사, 인플루언서, 아티스트 등이 주로 참석해 상호 인지도를 높이는 한편 자사 브랜드의 긍정적 인식 구축을 목표로 한다.    
+  
+이날 행사에는 어도비(Adobe), 콘데 나스트(Condé Nast), 코카콜라 주식회사(The Coca-Cola Company), 델타(Delta), 프록터&갬플(P&G, Procter&Gamble), 파라마운트 플러스(Paramount+) 등 전 세계적으로 영향을 미치는 브랜드 리더들이 참여했다.  
+  
+  
+**스타트업 비마이프렌즈,**  
+**전 세계에 글로벌 팬덤 비즈니스 성공 스토리 전파**  
+![](https://bmf-web-cdn.static.astage.in/20230201/de3c1414-bb86-4ecc-abb6-e79dc1938e6b)▲ 비마이프렌즈 co-CEO 서우석(왼쪽 첫 번째), 글로벌 비즈니스 담당  손휘원(왼쪽 두 번째)가 UTA 관계자, 글로벌 브랜드 리더와 기념 사진을 남기고 있다. @UTA 하우스  
+  
+  
+이 행사의 호스트인 비마이프렌즈 서우석 공동대표는 글로벌 팬덤 비즈니스에 대한 전문지식의 한 부분을 공유하기도 했다.  
    
-UTA signed a strategic partnership with bemyfriends in January. The two companies are expected to collaborate actively in industries like entertainment, sports, esports, brands, creators, and Web3.   
-**▶Related articles:**  
-[bemyfriends Brings the Fandom Business to the Next Level for the Global Market](https://bemyfriends.com/article/announcements-post-36-en/?hl=en)  
+“저에 대해 간단히 소개하자면, 저는 방탄소년단(BTS)을 중심으로 한 팬덤 플랫폼을 통해서 글로벌 팬덤 비즈니스에 참여한 리더 중 한 명입니다. 아티스트와 ‘슈퍼 팬’의 관계를 강화하고 비즈니스 기회와 수익 창출을 위한 디지털 공간을 구축했습니다. 여기 계신 분들께서 BTS와 그 글로벌 팬덤이 얼마나 성공했는지 잘 알고 계시는 만큼, 저는 그 기대 이상의 성공에 매우 기뻤습니다.  
+몇 년 동안 훌륭한 성과를 기록하며 저는 팬덤 비즈니스가 얼마나 강력한 마법인지, 그리고 이 마법을 사용하는 본질이 무엇인지를 경험하고 배웠습니다. 이제 저는 이 매커니즘을 엔터테인먼트 외 모든 산업에 적용하여 여러분이 독자적인 팬덤을 구축하고 팬 참여(Fan Engagement)를 한 단계 높일 수 있도록 노력하고 있습니다.   
+비마이프렌즈는 슈퍼 팬을 위한 별도의 영역과 모든 툴을 구축할 수 있는 통합적이고 전체적인 서비스를 제공합니다. 여기에는 공간에서 발생하는 모든 데이터를 100% 소유할 수 있는 데이터 소유권, 팬덤 비즈니스 컨설팅, IP 비즈니스 매니지먼트, 글로벌 물류 일괄 대행 서비스(Global Fulfillment Service) 및 물류의 자체 운영 등을 포함합니다.  
+이미 성공적인 팬덤 비즈니스를 경험했기 때문에, 저는 이 곳에 모인 모든 브랜드들이 서로 연결돼, 눈에 띄는 팬 참여(Fan Engagement) 패러다임을 바꿀 수 있도록 돕고 싶습니다.  
   
   
-**The Goal of the Sundance UTA Brand Leaders Dinner**  
-Every year, independent movies and documentaries from around the world are shown at the Sundance Film Festival, which takes place in Utah, United States. The festival brings together industry professionals from sectors like entertainment, sports, music, film, and leading brands.  
-   
-The Sundance Festival also serves as the occasion for UTA's networking events for industry figures and brand leaders, held in a place called UTA House. The events are attended by brand CMOs, marketing and advertising leaders, entertainment executives, filmmakers, celebrities, influencers, and artists who aim to build mutual awareness and positive perceptions of their brands.  
-   
-Major brands like Apple, Google, HBO, Spotify, YouTube, and Netflix have all attended the UTA Brand Leaders Dinner in the past. This particular event was attended by globally influential brand leaders like Adobe, Condé Nast, The Coca-Cola Company, Delta, Procter & Gamble, and Paramount+.   
+![](https://bmf-web-cdn.static.astage.in/20230201/1d4fce21-6d8c-4b80-98e4-60ec7fd3f2eb)▲ 미국 유타주에서 개최된 선댄스 국제 영화제에서, UTA가 주관한 브랜드 리더스 디너가 1월 20일(금)에 열렸다.  @UTA 하우스  
   
   
-**bemyfriends is spreading the success story of the fandom business to the world**  
-![](https://bmf-web-cdn.static.astage.in/20230201/1abbcabe-4418-453e-b58e-181796bd93b5)▲ Steve Wooseok Seo (first from the left), co-CEO of bemyfriends, and Samuel Hwiewon Son (second from the left), Head of Sales & Partnerships, take a commemorative photo with UTA officials and global brand leaders. @UTA House  
+![](https://bmf-web-cdn.static.astage.in/20230201/e0083087-c290-4af0-8852-650d340222bb)▲ Branded Activations, 각 분야의 리더들은 자리에서 일어나 자기소개를 하고 있다. @UTA 하우스  
   
   
-Steve Seo, co-CEO of bemyfriends and the event host, kicked off the dinner with a speech revealing his thoughts on the fandom business.  
-  
-“To introduce myself briefly, I am one of the leaders who have contributed to the global fandom business through a BTS fandom platform. By building a digital space for business opportunities and monetization, we strengthened the relationship between artists and super fans. Many of you here know how successful BTS and its global fandom have been. I was delighted with the success that exceeded all our expectations.  
-Over the years, I have experienced and learned how powerful the magic of the fandom business is and how we can apply this magic. Currently, I am working hard to apply this mechanism to industries outside of entertainment by allowing people to build their own fandom and take fan engagement to the next level.  
-bemyfriends offers an all-inclusive service that allows you to create a separate space with tools for super fans. Our service includes 100% ownership of all data generated within the space, fandom business consulting, IP business management, global fulfillment service, and logistics.  
-As I have already experienced what it takes to create a successful fandom business, I want to help all brands gathered here to connect with each other and change the paradigm of visible fan engagement.”  
-  
-![](https://bmf-web-cdn.static.astage.in/20230201/2db5f960-a8be-41e6-8eb3-2f6770530574)▲ The Brand Leaders Dinner hosted by UTA was held on Friday, January 20, at the Sundance International Film Festival in Utah, USA. @UTA House  
+![](https://bmf-web-cdn.static.astage.in/20230201/eff1b737-048e-4b4d-834e-b46bbde7e85d)▲ Curated Dinners, 글로벌 브랜드 리더들과 식사하며 상호 네트워킹하고 업계 트렌드를 공유하고 있다. @UTA 하우스  
   
   
- ![](https://bmf-web-cdn.static.astage.in/20230201/448eb2fe-8aea-4c6d-b537-9dc7d22d22af)▲ Branded Activations. Leaders from each field introduce themselves. @UTA House  
+![](https://bmf-web-cdn.static.astage.in/20230201/34efad5b-4d96-4c85-bd35-3dc56ffb6752)▲ Cocktail Receptions, 비마이프렌즈 글로벌 비즈니스 담당자가 글로벌 브랜드 리더들에게 비마이프렌즈 비즈니스를 소개하고 있다. @UTA 하우스  
   
   
-![](https://bmf-web-cdn.static.astage.in/20230201/79d021b7-5544-4315-af6d-30c3cb52bd46)▲ Curated Dinners. Networking with global brand leaders and sharing industry trends. @UTA House  
+![](https://bmf-web-cdn.static.astage.in/20230201/fbda0e95-6c5e-4933-a702-8c5f0def7d7a)▲ Cocktail Receptions, 비마이프렌즈 서우석 공동대표(맨 오른쪽)가 글로벌 브랜드 리더들에게 글로벌 팬덤 비즈니스 성공 경험을 공유하고 있다.@UTA 하우스  
   
   
-![](https://bmf-web-cdn.static.astage.in/20230201/dec66dc8-198a-41d9-b795-5fcf5624d037)▲ Cocktail Receptions. bemyfriends’s Head of Sales & Partnerships introduces the company to global brand leaders. @UTA House  
+![](https://bmf-web-cdn.static.astage.in/20230201/cf990f00-c233-4b39-ae43-3bfe22223569)▲ Cocktail Receptions, 비마이프렌즈 CMO 박한나(왼쪽), CEO 서우석(중앙), 글로벌 비즈니스 담당 손휘원(오른쪽)이 선댄스 UTA 브랜드 리더스 디너에 비마이프렌즈 대표로서 참석했다. @UTA 하우스  
   
   
-![](https://bmf-web-cdn.static.astage.in/20230201/166a341c-60f3-4431-9c96-49f741faa487)▲ Cocktail Receptions, Steve Seo (right), co-CEO of bemyfriends, shares his successful experiences in the fandom business with global brand leaders. @UTA House  
+![](https://bmf-web-cdn.static.astage.in/20230201/6b9d67ec-39c9-4f5b-8098-748f503eeabf)▲ 전략적 파트너십을 체결한 비마이프렌즈와 UTA의 핵심 인력이 UTA 하우스 앞에서 기념 사진을 남기고 있다. @UTA 하우스  
   
   
-![](https://bmf-web-cdn.static.astage.in/20230201/fad0f910-1574-4000-b8d8-ae45ac050fb1)▲ Cocktail Receptions. CMO Hanna Park (left), co-CEO Steve Seo (middle), and Head of Sales & Partnerships Samuel Hwiewon Son (right) attended the Sundance UTA Brand Leaders Dinner as representatives for bemyfriends. @UTA House  
-  
-  
-![](https://bmf-web-cdn.static.astage.in/20230201/e9028c4f-a58b-4481-8afe-5437752de632)▲ Representatives of bemyfriends and UTA leave a commemorative photo in front of the UTA House. @UTA House  
-  
-bemyfriends plans to use its wealth of experience, knowledge, and success story to enhance the global fandom business while building networks with UTA's clients from various industries, including entertainment and Web3. The company will serve as a bridgehead to strengthen the global fandoms of domestic owners (b.stage users) of IP content like K-Pop, dramas, and movies, along with corporate and personal brands. In doing so, bemyfriends wants to inform the world about the success of the fandom business and become a leader in the creator economy market.
+비마이프렌즈는 글로벌 시장에서 성공적으로 팬덤 비즈니스를 전개하며 ‘성공 신화’를 일으킨 풍부한 경험과 노하우를 바탕으로 엔터테인먼트 분야부터 웹 3.0까지 폭넓은 카테고리를 아우르는 UTA의 고객사와 적극적으로 네트워크를 형성해 비마이프렌즈의 팬덤 비즈니스 노하우를 글로벌 시장에 수출할 예정이다. 또한 K-POP, 드라마, 영화 등 IP 콘텐츠와 기업 및 브랜드 등 다양한 국내 오너(고객사 및 서비스 이용자)들의 성공적인 글로벌 팬덤 커뮤니티를 강화를 위한 교두보 역할을 할 계획이다. 비마이프렌즈는 팬덤 비즈니스의 성공 경험을 전 세계에 알리고, 크리에이터 이코노미 업계를 선도해 나갈 계획이다.

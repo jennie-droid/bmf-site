@@ -1,7 +1,7 @@
 ---
 title: "Lee Chaeyeon Opens b.stage to Strengthen Global Fan Engagement"
-date: 2023-04-09T15:00:00.000Z
-category: "ma"
+date: "2023-04-10T00:00:00.000Z"
+category: "success-stories"
 excerpt: "bemyfriends supports the singer Lee Chaeyeon in opening an official hompage powered by b.stage to enhance communication with her global fandom. To announce schedules and official news, Lee Chaeyeon plans to leverage b.stage's wide range of features to enhance fan participation, including uploading c"
 image: "/uploads/news/10-bstage-owners-69.jpg"
 featured: false

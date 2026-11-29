@@ -1,7 +1,7 @@
 ---
 title: "New Features Enable b.stage to Combine Memberships, Community Building and Global E-Commerce All in One Place"
-date: 2022-08-09T15:00:00.000Z
-category: "product"
+date: "2022-08-10T00:00:00.000Z"
+category: "announcements"
 excerpt: "Updates include e-commerce support for seamless global sales and a Community feature that allows direct communication between creators and fans New features offer creators tools to directly monetize their work, paving the way for a more sustainable creator economy"
 image: "/uploads/news/10-announcements-post-28.jpg"
 featured: false

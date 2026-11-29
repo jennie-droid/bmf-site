@@ -1,8 +1,8 @@
 ---
 title: "bemyfriends Brings the Fandom Business to the Next Level for the Global Market"
-date: 2023-01-18T15:00:00.000Z
-category: "product"
-excerpt: "Based on its global fandom business know-how, bemyfriends accelerates its the global fandom business starting in the US, selecting major agency UTA as a strategic partner.  Steve Seo, co-CEO of bemyfriends, says that \"we will promote the success of the K-Pop fandom business to the world and lead the"
+date: "2023-01-19T00:00:00.000Z"
+category: "announcements"
+excerpt: "Based on its global fandom business know-how, bemyfriends accelerates its the global fandom business starting in the US, selecting major agency UTA as a strategic partner. Steve Seo, co-CEO of bemyfriends, says that \"we will promote the success of the K-Pop fandom business to the world and lead the "
 image: "/uploads/news/19-announcements-post-36.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-36-en/"

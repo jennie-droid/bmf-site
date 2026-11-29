@@ -10,11 +10,10 @@ sections:
     image: "/uploads/sections/newsroom/hero.jpg"
   filterLabels:
     all: "All"
-    ma: "M&A"
-    product: "Product"
-    partnership: "Partnership"
-    global: "Global"
-    investment: "Investment"
-    press: "Press"
+    announcements: "Announcements"
+    success-stories: "Success Stories"
+    fandom-business: "Fandom Business"
+    fandom-trends: "Fandom Trends"
+    bfriends: "bfriends"
   moreLabel: "Load more"
 ---

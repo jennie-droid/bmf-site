@@ -1,12 +1,12 @@
 ---
 title: "비스테이지플러스, 팬덤 맞춤 프로모션 ‘플러스딜’ 론칭…  일우·아임아임 등 브랜드 협업 이어져"
-date: 2025-09-08T15:00:00.000Z
-category: "ma"
+date: "2025-09-09T00:00:00.000Z"
+category: "success-stories"
 excerpt: "팬덤 라이프스타일에 특화된 맞춤형 기획전 첫선… 100원딜·특가 이벤트 연이어 성황 브랜드와 팬덤 직접 연결, 데이터 기반 커머스로 팬 경험 플랫폼 진화 가속"
-image: "/uploads/news/9-bstageplus-plusdeal-launch.jpg"
+image: "/uploads/news/ko/9-bstageplus-plusdeal-launch.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstageplus-plusdeal-launch-ko/"
-originalId: 836
+originalId: 835
 ---
 
 *   **팬덤 라이프스타일에 특화된 맞춤형 기획전 첫선… 100원딜·특가 이벤트 연이어 성황**

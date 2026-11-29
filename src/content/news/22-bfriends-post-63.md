@@ -1,55 +1,58 @@
 ---
-title: "bemyfriends Emphasizes the Need for the Fandom Business at SXSW 2023"
-date: 2023-03-21T15:00:00.000Z
-category: "etc"
-excerpt: "On March 11, 2023, bemyfriends was one of the main hosts of a networking party at SXSW 2023 in the US, alongside the global company Tripadvisor and the creator-focused media company Candle Media. The three-hour event at the Uptown Sports Club in Austin, Texas brought together more than 150 brand lea"
-image: "/uploads/news/22-bfriends-post-63.jpg"
+title: "팬덤 비즈니스 전문 기업 비마이프렌즈, SXSW 2023에서 팬덤 비즈니스 필요성을 말하다 "
+date: "2023-03-22T00:00:00.000Z"
+category: "bfriends"
+excerpt: "2023년 3월 11일(토), 비마이프렌즈(bemyfriends)는 미국에서 개최된 SXSW 2023에서 세계적인 기업인 트립어드바이저(Tripadvisor), 크리에이터 전문 글로벌 미디어 캔들 미디어(Candle Media)와 함께 네트워크 파티의 메인 호스트로 참여했다."
+image: "/uploads/news/ko/22-bfriends-post-63.jpg"
 featured: false
-sourceUrl: "https://bemyfriends.com/article/bfriends-post-63-ko/"
-originalId: 219
+sourceUrl: "https://bemyfriends.com/article/bfriends-post-63-kr/"
+originalId: 218
 ---
 
-Since bemyfriends entered into a strategic partnership with United Talent Agency (UTA) in January, the global fandom business company has accelerated its expansion into the global market. While attending several international events such as the Sundance Film Festival, bemyfriends representatives have actively networked with global brand leaders.   
-On March 11, 2023, bemyfriends was one of the main hosts of a networking party at SXSW 2023 in the US, alongside the global company Tripadvisor and the creator-focused media company Candle Media. The three-hour event at the Uptown Sports Club in Austin, Texas brought together more than 150 brand leaders, creators, talents, athletes, chefs, and politicians to explore global business opportunities.  
+팬덤 비즈니스 전문 기업 비마이프렌즈는 지난 1월 UTA(United Talent Agency)와 전략적 파트너십을 체결한 이래 선댄스 영화제와 같은 글로벌 행사에 참석하며, 글로벌 브랜드 리더와 활발한 네트워킹을 진행하고 있다. 이어지는 글로벌 행보로 2023년 3월 11일(토), 비마이프렌즈(bemyfriends)는 미국에서 개최된 SXSW 2023에서 세계적인 기업인 트립어드바이저(Tripadvisor), 크리에이터 전문 글로벌 미디어 캔들 미디어(Candle Media)와 함께 네트워크 파티의 메인 호스트로 참여했다. 텍사스 오스틴의 업타운 스포츠 클럽에서 3시간 가량 진행된 이날 행사에서는 엔터테인먼트 업계의 글로벌 브랜드 리더, 크리에이터, 탤런트, 스포츠 선수, 쉐프, 정치인 등 약 150여 명 이상이 모여 글로벌 비즈니스 기회를 모색했다.   
   
-José Andrés, founder of World Central Kitchen, and Aaron Franklin of Franklin BBQ, two of the top chefs in South Texas, were on hand to serve food and cocktails. The presence of the celebrity chefs was a highlight for the event, especially since bemyfriends hosted the very first event after Aaron Franklin renovated the Uptown Sports Club.  
-  
-![](https://bmf-web-cdn.static.astage.in/20230322/1958d439-fc2c-496f-8089-41400e6c89d6)▲ Invitation to the SXSW 2023 event where bemyfriends attended as one of the main hosts.  
+특히 이번 행사에는 미국 남부 텍사스의 정상급으로 꼽히는 월드 센트럴 키친 설립자 호세 안드레스(José Andrés)와 프랭클린 BBQ의 애런 프랭클린(Aaron Franklin)이 쉐프로 참석해, 음식과 칵테일을 대접했다. 스타 쉐프의 참석은 이 행사를 최고의 순간으로 만들었다. 특히 쉐프인 애런 프랭클린이 업타운 스포츠 클럽을 개조한 후 열린 첫 번째 행사가 비마이프렌즈가 호스트라 의미깊은 시간이었다.  
+![](https://bmf-web-cdn.static.astage.in/20230322/3a594e06-a286-4163-a2c1-c404b59e769a)▲ SXSW 2023 행사 초대장, 비마이프렌즈가 메인 호스트로 참석했다.   
   
   
-**What is South by Southwest (SXSW)?**  
-SXSW is the world's largest festival in the content space, usually held in March in Austin, Texas. It was named after the Alfred Hitchcock film "North By Northwest" (1959). Founded in 1987, SXSW is best known for its conferences and festivals that celebrate the convergence of technology, film, music, education, and culture. An essential destination for global professionals, the annual event started out as a music festival, but has since expanded to to include comedy showcases, film screenings, exhibitions, high tech, and plenty of networking opportunities.South By Southwest dedicates itself to helping creative people achieve their goals.  
-\- SXSW MottoAt SXSW 2023, bemyfriends organized its second networking party with UTA as one of the co-hosts. By forming a US-based network, bemyfriends is bringing its knowledge of the fandom business to the world and laying the groundwork for a full-fledged global business. bemyfriends' global activities are expected to help brands all over the world take their fandom business to the next level.  
+**SXSW(South by Southwest, 사우스 바이 사우스웨스트)란?**  
+미국의 텍사스주 오스틴에서 보통 3월에 개최되는 세계 최대 콘텐츠 산업 페스티벌로, 알프레드 히치콕(Alfred Hitchcock) 감독의 영화 <North by Northwest>(1959)에서 착안해 이름 붙여졌다. 1987년에 설립된 SXSW는 기술, 영화, 음악, 교육, 문화의 융합을 축하하는 컨퍼런스와 축제로 가장 잘 알려져 있다. 세계적인 전문가들에게 필수적인 목적지인 매년 3월 행사는 음악 페스티벌로 시작했지만  코미디 쇼케이스, 영화 상영, 전시회, 하이 테크놀로지, 그리고 다양한 네트워킹 기회를 제공한다.사우스 바이 사우스웨스트는 창의적인 사람들이 목표를 달성할 수 있도록 돕는 데 헌신한다.  
+(South By Southwest dedicates itself to helping creative people achieve their goals.)  
+\- SXSW 모토SXSW 2023에서는 비마이프렌즈가 메인 호스트로서 UTA와 함께 두 번째 네트워크 파티를 마련했다. 이렇듯 미국을 중심으로 네트워크를 형성해 글로벌 시장에 비마이프렌즈의 팬덤 비즈니스 노하우를 전하고, 글로벌 비즈니스 본격화를 위한 발판을 마련하고 있다. 비마이프렌즈의 글로벌 행보는 전 세계를 대상으로 팬덤 비즈니스하는 브랜드의 레벨업을 도울 것으로 기대된다.  
   
-**▶ Related articles:**  
-[Top brand leaders and bemyfriends at Sundance 2023](https://bemyfriends.com/article/bfriends-post-49-en/?hl=en)  
-  
-  
-**bemyfriends shares the importance of the fandom business for global companies and personal brands.**  
-Event hosts Hanna Park, CMO, and Samuel Hwiewon Son, VP of Business Development & Partnership, introduced bemyfriends in detail at the party.  
-The two representatives shared their insights with global brand leaders, creators, and talents, with a key message—it is time to stop fighting for traffic and start nurturing fans. Explaining the link with fandom as a business strategy rather than mere marketing, they emphasized the importance and potential of the fandom business for all brands, whether corporate or personal.  
-The CMO and VP also talked about the value of owning your own fandom platform, content, and data, while sharing the outlook for the global fandom business based on the success of K-pop. Highlighting that the fandom business is a winning strategy in several industries and not just entertainment, they introduced the full range of services and solutions that bemyfriends offers.  
-![](https://bmf-web-cdn.static.astage.in/20230322/34f957e0-5c31-491e-8e0c-ed7d25934ff9)▲ Brand leaders, creators, talents, athletes, chefs, and politicians from all over the world participated in the SXSW 2023 event with bemyfriends as the main host. @ Austin, Texas, USA  
-The event was attended by celebrities and representatives from a wide range of brands and industries, including Roku, The Coca-Cola Company, Paramount+, LinkedIn, Hyatt, MediaLink, Warner Music Group, creators Colin and Samir, SXSW Head of Media Partnerships Brett Cannon, chef and TV personality Andrew Zimmern, comedian Jorma Taccone, producer Ali Bell, professional golfer Sergio Garcia, politician Michael Tubbs, and more.  
-![](https://bmf-web-cdn.static.astage.in/20230322/fdb398b9-04c1-4745-85ee-935b2795140e)  
-![](https://bmf-web-cdn.static.astage.in/20230322/c4c8e60e-8f8e-4a77-9042-9755b130368d)▲ bemyfriends participated in the SXSW 2023 event as one the main hosts, along with TripAdvisor and Candle Media. Napkins and beverage brochures inform the participant about the hosts. @ Austin, Texas, USA  
-  
-![](https://bmf-web-cdn.static.astage.in/20230322/b96f7317-4372-4dff-a166-2738198dc369)▲ Hanna Park, CMO (second from left), and Samuel Hwiewon Son, VP of Business Development & Partnership (third from the left) represented bemyfriends at the SXSW 2023 event. @ Austin, Texas, USA  
-  
-![](https://bmf-web-cdn.static.astage.in/20230322/018be823-ee62-4a81-aeb3-84f0d5efa900)▲ (From left to right) Negin (UTA Manager), Hanna Park (bemyfriends CMO), Samuel Hwiewon Son (bemyfriends VP of Business Development & Partnership), Aaron Franklin (chef). @ Austin, Texas, USA  
-  
-![](https://bmf-web-cdn.static.astage.in/20230322/f1370da3-ff2a-4d52-b607-4e4e1cf73af5)▲ Creators Samir (left) and Colin (right), who have 1.2 million subscribers on their "Colin and Samir" YouTube channel. @ Austin, Texas, USA  
-  
-![](https://bmf-web-cdn.static.astage.in/20230322/218b03ff-d1b2-4308-945e-14af2b81f911)![](https://bmf-web-cdn.static.astage.in/20230322/0f498d2b-9f09-49f6-9942-89f155240f91)▲ A portion of the food served by Aaron Franklin and José Andres at the SXSW 2023 event. @ Austin, Texas, USA  
-  
-![](https://bmf-web-cdn.static.astage.in/20230322/8eeaa960-5999-4454-8326-a648c24e9f9b)▲ Top US chefs Aaron Franklin (left) and José Andrés (right) attended as chefs, serving food and cocktails. @ Austin, Texas, USA  
-  
-![](https://bmf-web-cdn.static.astage.in/20230322/3cc6f631-59fe-4141-bb34-dd159bfb54ff)▲ (From left to right) bemyfriends CMO Hanna Park, Chef José Andrés, UTA Managers Chloe & Negin. @ Austin, Texas, USA  
-  
-![](https://bmf-web-cdn.static.astage.in/20230322/1df69dc0-6ec3-4d11-964b-6a3f017ab94f)▲ About 150 brand leaders, creators, talents, athletes, chefs, and politicians from all over the world participated in the SXSW 2023 event and networking party co-hosted by bemyfriends. @ Austin, Texas, USA After entering into a strategic partnership with UTA in January and raising an investment from Cleveland Avenue in March, bemyfriends is actively forming connections with the clients and local network of its partners. In doing so, the company plans to expand the global fandom business into various fields, such as entertainment, sports, and lifestyle, while securing customers in the United States to solidify its position as the leading global fandom business company.  
-  
-**▶ Related articles:**  
-[bemyfriends Receives Strategic US Investment to Amplify the Global Business of Fandom](https://bemyfriends.com/article/announcements-post-60-en/?hl=en)  
+**▶관련 기사:**   
+[스타트업 비마이프렌즈, 전 세계 브랜드 리더와 글로벌 팬덤 비즈니스 성공 전략을 논하다](https://bemyfriends.com/article/bfriends-post-49-kr/?hl=ko)  
   
   
-South by Southwest is driven by the motto, "Dedicated to helping creative people achieve their goals." In a similar fashion, bemyfriends will continue its global journey to help brands building fandom businesses achieve their goals in 2023.
+  
+**팬덤 비즈니스 전문 기업 비마이프렌즈,  
+글로벌 기업 및 개인 브랜드에 ‘팬덤 비즈니스’ 필요성 공유**  
+이 행사의 호스트인 비마이프렌즈 박한나 CMO와 글로벌 비즈니스&파트너십 손휘원 VP는 연회 에서 비마이프렌즈의 사업을 자세히 소개했다.   
+글로벌 브랜드 리더, 크리에이터, 탤런트들과의 만남에서 이제는 트래픽 싸움보다 팬덤의 형성, 육성이 필요하다는 인사이트를 공유했다. 마케팅이 아닌 비즈니스 전략으로서의 팬덤과의 관계를 설명하며 기업 혹은 개인 브랜드를 아우른 모든 청중에게 ‘팬덤 비즈니스’의 필요성과 가능성을 설파했다.  
+더불어 팬덤 비즈니스에서 IT 솔루션을 기반으로 한 ‘우리 팬덤만의’ 플랫폼, 콘텐츠, 데이터 오너십의 가치를 전달하는 한편, K-pop의 성공으로 본 글로벌 팬덤 비즈니스 전망을 전하며 팬덤 비즈니스가 엔터테인먼트 외 다양한 업계에서도 승산이 있는 전략이라는 점을 언급했다. 또한 비마이프렌즈의 솔루션 및 다양한 팬덤 비즈니스 관련 서비스를 소개했다.  
+![](https://bmf-web-cdn.static.astage.in/20230322/e465eb2a-1787-410f-b9c5-b93c4784a030)▲ 비마이프렌즈가 메인 호스트로 참가한 SXSW 2023 행사에 전 세계 브랜드 리더, 크리에이터, 탤런트, 스포츠 선수, 쉐프, 정치인이 참가했다. @미국 텍사스주 오스틴  
+  
+이날 행사에는 선댄스 영화제에서 만났던 로쿠(Roku), 코카콜라 주식회사(The Coca-Cola Company), 파라마운트 플러스(Paramount+)를 비롯해 링크드인(LinkedIn), 하얏트(Hyatt), 미디어링크(MediaLink), 워너 뮤직 그룹(Warner Music Group), 크리에이터 콜린 앤 사미르(Colin and Samir) 등이 참석했고, SXSW 미디어 파트너십 수장 브렛 캐논(Brett Cannon), 쉐프이자 TV쇼 진행자인 앤드류 짐메른(Andrew Zimmern), 코미디언 조르마 타꼬네(Jorma Taccone), 프로듀서 알리벨(Ali Bell), 프로 골퍼 세르지오 가르시아(Sergio Garcia), 정치인 마이클 툽스(Michael Tubbs) 등 다양한 분야의 사람들이 자리를 빛냈다.  
+   
+![](https://bmf-web-cdn.static.astage.in/20230322/79905639-5d71-4bac-866b-ec86b8454079)![](https://bmf-web-cdn.static.astage.in/20230322/41afd59f-6447-47fc-ba92-a108e325ea74)▲ SXSW 2023에 비마이프렌즈가 트립어드바이저, 캔들 미디어와 함께 메인 호스트로 참가했다. 호스트를 알리는 냅킨과 음료 안내서. @미국 텍사스주 오스틴  
+  
+  
+![](https://bmf-web-cdn.static.astage.in/20230322/4f21d879-8821-48c1-8431-b792c9a0acb8)▲ 비마이프렌즈 CMO 박한나(왼쪽에서 두 번째), 글로벌 비즈니스&파트너십 손휘원 VP 손휘원(왼쪽에서 세 번째)이 SXSW 2023 이벤트에 비마이프렌즈 대표로 참석했다. @미국 텍사스주 오스틴  
+  
+![](https://bmf-web-cdn.static.astage.in/20230322/d67c87e0-87e6-4819-b14c-6d130d94d8e9)▲ (왼쪽부터 차례로) UTA 담당자 니긴, 비마이프렌즈 CMO 박한나, 비마이프렌즈 글로벌 비즈니스&파트너십 VP 손휘원, 쉐프 애런 프랭클린.  @미국 텍사스주 오스틴  
+  
+![](https://bmf-web-cdn.static.astage.in/20230322/b4a61b15-6dba-4eb2-a55d-33be8550c940)▲ <Colin and Samir> 유튜브 채널에서 약 120만 명의 구독자를 확보한 크리에이터 사미르(왼쪽), 콜린(오른쪽). @미국 텍사스주 오스틴  
+  
+![](https://bmf-web-cdn.static.astage.in/20230322/a1efd9d9-9486-4afd-af97-9385198c9adf)![](https://bmf-web-cdn.static.astage.in/20230322/83265eef-bdd7-4bd5-88e1-741a673fd880)▲ SXSW 2023 행사에서 애런 프랭클린, 호세 안드레스의 대접한 음식의 일부 @미국 텍사스주 오스틴  
+  
+![](https://bmf-web-cdn.static.astage.in/20230322/ef571feb-f9a1-4a84-9a8d-afb8ced45ca8)▲ 미국 내 정상급 쉐프 애런 프랭클린(왼쪽), 호세 안드레스(오른쪽)이 쉐프로 참석해, 음식과 칵테일을 대접했다. @미국 텍사스주 오스틴  
+  
+![](https://bmf-web-cdn.static.astage.in/20230322/631eeb35-6c60-4652-99ee-f12f591a7ea2)▲ (왼쪽부터 차례로) 비마이프렌즈 CMO 박한나, 쉐프 호세 안드레스, UTA 담당자 클로에&니긴 @미국 텍사스주 오스틴  
+  
+![](https://bmf-web-cdn.static.astage.in/20230322/fc368cf9-b19a-47a4-895e-26920018ff3e)▲ 비마이프렌즈가 메인 호스트로 참가한 SXSW 2023 행사에 150여 명의 전 세계 브랜드 리더, 브랜드 리더, 크리에이터, 탤런트, 스포츠 선수, 쉐프, 정치인이 참가해 네트워크 파티를 했다. @미국 텍사스주 오스틴 비마이프렌즈는 올 1월 UTA와 전략적 파트너십 체결과 3월 클리블랜드 애비뉴(Cleveland Avenue)의 해외 투자 유치로, UTA 고객사와 클리블랜드 애비뉴의 현지 네트워크를 적극 활용하고 있다. 이를 계기로 엔터테인먼트·스포츠·라이프스타일 등 다양한 분야에서 글로벌 팬덤 비즈니스에서의 포석을 만들어 미국 내 다양한 업계의 고객을 확보해 글로벌 팬덤 비즈니스를 선도하는 기업 입지를 굳히기에 나선다.  
+  
+**▶관련 기사:**  
+[비마이프렌즈, 미국 투자 유치로 글로벌 팬덤 비즈니스 가능성 입증](https://bemyfriends.com/article/announcements-post-60-kr/?hl=ko)  
+  
+  
+사우스 바이 사우스웨스트는 ‘창의적인 사람들이 목표를 달성할 수 있도록 돕는 데 헌신한다’를 모토로 움직인다. 비마이프렌즈도 팬덤 비즈니스를 하는 브랜드가 팬덤과의 관계를 기반으로, 비즈니스 목표를 달성할 수 있도록 2023년에도 글로벌 행보를 이어갈 예정이다.

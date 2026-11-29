@@ -1,7 +1,7 @@
 ---
 title: "b.stage Supports Former B.A.P Members Bang Yongguk, Jung Daehyun, Yoo Youngjae & Moon Jongup's Global Fandom Business"
-date: 2024-07-10T15:00:00.000Z
-category: "ma"
+date: "2024-07-11T00:00:00.000Z"
+category: "success-stories"
 excerpt: "Bang Yongguk, Jung Daehyun, Yoo Youngjae, and Moon Jongup will be recruiting members for their official membership on b.stage until July 31. Early bird members will receive special benefits, including advance tickets to fan concerts. b.stage will “fully support the comeback activities of Bang Yonggu"
 image: "/uploads/news/11-bang-jung-yoo-moon.jpg"
 featured: false

@@ -1,12 +1,12 @@
 ---
 title: "비스테이지, K-밴드 열풍 잇는 터치드·유다빈밴드 공식 홈페이지 오픈"
-date: 2025-04-13T15:00:00.000Z
-category: "ma"
-excerpt: "엠피엠지뮤직 소속 터치드·유다빈밴드, 비스테이지 통해 공식 홈페이지 오픈  비스테이지, K-밴드 팬덤 본격 진입… 공연 중심 밴드와 디지털 소통 접점 구축"
-image: "/uploads/news/14-mpmgmusic-touched-ydbb.jpg"
+date: "2025-04-14T00:00:00.000Z"
+category: "success-stories"
+excerpt: "엠피엠지뮤직 소속 터치드·유다빈밴드, 비스테이지 통해 공식 홈페이지 오픈 비스테이지, K-밴드 팬덤 본격 진입… 공연 중심 밴드와 디지털 소통 접점 구축"
+image: "/uploads/news/ko/14-mpmgmusic-touched-ydbb.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/mpmgmusic-touched-ydbb-ko/"
-originalId: 756
+originalId: 755
 ---
 
 *   **엠피엠지뮤직 소속 터치드·유다빈밴드, 비스테이지 통해 공식 홈페이지 오픈** 

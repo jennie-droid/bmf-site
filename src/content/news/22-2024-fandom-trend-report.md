@@ -1,47 +1,47 @@
 ---
-title: "b.stage Releases the 2024 Fandom Trends Report, Providing Key Insights For Business Growth In the Age of Fandom Tech"
-date: 2024-02-21T15:00:00.000Z
-category: "ma"
-excerpt: "b.stage has unveiled the “2024 Fandom Trends Report,” featuring data-driven insights on trends in the fandom business space. b.stage’s global reach has extended to fans in 224 countries around the world, including major markets like the US, Korea, Japan, Saudi Arabia, Mexico, and beyond.  Key factor"
-image: "/uploads/news/22-2024-fandom-trend-report.jpg"
+title: "비스테이지, ‘2024 팬덤 트렌드 리포트’ 발표∙∙∙  ‘팬덤테크’시대 비즈니스 성장을 위한 바이블 제시"
+date: "2024-02-22T00:00:00.000Z"
+category: "success-stories"
+excerpt: "비스테이지, ‘2024 팬덤 트렌드 리포트’ 공개… 데이터∙트렌드 등 다양한 팬덤 인사이트 담겨 전 세계 224개국 비스테이지 접속… 미국, 한국, 일본, 사우디, 멕시코 등 글로벌 사용자 확인 성공적인 팬덤 비즈니스 전개 위한 ‘글로벌’, ‘멤버십’, ‘브랜딩’, ‘리워드’, ‘팬참여’ 키워드 제시"
+image: "/uploads/news/ko/22-2024-fandom-trend-report.jpg"
 featured: false
-sourceUrl: "https://bemyfriends.com/article/2024-fandom-trend-report-ko/"
-originalId: 539
+sourceUrl: "https://bemyfriends.com/article/2024-fandom-trend-report-kr/"
+originalId: 540
 ---
 
-*   **b.stage has unveiled the “2024 Fandom Trends Report,” featuring data-driven insights on trends in the fandom business space.**
-*   **b.stage’s global reach has extended to fans in 224 countries around the world, including major markets like the US, Korea, Japan, Saudi Arabia, Mexico, and beyond.** 
-*   **Key factors for successful fandom business development include global reach, membership programs, branding strategies, reward programs, and fan engagement.**
+*   **비스테이지, ‘2024 팬덤 트렌드 리포트’ 공개… 데이터∙트렌드 등 다양한 팬덤 인사이트 담겨** 
+*   **전 세계 224개국 비스테이지 접속… 미국, 한국, 일본, 사우디, 멕시코 등 글로벌 사용자 확인**
+*   **성공적인 팬덤 비즈니스 전개 위한 ‘글로벌’, ‘멤버십’, ‘브랜딩’, ‘리워드’, ‘팬참여’ 키워드 제시**
 
-![](https://bmf-web-cdn.astage.in/20240222/9b7b0f03-fb79-4584-ae45-ce6243180e74)  
-**SEOUL, Korea - February 22, 2024** \- "Happier fans, stronger business. Global fandom grows with b.stage." b.stage, a fandom business total solution, revealed today how digital transformation—merging content IPs with IT technology—is propelling the world into the era of fandom technology, or “fandom tech.” Detailing key market insights in the newly released “2024 Fandom Trends Report,” b.stage emphasizes how this new era of fandom tech is breaking down barriers of space and time to unite global fans and amplify their impact.   
+![](https://bmf-web-cdn.astage.in/20240221/9d6f1f13-e6d6-49b6-8ecf-87992a255ae3)  
+**2024년 2월 22일 (목)** \- “팬덤이 행복해야 비즈니스도 가능하다. 글로벌 팬덤은 비스테이지와 함께 성장한다.” 팬덤 비즈니스 토탈 솔루션 ‘비스테이지(b.stage)’는 ‘2024 팬덤 트렌드 리포트’를 통해 콘텐츠 IP와 IT 접목을 통한 디지털 전환이 시공간의 제약을 뛰어 넘어 글로벌 팬덤을 하나로 연결하고 더 큰 영향력을 발휘하는 ‘팬덤테크(Fandom-tech)’ 시대를 가속화하고 있다고 22일 밝혔다.   
   
-b.stage’s “2024 Fandom Trends Report” includes an introduction to the latest trends in K-POP, entertainment, and esports, alongside significant insights into the fandom business. It also features data offering an in-depth look into the expanding universe of fandom, including comprehensive global country statistics and analysis of cumulative page views.   
+비스테이지는 ‘2024 팬덤 트렌드 리포트’를 통해 K-POP∙엔터테인먼트∙e스포츠 등 다양한 분야의 팬덤 트렌드는 물론 글로벌 방문 국가 통계, 누적 페이지 뷰 등 팬덤 비즈니스에서 눈여겨볼 만한 인사이트를 소개했다.   
   
-According to b.stage, 2023 witnessed an impressive global engagement, with fans from 224 countries accessing fan community platforms created using the solution. Notably, over 155 countries engaged with various fandom-related products, including merchandise and digital services offered by b.stage. An outstanding 98% of fans who joined b.stage remained active, revisiting the platform at least once. The United States, South Korea, Japan, Saudi Arabia, and Mexico topped the list of countries with the highest engagement, showcasing b.stage's extensive global reach. Additionally, fans from Indonesia, the Philippines, France, Brazil, among others, accessed the platform, indicating its widespread use across Asia, North and South America, and Europe. This diverse engagement underscores how fandoms across different sectors, from K-POP to esports, creators, and brands, are coming together on b.stage to strengthen their influence and connections with each other, blurring the traditional boundaries of the fandom marketplace.  
+비스테이지에 따르면, 2023년에만 전 세계 224개국의 팬덤이 비스테이지에 방문한 것으로 나타났으며, 이들 중 비스테이지를 통해 굿즈 등 다양한 팬덤 관련 기획 상품 및 디지털 서비스를 이용한 국가의 분포도 155개국 이상으로 나타났다. 또 비스테이지에 가입한 팬들의 약 98%가 비스테이지에 1회 이상 재방문하며 활발히 활동하는 것으로 나타났다. 비스테이지 접속자 수가 가장 많은 국가는 미국, 한국, 일본, 사우디아라비아, 멕시코 등으로 글로벌 사용성이 집계됐다. 인도네시아, 필리핀, 프랑스, 브라질 등에서도 많은 팬덤이 접속하며 아시아뿐만 아니라 북남미 및 유럽 지역에서의 사용도 확인됐다. 이는 다양한 분야의 팬덤이 비스테이지로 구축된 플랫폼에 모여 활동하며 서로 영향력과 결속을 강화해 K-POP 아티스트부터 e스포츠, 크리에이터, 브랜드 등에 이르기까지 팬덤을 둘러싼 시장의 경계가 허물어지는 것으로 볼 수 있다.   
   
+**◇커뮤니티 통해 ‘소통’하는 글로벌 팬덤, 팬덤끼리 경험 공유도 활발**   
+비스테이지를 이용하는 아티스트와 팬덤의 주 이용 기능은 다양하지만, 결국 가장 중요한 포인트는 ‘소통’인 것으로 나타났다. 아티스트는 스타 스토리(67.4%) 작성, 댓글(18%) 남기기, 리액션(12.1%) 등을 통해 활동 소식 외에도 본인의 일상을 글로벌 팬덤에게 공유하며 개인적 친밀감을 더하고 있었다. 팬덤 역시 약 50%가 커뮤니티를 통해 아티스트와 소통은 물론 다른 팬들과 공연 후기 등을 공유하는 등 팬덤 간 주요 소통의 장으로 활용하고 있었다. 이 밖에도 리액션(41.6%), 댓글(8.5%) 남기기 등 소통 기능을 주로 사용했다.  
   
-**Global fandoms connect through community and share experiences with each other**   
-While artists and fandoms use b.stage for a variety of purposes, the most important use case is communication. Artists not only update their global fandom about their professional activities but also share glimpses of their daily lives, enhancing the connection with a personal touch. This interaction includes writing star stories (67.4%), leaving comments (18%), and reacting to posts (12.1%). Fandom is also a key way for fans to connect with artists, with nearly half of the users (50%) leveraging communities to interact directly with artists and share concert reviews among each other. Other popular forms of interaction include reacting to content (41.6%) and commenting (8.5%).  
+비스테이지를 이용해 글로벌 팬덤과 활발히 소통하고 있는 아티스트는 하이키(H1-KEY), 유키스(UKISS), 멜로망스 등이 꼽힌다. 하이키는 데뷔 2주년을 맞아 팬덤과 비스테이지의 커뮤니티 게시판을 통해 댓글 파티를 진행하는 등 활발히 소통하고 있다. 유키스는 비스테이지로 새로운 팬덤 허브를 구축하고 글로벌 팬덤과 다시 만나 활발히 소통하고 있으며, 팬덤의 사랑에 보답하듯 멤버들이 매일 비스테이지에 방문해 적극 소통중이다. 이외에 멜로망스도 스타 스토리, 커뮤니티 등을 통해 공연 후기를 자유롭게 남기기도 하며 팬덤과 적극 소통하고 있다.   
+![](https://bmf-web-cdn.astage.in/20240221/e530c2d4-436f-491c-bfa5-c849e9b9bb04)  
+**◇K-POP 아티스트, 데뷔 전부터 ‘글로벌’ 팬덤 겨냥한 비스테이지 활용에 적극**   
+비스테이지에 따르면 최근 K-POP 아티스트들은 데뷔 전부터 글로벌 진출을 목표로 비스테이지로 공식 소통 창구를 개설하고, 글로벌 팬덤과의 소통에 적극적이다. 이는 팬들 스스로 K-POP 아티스트의 데뷔 전부터 팬이 되어 좋아하는 아티스트가 전 세계적으로 영향력을 키우는데 기여하고 싶다는 바램과 만나 적극적인 소통을 위한 개별 공간에서 팬덤끼리 관심사를 공유하는 것으로 이어진다. TIOT, 파우(POW), 영파씨(YOUNG POSSE), 원팩트(ONE PACT), NXD, 올아워즈(ALL(H)OURS), 노매드(NOMAD)를 비롯해 솔로 가수 규빈 등 다양한 신인 K-POP 아티스트가 데뷔 전부터 차근차근 글로벌 인지도를 쌓은 주요 전략 중 하나로 비스테이지가 꼽히는 이유기도 하다.   
   
-Artists such as H1-KEY, UKISS, and Melomance are leveraging b.stage to foster meaningful connections with their global fandoms. H1-KEY celebrates their second debut anniversary by actively engaging in comment parties on b.stage's Community boards, creating a direct line of communication with fans. UKISS has established a new fandom hub on b.stage to reconnect with international fans, with the group members making daily visits to the platform to engage and reciprocate their fans' affection. Similarly, Melomance enhances fan interaction by sharing performance reviews and updates through the Star Story and Community features, offering fans insider perspectives and strengthening their bond with the audience.  
+또, 비스테이지가 제공하는 IT 솔루션을 통해 전 세계 어디서나 아티스트와 팬이 ‘실시간 양방향 소통’이 가능하도록 연결된다는 점도 팬덤 성장을 이끌고 있다. 비스테이지가 제공하는 ‘라이브 채팅’은 시간 및 장소에 구애받지 않고 아티스트와 팬들의 온라인 만남을 가능하게 하고,  ‘프라이빗 메시지’ 및 ‘실시간 채팅’ 등 기능은 아티스트와 팬덤이 더욱 긴밀하게 소통할 수 있게 돕는다. 실제 다국적 신인 걸그룹 ‘엑신(X:IN)’은 비스테이지의 실시간 양방향 팬덤 소통 기능 ‘비스테이지 팝(b.stsage POP)’의 ‘1:1 TALK’ 로 러시아·인도 등 글로벌 팬덤과 적극 소통 중이며, 글로벌 팝 스타 ‘제이미 밀러’는 ‘라이브 채팅’을 통해 팬들과 직접 이야기를 나누며 비스테이지로 글로벌 팬덤의 ‘플레이그라운드(Playground)’를 성공적으로 구축했다.   
   
+**◇ ‘리워드’, ‘멤버십’ 등 다양한 방식으로 팬덤 만족도 상승 기대**   
+팬덤을 보유한 아티스트 및 크리에이터, e스포츠, 브랜드 등은 다양한 방식으로 팬덤의 만족도를 높이기 위해 노력하고 있는 것으로 나타났다.   
   
-**K-POP artists are actively using b.stage to target global fans even before debut**   
-According to the report, K-POP artists are strategically using b.stage to connect with global fans even before their official debuts, aiming for an international presence from the outset. This approach is in response to fans' eagerness to support K-POP artists pre-debut and play a role in their global success, facilitating private spaces for interaction. As a result, b.stage has become a go-to platform for emerging K-POP groups like TIOT, POW, YOUNG POSSE, ONE PACT, NXD, ALL(H)OURS, NOMAD, Gyubin, and others, helping them to establish global fandoms ahead of their debuts.  
+가수 ‘청하’와 ‘한승우’, ‘올아워즈’는 비스테이지 서베이 기능을 통해 ‘공식 팬덤명 공모’를 진행해 글로벌 팬덤에게 자신이 좋아하는 아티스트의 팬덤명을 직접 정할 수 있는 색다른 경험을 제공했다. 또한 JTBC 대표 음악프로그램 <팬텀싱어4>, 웨이브 웹 예능 <베일드 뮤지션>, 필리핀 오디션 프로그램 <드림 메이커> 등은 비스테이지에서 결승투표, 응원투표, 인기투표 등을 진행해 팬들이 스타가 탄생하는 과정에 직접 참여하고, 기여하면서 감동과 재미를 경험할 수 있게 했다. ‘서베이’를 통해 아티스트와 팬덤 사이의 중요한 결정에 참여하게 함으로 팬덤의 참여를 더욱 높인 것이다.   
   
-The IT solutions provided by b.stage allow artists and fans to connect for real-time two-way communication anywhere in the world, further encouraging fandom growth. Features like Live Chat and Private Messages on b.stage enable artists and fans to interact closely without the barriers of time and place. For example, the multinational rookie girl group X:IN engages with fans from countries like Russia and India via 1:1 TALK in b.stage POP, a feature designed for real-time fan interactions. Similarly, global pop sensation Jamie Miller has created a global fan “playground” on b.stage, directly connecting with fans through Live Chat, demonstrating the platform's effectiveness in building and nurturing global fan communities.  
+또, 다양한 이벤트에 참여한 팬들에게 특별한 가치를 선사하기 위해 디지털 뱃지, 인증 앰블럼, 디지털 포토카드 등 ‘디지털 리워드’로 역조공하는 것이 트렌드로 자리잡았다. 인기 팟캐스트 콘텐츠 ‘송은이 김숙의 비밀보장’은 ‘은이세끼 팝업’에 방문한 팬들에게 QR코드를 활용해 디지털 리워드를 자동으로 지급했으며, K-POP 아티스트 ‘MCND’는 유럽 투어 ‘오드벤처 투어 2024’ 현장에서 오피셜 플랫폼에 가입한 모든 팬들에게 미공개 네컷포토 디지털 리워드를 증정했다.   
   
+팬덤 로열티를 높이기 위해 ‘멤버십’도 적극 활용하고 있는 것으로 나타났다. 현재 ‘원팩트’, ‘이채연’ 등 K-POP 아티스트부터 ‘T1’, ‘디플러스 기아’, ‘DRX’ 등 e스포츠 구단과 ‘제이미 밀러’ 등 팝 아티스트까지 다양한 분야에서 비스테이지를 통해 성공적으로 글로벌 멤버십을 모집하고 있다. 멤버십에 가입한 팬들에게는 콘서트나 이벤트 우선 참여 권한과 독점 콘텐츠 등의 혜택이 제공된다. 이외에도 팬덤과의 유대감을 제고하고 다채로운 팬덤 경험을 위해 커스터마이징을 통한 ‘브랜딩’ 강화 등 비스테이지만의 차별화된 기능을 활용하는 경우도 많은 것으로 확인됐다.    
   
-**Innovative strategies like rewards and memberships are expected to increase fan satisfaction**  
-Artists, creators, esports organizations, and other brands are trying out innovative ways of increasing fan satisfaction.  
+비스테이지 관계자는 “K-POP, 게임, 엔터테인먼트 등 다양한 콘텐츠 IP가 IT 기술의 발달로 시공간의 제약 없이 전 세계로 확산되면서 글로벌 팬덤의 영향력이 더욱 커지는 ‘팬덤테크’ 시대가 도래했다”며 “팬덤 비즈니스 전문 기업 ‘비마이프렌즈’의 노하우와 인사이트가 담긴 ‘2024 팬덤 트렌드 리포트’를 통해 팬덤테크 시대에 성공적인 팬덤 비즈니스 전략을 수립하길 바란다”고 말했다.   
   
-Chungha, Han Seungwoo, and ALL(H)OURS engaged global fans by hosting an "Official Fandom Name Contest" via b.stage's Survey feature, offering fans a unique opportunity to influence their favorite artist's fandom name. Similarly, programs like JTBC's "Phantom Singer 4," "Veiled Musician" by Wavve, and the Filipino audition show "Dream Maker" used b.stage polls to conduct the final voting, provide support, and gauge popularity, empowering fans to actively partake in the star-making process and enjoy the thrill of participation. "Surveys" further increased fan engagement by allowing fans to participate in important decisions between artists and fans.  
+한편, 비스테이지는 지난 20일 첫 번째 미디어 데이 ‘2024 비스테이지 미디어 데이(b.stage Media Day): 팬덤 비즈니스의 모든 것’을 개최하고, 지난 3년간의 활동과 성과, 글로벌 역량 등을 데이터와 고객 사례를 통해 공개했다.  
   
-An emerging trend is to reward fans for participating in various events with digital rewards such as badges, emblems, and photo cards. The popular podcast VIVO TV, by Song Eun-i and Kim Sook, provided automatic digital rewards to visitors of the "Eun Eun Seki Pop-Up" through QR codes. K-POP artist MCND distributed exclusive digital rewards to fans registering on the official platform during his "Oddventure Tour 2024" in Europe.  
-  
-Membership programs on b.stage are proving to be a powerful tool in building fan loyalty across various genres worldwide. From K-POP artists like ONE PACT, and Lee Chae-yeon, to top esports teams such as T1, Dplus KIA, and DRX, and even pop musicians like Jamie Miller, a wide range of performers are successfully attracting membership sign-ups from all over the world through b.stage. Fans who sign up for membership receive benefits such as priority access to concerts and events and exclusive content. In addition, many of the artists and stars take advantage of b.stage's differentiated features, such as enhancing branding through customization to create a stronger connection with their fans and a more diverse fan experience.   
-  
-"With the rise of IT technology, content IPs from K-POP, gaming, and entertainment have gone global, transcending barriers of time and space,” said a representative from b.stage. “This has ushered in the era of 'fandom tech,’ significantly boosting the influence of global fandoms. Through the '2024 Fandom Trends Report,' filled with expertise and insights from bemyfriends—a company at the forefront of the fandom business—we aim to help you craft a successful strategy in this new era.”  
-  
-In related news, b.stage held its first media day on February 20 under the theme of "2024 b.stage Media Day: All About Fandom Business.” The event showcased b.stage's initiatives, accomplishments, and global reach over the last three years, supported by data and customer testimonials.
+<2024 팬덤 트렌드 리포트> 전문은 링크를 통해 다운받을 수 있다.   
+[https://forms.gle/b3aYmvFPDP6CJM1T7](https://forms.gle/b3aYmvFPDP6CJM1T7)

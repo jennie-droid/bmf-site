@@ -1,8 +1,8 @@
 ---
 title: "bemyfriends Chooses PayPal As Their Global Payment Solution For b.stage"
-date: 2022-01-11T15:00:00.000Z
-category: "product"
-excerpt: "bemyfriends deploys PayPal to create an easy way for fans to make purchases through b.stage.   Launching in 2022, b.stage is an all-in-one software service designed for creators and iconic brands to create their own platform by harnessing the power of the K-Pop fandom mechanism to help users build a"
+date: "2022-01-12T00:00:00.000Z"
+category: "announcements"
+excerpt: "bemyfriends deploys PayPal to create an easy way for fans to make purchases through b.stage. Launching in 2022, b.stage is an all-in-one software service designed for creators and iconic brands to create their own platform by harnessing the power of the K-Pop fandom mechanism to help users build a s"
 image: "/uploads/news/12-announcements-post-8.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-8-en/"

@@ -1,7 +1,7 @@
 ---
 title: "b.stage Launches Actor Yun Si-yun's Official Fan Community  Expanding Fan Experience Connecting Work and Daily Life"
-date: 2025-09-04T15:00:00.000Z
-category: "ma"
+date: "2025-09-05T00:00:00.000Z"
+category: "success-stories"
 excerpt: "Yun Si-yun's activities spanning dramas, films, theater, and variety shows are brought together to enhance global fandom communication Plans to support more intimate interactions with fans through real-time communication and diverse experiences"
 image: "/uploads/news/5-yunsiyun-fan-community-open.jpg"
 featured: false

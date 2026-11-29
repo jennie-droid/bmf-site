@@ -1,24 +1,33 @@
 ---
-title: "DinDin, Ye-eun, MCND - b.stage Owners' News"
-date: 2023-10-24T15:00:00.000Z
-category: "ma"
-excerpt: "Meet our b.stage owners! Let’s DinDin! #DinDin celebrates 10th anniversary by getting closer to fans Cherry Princess, Welcome to b.stage! #Ye-eun Post-world tour, MCND now recruiting global members! "
-image: "/uploads/news/25-bstage-owners-100.jpg"
+title: "딘딘, 예은, MCND - 비스테이지 오너 소식"
+date: "2023-10-25T00:00:00.000Z"
+category: "success-stories"
+excerpt: "전 세계 팬덤 ‘비스테이지’로 모인다! 이거 정말 ‘흥미딘딘’한걸? 데뷔 10주년, 팬들에게 더 가까이! #딘딘 체리공주 비스테이지 온 걸 환영해요! #예은 월드투어로 전 세계 팬들에게 눈도장 꾹…이제 글로벌 멤버십 모집! #MCND"
+image: "/uploads/news/ko/25-bstage-owners-100.jpg"
 featured: false
-sourceUrl: "https://bemyfriends.com/article/bstage-owners-100-ko/"
-originalId: 424
+sourceUrl: "https://bemyfriends.com/article/bstage-owners-100-kr/"
+originalId: 423
 ---
 
-**Let’s DinDin! #DinDin celebrates 10th anniversary by getting closer to fans ([dindin.bstage.in](http://dindin.bstage.in))**  
-DinDin, a singer who has taken the hip-hop and entertainment scene by storm with his unique style, opened an official website powered by b.stage ([dindin.bstage.in](http://dindin.bstage.in)). What made the website launch even more special is that it coincides with the 10th anniversary of his debut. Beyond being just a website, it serves as a dedicated platform for the singer to connect more closely with his loyal fandom, known as “interesting DinDin.”  
-![](https://bmf-web-cdn.astage.in/20231024/7642be88-8ef2-45eb-b389-9fc4774a09e5)Leveraging b.stage, DinDin offers a diverse range of content, shares his official schedule, and fosters a closer connection with his fandom. Through b.stage's Community feature, he has opened community boards such as "TO.Interesting DinDin" and "TO.Lim Chul" (DinDin's real name) to listen to the voices of his fans.   
+**이거 정말 ‘흥미딘딘’한걸? 데뷔 10주년, 팬들에게 더 가까이! #딘딘 ([dindin.bstage.in](http://dindin.bstage.in))**  
+힙합씬을 넘어 독보적인 캐릭터로 예능까지 점령한 가수 ‘딘딘’이 데뷔 10주년을 맞아 ‘흥미딘딘’(딘딘 팬덤명)과 더 친밀하게 소통하기 위해 비스테이지로 딘딘 공식 홈페이지([dindin.bstage.in](http://dindin.bstage.in))를 18일 오픈했다.   
+![](https://bmf-web-cdn.astage.in/20231024/7642be88-8ef2-45eb-b389-9fc4774a09e5)  
+딘딘은 비스테이지를 통해 팬들을 위한 다양한 자체 콘텐츠를 공개하고, 공식 스케줄을 공지하는 등 팬덤과 더욱 가깝게 소통할 예정이다. 특히 딘딘은 비스테이지의 ‘커뮤니티’ 기능을 통해 ‘TO.흥미딘딘’, ‘TO.임철’(딘딘 본명) 등의 게시판을 열고, 팬들의 목소리를 직접 듣는 긴밀한 소통을 하고 있다.   
   
-This November, DinDin will host a concert celebrating his 10th anniversary and birthday, offering official concert merchandise on b.stage. DinDin also plans to introduce membership events for his fans in the future.  
+오는 11월, 딘딘은 데뷔 10주년 콘서트와 생일을 앞두고 비스테이지를 통해 콘서트 공식 굿즈도 판매할 예정이다. 추후, 멤버십 모집 등 다양한 이벤트를 진행해 ‘흥미딘딘’에게 더 즐거운 팬덤 경험을 선사할 계획이다.  
   
-**Cherry Princess, Welcome to b.stage! #Ye-eun ([yeeun.bstage.in](http://yeeun.bstage.in))**Ye-eun, from the popular girl group EL7Z U+P formed through Mnet's "Queendom Puzzle," has launched her personal fan communication space on b.stage to connect with her international fandom. Through b.stage, she will provide fans with exclusive content such as official schedules, announcements, and broadcast participations — which was previously only provided on her agency's official website.  
   
-Having recently captured the hearts of global K-Pop fans with her impeccable performances abroad, Ye-eun's communication will now be accessible in four languages: Korean, English, Chinese, and Japanese, facilitating an easier and more convenient interaction with her global fans.   
-![](https://bmf-web-cdn.astage.in/20231024/91adb541-243f-40ab-8d84-9279195e670a)Coinciding with her website launch, Ye-eun released a heartfelt video to express her gratitude to her global followers. Fans from all corners of the world responded to the video, sending messages of support and welcome in the comments. Currently, Ye-eun's official website is bustling with fans actively engaging on community boards such as “#Yeeun\_Hey” and “TO. JJang-yen Sarang Dan.”   **Post-world tour, MCND now recruiting global members! #MCND** **([mcnd.bstage.in](http://mcnd.bstage.in))**Fresh off their inaugural world tour, MCND is calling fans to join their official global fan club, GEM, facilitated by b.stage’s Membership feature.  The membership recruitment, which began on 16 October, is open to people who sign up for MCND's official platform ([mcnd.bstage.in](http://mcnd.bstage.in)), and welcomes both domestic and international fans!  
-![](https://bmf-web-cdn.astage.in/20231024/004b56ec-9d86-49de-8259-eb0d0c2603df)Along with the membership card, new members will receive a Welcome KIT featuring a personalized message card, a collection of photo cards, a foldable poster, and more. Additional perks include early bird tickets for local shows, unique content, and priority access to both online and offline events and public broadcasts.  
+**체리공주 비스테이지 온 걸 환영해요! #예은 ([yeeun.bstage.in](http://yeeun.bstage.in))**  
+Mnet ‘퀸덤퍼즐’을 통해 탄생한 걸그룹 ‘EL7Z U+P’의 멤버 ‘예은’이 글로벌 팬덤과 소통하기 위해 비스테이지로 첫 단독 소통 공간([yeeun.bstage.in](http://yeeun.bstage.in))을 오픈했다. 예은은 기존 소속사 공식 홈페이지에서 안내됐던 공식 스케쥴과 공지, 방송 참여 등의 콘텐츠를 비스테이지를 통해 팬들에게 공지할 예정이다.  
+![](https://bmf-web-cdn.astage.in/20231024/91adb541-243f-40ab-8d84-9279195e670a)  
+최근 해외에서도 완벽한 퍼포먼스를 선보이며 글로벌 K-POP 팬덤의 마음을 사로잡은 예은의 비스테이지는 한국어, 영어, 중국어, 일본어까지 4개의 다국어로 운영되며 글로벌 팬들과도 더 쉽고 편리하게 만날 계획이다.   
   
-Starting with this membership recruitment, MCND plans to continue strengthening communication with super fans around the world through b.stage. As a highlight, attendees of the “2023 MOKKOJI KOREA In Mexico” on October 27-28 can look forward to getting photo card giveaways and digital rewards at the MCND exhibition booth.
+예은은 비스테이지 오픈과 동시에 글로벌 팬들에게 직접 인사 영상을 업로드하며, 특별한 팬 사랑을 드러냈다. 이를 본 전 세계 팬들은 댓글로 응원과 환영의 메시지를 보내며 활발한 소통을 시작했다. 현재 예은의 비스테이지에서는 커뮤니티 게시판 ‘#예은아\_이거봐’, ‘TO. 짱옌사랑단’ 등에서 활발한 팬 참여를 바탕으로 활발히 소통하는 모습이 돋보인다.    
+  
+  
+**월드투어로 전 세계 팬들에게 눈도장 꾹…이제 글로벌 멤버십 모집! #MCND ([mcnd.bstage.in](http://mcnd.bstage.in))**  
+최근 첫 월드투어를 성공적으로 마친 그룹 ‘MCND’가 비스테이지 멤버십 기능을 활용해 공식 글로벌 팬클럽 ‘GEM’(젬)’ 모집을 시작했다. 16일 오후부터 시작된 멤버십 모집은 MCND의 오피셜 플랫폼([mcnd.bstage.in](http://mcnd.bstage.in)) 가입자에 한해 상시 진행되며, 국내는 물론 해외에서도 멤버십 가입을 신청할 수 있다.   
+  
+멤버십에 가입한 팬은 멤버십 카드와 함께 친필 WELCOME 메시지 카드, 포토카드 세트, 접이식 포스터 등으로 구성된 Welcome KIT를 수령할 수 있고, 이외에도 국내 공연 선예매, 멤버십 독점 콘텐츠, 공개방송 및 온·오프라인 이벤트 응모 우선 참여 기회 등 다양한 혜택이 제공되고 있다.  
+![](https://bmf-web-cdn.astage.in/20231024/004b56ec-9d86-49de-8259-eb0d0c2603df)  
+MCND는 이번 멤버십 모집을 시작으로 비스테이지를 통해 전 세계의 ‘찐팬’들과의 소통을 지속적으로 강화해 나갈 계획이다. 특히, 10월 27-28일 개최되는 ‘2023 MOKKOJI KOREA In Mexico’ 현장에서 전시 부스 방문한 가입자들에게는 포토카드와 리워드를 제공하는 이벤트도 진행된다.

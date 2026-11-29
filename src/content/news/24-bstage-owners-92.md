@@ -1,28 +1,28 @@
 ---
-title: "AB6IX Provides Integrated Fandom Experience with Data on b.stage"
-date: 2023-08-23T15:00:00.000Z
-category: "ma"
-excerpt: "AB6IX intends to communicate with global fans in their own exclusive space on b.stage rather than using a number of other platforms, with further plans to merge their official website and fan café for seamless engagement. bemyfriends will provide the full range of support, including comprehensive se"
-image: "/uploads/news/24-bstage-owners-92.jpg"
+title: "AB6IX, 비스테이지에서 데이터 기반 통합 팬덤 서비스 제공한다"
+date: "2023-08-24T00:00:00.000Z"
+category: "success-stories"
+excerpt: "AB6IX, 타 플랫폼 입점 보다 ‘우리만의 공간’ 비스테이지에서 글로벌 팬덤과 소통… 공식 홈페이지 및 팬카페 비스테이지로 통합 예정 이기영 비마이프렌즈 공동대표 “비스테이지로 팬덤 비즈니스에 필요한 기능 한 번에 제공… AB6IX 팬덤 소통 강화할 수 있는 서비스와 컨설팅 등 전폭 지원 예정”"
+image: "/uploads/news/ko/24-bstage-owners-92.jpg"
 featured: false
-sourceUrl: "https://bemyfriends.com/article/bstage-owners-92-ko/"
-originalId: 352
+sourceUrl: "https://bemyfriends.com/article/bstage-owners-92-kr/"
+originalId: 351
 ---
 
-*   **AB6IX intends to communicate with global fans in their own exclusive space on b.stage rather than using a number of other platforms, with further plans to merge their official website and fan café for seamless engagement.**
-*   **bemyfriends will provide the full range of support, including comprehensive services and consultation, to strengthen AB6IX's fandom engagement.**
+*   **AB6IX, 타 플랫폼 입점 보다 ‘우리만의 공간’ 비스테이지에서 글로벌 팬덤과 소통… 공식 홈페이지 및 팬카페 비스테이지로 통합 예정**
+*   **이기영 비마이프렌즈 공동대표 “비스테이지로 팬덤 비즈니스에 필요한 기능 한 번에 제공… AB6IX 팬덤 소통 강화할 수 있는 서비스와 컨설팅 등 전폭 지원 예정”**
 
-![](https://bmf-web-cdn.astage.in/20230823/145e8857-97b5-453d-81b3-684f93b62001)  
-**Seoul, Korea - Thursday 24 August 2023** - AB6IX, a K-Pop boy group affiliated with BrandNew Music, has built a new fandom communication platform with b.stage to provide global fans with integrated fandom services.  
+![](https://bmf-web-cdn.astage.in/20230823/39322a7d-d2c8-4d89-9233-9adb58c883d5)  
+**2023년 8월 24일 (목)** \- 브랜뉴뮤직 소속 K-POP 보이그룹 ‘AB6IX(에이비식스)’가 글로벌 팬덤 대상 통합 팬덤 서비스를 제공하고자 ‘비스테이지(b.stage)’로 새로운 팬덤 소통 공간을 구축했다.   
   
-Developed by bemyfriends, b.stage is an all-in-one fandom business solution that combines essential features like content, eCommerce, community, and membership management in one place. Additionally, it offers live streaming, surveys, and interactive communication (via b.stage POP). All data generated on b.stage is directly owned and managed by the user, empowering efficient data-driven decisions.  
-   
-Maximizing its unique advantages, AB6IX has launched an all-in-one service by launching a b.stage tailored exclusively for its fandom, referred to as "ABNEW." The AB6IX b.stage ([ab6ix-official.com](http://ab6ix-official.com)) consolidates various fandom interactions into one central hub, providing a simple way for global fans to unite. Beyond news and diverse content, their b.stage will also feature official merchandise products for the World Tour via the SHOP. Plus, a head-start recruitment for the official ABNEW fan club membership launches tomorrow (August 25) at 12 p.m., further expanding their fan-centric offerings.  
-   
+비스테이지는 ‘비마이프렌즈(bemyfriends)’에서 자체 개발·제공하는 올인원 팬덤 솔루션이다. 콘텐츠·커머스·커뮤니티·멤버십 운영을 비롯해 서베이·라이브 스트리밍·양방향 소통(비스테이지 팝) 등 팬덤 비즈니스에 필요한 다양한 기능을 한 번에 제공하는 것이 비스테이지의 강점이다. 더불어, 비스테이지에서 발생하는 모든 데이터를 고객사가 직접 소유하고 관리할 수 있어 효율적인 데이터 기반 비즈니스 의사결정을 돕는다.  
+  
+이러한 장점을 십분 활용해, AB6IX는 이러한 장점을 십분 활용해, 비스테이지로 팬덤 ‘ABNEW(에비뉴)’만을 위한 통합 서비스를 제공한다. AB6IX 비스테이지([ab6ix-official.com](http://ab6ix-official.com))에서는 기존에 운영하던 다양한 팬덤 소통 채널들을 메인 홈에 연결해, 전 세계 팬덤이 비스테이지 한 곳에 쉽고 편리하게 모일 수 있도록 했다. 비스테이지에는 공지 소식과 다양한 콘텐츠 뿐만 아니라 ‘숍(SHOP)’을 통해 월드투어 전용 MD 상품도 판매중이다. 한편, 내일(25일) 오후 12시 부터 ‘ABNEW(에비뉴)’ 공식 팬클럽 멤버십 얼리버드 모집을 시작하고 팬덤을 위한 통합 서비스를 한 층 강화해 나간다.   
+  
 ![](https://bmf-web-cdn.astage.in/20230823/2e714757-48d4-42c9-b534-683a3673a279)  
   
-"Effectively harnessing fan data is key to deepening our understanding of the global fandom that passionately supports AB6IX, and helps us to reward their love more actively," states Kim Se-hwan (Rhymer), CEO of BrandNew Music. "As we expand our global outreach, including overseas tours, we remain committed to attentively listening to our global fans and enhancing the benefits that strengthen our fandom."  
-   
-"Many clients struggle with juggling multiple platforms for fan interaction, and b.stage provides a streamlined service that unites all the essential fandom business tools in one place," states Brice Lee, co-CEO of bemyfriends. "We're fully committed to supporting AB6IX, broadening their global fan reach via b.stage, and fostering deeper connections with their loyal audience."  
-   
-Recently, b.stage has been upgraded with the introduction of b.stage POP, a real-time communication feature, and has made notable enhancements to its custom branding features. As a leader and expert in the global fandom business, bemyfriends constantly adapts with changing client demands, offering comprehensive solutions for optimal fan engagement. Highlighting its innovation, the company has introduced FLNK, a livestreaming service curated for the entertainment industry, while deepening its eCommerce and IP business consulting expertise.
+김세환(라이머) 브랜뉴뮤직 대표이사는 “AB6IX에 꾸준한 사랑을 보내주시는 글로벌 팬덤을 더 깊게 이해하고 팬들의 사랑에 더욱 적극적으로 보답하기 위해 팬덤 데이터 확보 및 활용은 필수적이다”라고 말하며, “앞으로 해외 투어 등 글로벌 활동을 이어가는 동시에 비스테이지로 글로벌 팬덤의 목소리를 적극적으로 듣고, 더 많은 혜택을 제공해 팬덤을 강화하겠다”고 밝혔다.   
+  
+이기영 비마이프렌즈 공동대표는 “많은 엔터테인먼트사와 아티스트가 팬덤 소통을 위해 여러 플랫폼을 운영하는 수고를 겪고 있다. 비스테이지를 통해서는 팬덤 비즈니스에 필요한 다양한 기능을 팬들에게 한 번에 제공할 수 있게 되는 편리함이 있다” 며 “AB6IX가 비스테이지를 통해 더 많은 글로벌 팬덤과 만나고 기존 팬들과도 더 깊은 소통을 강화할 수 있도록 서비스와 컨설팅 등의 지원을 아끼지 않겠다” 고 말했다.   
+  
+최근 비마이프렌즈는 비스테이지에 실시간 양방향 소통 기능 ‘비스테이지 팝(b.stage POP)’을 추가하고 ‘브랜드 커스텀’ 기능도 대폭 업그레이드해 다양한 고객사의 니즈를 반영한 솔루션을 지속 업데이트 하고있다. 또한, 비마이프렌즈는 글로벌 팬덤 비즈니스 전문 기업으로서 고객사의 성공적인 팬덤 비즈니스를 위해 필요한 토탈 솔루션 및 서비스를 제공한다. 특히 엔터테인먼트 고객사를 위한 라이브 스트리밍 기반 서비스 ‘플링크(FLNK)’를 출시 및 운영하고 이커머스 및 IP 비즈니스 컨설팅도 지속적으로 강화하고 있다.

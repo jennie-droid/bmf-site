@@ -1,7 +1,7 @@
 ---
 title: "Rising Neo Queens of I-Pop Expression: W.i.S.H. Launches Official Fan Platform with b.stage to Shape the Future of Indian Pop"
-date: 2025-06-09T15:00:00.000Z
-category: "product"
+date: "2025-06-10T00:00:00.000Z"
+category: "announcements"
 excerpt: "W.i.S.H. launches their official fan platform through b.stage, creating a new and interactive space for fans W.i.S.H. is leading the way in shaping the future of Indian Pop with boldness, authenticity, and innovation, making this their era. Driving global IP expansion through unique technology and b"
 image: "/uploads/news/10-wish-launches-official-fan-platform.jpg"
 featured: false

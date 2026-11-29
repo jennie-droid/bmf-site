@@ -1,7 +1,7 @@
 ---
 title: "bemyfriends Expands Support for Global Businesses With New b.stage Functions That Strengthen the Power of Fandom"
-date: 2022-11-22T15:00:00.000Z
-category: "product"
+date: "2022-11-23T00:00:00.000Z"
+category: "announcements"
 excerpt: "SaaS solution’s expanded language support empowers more fans to interact with platforms and create their own Dashboard’s ability to identify users’ nationalities opens up a new world of opportunities for global fandom businesses"
 image: "/uploads/news/23-announcements-post-29.jpg"
 featured: false

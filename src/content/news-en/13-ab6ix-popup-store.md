@@ -1,7 +1,7 @@
 ---
 title: "b.stage Strengthens IP Business for K-POP With Launch of AB6IX Pop-up Store in Japan"
-date: 2024-02-12T15:00:00.000Z
-category: "ma"
+date: "2024-02-13T00:00:00.000Z"
+category: "success-stories"
 excerpt: "b.stage will oversee the entire management of the AB6IX pop-up store, including planning, operation, merchandise development, and sales. The pop-up store is set to open at Marui Department Store in Tokyo, Japan on February 17. b.stage’s IP business team, composed of experts in IP and fandom business"
 image: "/uploads/news/13-ab6ix-popup-store.jpg"
 featured: false
