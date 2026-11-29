@@ -187,7 +187,7 @@ header{
 .drop a:hover{opacity:1;background:var(--surf-highest)}
 .drop .group-label{
   font-family:var(--font-display);
-  font-size:10px;font-weight:600;letter-spacing:.22em;
+  font-size:12px;font-weight:600;letter-spacing:.18em;
   color:var(--muted);padding:10px 14px 6px;margin-top:8px;
   text-transform:uppercase;
 }
@@ -304,7 +304,7 @@ header{
 .photo-card .content{position:relative;z-index:2}
 .photo-card .tag{
   font-family:var(--font-display);
-  font-size:10px;color:#fff;letter-spacing:.22em;font-weight:600;
+  font-size:12px;color:#fff;letter-spacing:.18em;font-weight:600;
   text-transform:uppercase;opacity:.85;margin-bottom:12px;
   display:inline-block;padding:5px 11px;
   background:rgba(255,255,255,.1);backdrop-filter:blur(8px);
@@ -576,7 +576,7 @@ footer{
   backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);
   opacity:0;visibility:hidden;pointer-events:none;
   transition:opacity .35s ease,visibility .35s ease;
-  z-index:1001;overflow-y:auto;
+  z-index:99;overflow-y:auto;   /* 헤더(100) 아래: 열려 있어도 로고와 닫기 버튼이 보인다 */
   padding:90px 28px 60px;
 }
 .mobile-panel.open{opacity:1;visibility:visible;pointer-events:auto}
@@ -584,7 +584,7 @@ footer{
 .mp-group{margin-bottom:36px}
 .mp-label{
   font-family:var(--font-display);
-  font-size:11px;letter-spacing:.24em;text-transform:uppercase;
+  font-size:12px;letter-spacing:.2em;text-transform:uppercase;
   color:var(--muted);font-weight:600;
   padding-bottom:14px;margin-bottom:16px;
   border-bottom:1px solid rgba(0,0,0,.08);
@@ -596,6 +596,15 @@ footer{
   padding:12px 0;transition:opacity .2s;
 }
 .mobile-panel a:hover,.mobile-panel a:active{opacity:.6}
+/* 모바일 메뉴 안 언어 전환 (640px 이하에서는 헤더의 언어 전환이 숨는다) */
+.mp-lang{display:flex;gap:8px;padding-top:24px;border-top:1px solid var(--line)}
+.mobile-panel .mp-lang a{
+  font-size:14px;font-weight:600;letter-spacing:.12em;
+  min-width:48px;min-height:44px;padding:0 12px;
+  display:flex;align-items:center;justify-content:center;
+  background:var(--surf-low);color:var(--muted);
+}
+.mobile-panel .mp-lang a.active{background:var(--primary);color:var(--on-primary)}
 
 @media(max-width:1024px){
   .two-col,.two-col.wide-left,.two-col.wide-right{grid-template-columns:1fr;gap:40px}
@@ -650,6 +659,8 @@ footer{
   .rv,.rv-in{transition:none !important;opacity:1 !important;transform:none !important}
   .hero-image{transform:none !important}
   .hero-headline{transform:none !important}
+  .logo-slider{animation:none}
+  html{scroll-behavior:auto}
 }
 
 /* ============================================================
@@ -754,3 +765,31 @@ body{top:0 !important}
 }
 .lang-reset:hover{border-color:#111;color:#111}
 .lang a.active{background:var(--primary);color:var(--on-primary);opacity:1}
+
+
+/* ============================================================
+   2026-11 전체 화면 정리 — 모바일 여백·누르는 영역·동작 줄이기
+   (각 화면의 scoped 스타일보다 우선해야 해서 !important 사용)
+   ============================================================ */
+.breadcrumb a{display:inline-flex;align-items:center;min-height:44px;margin:-11px 0}
+.cta-arrow{min-height:44px}
+@media(max-width:640px){
+  .page-hero{min-height:0 !important;padding:128px 0 48px !important}
+  .page-hero h1{font-size:clamp(40px,12vw,56px) !important}
+  .page-hero .sub,.sub{font-size:17px !important;margin-top:20px !important}
+  .page-hero .breadcrumb,.breadcrumb{font-size:12px !important;letter-spacing:.16em !important;margin-bottom:16px !important}
+  .sec{padding:72px 0 !important}
+  .sec + .sec{padding-top:0 !important}
+  .section-head{margin-bottom:48px}
+  .section-head p{font-size:17px}
+  .btn-primary,.btn-outline{padding:16px 24px;font-size:15px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{
+    animation-duration:.01ms !important;animation-iteration-count:1 !important;
+    transition-duration:.01ms !important;scroll-behavior:auto !important;
+  }
+}
+/* 어두운 사진 히어로 위 글자: 화면별 스타일이 회색(--secondary)으로 덮어써 잘 안 보이던 것을 흰색으로 맞춘다 */
+.page-hero .breadcrumb{color:rgba(255,255,255,.85) !important}
+.page-hero .sub{color:rgba(255,255,255,.88) !important}

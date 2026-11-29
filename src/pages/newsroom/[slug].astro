@@ -66,7 +66,7 @@ const articleLd = {
   .article-hero .container{position:relative;z-index:2}
   .article-cover{
     max-width:1100px;margin:0 auto 40px;padding:0 40px;
-    background:#0a0a0a;
+    background:var(--primary);
   }
   .article-cover img{
     display:block;width:100%;
@@ -74,6 +74,7 @@ const articleLd = {
     object-fit:contain;object-position:center;
   }
   .container{max-width:960px;margin:0 auto;padding:0 40px}
+  @media(max-width:640px){.container{padding:0 24px}}
   .breadcrumb{font-family:var(--font-display);font-size:14px;letter-spacing:.22em;text-transform:uppercase;color:var(--secondary);margin-bottom:24px;display:flex;gap:12px;opacity:.85}
   .breadcrumb a{color:inherit;text-decoration:none;opacity:.6}
   .article-cat{font-family:var(--font-display);font-size:14px;letter-spacing:.28em;font-weight:600;text-transform:uppercase;color:var(--accent);margin-bottom:18px}

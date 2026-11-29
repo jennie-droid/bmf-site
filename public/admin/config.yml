@@ -662,6 +662,10 @@ collections:
         - name: image
           label: 배경 이미지
           widget: image
+      - name: moreLabel
+        label: 더 보기 버튼 문구
+        widget: string
+        required: false
       - name: filterLabels
         label: 카테고리 필터 라벨
         widget: object
@@ -1321,6 +1325,10 @@ collections:
         - name: image
           label: 배경 이미지
           widget: image
+      - name: moreLabel
+        label: 더 보기 버튼 문구
+        widget: string
+        required: false
       - name: filterLabels
         label: 카테고리 필터 라벨
         widget: object

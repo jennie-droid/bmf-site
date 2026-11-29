@@ -16,4 +16,5 @@ sections:
     global: "Global"
     investment: "Investment"
     press: "Press"
+  moreLabel: "Load more"
 ---

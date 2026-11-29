@@ -147,6 +147,7 @@ const total = partners.length;
   .sec{padding:120px 0}
   .sec.low{background:var(--surf-low)}
   .container{max-width:1440px;margin:0 auto;padding:0 40px}
+  @media(max-width:640px){.container{padding:0 24px}}
   .sec-head{margin-bottom:56px}
   .sec-head .kicker{margin-bottom:16px}
   .sec-head h2{font-family:var(--font-display);font-size:clamp(40px,5vw,72px);font-weight:700;letter-spacing:-.04em;line-height:.95;margin:0}
@@ -160,7 +161,7 @@ const total = partners.length;
   .spot-img::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.1) 0%,rgba(0,0,0,.85) 100%)}
   .spot-overlay{position:absolute;left:0;right:0;bottom:0;padding:32px;z-index:2}
   .spotlight-tag{font-family:var(--font-display);font-size:13px;letter-spacing:.2em;color:var(--accent);text-transform:uppercase;font-weight:700;margin-bottom:12px}
-  .spotlight-card h3{font-family:var(--font-display);font-size:clamp(24px,2.4vw,32px);font-weight:700;letter-spacing:-.025em;margin:0 0 8px;color:#fff}
+  .spotlight-card h3{font-family:var(--font-display);font-size:clamp(24px,2.4vw,32px);font-weight:700;letter-spacing:-.025em;margin:0 0 8px;color:var(--on-primary)}
   .spotlight-card p{font-size:16px;color:rgba(255,255,255,.85);line-height:1.5;margin:0}
 
   /* Filter UI */
@@ -186,7 +187,7 @@ const total = partners.length;
   .p-card:hover{transform:translateY(-3px);background:var(--surf-highest)}
   .p-img-wrap{
     position:relative;width:100%;aspect-ratio:1/1;overflow:hidden;
-    background:#0a0a0a;display:flex;align-items:center;justify-content:center;
+    background:var(--primary);display:flex;align-items:center;justify-content:center;
   }
   .p-img-wrap img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
   .p-card:hover .p-img-wrap img{transform:scale(1.06)}

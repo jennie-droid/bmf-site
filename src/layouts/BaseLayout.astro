@@ -166,6 +166,12 @@ const partnersLabel = navLabels.partners ?? 'Partners';
       {nav.map((item) => <a href={item.href}>{item.label}</a>)}
       <a href={`${P}contact`}>{contactLabel}</a>
     </div>
+    <div class="mp-lang" aria-label="Language">
+      <a href="/" class={lang === 'ko' ? 'active' : ''}>KO</a>
+      <a href="/en/" class={lang === 'en' ? 'active' : ''}>EN</a>
+      <a href="#" data-translate="ja" title="日本語 (자동 번역)">JA</a>
+      <a href="#" data-translate="zh-CN" title="中文 (자동 번역)">ZH</a>
+    </div>
   </div>
 </div>
 

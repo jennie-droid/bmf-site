@@ -206,31 +206,30 @@ const catLabel: Record<string, string> = {
 </BaseLayout>
 
 <style>
-  .container{max-width:1320px;margin:0 auto;padding:0 40px}
 
   /* ---- HERO — editorial type-first ---- */
   .edhero{padding:170px 0 0;background:var(--surf-base)}
   .edhero-top{
     display:flex;justify-content:space-between;align-items:baseline;gap:24px;
     padding-bottom:22px;margin-bottom:56px;
-    border-bottom:1px solid #111;
-    font-size:17px;font-weight:600;color:#111;letter-spacing:0;
+    border-bottom:1px solid var(--primary);
+    font-size:17px;font-weight:600;color:var(--primary);letter-spacing:0;
     flex-wrap:wrap;
   }
   .edhero-loc{color:var(--muted);font-weight:500}
   .edhero-h{
     font-family:var(--font-display);
-    font-size:clamp(72px,13.5vw,208px);
+    font-size:clamp(46px,13.5vw,208px);
     font-weight:800;line-height:.9;letter-spacing:-.045em;
-    text-transform:uppercase;color:#111;margin:0 0 72px;
+    text-transform:uppercase;color:var(--primary);margin:0 0 72px;
   }
   .edhero-h .mask{display:block;overflow:hidden;padding-bottom:.04em;margin-bottom:-.04em}
   .edhero-h .line{
-    display:block;transform:translateY(105%);
-    animation:edUp .9s cubic-bezier(.2,.7,.2,1) forwards;
+    display:block;
+    animation:edUp .9s cubic-bezier(.2,.7,.2,1) backwards;
     animation-delay:var(--d,0s);
   }
-  @keyframes edUp{to{transform:translateY(0)}}
+  @keyframes edUp{from{transform:translateY(105%)}}
   .edhero-media{
     position:relative;width:100%;aspect-ratio:21/9;min-height:380px;
     background:var(--surf-high) center/cover no-repeat;
@@ -248,17 +247,17 @@ const catLabel: Record<string, string> = {
   .ed-sec + .ed-sec:not(.ed-finale){padding-top:0}
   .ed-head{
     display:grid;grid-template-columns:120px 1fr;gap:24px;align-items:start;
-    border-top:1px solid #111;
+    border-top:1px solid var(--primary);
     padding-top:28px;margin-bottom:96px;
   }
-  .ed-idx{font-family:var(--font-display);font-size:18px;font-weight:600;color:#111;letter-spacing:.02em}
+  .ed-idx{font-family:var(--font-display);font-size:18px;font-weight:600;color:var(--primary);letter-spacing:.02em}
   .ed-head .kicker{margin-bottom:18px}
   .ed-h2{
     word-break:keep-all;
     font-family:var(--font-display);
     font-size:clamp(40px,5.2vw,84px);
     font-weight:800;line-height:1.02;letter-spacing:-.04em;
-    color:#111;max-width:20ch;text-wrap:balance;margin:0;
+    color:var(--primary);max-width:20ch;text-wrap:balance;margin:0;
   }
   .ipwall{padding-top:150px}
   .ipwall .ed-head{margin-bottom:110px}
@@ -273,7 +272,7 @@ const catLabel: Record<string, string> = {
   .ip-tile img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
   .ip-tile:hover img{transform:scale(1.05)}
   .ip-tile::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(0,0,0,.72) 100%)}
-  .ip-name{position:absolute;left:18px;bottom:16px;z-index:2;font-size:17px;font-weight:600;color:#fff;letter-spacing:-.01em}
+  .ip-name{position:absolute;left:18px;bottom:16px;z-index:2;font-size:17px;font-weight:600;color:var(--on-primary);letter-spacing:-.01em}
   .ipwall-cta{margin-top:110px;text-align:center}
 
   /* ---- Numbers — editorial columns ---- */
@@ -282,7 +281,7 @@ const catLabel: Record<string, string> = {
   .ed-num b{
     display:block;font-family:var(--font-display);
     font-size:clamp(48px,5.4vw,92px);font-weight:800;letter-spacing:-.04em;
-    line-height:1;color:#111;font-variant-numeric:tabular-nums;margin-bottom:14px;white-space:nowrap;
+    line-height:1;color:var(--primary);font-variant-numeric:tabular-nums;margin-bottom:14px;white-space:nowrap;
   }
   .ed-num span{font-size:17px;color:var(--muted);font-weight:500}
 
@@ -292,7 +291,7 @@ const catLabel: Record<string, string> = {
     display:grid;grid-template-columns:90px 1.1fr 1fr auto 48px;
     align-items:center;gap:24px;
     padding:34px 0;border-bottom:1px solid rgba(0,0,0,.18);
-    color:#111;transition:padding .3s ease;
+    color:var(--primary);transition:padding .3s ease;
   }
   .brand-row:first-child{border-top:1px solid rgba(0,0,0,.18)}
   .brand-row:hover{padding-left:16px}
@@ -302,9 +301,9 @@ const catLabel: Record<string, string> = {
     font-size:clamp(30px,3.6vw,56px);font-weight:800;letter-spacing:-.035em;line-height:1;margin:0;
   }
   .br-tag{font-size:17px;color:var(--muted);font-weight:500}
-  .br-stat{font-size:16px;font-weight:700;color:#111;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .br-stat{font-size:16px;font-weight:700;color:var(--primary);font-variant-numeric:tabular-nums;white-space:nowrap}
   .br-arrow{font-size:26px;font-weight:300;color:var(--dim);justify-self:end;transition:transform .3s ease,color .3s ease}
-  .brand-row:hover .br-arrow{transform:translateX(8px);color:#111}
+  .brand-row:hover .br-arrow{transform:translateX(8px);color:var(--primary)}
 
   /* ---- Cases ---- */
   .cases-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
@@ -315,7 +314,7 @@ const catLabel: Record<string, string> = {
   .case-card:hover .case-img{transform:scale(1.02)}
   .case-img::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 30%,rgba(0,0,0,.78) 100%)}
   .case-overlay{position:relative;z-index:2;padding:36px}
-  .case-name{font-family:var(--font-display);font-size:clamp(32px,3.4vw,56px);font-weight:800;letter-spacing:-.035em;line-height:1;margin:0 0 10px;color:#fff}
+  .case-name{font-family:var(--font-display);font-size:clamp(32px,3.4vw,56px);font-weight:800;letter-spacing:-.035em;line-height:1;margin:0 0 10px;color:var(--on-primary)}
   .case-tagline{font-size:18px;line-height:1.55;margin:0;color:rgba(255,255,255,.85)}
 
   /* ---- News index list ---- */
@@ -324,34 +323,34 @@ const catLabel: Record<string, string> = {
     display:grid;grid-template-columns:130px 130px 1fr 48px;
     align-items:baseline;gap:24px;
     padding:28px 0;border-bottom:1px solid rgba(0,0,0,.18);
-    color:#111;transition:padding .3s ease;
+    color:var(--primary);transition:padding .3s ease;
   }
   .news-row:first-child{border-top:1px solid rgba(0,0,0,.18)}
   .news-row:hover{padding-left:16px}
   .nr-date{font-size:15px;color:var(--muted);font-variant-numeric:tabular-nums}
-  .nr-cat{font-size:14px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#111}
+  .nr-cat{font-size:14px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--primary)}
   .nr-title{
     font-family:var(--font-display);
     font-size:clamp(19px,1.8vw,26px);font-weight:700;letter-spacing:-.02em;line-height:1.35;margin:0;
     display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden;
   }
   .nr-arrow{font-size:22px;font-weight:300;color:var(--dim);justify-self:end;transition:transform .3s ease,color .3s ease}
-  .news-row:hover .nr-arrow{transform:translateX(8px);color:#111}
+  .news-row:hover .nr-arrow{transform:translateX(8px);color:var(--primary)}
   .news-more{margin-top:72px;text-align:center}
 
   /* ---- Finale ---- */
-  .ed-finale{border-top:1px solid #111;padding-top:120px}
+  .ed-finale{border-top:1px solid var(--primary);padding-top:120px}
   .inv-strip{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-bottom:130px}
   .inv-logo-chip{background:var(--surf-high);width:172px;aspect-ratio:16/9;display:flex;align-items:center;justify-content:center;padding:20px 24px;transition:background .24s ease}
   .inv-logo-chip:hover{background:var(--surf-highest)}
   .inv-logo-chip img{max-width:72%;max-height:64%;object-fit:contain;filter:grayscale(1);opacity:.6;transition:opacity .24s ease,filter .24s ease}
   .inv-logo-chip:hover img{opacity:1;filter:none}
-  .inv-chip-text{font-size:17px;font-weight:600;letter-spacing:-.01em;color:#111}
+  .inv-chip-text{font-size:17px;font-weight:600;letter-spacing:-.01em;color:var(--primary)}
   .ed-cta{text-align:center}
   .ed-cta h2{
     font-family:var(--font-display);
     font-size:clamp(52px,8vw,132px);font-weight:800;line-height:.95;letter-spacing:-.045em;
-    text-transform:uppercase;color:#111;margin:0 0 64px;text-wrap:balance;
+    text-transform:uppercase;color:var(--primary);margin:0 0 64px;text-wrap:balance;
   }
   .ed-cta-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
 
@@ -368,8 +367,28 @@ const catLabel: Record<string, string> = {
     .edhero{padding-top:140px}
   }
   @media(max-width:640px){
-    .ed-numbers{grid-template-columns:1fr}
+    .ed-numbers{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:36px}
+    .ed-num{padding:4px 12px 8px 16px}
+    .ed-num b{font-size:clamp(30px,9.4vw,48px)}
+    .ed-num span{font-size:15px}
     .ip-tile{width:150px}
-    .edhero-media{aspect-ratio:16/10;min-height:260px}
+    .edhero{padding-top:112px}
+    .edhero-top{font-size:15px;padding-bottom:16px;margin-bottom:32px}
+    .edhero-h{margin-bottom:40px}
+    .edhero-media{aspect-ratio:16/10;min-height:220px}
+    .ed-sec{padding:96px 0 88px}
+    .ipwall{padding-top:96px}
+    .ed-head,.ipwall .ed-head{margin-bottom:48px}
+    .ipwall-cta{margin-top:56px}
+    .inv-strip{margin-bottom:80px}
+    .inv-logo-chip{width:calc(50% - 6px)}
+    .case-overlay{padding:24px}
+  }
+  /* 동작 줄이기: 자동으로 흐르는 띠를 멈추고 손으로 넘기게 한다 */
+  @media(prefers-reduced-motion:reduce){
+    .edhero-h .line{animation:none}
+    .ipwall-row.a,.ipwall-row.b{animation:none}
+    .ipwall-track{overflow-x:auto}
+    .ip-tile img,.case-img,.brand-row,.news-row{transition:none}
   }
 </style>
