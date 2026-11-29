@@ -223,7 +223,7 @@ const fmtDate = (d: Date) =>
   .edhero-h .mask{display:block;overflow:hidden;padding-bottom:.04em;margin-bottom:-.04em}
   .edhero-h .line{
     display:block;
-    animation:edUp .9s cubic-bezier(.2,.7,.2,1) backwards;
+    animation:edUp .9s var(--ease) backwards;
     animation-delay:var(--d,0s);
   }
   @keyframes edUp{from{transform:translateY(105%)}}
