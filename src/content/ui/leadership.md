@@ -8,6 +8,6 @@ sections:
     subtitle: "비마이프렌즈를 이끄는 사람들."
     image: "/uploads/sections/leadership/hero.jpg"
   exec:
-    kicker: "Executive Team"
-    title: "함께 만들어가는 리더들."
+    kicker: "Leadership"
+    title: "비마이프렌즈를 이끄는 리더."
 ---

@@ -38,6 +38,8 @@ const leaders = defineCollection({
     image: z.string().optional(),
     quote: z.string().optional(),
     isCeo: z.boolean().default(false),
+    // false 면 About 화면에 나오지 않는다(데이터는 남겨 둔다)
+    visible: z.boolean().default(true),
     order: z.number().default(100),
   }),
 });

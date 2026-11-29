@@ -4,5 +4,6 @@ nameEn: CSO
 roleKo: CSO · 전략총괄
 roleEn: Chief Strategy Officer
 quote: ''
+visible: false
 order: 2
 ---

@@ -1685,6 +1685,10 @@ collections:
     label: CEO 대형 카드로 표시
     widget: boolean
     default: false
+  - name: visible
+    label: About 화면에 표시
+    widget: boolean
+    default: true
   - name: order
     label: 표시 순서 (낮을수록 먼저)
     widget: number

@@ -40,6 +40,9 @@
   /* Fonts — Pretendard only, KO + EN */
   --font-display:'Pretendard Variable',Pretendard,-apple-system,BlinkMacSystemFont,system-ui,sans-serif;
   --font-body:'Pretendard Variable',Pretendard,-apple-system,BlinkMacSystemFont,system-ui,sans-serif;
+
+  /* 모션: 가속 곡선은 이것 하나만 쓴다 */
+  --ease:cubic-bezier(.2,.7,.2,1);
 }
 
 *{margin:0;padding:0;box-sizing:border-box}
@@ -194,36 +197,25 @@ header{
 .drop .group-label:first-child{margin-top:0}
 .drop a.hot{color:var(--accent);font-weight:700}
 
-/* ========== PAGE HERO ========== */
-.page-hero{
-  position:relative;min-height:480px;padding:180px 0 100px;
-  display:flex;align-items:flex-end;overflow:hidden;
-  color:#fff;
-}
-.page-hero h1{color:#fff}
-.page-hero-bg{position:absolute;inset:0;z-index:0;background-size:cover;background-position:center}
-.page-hero-bg::after{
-  content:'';position:absolute;inset:0;
-  background:linear-gradient(180deg,rgba(0,0,0,.5) 0%,rgba(0,0,0,.35) 50%,rgba(0,0,0,.72) 100%);
-}
-.page-hero-content{position:relative;z-index:2;width:100%}
+/* ========== PAGE HERO — 홈과 같은 흰 바탕 + 큰 제목 ========== */
+.page-hero{background:var(--surf-base);color:var(--primary);padding:170px 0 72px}
+.page-hero-bg{display:none}                       /* 배경 사진은 쓰지 않는다(공유 이미지로만 사용) */
+.page-hero-content{width:100%}
 .page-hero .breadcrumb{
-  font-family:var(--font-display);
-  font-size:14px;letter-spacing:.18em;font-weight:600;
-  text-transform:uppercase;color:rgba(255,255,255,.85);
-  margin-bottom:32px;display:flex;gap:12px;opacity:.85;
+  display:flex;gap:12px;align-items:baseline;
+  font-size:17px;font-weight:600;color:var(--primary);
+  padding-bottom:22px;margin-bottom:56px;border-bottom:1px solid var(--primary);
 }
-.page-hero .breadcrumb a{color:inherit;opacity:.55;transition:opacity .2s}
+.page-hero .breadcrumb a{color:inherit;opacity:.5;transition:opacity .2s}
 .page-hero .breadcrumb a:hover{opacity:1}
 .page-hero h1{
-  font-size:clamp(56px,8vw,120px);font-weight:800;
-  letter-spacing:-.045em;line-height:.92;max-width:1000px;
-  text-transform:none;
+  font-family:var(--font-display);color:var(--primary);
+  font-size:clamp(64px,11vw,176px);font-weight:800;
+  letter-spacing:-.045em;line-height:.9;text-transform:uppercase;margin:0;
+  animation:heroUp .9s var(--ease) backwards;
 }
-.page-hero .sub{
-  color:rgba(255,255,255,.88);font-size:22px;margin-top:32px;
-  max-width:660px;line-height:1.55;font-weight:400;
-}
+.page-hero .sub{color:var(--muted);font-size:22px;margin-top:40px;max-width:56ch;line-height:1.6;font-weight:400}
+@keyframes heroUp{from{transform:translateY(40px);opacity:0}}
 
 /* ========== ANIMATIONS ========== */
 @keyframes kenburns{0%{transform:scale(1.05) translate(0,0)}100%{transform:scale(1.18) translate(-2%,-1%)}}
@@ -627,9 +619,9 @@ footer{
    ============================================================ */
 .rv{
   opacity:0;
-  transform:translate3d(0,24px,0);
-  transition:opacity .7s cubic-bezier(.2,.65,.25,1) var(--rv-delay,0ms),
-             transform .9s cubic-bezier(.2,.65,.25,1) var(--rv-delay,0ms);
+  transform:translate3d(0,20px,0);
+  transition:opacity .8s var(--ease) var(--rv-delay,0ms),
+             transform .8s var(--ease) var(--rv-delay,0ms);
   will-change:opacity,transform;
 }
 .rv-in{opacity:1;transform:translate3d(0,0,0)}
@@ -774,10 +766,10 @@ body{top:0 !important}
 .breadcrumb a{display:inline-flex;align-items:center;min-height:44px;margin:-11px 0}
 .cta-arrow{min-height:44px}
 @media(max-width:640px){
-  .page-hero{min-height:0 !important;padding:128px 0 48px !important}
-  .page-hero h1{font-size:clamp(40px,12vw,56px) !important}
-  .page-hero .sub,.sub{font-size:17px !important;margin-top:20px !important}
-  .page-hero .breadcrumb,.breadcrumb{font-size:12px !important;letter-spacing:.16em !important;margin-bottom:16px !important}
+  .page-hero{padding:112px 0 48px}
+  .page-hero h1{font-size:clamp(44px,13vw,64px)}
+  .page-hero .sub{font-size:17px;margin-top:24px}
+  .page-hero .breadcrumb{font-size:15px;padding-bottom:16px;margin-bottom:32px}
   .sec{padding:72px 0 !important}
   .sec + .sec{padding-top:0 !important}
   .section-head{margin-bottom:48px}
@@ -790,6 +782,26 @@ body{top:0 !important}
     transition-duration:.01ms !important;scroll-behavior:auto !important;
   }
 }
-/* 어두운 사진 히어로 위 글자: 화면별 스타일이 회색(--secondary)으로 덮어써 잘 안 보이던 것을 흰색으로 맞춘다 */
-.page-hero .breadcrumb{color:rgba(255,255,255,.85) !important}
-.page-hero .sub{color:rgba(255,255,255,.88) !important}
+
+/* ============================================================
+   2026-11 톤 통일 — 홈의 에디토리얼 톤을 전 화면으로
+   ============================================================ */
+/* 섹션 번호 + 검정 구분선 (홈의 (01)~(05)와 같은 규칙) */
+main{counter-reset:sec}
+main .sec-head{
+  counter-increment:sec;
+  display:grid;grid-template-columns:120px 1fr;gap:0 24px;
+  border-top:1px solid var(--primary);padding-top:28px;
+}
+main .sec-head::before{content:"(0" counter(sec) ")";font-weight:600;font-size:18px;letter-spacing:.02em;grid-row:1 / span 4}
+main .sec-head > *{grid-column:2}
+@media(max-width:1024px){
+  main .sec-head{grid-template-columns:1fr;gap:10px 0}
+  main .sec-head::before{grid-row:auto}
+  main .sec-head > *{grid-column:1}
+}
+/* 계속 움직이는 요소는 화면당 하나(홈의 IP 띠)만 둔다 */
+.logo-slider{animation:none}
+/* 화면 이동: 지원하는 브라우저에서 짧게 겹쳐 바뀐다 */
+@view-transition{navigation:auto}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.28s;animation-timing-function:var(--ease)}
