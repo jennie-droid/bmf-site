@@ -4,6 +4,8 @@ date: "2024-04-19T00:00:00.000Z"
 category: "announcements"
 excerpt: "어제(18일) ‘스파크랩 2024년 상반기 데모데이’서 비스테이지의 팬덤 비즈니스 모델 및 글로벌 비전 발표 이기영 대표 “K-POP 시장보다 25배 더 큰 글로벌 뮤직 시장 타깃…전 세계로 팬덤 비즈니스 시장 확대해 나갈 것”"
 image: "/uploads/news/ko/18-sparklabs-demoday-2024.jpg"
+cover: "/uploads/news/ko/cover/18-sparklabs-demoday-2024.jpg"
+related: ["9-achieves-iso27701-certification","2-spreads-global-fandom-business","20-2024-bstage-media-day"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/sparklabs-demoday-2024-kr/"
 originalId: 576

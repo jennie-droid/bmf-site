@@ -4,6 +4,8 @@ date: "2025-11-13T00:00:00.000Z"
 category: "success-stories"
 excerpt: "넷플릭스 공식 굿즈, 서울 팝업에서 최초 공개… 11월 25일 온라인 사전 판매 시작 공식 파트너 ‘비스테이지’ 통해 팝업 & 굿즈 판매 운영 일부 한정판 굿즈 상품, 서울 팝업 단독 출시 예정"
 image: "/uploads/news/ko/13-kpop-demon-hunters-official-pop-up-merch.jpg"
+cover: "/uploads/news/ko/cover/13-kpop-demon-hunters-official-pop-up-merch.jpg"
+related: ["0-netflix-kpopdemonhunters-official-popup-seoul-notice","24-bstage-launches-mark-tuan-fan-community","0-kpopdemonhunters-fan-community-open"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/kpop-demon-hunters-official-pop-up-merch-ko/"
 originalId: 878

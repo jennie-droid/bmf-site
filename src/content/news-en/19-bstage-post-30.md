@@ -4,6 +4,8 @@ date: "2022-08-19T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "Introducing b.stage Boards: a Better Way to Boost Engagement and Build Community"
 image: "/uploads/news/19-bstage-post-30.jpg"
+cover: "/uploads/news/cover/19-bstage-post-30.jpg"
+related: ["11-bstage-post-26","20-bstage-post-20"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-post-30-en/"
 originalId: 89

@@ -4,6 +4,8 @@ date: "2025-02-04T00:00:00.000Z"
 category: "success-stories"
 excerpt: "‘G-DRAGON 남다른 팬사랑’ 2월 3일 공식 소통 창구 오픈 이어 공식 멤버십 추후 모집 예능 출격→팬 커뮤니티 오픈까지…G-DRAGON 2025년 활동 기대↑"
 image: "/uploads/news/ko/4-gdragon-official-fan-community.jpg"
+cover: "/uploads/news/ko/cover/4-gdragon-official-fan-community.jpg"
+related: ["3-infinite-launches-official-website","16-bstage-leads-fan-tech-industry","8-t1-launches-bstage-pop"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/gdragon-official-fan-community-ko/"
 originalId: 719

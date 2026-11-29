@@ -4,6 +4,8 @@ date: "2023-05-19T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "Esports is growing in popularity worldwide—but how do esports teams that participate in leagues make money? Well, sponsorships are a big part of it. In the long term, it will be critical for esports teams to view themselves as companies in need of revenue. Considering the market’s wide appeal and un"
 image: "/uploads/news/19-fandom-101-post-77.jpg"
+cover: "/uploads/news/cover/19-fandom-101-post-77.jpg"
+related: ["20-fandom-101-post-74","6-fandom-101-post-68","17-fandom-101-post-55","13-fandom-101-post-53","6-fandom-101-post-50"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-101-post-77-en/"
 originalId: 279

@@ -4,6 +4,8 @@ date: "2026-07-27T00:00:00.000Z"
 category: "announcements"
 excerpt: "신규 IP 공동 발굴·고객사 일본 진출 지원 등 협력 추진… 양사 사업 역량·네트워크 결합 비마이프렌즈, 일본 내 50개 이상 플랫폼·150명 이상 아티스트 운영… 현지 팬덤 비즈니스 생태계 확대"
 image: "/uploads/news/ko/0-bemyfriends-secures-strategic-investment-from-amuse.jpg"
+cover: "/uploads/news/ko/cover/0-bemyfriends-secures-strategic-investment-from-amuse.jpg"
+related: ["0-bemyfriends-named-startup-of-the-year-at-the-global-startup-awards","26-bemyfriends-at-international-live-music-conference","23-bemyfriends-dreamus-integrate-music-ip-value-chain-with-fandom-business"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bemyfriends-secures-strategic-investment-from-amuse-ko/"
 originalId: 1016

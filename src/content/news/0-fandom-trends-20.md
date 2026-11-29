@@ -4,6 +4,8 @@ date: "2022-10-28T00:00:00.000Z"
 category: "fandom-trends"
 excerpt: "콘텐츠를 만들 때 중요한 건 무엇일까요? 여러 가지 요소를 고려해야 하지만, 요즘은 '팬의 마음'을 읽는 것이 무엇보다 중요합니다. 이제는 고객을 '팬'으로 인식하고 이들을 위한 서비스 경험을 재설계해야 합니다."
 image: "/uploads/news/ko/0-fandom-trends-20.jpg"
+cover: "/uploads/news/ko/cover/0-fandom-trends-20.jpg"
+related: ["0-fandom-trends-19","0-fandom-trends-18","0-fandom-trends-17","0-fandom-trends-16","0-fandom-trends-15","0-fandom-trends-14","0-fandom-trends-13","0-fandom-trends-12","0-fandom-trends-11","0-fandom-trends-10","0-fandom-trends-9","0-fandom-trends-8","0-fandom-trends-7","0-fandom-trends-6","0-fandom-trends-5","0-fandom-trends-4","0-fandom-trends-3","0-fandom-trends-2","0-fandom-trends-1"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-trends-20-kr/"
 originalId: 428

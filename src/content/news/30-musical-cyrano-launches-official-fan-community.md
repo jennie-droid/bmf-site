@@ -4,6 +4,8 @@ date: "2024-12-30T00:00:00.000Z"
 category: "success-stories"
 excerpt: "뮤지컬 <시라노> 비스테이지 오픈… CJ ENM과 네 번째 협업 ‘가스콘 용병대’ 콘셉트로 작품 몰입 강화 및 IP 시너지 극대화 공연 영상, 사진, 커머스 샵 등 다양한 서비스 제공"
 image: "/uploads/news/ko/30-musical-cyrano-launches-official-fan-community.jpg"
+cover: "/uploads/news/ko/cover/30-musical-cyrano-launches-official-fan-community.jpg"
+related: ["23-hanwha-life-esports-launches-membership-platform","20-neyo-launches-fan-engagement-platform","21-tappytoon-webtoon-fandom-business"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/musical-cyrano-launches-official-fan-community-ko/"
 originalId: 699

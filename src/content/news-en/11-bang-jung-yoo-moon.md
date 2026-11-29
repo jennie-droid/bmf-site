@@ -4,6 +4,8 @@ date: "2024-07-11T00:00:00.000Z"
 category: "success-stories"
 excerpt: "Bang Yongguk, Jung Daehyun, Yoo Youngjae, and Moon Jongup will be recruiting members for their official membership on b.stage until July 31. Early bird members will receive special benefits, including advance tickets to fan concerts. b.stage will “fully support the comeback activities of Bang Yonggu"
 image: "/uploads/news/11-bang-jung-yoo-moon.jpg"
+cover: "/uploads/news/cover/11-bang-jung-yoo-moon.jpg"
+related: ["24-evnniz-character-ip-business","19-nainwoo-global-fan-club","11-cjenm-musical"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bang-jung-yoo-moon-en/"
 originalId: 617

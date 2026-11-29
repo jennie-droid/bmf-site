@@ -88,7 +88,12 @@ const newsSchema = z.object({
   date: z.coerce.date(),
   category: z.enum(['announcements', 'success-stories', 'fandom-business', 'fandom-trends', 'bfriends']),
   excerpt: z.string(),
+  // image = 목록 카드 썸네일, cover = 기사 상단 배너(없으면 image), ogImage = 링크 공유 이미지(없으면 image)
   image: z.string().optional(),
+  cover: z.string().optional(),
+  ogImage: z.string().optional(),
+  // 연관 기사: 같은 언어 기사 파일 이름(확장자 없이). 3건보다 적으면 같은 분류의 최신 기사로 채운다
+  related: z.array(z.string()).default([]),
   featured: z.boolean().default(false),
   link: z.string().optional(),
   sourceUrl: z.string().optional(),
@@ -188,6 +193,7 @@ const metrics = defineCollection({
   schema: z.object({
     key: z.string(),
     value: z.string(),
+    valueEn: z.string().optional(),   // 영문 화면 표기 (없으면 value)
     label: z.string(),
     yoyChange: z.number().optional(),
     updatedAt: z.coerce.date().optional(),

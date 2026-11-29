@@ -4,6 +4,8 @@ date: "2023-04-18T00:00:00.000Z"
 category: "bfriends"
 excerpt: "The terms “fans” and “followers” are often used interchangeably these days, but they have stark contrasts when it comes to what they are and how they interact with content. While creators are certainly looking for monetization through posting content on various platforms (as they should), what is ju"
 image: "/uploads/news/18-bfriends-post-72.jpg"
+cover: "/uploads/news/cover/18-bfriends-post-72.jpg"
+related: ["11-bfriends-post-70","3-bfriends-post-67","31-bfriends-post-66","22-bfriends-post-63","1-bfriends-post-49"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bfriends-post-72-en/"
 originalId: 261

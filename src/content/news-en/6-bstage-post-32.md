@@ -4,6 +4,8 @@ date: "2023-01-06T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "When you want to know how fans are using your platform, what they like, what needs to be improved, how they’re engaging with promotions, or what kinds of goods they want, try creating a survey with b.stage."
 image: "/uploads/news/6-bstage-post-32.jpg"
+cover: "/uploads/news/cover/6-bstage-post-32.jpg"
+related: ["27-bstage-post-38","19-bstage-post-30","20-bstage-post-20"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-post-32-en/"
 originalId: 155

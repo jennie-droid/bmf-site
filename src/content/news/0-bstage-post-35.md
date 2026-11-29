@@ -4,6 +4,8 @@ date: "2022-09-27T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "크리에이터에 대한 관점 변화가 일어나고 있다. 이들이 단순히 ‘창작자’에만 머무는 단계는 지났다. 이제 크리에이터는 자기 비즈니스의 창업자이자 사업가로서 역할을 확장하고 있다. 콘텐츠 판매부터 멤버십, 소셜 토큰, NFT까지 크리에이터가 콘텐츠 비즈니스를 키울 방법은 꾸준히 늘어나고 있다."
 image: "/uploads/news/ko/0-bstage-post-35.jpg"
+cover: "/uploads/news/ko/cover/0-bstage-post-35.jpg"
+related: ["19-bstage-post-30"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-post-35-kr/"
 originalId: 94

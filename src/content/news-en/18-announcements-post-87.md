@@ -4,6 +4,8 @@ date: "2023-07-18T00:00:00.000Z"
 category: "announcements"
 excerpt: "KQ Entertainment selects bemyfriends as its global fandom business partner. bemyfriends partners with KQ entertainment to drive business growth and foster synergistic outcomes in global markets."
 image: "/uploads/news/18-announcements-post-87.jpg"
+cover: "/uploads/news/cover/18-announcements-post-87.jpg"
+related: ["12-bstage-owners-85","7-bstage-owners-82","5-bstage-owners-81"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-87-en/"
 originalId: 328

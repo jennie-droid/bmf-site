@@ -4,6 +4,8 @@ date: "2024-01-03T00:00:00.000Z"
 category: "announcements"
 excerpt: "비스테이지, 온∙오프라인 팬 경험 연결하는 신규 기능 ‘현장수령’ 업데이트 T1CON 2023 현장에서 처음으로 선봬…고객사 및 팬덤 긍정적 반응 확인 비스테이지 “고객사와 팬 모두에게 고도화된 팬덤 경험 제공 위해 서비스 지속 강화할 것”"
 image: "/uploads/news/ko/3-announcements-post-108.jpg"
+cover: "/uploads/news/ko/cover/3-announcements-post-108.jpg"
+related: ["0-announcements-post-106","31-announcements-post-101","16-announcements-post-98"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-108-kr/"
 originalId: 501

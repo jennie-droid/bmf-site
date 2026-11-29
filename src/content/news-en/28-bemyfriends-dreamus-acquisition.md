@@ -4,6 +4,8 @@ date: "2025-11-28T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "Stable acquisition completed through combination with profitable company Dreamus and trust of global investors Builds 'music + fandom + commerce + live events' ecosystem by integrating b.stage and FLO Presents global music industry standard with 5 million cumulative users and fandom ecosystem across"
 image: "/uploads/news/28-bemyfriends-dreamus-acquisition.jpg"
+cover: "/uploads/news/cover/28-bemyfriends-dreamus-acquisition.jpg"
+related: ["19-bstage-5million-total-users","17-bstageplus-taggrip-collaboration","31-bemyfriends-dreamus-company-acquisition"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bemyfriends-dreamus-acquisition-en/"
 originalId: 892

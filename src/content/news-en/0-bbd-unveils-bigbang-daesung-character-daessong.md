@@ -4,6 +4,8 @@ date: "2026-11-18T00:00:00.000Z"
 category: "success-stories"
 excerpt: "Launched on social media with its identity hidden, the character drew fan attention and passed 40,000 followers A fan journey that starts on the character’s official social channels and leads into the b.stage community bbd expands its character IP portfolio following T1klz and TEAM01"
 image: "/uploads/news/0-bbd-unveils-bigbang-daesung-character-daessong.jpg"
+cover: "/uploads/news/cover/0-bbd-unveils-bigbang-daesung-character-daessong.jpg"
+related: ["0-bbd-unveils-first-md-collection-for-taeyangs-official-character-team01","0-creative-brand-bbd-unveils-taeyangs-official-character-team01","14-unveils-bbd-a-new-creative-brand-built-on-fandom-business-expertise"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bbd-unveils-bigbang-daesung-character-daessong-en/"
 originalId: 1063

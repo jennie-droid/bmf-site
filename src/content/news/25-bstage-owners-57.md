@@ -4,6 +4,8 @@ date: "2022-07-25T00:00:00.000Z"
 category: "success-stories"
 excerpt: "그룹 퍼플키스, 컴백 앞두고 비스테이지 오픈해 글로벌 팬덤 플로리와 소통 강화"
 image: "/uploads/news/ko/25-bstage-owners-57.jpg"
+cover: "/uploads/news/ko/cover/25-bstage-owners-57.jpg"
+related: ["0-owner-stories-44","0-owner-stories-39","0-owner-stories-28"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-owners-57-kr/"
 originalId: 201

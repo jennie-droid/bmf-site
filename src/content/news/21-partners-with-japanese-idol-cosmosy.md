@@ -4,6 +4,8 @@ date: "2025-07-21T00:00:00.000Z"
 category: "success-stories"
 excerpt: "전원 일본인 글로벌 걸그룹 ‘코스모시’, 한국 데뷔 후 글로벌 활동 본격화 팬 소통 중심의 비스테이지 통해 코스모시 세계관과 연결되는 몰입형 글로벌 팬 경험 제공"
 image: "/uploads/news/ko/21-partners-with-japanese-idol-cosmosy.jpg"
+cover: "/uploads/news/ko/cover/21-partners-with-japanese-idol-cosmosy.jpg"
+related: ["18-launches-yoon-eun-hye-official-fan-community","13-enoch-official-fan-community","10-wish-launches-official-fan-platform"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/partners-with-japanese-idol-cosmosy-ko/"
 originalId: 809

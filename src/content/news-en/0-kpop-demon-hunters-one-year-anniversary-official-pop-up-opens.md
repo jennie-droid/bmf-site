@@ -4,6 +4,8 @@ date: "2026-05-21T00:00:00.000Z"
 category: "success-stories"
 excerpt: "bemyfriends Launches Pop-Up at The Hyundai Seoul, Delivering an Integrated Fan Experience Across Products, Space, and Operations 59 new merchandise items unveiled, including the official HUNTR/X plush, with an expanded kids and family-targeted lineup Strong early interest as advance reservations fil"
 image: "/uploads/news/0-kpop-demon-hunters-one-year-anniversary-official-pop-up-opens.jpg"
+cover: "/uploads/news/cover/0-kpop-demon-hunters-one-year-anniversary-official-pop-up-opens.jpg"
+related: ["0-bstage-opens-bigbang-official-fan-club-vip-6th-membership","0-kpop-demon-hunters-one-year-anniversary-official-pop-up-launches-in-seoul","14-unveils-bbd-a-new-creative-brand-built-on-fandom-business-expertise"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/kpop-demon-hunters-one-year-anniversary-official-pop-up-opens-en/"
 originalId: 981

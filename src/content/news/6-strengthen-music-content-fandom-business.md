@@ -4,6 +4,8 @@ date: "2025-03-06T00:00:00.000Z"
 category: "success-stories"
 excerpt: "■ 최대 규모 팬덤 플랫폼과 최고 수준 음악 IP 갖춘 디지털 콘텐츠 채널 만나 ■ 아티스트-팬 소통 강화를 통한 시너지 극대화 효과 기대"
 image: "/uploads/news/ko/6-strengthen-music-content-fandom-business.jpg"
+cover: "/uploads/news/ko/cover/6-strengthen-music-content-fandom-business.jpg"
+related: ["24-presents-global-fandom-business-market-vision","11-bstage-partners-with-800-stars","16-bstage-leads-fan-tech-industry"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/strengthen-music-content-fandom-business-ko/"
 originalId: 737

@@ -4,6 +4,8 @@ date: "2023-12-13T00:00:00.000Z"
 category: "success-stories"
 excerpt: "스프링 컴퍼니, 오는 18일까지 비스테이지로 구축한 공식 숍에서 배우 지창욱 ‘2024 시즌그리팅’ 판매 비스테이지 오픈 기념 출시한 MD도 완판…일본, 미국, 프랑스 등 전 세계 30개국 이상 판매"
 image: "/uploads/news/ko/13-bstage-owners-105.jpg"
+cover: "/uploads/news/ko/cover/13-bstage-owners-105.jpg"
+related: ["29-bstage-owners-103","8-bstage-owners-102","31-announcements-post-101"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-owners-105-kr/"
 originalId: 489

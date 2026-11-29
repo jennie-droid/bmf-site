@@ -4,6 +4,8 @@ date: "2025-04-09T00:00:00.000Z"
 category: "announcements"
 excerpt: "b.stage+ offers fan-customized content and features, serving as a communication hub between fans Gaining popularity among fans who've nicknamed it \"b+\" 25,000 fans participated in April birthday favorite voting event... May event expected to be highly competitive"
 image: "/uploads/news/9-bstage-expands-direct-to-fan-platform.jpg"
+cover: "/uploads/news/cover/9-bstage-expands-direct-to-fan-platform.jpg"
+related: ["6-strengthen-music-content-fandom-business","11-bstage-partners-with-800-stars","16-bstage-leads-fan-tech-industry"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-expands-direct-to-fan-platform-en/"
 originalId: 750

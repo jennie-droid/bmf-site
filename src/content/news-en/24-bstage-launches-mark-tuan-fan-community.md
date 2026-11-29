@@ -4,6 +4,8 @@ date: "2025-10-24T00:00:00.000Z"
 category: "success-stories"
 excerpt: "Official launch of 'remark.marktuan.com' on October 3 (local time)... Providing global fandom experiences including membership, exclusive content, and fan events b.stage accelerates global fandom platform expansion through partnership with Mark's US management"
 image: "/uploads/news/24-bstage-launches-mark-tuan-fan-community.jpg"
+cover: "/uploads/news/cover/24-bstage-launches-mark-tuan-fan-community.jpg"
+related: ["22-launches-official-homepage-for-trot-queen-song-ga-in","10-kimmingi-bstage-open","9-bstageplus-plusdeal-launch"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-launches-mark-tuan-fan-community-en/"
 originalId: 861

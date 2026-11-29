@@ -4,6 +4,8 @@ date: "2022-05-11T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "There was a time when becoming a creator and making a living off your passion was seen as roughly as realistic as becoming an astronaut. Needless to say, a lot has changed. In the decade or so since the so-called “creator economy” was born, the evolution of social media and Web 2.0 has opened up exc"
 image: "/uploads/news/11-fandom-101-post-16.jpg"
+cover: "/uploads/news/cover/11-fandom-101-post-16.jpg"
+related: ["12-fandom-101-post-29","24-fandom-101-post-25","9-fandom-101-post-24"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-101-post-16-en/"
 originalId: 66

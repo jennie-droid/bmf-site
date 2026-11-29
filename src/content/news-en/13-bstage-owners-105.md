@@ -4,6 +4,8 @@ date: "2023-12-13T00:00:00.000Z"
 category: "success-stories"
 excerpt: "Ji Chang Wook’s \"2024 Season's Greetings\" will be available for purchase at Spring Company’s official shop until December 18. Spring Company's official shop opening merchandise sold out, attracting buyers from over 30 countries including Japan, the US, and France."
 image: "/uploads/news/13-bstage-owners-105.jpg"
+cover: "/uploads/news/cover/13-bstage-owners-105.jpg"
+related: ["29-bstage-owners-103","8-bstage-owners-102","31-announcements-post-101"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-owners-105-en/"
 originalId: 490

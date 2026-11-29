@@ -4,6 +4,8 @@ date: "2024-03-18T00:00:00.000Z"
 category: "success-stories"
 excerpt: "가수 겸 배우 도경수 공식 팬클럽 1기 컴퍼니수수 공식 홈페이지에서 22일까지 모집 비스테이지 “아티스트 활동부터 팬덤 소통, 비즈니스까지 다방면에서 지원 아끼지 않을 것”"
 image: "/uploads/news/ko/18-companysoosoo-dohkyungsoo-fanclub.jpg"
+cover: "/uploads/news/ko/cover/18-companysoosoo-dohkyungsoo-fanclub.jpg"
+related: ["14-daesung-fanday-merchandise","13-ab6ix-popup-store","13-bstage-owners-105"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/companysoosoo-dohkyungsoo-fanclub-kr/"
 originalId: 549

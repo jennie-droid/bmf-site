@@ -4,6 +4,8 @@ date: "2022-05-24T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "As social media expands and creators compete for consumers’ attention, one group in particular is becoming more important by the day: superfans. While all fans are important, what separates these particular fans from the rest is the fact that they go above and beyond to support what you do. They’re "
 image: "/uploads/news/24-fandom-101-post-21.jpg"
+cover: "/uploads/news/cover/24-fandom-101-post-21.jpg"
+related: ["12-fandom-101-post-29","24-fandom-101-post-25","9-fandom-101-post-24"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-101-post-21-en/"
 originalId: 70

@@ -4,6 +4,8 @@ date: "2024-03-14T00:00:00.000Z"
 category: "success-stories"
 excerpt: "The South Korean singer Daesung will host a fan meeting called “'DAESUNG FAN DAY: D's ROAD in SEOUL” at Mastercard Hall in Blue Square, Seoul on March 16 and 17. The event site will feature on-site sales of official merchandise, planned and produced in collaboration with RND Company and b.stage. b.s"
 image: "/uploads/news/14-daesung-fanday-merchandise.jpg"
+cover: "/uploads/news/cover/14-daesung-fanday-merchandise.jpg"
+related: ["13-ab6ix-popup-store","6-announcements-post-114","3-announcements-post-108"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/daesung-fanday-merchandise-en/"
 originalId: 546

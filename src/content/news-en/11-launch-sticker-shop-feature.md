@@ -4,6 +4,8 @@ date: "2024-09-11T00:00:00.000Z"
 category: "announcements"
 excerpt: "b.stage introduces a new Sticker Shop feature to its real-time interactive communication tool, b.stage POP. The platform currently offers three free, in-house-designed character stickers, with plans to launch paid stickers in collaboration with artists. b.stage “aims to evolve into a global playgrou"
 image: "/uploads/news/11-launch-sticker-shop-feature.jpg"
+cover: "/uploads/news/cover/11-launch-sticker-shop-feature.jpg"
+related: ["4-henry-opens-official-homepage","20-reaches-2million-mau","7-kangdaniel-global-fandom-business"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/launch-sticker-shop-feature-en/"
 originalId: 654

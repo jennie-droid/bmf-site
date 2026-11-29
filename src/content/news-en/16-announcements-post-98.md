@@ -4,6 +4,8 @@ date: "2023-10-16T00:00:00.000Z"
 category: "announcements"
 excerpt: "b.stage POP, a real-time communication feature on b.stage, expands beyond live video and text chats to include 1:1 interactions, delivering a new fandom experience. Fans highlight \"direct communication, friendliness, and focused attention\" as key benefits of private messaging. bemyfriends \"will cont"
 image: "/uploads/news/16-announcements-post-98.jpg"
+cover: "/uploads/news/cover/16-announcements-post-98.jpg"
+related: ["13-bstage-owners-96","9-announcements-post-91","25-announcements-post-89"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-98-en/"
 originalId: 409

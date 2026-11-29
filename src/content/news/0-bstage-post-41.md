@@ -4,6 +4,8 @@ date: "2023-01-06T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "올인원 SaaS 솔루션 비스테이지에 서베이 기능이 추가 되었습니다. ‘팬이 지금 플랫폼을 어떻게 사용하고 있는지, 플랫폼의 좋은 점이나 개선할 점은 무엇인지, 진행 중인 프로모션에는 팬이 어떻게 참여하고 있는지, 어떤 굿즈를 원하는 지 수요 조사가 필요할 때’ 비스테이지 안에서 서베이를 추가해보세요."
 image: "/uploads/news/ko/0-bstage-post-41.jpg"
+cover: "/uploads/news/ko/cover/0-bstage-post-41.jpg"
+related: ["0-bstage-post-47","0-bstage-post-35","19-bstage-post-30"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-post-41-kr/"
 originalId: 153

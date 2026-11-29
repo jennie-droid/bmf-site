@@ -4,6 +4,8 @@ date: "2024-06-05T00:00:00.000Z"
 category: "announcements"
 excerpt: "디플러스 기아, 오늘(5일)부터 비스테이지로 2024 LCK 서머 시즌권 판매 시작…선수-팬 직접 소통, 전용 콘텐츠에 경기 티켓도 제공 비스테이지 “e스포츠 구단의 지속가능한 비즈니스 모델 구축을 위해 적극 지원할 것”"
 image: "/uploads/news/ko/5-dpluskia-membership-visitors-double.jpg"
+cover: "/uploads/news/ko/cover/5-dpluskia-membership-visitors-double.jpg"
+related: ["14-surpasses-1million-mau","3-hwangchansung-membership","15-geng-membership"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/dpluskia-membership-visitors-double-kr/"
 originalId: 595

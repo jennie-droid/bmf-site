@@ -4,6 +4,8 @@ date: "2023-10-31T00:00:00.000Z"
 category: "announcements"
 excerpt: "In the latest b.stage update, fandom business owners gain enhanced flexibility to customize their Main Home sections to align with business objectives. Additionally, new social integration features strengthen b.stage's role as an integrated fandom hub. Brice Lee, co-CEO of bemyfriends, states that “"
 image: "/uploads/news/31-announcements-post-101.jpg"
+cover: "/uploads/news/cover/31-announcements-post-101.jpg"
+related: ["19-bstage-owners-99","16-announcements-post-98","9-announcements-post-91"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-101-en/"
 originalId: 466

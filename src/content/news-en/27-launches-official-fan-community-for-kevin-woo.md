@@ -4,6 +4,8 @@ date: "2026-03-27T00:00:00.000Z"
 category: "success-stories"
 excerpt: "Kevin Woo, a singing voice cast of the double Oscar-winning animated film, launches his b.stage fan community as his global fanbase continues to grow Membership, POP, and interactive fan features coming soon b.stage accelerates global IP expansion with back-to-back high-profile launches"
 image: "/uploads/news/27-launches-official-fan-community-for-kevin-woo.jpg"
+cover: "/uploads/news/cover/27-launches-official-fan-community-for-kevin-woo.jpg"
+related: ["16-expands-as-global-superfan-business-partner","4-kpop-demon-hunters-official-bstage-pop-up-opens-in-seoul","24-bstage-launches-mark-tuan-fan-community"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/launches-official-fan-community-for-kevin-woo-en/"
 originalId: 937

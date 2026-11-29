@@ -4,6 +4,8 @@ date: "2026-08-13T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "자체 앱·독립 팬덤 플랫폼을 직접 소유·구축하는 개발 키트(SDK) 공개 플랫폼 운영부터 데이터·수익·팬 관계까지 IP 사업자가 '100% 직접 소유' 멤버십·커뮤니티·글로벌 커머스 등 K-POP이 표준화한 팬덤 로직 내장…개발 부담은 줄이고 자유도는 그대로"
 image: "/uploads/news/ko/0-bstage-sdk-opens-fandom-business-infrastructure.jpg"
+cover: "/uploads/news/ko/cover/0-bstage-sdk-opens-fandom-business-infrastructure.jpg"
+related: ["0-bemyfriends-swings-to-operating-profit-in-q2","0-bemyfriends-secures-strategic-investment-from-amuse","0-bstage-expands-fan-benefits-for-artist"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-sdk-opens-fandom-business-infrastructure-ko/"
 originalId: 1026

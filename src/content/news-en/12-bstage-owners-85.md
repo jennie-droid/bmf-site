@@ -4,6 +4,8 @@ date: "2023-06-12T00:00:00.000Z"
 category: "success-stories"
 excerpt: "bemyfriends supports Osaka544 in expanding beyond content creation to the direct-to-fans business model with global eCommerce and merchandising. \"Earning stable and diversified revenue is a major challenge for creators,\" says Brice Lee, co-CEO of bemyfriends. \"As a partner to Osaka544, bemyfriends w"
 image: "/uploads/news/12-bstage-owners-85.jpg"
+cover: "/uploads/news/cover/12-bstage-owners-85.jpg"
+related: ["8-fandom-101-post-83","7-bstage-owners-82","1-bstage-owners-80"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-owners-85-en/"
 originalId: 310

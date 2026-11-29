@@ -4,6 +4,8 @@ date: "2021-05-19T00:00:00.000Z"
 category: "announcements"
 excerpt: "Ex-leaders from Weverse, also known as the world’s largest fan community platform for K-pop artists such as BTS, are now working on similar yet something different - the second Weverse. This time they teamed up with T1, the e-sports team where Faker (the best e-sports player in the world) belongs to"
 image: "/uploads/news/19-fandom-101-post-4.jpg"
+cover: "/uploads/news/cover/19-fandom-101-post-4.jpg"
+related: ["17-creator-stories-24","24-fandom-101-post-10","5-creator-economy-stories-post-7"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-101-post-4-en/"
 originalId: 27

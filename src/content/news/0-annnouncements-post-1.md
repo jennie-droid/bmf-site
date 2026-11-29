@@ -4,6 +4,8 @@ date: "2021-05-17T00:00:00.000Z"
 category: "announcements"
 excerpt: "SK Telecom CS T1 (이하 T1)은 B2B SaaS 개발 스타트업 비마이프렌즈(이하 비마이프렌즈)와 업무협약(MOU)을 체결했다고 밝혔다. 양사는 T1의 커머스 플랫폼 및 팬 커뮤니티 플랫폼 구축에 협업할 예정이다."
 image: "/uploads/news/ko/0-annnouncements-post-1.jpg"
+cover: "/uploads/news/ko/cover/0-annnouncements-post-1.jpg"
+related: ["0-announcements-post-38","0-announcements-post-37","19-announcements-post-36"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/annnouncements-post-1-kr/"
 originalId: 26

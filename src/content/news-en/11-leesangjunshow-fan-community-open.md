@@ -4,6 +4,8 @@ date: "2025-08-11T00:00:00.000Z"
 category: "success-stories"
 excerpt: "20-year veteran comedian takes on stand-up comedy challenge... expanding fan experience through performances, content, and merchandise b.stage expands fandom business beyond musicals, trot, and voice acting to include comedy"
 image: "/uploads/news/11-leesangjunshow-fan-community-open.jpg"
+cover: "/uploads/news/cover/11-leesangjunshow-fan-community-open.jpg"
+related: ["28-snowman-1st-popup","24-bstageplus-pop-voice-actor-special-content","21-partners-with-japanese-idol-cosmosy"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/leesangjunshow-fan-community-open-en/"
 originalId: 825

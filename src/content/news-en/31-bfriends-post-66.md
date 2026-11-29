@@ -4,6 +4,8 @@ date: "2023-03-31T00:00:00.000Z"
 category: "bfriends"
 excerpt: "The era of fandom has arrived, transcending its association with K-Pop and infiltrating various industries, including corporate branding and the creator economy. This expansion has led to the development of fandom-focused marketing strategies and has drawn attention from companies and creators world"
 image: "/uploads/news/31-bfriends-post-66.jpg"
+cover: "/uploads/news/cover/31-bfriends-post-66.jpg"
+related: ["22-bfriends-post-63","1-bfriends-post-49","25-2022-01-25-bemyfriends-takes-aim-at-the-global-creator-economy-by-appointing-long-time-global-mar"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bfriends-post-66-en/"
 originalId: 231

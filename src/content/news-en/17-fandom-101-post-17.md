@@ -4,6 +4,8 @@ date: "2022-05-17T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "The creator community is growing at an unprecedented rate, with more than 50 million people considering themselves to be creators. With that growth comes a need for increased support and resources to empower this creative community to reach its full potential."
 image: "/uploads/news/17-fandom-101-post-17.jpg"
+cover: "/uploads/news/cover/17-fandom-101-post-17.jpg"
+related: ["12-fandom-101-post-29","24-fandom-101-post-25","9-fandom-101-post-24"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-101-post-17-en/"
 originalId: 68

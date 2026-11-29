@@ -4,6 +4,8 @@ date: "2023-04-11T00:00:00.000Z"
 category: "bfriends"
 excerpt: "크리에이터가 주체적으로 팬덤과 비즈니스를 키우기 위해 각자의 성격에 맞는 맞춤형 플랫폼을 고려해야 합니다. 자신만의 플랫폼은 다양한 경로로 직접 수익을 만들 수 있는 통로이자 팬들과 소통할 수 있는 커뮤니티인 동시에, 콘텐츠와 팬덤, 비즈니스에 대한 데이터를 온전히 소유할 수 있는 수단입니다."
 image: "/uploads/news/ko/11-bfriends-post-70.jpg"
+cover: "/uploads/news/ko/cover/11-bfriends-post-70.jpg"
+related: ["3-bfriends-post-67","31-bfriends-post-66","11-bfriends-post-42"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bfriends-post-70-kr/"
 originalId: 247

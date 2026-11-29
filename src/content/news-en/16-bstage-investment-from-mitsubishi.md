@@ -4,6 +4,8 @@ date: "2025-09-16T00:00:00.000Z"
 category: "announcements"
 excerpt: "First investment case in Korean company... Strengthens credibility in Japan and accelerates global business expansion Enhances fan experience by combining urban space and cultural infrastructure... Creates synergy with local Japanese projects including 'Snow Man' case"
 image: "/uploads/news/16-bstage-investment-from-mitsubishi.jpg"
+cover: "/uploads/news/cover/16-bstage-investment-from-mitsubishi.jpg"
+related: ["10-wish-launches-official-fan-platform","19-bstage-expands-fandom-business-beyond-kpop","13-expands-chinese-fandom-market-wechat-mini"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-investment-from-mitsubishi-en/"
 originalId: 845

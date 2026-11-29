@@ -4,6 +4,8 @@ date: "2023-04-06T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "팬들을 대상으로 하는 팬덤 비즈니스에서는 ‘좋아함’이 행동의 동기가 될 수 있지만 이를 더욱 활성화시키기 위해서는 다른 노력이 필요하다. 팬들이 팬 활동을 반복하도록 동기를 부여하는 시나리오, 즉 보상 회로(Reward Circuit)를 발굴해야 한다. 리워드 프로그램을 팬덤 비즈니스에서는 어떻게 적용하는지 살펴 보자."
 image: "/uploads/news/ko/6-fandom-101-post-68.jpg"
+cover: "/uploads/news/ko/cover/6-fandom-101-post-68.jpg"
+related: ["13-fandom-101-post-53","6-fandom-101-post-50","0-bstage-post-46"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-101-post-68-kr/"
 originalId: 238

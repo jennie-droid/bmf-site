@@ -4,6 +4,8 @@ date: "2022-05-10T00:00:00.000Z"
 category: "announcements"
 excerpt: "‘비스테이지’, CJ 보유 엔터 IP, B2C 브랜드 등 전략적 연계와 협력 · 글로벌 팬덤 비즈니스 전문 스타트업 비마이프렌즈가 CJ그룹 지주회사인 CJ(주)와 IT 계열사 CJ올리브네트웍스로부터 총 224억 원 규모의 투자를 유치했다."
 image: "/uploads/news/ko/0-announcements-post-26.jpg"
+cover: "/uploads/news/ko/cover/0-announcements-post-26.jpg"
+related: ["0-announcements-post-38","0-announcements-post-37","19-announcements-post-36"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-26-kr/"
 originalId: 64

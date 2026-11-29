@@ -4,6 +4,8 @@ date: "2024-11-05T00:00:00.000Z"
 category: "success-stories"
 excerpt: "NMB48, 오는 8일 비스테이지 팝 오픈하고 글로벌 팬덤 소통 강화 나서···1:1 TALK 활용 예정 비스테이지 팝, 다채로운 소통 방식으로 각광···K-POP 아티스트, 배우 등 다양한 활용성 입증 비스테이지 “서비스 및 솔루션을 지속 고도화시켜, 더 많은 글로벌 고객 및 팬덤과 함께할 것”"
 image: "/uploads/news/ko/5-nmb48-bstage-pop.jpg"
+cover: "/uploads/news/ko/cover/5-nmb48-bstage-pop.jpg"
+related: ["0-nakagawa-taishi-official-fan-club","30-jacqueline-fernandez-opens-official-website","27-kissoflife-official-membership"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/nmb48-bstage-pop-ko/"
 originalId: 675

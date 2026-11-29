@@ -4,6 +4,8 @@ date: "2022-01-11T00:00:00.000Z"
 category: "bfriends"
 excerpt: "The former CEO of Weverse Company will oversee bemyfriends' expansion of its b.stage service, which will cement its position as a leader in the creator economy."
 image: "/uploads/news/11-announcements-post-10.jpg"
+cover: "/uploads/news/cover/11-announcements-post-10.jpg"
+related: ["8-bfriends-post-31","30-bfriends-post-22","13-expert-insights-post-18"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-10-en/"
 originalId: 48

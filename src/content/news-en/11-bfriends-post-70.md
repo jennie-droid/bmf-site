@@ -4,6 +4,8 @@ date: "2023-04-11T00:00:00.000Z"
 category: "bfriends"
 excerpt: "Creators should consider creating their own personal platforms to unleash their ultimate fandom and reach new heights in their business. With the ability to directly monetize, authentically build a fan community and own data that can help grow their business, creators can work toward developing a po"
 image: "/uploads/news/11-bfriends-post-70.jpg"
+cover: "/uploads/news/cover/11-bfriends-post-70.jpg"
+related: ["3-bfriends-post-67","31-bfriends-post-66","11-bfriends-post-42"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bfriends-post-70-en/"
 originalId: 248

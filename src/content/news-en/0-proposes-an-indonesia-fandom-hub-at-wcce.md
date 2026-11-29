@@ -4,6 +4,8 @@ date: "2026-10-26T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "CEO Wooseok Seo presents “A Future Built with Fans,” outlining a year-round collaboration model built on K-pop fandom infrastructure Cases including “KPop Demon Hunters” and Vietnam’s mfan highlight the global scalability of the fandom business Vision for an “Indonesia Fandom Hub” unveiled as bemyfr"
 image: "/uploads/news/0-proposes-an-indonesia-fandom-hub-at-wcce.jpg"
+cover: "/uploads/news/cover/0-proposes-an-indonesia-fandom-hub-at-wcce.jpg"
+related: ["0-bstage-opens-amuse-entertainments-lipstickerz-and-shin-wonho","0-bemyfriends-partners-with-us-film-and-japanese-artist-ip","0-bstage-receives-digital-asset-awards-techtainment"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/proposes-an-indonesia-fandom-hub-at-wcce-en/"
 originalId: 1050

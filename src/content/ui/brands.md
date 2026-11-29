@@ -12,7 +12,7 @@ sections:
     platformKicker: "Platform"
     unitsKicker: "Business"
     unitsTitle: "Ads · bbd · Commerce"
-    ctaTitle: "350+ IPs work with us."
+    ctaTitle: "450+ IPs work with us."
     ctaPrimaryLabel: "View Partners"
     ctaSecondaryLabel: "Work with us"
 ---

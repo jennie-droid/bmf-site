@@ -4,6 +4,8 @@ date: "2022-07-01T00:00:00.000Z"
 category: "fandom-trends"
 excerpt: "최근 분야를 막론하고 자신의 ‘팬덤’를 키우고 확장하려는 움직임이 일고 있습니다. 스포츠 분야에서도 다양한 채널의 소셜 미디어(SNS)를 통해 진행하던 이벤트를 전용 페이지로 통합하여 운영을 시도하고 있습니다. 자체 플랫폼을 통해 관리를 손쉽게 하고, 여러 미디어에 흩어진 팬들을 한곳에 모으겠다는 전략이죠. 팬들의 반응도 긍정적입니다."
 image: "/uploads/news/ko/0-fandom-trends-3.jpg"
+cover: "/uploads/news/ko/cover/0-fandom-trends-3.jpg"
+related: ["0-fandom-trends-2","0-fandom-trends-1"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-trends-3-kr/"
 originalId: 393

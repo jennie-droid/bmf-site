@@ -4,6 +4,8 @@ date: "2026-03-17T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "b.stage+'s fan participation voting corner 'b+PICK' brings fan support to life as a tangible fan experience Integrated with b.stage app banners (6M+ registered users) and Naver Fandom Ads — a new support model bridging fandoms and platforms"
 image: "/uploads/news/17-bstageplus-delivers-direct-to-fan-experience-through-fan-vote.jpg"
+cover: "/uploads/news/cover/17-bstageplus-delivers-direct-to-fan-experience-through-fan-vote.jpg"
+related: ["28-bstageplus-launches-photocard-merchandise-for-mbcs-the-wonder-coach","15-bstage-surpasses-1-million-monthly-active-paid-subscribers","25-launches-bstage-account-service"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstageplus-delivers-direct-to-fan-experience-through-fan-vote-en/"
 originalId: 933

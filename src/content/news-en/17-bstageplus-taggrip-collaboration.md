@@ -4,6 +4,8 @@ date: "2025-11-17T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "First brand collaboration case involving participation in entire process from product planning and production to distribution Acrylic holder merchandise with transportation card functionality combines practicality, design, and fandom sentiment Exclusive launch on b.stage+ with special pricing availa"
 image: "/uploads/news/17-bstageplus-taggrip-collaboration.jpg"
+cover: "/uploads/news/cover/17-bstageplus-taggrip-collaboration.jpg"
+related: ["31-bemyfriends-dreamus-company-acquisition","22-global-investment-from-goodwater-capital","25-launches-bstage-account-service"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstageplus-taggrip-collaboration-en/"
 originalId: 882

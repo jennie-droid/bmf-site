@@ -4,6 +4,8 @@ date: "2023-03-16T00:00:00.000Z"
 category: "bfriends"
 excerpt: "드디어 웰컴 키트를 받을 분들이 오는 날이에요. 매주 월요일, 비프렌즈라 불릴 신규 입사자 분들이 첫 출근을 합니다. 사무실 본인의 자리에서 웰컴 키트를 발견하고 다들 어떤 기분이었을지 궁금합니다. 환대의 마음과 환대받는 마음을 들어볼게요!"
 image: "/uploads/news/ko/0-bfriends-post-62.jpg"
+cover: "/uploads/news/ko/cover/0-bfriends-post-62.jpg"
+related: ["8-bfriends-post-31","0-bfriends-post-29","0-announcements-post-25"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bfriends-post-62-kr/"
 originalId: 217

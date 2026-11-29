@@ -4,6 +4,8 @@ date: "2022-03-24T00:00:00.000Z"
 category: "success-stories"
 excerpt: "오늘(24일) 멤버십 플랫폼 첫선… 팬-선수 직접 소통, 독점 콘텐츠, 다양한 온∙오프 이벤트 제공 계획 전 세계 팬들과 의미있는 연결 기대… 차별화된 멤버십 서비스로 독보적인 가치 창출"
 image: "/uploads/news/ko/0-fandom-101-post-22.jpg"
+cover: "/uploads/news/ko/cover/0-fandom-101-post-22.jpg"
+related: ["0-owner-stories-28","3-fandom-101-post-23","24-fandom-101-post-21"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-101-post-22-kr/"
 originalId: 56

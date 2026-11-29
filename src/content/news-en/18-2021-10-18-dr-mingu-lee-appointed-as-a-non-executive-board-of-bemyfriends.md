@@ -4,6 +4,8 @@ date: "2021-10-18T00:00:00.000Z"
 category: "bfriends"
 excerpt: "bemyfriends, a global fandom business solution startup that can be used in all business areas with a fandom, has appointed Dr. Mingu Lee, former Chief Business Officer (CBO) of Samsung SDS America as a Non-Executive Board. The firm announced that Dr. Lee was appointed a Non-Executive Board at the ge"
 image: "/uploads/news/18-2021-10-18-dr-mingu-lee-appointed-as-a-non-executive-board-of-bemyfriends.jpg"
+cover: "/uploads/news/cover/18-2021-10-18-dr-mingu-lee-appointed-as-a-non-executive-board-of-bemyfriends.jpg"
+related: ["8-bfriends-post-31","30-bfriends-post-22","13-expert-insights-post-18"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/2021-10-18-dr-mingu-lee-appointed-as-a-non-executive-board-of-bemyfriends/"
 originalId: 36

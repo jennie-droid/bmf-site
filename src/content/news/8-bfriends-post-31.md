@@ -4,6 +4,8 @@ date: "2022-08-17T00:00:00.000Z"
 category: "bfriends"
 excerpt: "박성욱 CFO, M&A, IPO, 투자 전 분야 두루 경험한 글로벌 투자 및 금융 전문가 글로벌 크리에이터 이코노미 솔루션으로서 비마이프렌즈의 성장 잠재력 현실화, 팬덤 비즈니스의 확장 지원 예정"
 image: "/uploads/news/ko/8-bfriends-post-31.jpg"
+cover: "/uploads/news/ko/cover/8-bfriends-post-31.jpg"
+related: ["0-bfriends-post-32","0-bfriends-post-29","0-announcements-post-25"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bfriends-post-31-kr/"
 originalId: 88

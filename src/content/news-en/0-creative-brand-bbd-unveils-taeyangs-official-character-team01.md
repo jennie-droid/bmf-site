@@ -4,6 +4,8 @@ date: "2026-06-04T00:00:00.000Z"
 category: "success-stories"
 excerpt: "bemyfriends' In-House Creative Brand 'BBD' Reveals TAEYANG's Official Character TAEYANG Personally Joins Character Development… Worldview Built Around 'YOUNGWON (01)' Connected with b.stage-Based Content and Storytelling… Expanding Fan-Experience-Driven IP Projects"
 image: "/uploads/news/0-creative-brand-bbd-unveils-taeyangs-official-character-team01.jpg"
+cover: "/uploads/news/cover/0-creative-brand-bbd-unveils-taeyangs-official-character-team01.jpg"
+related: ["0-bstage-opens-bigbang-official-fan-club-vip-6th-membership","0-epik-high-launches-its-official-fan-community-on-bstage","14-unveils-bbd-a-new-creative-brand-built-on-fandom-business-expertise"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/creative-brand-bbd-unveils-taeyangs-official-character-team01-en/"
 originalId: 989

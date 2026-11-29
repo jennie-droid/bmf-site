@@ -4,6 +4,8 @@ date: "2023-02-17T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "b.stage has rapidly evolved into what it is today—an all-in-one, bespoke solution that takes your fandom business to the next level. Let's have a look at how b.stage has developed from the very beginning to the present day, and find out how it was possible to create such a comprehensive solution in "
 image: "/uploads/news/17-fandom-101-post-55.jpg"
+cover: "/uploads/news/cover/17-fandom-101-post-55.jpg"
+related: ["15-announcements-post-54","13-fandom-101-post-53","27-bstage-post-38","20-bstage-post-37","11-bfriends-post-42","6-bstage-post-32","23-announcements-post-29"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-101-post-55-en/"
 originalId: 194

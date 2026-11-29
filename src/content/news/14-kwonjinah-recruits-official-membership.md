@@ -4,6 +4,8 @@ date: "2025-03-14T00:00:00.000Z"
 category: "success-stories"
 excerpt: "가수 권진아 글로벌 팬들과의 소통을 강화하기 위해 ‘비스테이지(b.stage)’ 멤버십 오픈 멤버십 가입자 다양한 혜택 제공 올해 정규 앨범 발매 및 단독 콘서트 등 활발한 활동 예정"
 image: "/uploads/news/ko/14-kwonjinah-recruits-official-membership.jpg"
+cover: "/uploads/news/ko/cover/14-kwonjinah-recruits-official-membership.jpg"
+related: ["7-sonheungmin-official-website","4-gdragon-official-fan-community","3-infinite-launches-official-website"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/kwonjinah-recruits-official-membership-ko/"
 originalId: 742

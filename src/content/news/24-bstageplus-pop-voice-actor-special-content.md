@@ -4,6 +4,8 @@ date: "2025-07-24T00:00:00.000Z"
 category: "success-stories"
 excerpt: "성우 엄상현·장예나·심규혁 등 참여… 팬덤 특화 오디오 콘텐츠로 실시간 몰입형 경험 제공 비스테이지플러스, 커머스를 넘어 팬 경험 설계까지, 콘텐츠 중심 플랫폼으로 진화 중"
 image: "/uploads/news/ko/24-bstageplus-pop-voice-actor-special-content.jpg"
+cover: "/uploads/news/ko/cover/24-bstageplus-pop-voice-actor-special-content.jpg"
+related: ["8-partners-with-urban-break","13-expands-chinese-fandom-market-wechat-mini","9-bstage-expands-direct-to-fan-platform"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstageplus-pop-voice-actor-special-content-ko/"
 originalId: 813

@@ -4,6 +4,8 @@ date: "2022-10-19T00:00:00.000Z"
 category: "announcements"
 excerpt: "알타바그룹, BAGC KOREA NFT 홀더 전용 커뮤니티 구축 및 알타바그룹의 IRL 구현 목적, 올인원 SaaS 솔루션 '비스테이지' 기반으로 비마이프렌즈와 전방위적 공동 사업 진행 비마이프렌즈, 팬덤 비즈니스를 위한 솔루션 · 서비스 · 파트너십 확대 통해 크리에이터 이코노미 위한 뉴패러다임 제시하고 누구나 자신만의 팬덤에서 주체가 되는 환경 조성할 것"
 image: "/uploads/news/ko/0-announcements-post-35.jpg"
+cover: "/uploads/news/ko/cover/0-announcements-post-35.jpg"
+related: ["0-announcements-post-38","0-announcements-post-37","19-announcements-post-36"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-35-kr/"
 originalId: 95

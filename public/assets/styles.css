@@ -786,20 +786,8 @@ body{top:0 !important}
 /* ============================================================
    2026-11 톤 통일 — 홈의 에디토리얼 톤을 전 화면으로
    ============================================================ */
-/* 섹션 번호 + 검정 구분선 (홈의 (01)~(05)와 같은 규칙) */
-main{counter-reset:sec}
-main .sec-head{
-  counter-increment:sec;
-  display:grid;grid-template-columns:120px 1fr;gap:0 24px;
-  border-top:1px solid var(--primary);padding-top:28px;
-}
-main .sec-head::before{content:"(0" counter(sec) ")";font-weight:600;font-size:18px;letter-spacing:.02em;grid-row:1 / span 4}
-main .sec-head > *{grid-column:2}
-@media(max-width:1024px){
-  main .sec-head{grid-template-columns:1fr;gap:10px 0}
-  main .sec-head::before{grid-row:auto}
-  main .sec-head > *{grid-column:1}
-}
+/* 섹션 제목 위 검정 구분선 (홈과 같은 규칙, 번호는 쓰지 않는다) */
+main .sec-head{border-top:1px solid var(--primary);padding-top:28px}
 /* 계속 움직이는 요소는 화면당 하나(홈의 IP 띠)만 둔다 */
 .logo-slider{animation:none}
 /* 화면 이동: 지원하는 브라우저에서 짧게 겹쳐 바뀐다 */

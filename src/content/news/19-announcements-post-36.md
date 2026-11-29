@@ -4,6 +4,8 @@ date: "2022-11-21T00:00:00.000Z"
 category: "announcements"
 excerpt: "글로벌 팬덤 비즈니스 전문 기업 비마이프렌즈(bemyfriends)가 성황리에 개최된 국내 최대 스타트업 축제 ‘컴업(COMEUP) 2022’에 참여했다. 비마이프렌즈는 기업 IR 발표에서 처음으로 2023년 글로벌 비즈니스 확장에 대한 비전을 제시하는 동시에 오프라인 부스 운영을 통해 많은 참관객들의 주목을 받았다."
 image: "/uploads/news/ko/19-announcements-post-36.jpg"
+cover: "/uploads/news/ko/cover/19-announcements-post-36.jpg"
+related: ["0-announcements-post-38","0-announcements-post-37","0-announcements-post-35"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-36-kr/"
 originalId: 97

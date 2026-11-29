@@ -4,6 +4,8 @@ date: "2025-10-22T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "Following a strategic investment from Japan's Mitsubishi-backed BRICKS FUND TOKYO, global investors continue to show interest, accelerating global expansion Goodwater Capital, an early investor in Korean unicorns Toss and Daangn, backs b.stage's global growth potential Collaborations with Netflix <K"
 image: "/uploads/news/22-global-investment-from-goodwater-capital.jpg"
+cover: "/uploads/news/cover/22-global-investment-from-goodwater-capital.jpg"
+related: ["25-launches-bstage-account-service","21-partners-with-life-4-cuts","24-presents-global-fandom-business-market-vision"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/global-investment-from-goodwater-capital-en/"
 originalId: 866

@@ -4,6 +4,8 @@ date: "2026-05-08T00:00:00.000Z"
 category: "announcements"
 excerpt: "- Awarded at the Grand Finale held alongside EU-Startups Summit 2026 in Malta (May 7–8) - Recognized for innovation and scalability in setting a global standard for fandom business"
 image: "/uploads/news/0-bemyfriends-named-startup-of-the-year-at-the-global-startup-awards.jpg"
+cover: "/uploads/news/cover/0-bemyfriends-named-startup-of-the-year-at-the-global-startup-awards.jpg"
+related: ["0-bigbang-opens-official-fan-community-on-bstage","31-bstage-brand-custom-builder-ai-powered-automatic-setup","26-bemyfriends-at-international-live-music-conference"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bemyfriends-named-startup-of-the-year-at-the-global-startup-awards-en/"
 originalId: 963

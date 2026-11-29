@@ -4,6 +4,8 @@ date: "2022-09-02T00:00:00.000Z"
 category: "fandom-trends"
 excerpt: "“불판 깔았어요!” 좋아하는 드라마나 아이돌의 콘텐츠가 올라오기 전, 불판이라는 이름으로 커뮤니티나 SNS에 올라오는 글을 보신 적 있나요? 불판은 팬들이 함께 실시간으로 콘텐츠를 보면서 댓글로 소통하는 게시물을 말하는데요, 팬들은 댓글(일명 달글)을 통해 실시간 반응을 공유하면서 콘텐츠를 즐깁니다."
 image: "/uploads/news/ko/0-fandom-trends-12.jpg"
+cover: "/uploads/news/ko/cover/0-fandom-trends-12.jpg"
+related: ["0-fandom-trends-11","0-fandom-trends-10","0-fandom-trends-9","0-fandom-trends-8","0-fandom-trends-7","0-fandom-trends-6","0-fandom-trends-5","0-fandom-trends-4","0-fandom-trends-3","0-fandom-trends-2","0-fandom-trends-1"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-trends-12-kr/"
 originalId: 406

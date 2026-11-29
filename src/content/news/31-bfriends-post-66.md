@@ -4,6 +4,8 @@ date: "2023-03-31T00:00:00.000Z"
 category: "bfriends"
 excerpt: "바야흐로 팬덤의 시대다. 주로 K-pop에서 많이 언급돼 온 ‘팬덤’은 이제 엔터테인먼트를 넘어 기업 브랜드, 크리에이터 이코노미 등 광범위한 업계에서 불리고, 팬덤을 대상으로 한 다양한 마케팅과 사례연구가 등장했다. 글로벌 팬덤 비즈니스 전문 기업 비마이프렌즈는 이를 둘러싼 현상에 질문을 던진다."
 image: "/uploads/news/ko/31-bfriends-post-66.jpg"
+cover: "/uploads/news/ko/cover/31-bfriends-post-66.jpg"
+related: ["22-bfriends-post-63","1-bfriends-post-49","0-announcements-post-19"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bfriends-post-66-kr/"
 originalId: 230

@@ -4,6 +4,8 @@ date: "2023-02-17T00:00:00.000Z"
 category: "fandom-trends"
 excerpt: "여러분은 ‘팬덤’ 하면 어떤 이미지가 떠오르시나요? 유대감을 바탕으로 선한 영향력을 끼치는 사람들의 모임… 이렇게 긍정적인 단어가 팬덤 앞에 연상되길 기대하며 이번 주 뉴스 큐레이션 준비했습니다."
 image: "/uploads/news/ko/0-fandom-trends-30.jpg"
+cover: "/uploads/news/ko/cover/0-fandom-trends-30.jpg"
+related: ["0-fandom-trends-29","0-fandom-trends-28","0-fandom-trends-27","0-fandom-trends-26","0-fandom-trends-25","0-fandom-trends-24","0-fandom-trends-23","0-fandom-trends-22","0-fandom-trends-21","0-fandom-trends-20","0-fandom-trends-19","0-fandom-trends-18","0-fandom-trends-17","0-fandom-trends-16","0-fandom-trends-15","0-fandom-trends-14","0-fandom-trends-13","0-fandom-trends-12","0-fandom-trends-11","0-fandom-trends-10","0-fandom-trends-9","0-fandom-trends-8","0-fandom-trends-7","0-fandom-trends-6","0-fandom-trends-5","0-fandom-trends-4","0-fandom-trends-3","0-fandom-trends-2","0-fandom-trends-1"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-trends-30-kr/"
 originalId: 438

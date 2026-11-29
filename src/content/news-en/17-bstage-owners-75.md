@@ -4,6 +4,8 @@ date: "2023-05-17T00:00:00.000Z"
 category: "success-stories"
 excerpt: "I.M, a South Korean rapper with a solo career in full swing, has launched b.stage memberships for global fans. I.M plans to use his b.stage to interact directly with fans and build deeper relationships under a branded logo that emphasizes his solo artist identity."
 image: "/uploads/news/17-bstage-owners-75.jpg"
+cover: "/uploads/news/cover/17-bstage-owners-75.jpg"
+related: ["10-bstage-owners-69","23-bstage-owners-64","9-bstage-owners-61"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-owners-75-en/"
 originalId: 272

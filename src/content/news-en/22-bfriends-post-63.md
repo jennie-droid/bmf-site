@@ -4,6 +4,8 @@ date: "2023-03-22T00:00:00.000Z"
 category: "bfriends"
 excerpt: "On March 11, 2023, bemyfriends was one of the main hosts of a networking party at SXSW 2023 in the US, alongside the global company Tripadvisor and the creator-focused media company Candle Media. The three-hour event at the Uptown Sports Club in Austin, Texas brought together more than 150 brand lea"
 image: "/uploads/news/22-bfriends-post-63.jpg"
+cover: "/uploads/news/cover/22-bfriends-post-63.jpg"
+related: ["1-bfriends-post-49","11-bfriends-post-42"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bfriends-post-63-en/"
 originalId: 219

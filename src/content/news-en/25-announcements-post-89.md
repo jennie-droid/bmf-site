@@ -4,6 +4,8 @@ date: "2023-07-25T00:00:00.000Z"
 category: "announcements"
 excerpt: "Following the addition of b.stage POP with text and live chats, bemyfriends will provide new features to improve fandom experiences and allow owners to customize their service. \"We will continue to enhance b.stage with fan communication features to enable seamless communication without the hassle of"
 image: "/uploads/news/25-announcements-post-89.jpg"
+cover: "/uploads/news/cover/25-announcements-post-89.jpg"
+related: ["19-announcements-post-88","18-announcements-post-87","12-bstage-owners-85"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-89-en/"
 originalId: 336

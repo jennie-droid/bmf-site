@@ -4,6 +4,8 @@ date: "2021-09-16T00:00:00.000Z"
 category: "announcements"
 excerpt: "D2C SaaS 개발 스타트업 비마이프렌즈(이하 비마이프렌즈)는 지난 14일 결제서비스 기업 NHN KCP와 글로벌 간편결제 서비스 제공을 위한 업무협약을 체결했다고 밝혔다."
 image: "/uploads/news/ko/0-announcements-post-7.jpg"
+cover: "/uploads/news/ko/cover/0-announcements-post-7.jpg"
+related: ["0-announcements-post-38","0-announcements-post-37","19-announcements-post-36"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-7-kr/"
 originalId: 34

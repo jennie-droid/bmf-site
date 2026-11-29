@@ -4,6 +4,8 @@ date: "2026-03-17T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "비스테이지플러스, 팬 투표 코너 '비플픽' 3월 1위 T1 도란·2위 한화생명e스포츠 구마유시 누적 가입자 600만명 비스테이지, 팬덤과 아티스트 직접 연결하는 팬 참여형 응원 모델 제시 앱 팝업 배너·네이버 팬덤광고로 아티스트에게 응원 메시지 보내는 특별한 팬 경험 제공"
 image: "/uploads/news/ko/17-bstageplus-delivers-direct-to-fan-experience-through-fan-vote.jpg"
+cover: "/uploads/news/ko/cover/17-bstageplus-delivers-direct-to-fan-experience-through-fan-vote.jpg"
+related: ["0-differentiates-commerce-market-with-fandom-specialized-logistics-infrastructure","15-bstage-surpasses-1-million-monthly-active-paid-subscribers","25-launches-bstage-account-service"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstageplus-delivers-direct-to-fan-experience-through-fan-vote-ko/"
 originalId: 932

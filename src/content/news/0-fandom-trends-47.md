@@ -4,6 +4,8 @@ date: "2023-06-16T00:00:00.000Z"
 category: "fandom-trends"
 excerpt: "기업마다 멤버십 고객 확보에 열을 올리는 건 락인 효과(Lock-In Effect), 즉 소비자를 묶어 충성 고객을 확보하기 위해서라고 볼 수 있습니다. 멤버십 혜택을 통해 고객들이 자사 계열 브랜드에서 소비하도록 만드는 전략인데요. 커머스 업계에 부는 통합 멤버십 바람, 고객 감동으로 쇼핑 팬덤이 많아지길 기대하며 이번 주 뉴스 큐레이션 준비했습니다."
 image: "/uploads/news/ko/0-fandom-trends-47.jpg"
+cover: "/uploads/news/ko/cover/0-fandom-trends-47.jpg"
+related: ["0-fandom-trends-46","0-fandom-trends-45","0-fandom-trends-44","0-fandom-trends-43","0-fandom-trends-42","0-fandom-trends-41","0-fandom-trends-40","0-fandom-trends-39","0-fandom-trends-38","0-fandom-trends-37","0-fandom-trends-36","0-fandom-trends-35","0-fandom-trends-34","0-fandom-trends-33","0-fandom-trends-32","0-fandom-trends-31","0-fandom-trends-30","0-fandom-trends-29","0-fandom-trends-28","0-fandom-trends-27","0-fandom-trends-26","0-fandom-trends-25","0-fandom-trends-24","0-fandom-trends-23","0-fandom-trends-22","0-fandom-trends-21","0-fandom-trends-20","0-fandom-trends-19","0-fandom-trends-18","0-fandom-trends-17","0-fandom-trends-16","0-fandom-trends-15","0-fandom-trends-14","0-fandom-trends-13","0-fandom-trends-12","0-fandom-trends-11","0-fandom-trends-10","0-fandom-trends-9","0-fandom-trends-8","0-fandom-trends-7","0-fandom-trends-6","0-fandom-trends-5","0-fandom-trends-4","0-fandom-trends-3","0-fandom-trends-2","0-fandom-trends-1"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-trends-47-kr/"
 originalId: 457

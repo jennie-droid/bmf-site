@@ -4,6 +4,8 @@ date: "2026-05-26T00:00:00.000Z"
 category: "success-stories"
 excerpt: "Fan meeting schedule, ticketing details, and key updates revealed exclusively via the official fan page First offline fan event following the show's Baeksang Variety Program of the Year win Official merchandise also available on 'Wonder Dogs b.stage'"
 image: "/uploads/news/0-coach-kim-yeon-koung-announces-first-fan-meeting-on-bstage.jpg"
+cover: "/uploads/news/cover/0-coach-kim-yeon-koung-announces-first-fan-meeting-on-bstage.jpg"
+related: ["0-bstage-opens-bigbang-official-fan-club-vip-6th-membership","0-kpop-demon-hunters-one-year-anniversary-official-pop-up-launches-in-seoul","28-bstageplus-launches-photocard-merchandise-for-mbcs-the-wonder-coach"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/coach-kim-yeon-koung-announces-first-fan-meeting-on-bstage-en/"
 originalId: 987

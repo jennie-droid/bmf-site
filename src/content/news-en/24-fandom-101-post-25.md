@@ -4,6 +4,8 @@ date: "2022-06-24T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "If you’ve heard of social tokens and NFTs but aren’t quite sure what they are, allow us to introduce you to one of the world’s most coveted art collections. Over the last few months, the Bored Ape Yacht Club (BAYC) – a collection of 10,000 avatars of cartoon apes, each with its own unique combinatio"
 image: "/uploads/news/24-fandom-101-post-25.jpg"
+cover: "/uploads/news/cover/24-fandom-101-post-25.jpg"
+related: ["12-fandom-101-post-29","9-fandom-101-post-24","3-fandom-101-post-23"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-101-post-25-en/"
 originalId: 77

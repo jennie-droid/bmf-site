@@ -4,6 +4,8 @@ date: "2025-07-08T00:00:00.000Z"
 category: "success-stories"
 excerpt: "비스테이지플러스, 글로벌 팬 위한 K-컬쳐 라이프스타일 콘텐츠 큐레이션 강화 기존 아트페어 형식 넘어선 ‘힙한 예술 놀이터’… 팬 중심 라이프스타일 플랫폼으로의 확장"
 image: "/uploads/news/ko/8-partners-with-urban-break.jpg"
+cover: "/uploads/news/ko/cover/8-partners-with-urban-break.jpg"
+related: ["23-launches-global-fan-commerce-shop-for-kream","18-launches-yoon-eun-hye-official-fan-community","13-enoch-official-fan-community"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/partners-with-urban-break-ko/"
 originalId: 805

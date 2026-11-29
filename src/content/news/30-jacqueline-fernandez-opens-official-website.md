@@ -4,6 +4,8 @@ date: "2024-09-30T00:00:00.000Z"
 category: "success-stories"
 excerpt: "비스테이지, 미국·일본 IP에 이어 인도 아티스트 고객사 영입···팬덤 비즈니스 확장성 입증 박차 재클린 페르난데스, 비스테이지로 공식 웹사이트 오픈하고 신규앨범 글로벌 프로모션 진행 예정 비스테이지 “글로벌 팬덤 매니지먼트 독보적 역량 보유···재클린 페르난데스 성공적인 팬덤 비즈니스 적극 지원할 것”"
 image: "/uploads/news/ko/30-jacqueline-fernandez-opens-official-website.jpg"
+cover: "/uploads/news/ko/cover/30-jacqueline-fernandez-opens-official-website.jpg"
+related: ["30-the-creator-economy-2025-startup-landscape","0-nakagawa-taishi-official-fan-club","4-henry-opens-official-homepage"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/jacqueline-fernandez-opens-official-website-ko/"
 originalId: 671

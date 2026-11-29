@@ -4,6 +4,8 @@ date: "2023-06-19T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "인터넷과 플랫폼의 발전 양상에 따라 미디어를 발행하고 소비하는 환경도 다변화되고 있다. 이에 따라 미디어의 정체성과 수익 구조에 대한 언론사의 고민은 깊어지고 있다. 어떻게 하면 지속가능한 미디어가 될 수 있을지 선구안이 필요한 시점이다."
 image: "/uploads/news/ko/19-fandom-101-post-86.jpg"
+cover: "/uploads/news/ko/cover/19-fandom-101-post-86.jpg"
+related: ["12-fandom-101-post-84","8-fandom-101-post-83","19-fandom-101-post-77","6-fandom-101-post-68","17-fandom-101-post-55","13-fandom-101-post-53"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-101-post-86-kr/"
 originalId: 319

@@ -4,6 +4,8 @@ date: "2025-01-16T00:00:00.000Z"
 category: "announcements"
 excerpt: "■ K-POP 넘어 e-스포츠 • 뮤지컬까지, 다각화된 사업 포트폴리오로 성장 ■ 7개 기관으로부터 시리즈 B라운드 187억원 규모 투자 유치■ K-POP 넘어 e-스포츠 • 뮤지컬까지, 다각화된 사업 포트폴리오로 성장 ■ 7개 기관으로부터 시리즈 B라운드 187억원 규모 투자 유치 ■ 엔터프라이즈 파트너 및 글로벌 팬덤 비즈니스 확장 엔터프라이즈 파트너 및 글로벌 팬덤 비즈니스 확장"
 image: "/uploads/news/ko/16-bstage-leads-fan-tech-industry.jpg"
+cover: "/uploads/news/ko/cover/16-bstage-leads-fan-tech-industry.jpg"
+related: ["8-t1-launches-bstage-pop","20-neyo-launches-fan-engagement-platform","30-the-creator-economy-2025-startup-landscape"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-leads-fan-tech-industry-ko/"
 originalId: 709

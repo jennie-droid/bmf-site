@@ -4,6 +4,8 @@ date: "2026-03-31T00:00:00.000Z"
 category: "announcements"
 excerpt: "Full no-code freedom for main page design — external design assets can be applied directly Community, membership, commerce, CRM, and now design — full-stack fandom business solution complete Built on a base of 350+ global clients, AI-driven IP-optimized platform auto-setup in development"
 image: "/uploads/news/31-bstage-brand-custom-builder-ai-powered-automatic-setup.jpg"
+cover: "/uploads/news/cover/31-bstage-brand-custom-builder-ai-powered-automatic-setup.jpg"
+related: ["12-ferentiates-commerce-market-with-fandom-specialized-logistics-infrastructure","15-bstage-surpasses-1-million-monthly-active-paid-subscribers","19-bstage-5million-total-users"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-brand-custom-builder-ai-powered-automatic-setup-en/"
 originalId: 940

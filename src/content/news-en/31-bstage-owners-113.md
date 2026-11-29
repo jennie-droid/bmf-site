@@ -4,6 +4,8 @@ date: "2024-01-31T00:00:00.000Z"
 category: "success-stories"
 excerpt: "KissMes from all over the world gather on b.stage on #UKISS’s 15th anniversary, Buzzworthy drama “Mask Girl” has a special assistant on b.stage! #DanielChoi, Join the GEM global membership on b.stage #MCND"
 image: "/uploads/news/31-bstage-owners-113.jpg"
+cover: "/uploads/news/cover/31-bstage-owners-113.jpg"
+related: ["28-bstage-owners-107","29-bstage-owners-103","25-bstage-owners-100"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-owners-113-en/"
 originalId: 522

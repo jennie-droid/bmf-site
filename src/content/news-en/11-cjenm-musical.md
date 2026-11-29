@@ -4,6 +4,8 @@ date: "2024-06-11T00:00:00.000Z"
 category: "announcements"
 excerpt: "b.stage has expanded its fandom business model to musicals. “Maybe Happy Ending” and “Kinky Boots” will be featured in CJ ENM's 2024 musical lineup, with various activities planned for core fans. b.stage will support the growth of the musical fandom by providing a convenient experience that integrat"
 image: "/uploads/news/11-cjenm-musical.jpg"
+cover: "/uploads/news/cover/11-cjenm-musical.jpg"
+related: ["5-dpluskia-membership-visitors-double","14-surpasses-1million-mau","3-hwangchansung-membership"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/cjenm-musical-en/"
 originalId: 603

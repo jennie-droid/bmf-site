@@ -4,6 +4,8 @@ date: "2022-07-08T00:00:00.000Z"
 category: "fandom-trends"
 excerpt: "세계 최대의 광고 축제인 칸 라이언즈(The Cannes Lions International Festival of Creativity)가 6월 20일부터 24일까지 열렸습니다. 유튜브의 컬처&트렌드 글로벌 디렉터인 케빈 알로카(Kevin Allocca)는 크리에이터 이코노미와 플랫폼 시장 전반에 걸친 인사이트를 전했습니다. 더불어 'Comport Creators | Community Creativity | Multi-format Creativity', 성장하는 콘텐츠 장르를 이렇게 분류했습니다."
 image: "/uploads/news/ko/0-fandom-trends-4.jpg"
+cover: "/uploads/news/ko/cover/0-fandom-trends-4.jpg"
+related: ["0-fandom-trends-3","0-fandom-trends-2","0-fandom-trends-1"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-trends-4-kr/"
 originalId: 394

@@ -4,6 +4,8 @@ date: "2023-10-19T00:00:00.000Z"
 category: "success-stories"
 excerpt: "글로벌 팝 스타 ‘제이미 밀러’, 비스테이지로 팬 플랫폼 오픈하고 글로벌 팬 멤버십 모집 미국 월드 투어 현장서 QR코드로 가입자 모집 진행∙∙∙공연 후 ‘비스테이지 팝’으로 글로벌 팬덤과 라이브 소통도 진행 예정 비마이프렌즈 “글로벌 고객사 영입 박차∙∙∙팬덤 비즈니스의 글로벌 경쟁력 입증해 나갈 것”"
 image: "/uploads/news/ko/19-bstage-owners-99.jpg"
+cover: "/uploads/news/ko/cover/19-bstage-owners-99.jpg"
+related: ["16-announcements-post-98","26-bstage-owners-97","0-announcements-post-45"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-owners-99-kr/"
 originalId: 412

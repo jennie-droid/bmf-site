@@ -4,6 +4,8 @@ date: "2023-10-16T00:00:00.000Z"
 category: "announcements"
 excerpt: "비스테이지 팝, 라이브•텍스트 채팅부터 1:1 소통 한 곳에서 가능··· ”새로운 팬덤 경험 제공” 팬덤 활동자, 프라이빗 메시지 장점으로 ‘직접 소통·친근함·집중하고 있는 느낌’ 등 꼽아 비마이프렌즈 “전 세계 아티스트와 팬덤이 비스테이지로 특별한 경험을 할 수 있도록 서비스 고도화할 것”"
 image: "/uploads/news/ko/16-announcements-post-98.jpg"
+cover: "/uploads/news/ko/cover/16-announcements-post-98.jpg"
+related: ["13-bstage-owners-96","9-announcements-post-91","25-announcements-post-89"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-98-kr/"
 originalId: 408

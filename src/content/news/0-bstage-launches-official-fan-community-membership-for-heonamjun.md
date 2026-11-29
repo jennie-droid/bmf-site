@@ -4,6 +4,8 @@ date: "2026-07-07T00:00:00.000Z"
 category: "success-stories"
 excerpt: "‘멋진 신세계’로 대세 반열에 오른 허남준, 비스테이지로 글로벌 팬 소통 본격 시동 커뮤니티·멤버십·콘텐츠 한곳에… 첫 공식 팬 소통 공간 마련 멤버십 가입자 대상 독점 콘텐츠, 한정 리워드, 공식 이벤트 우선 참여 등 풍성한 혜택 제공"
 image: "/uploads/news/ko/0-bstage-launches-official-fan-community-membership-for-heonamjun.jpg"
+cover: "/uploads/news/ko/cover/0-bstage-launches-official-fan-community-membership-for-heonamjun.jpg"
+related: ["0-bemyfriends-powers-t1-counting-stars-pop-up","0-kpop-demon-hunters-one-year-anniversary-official-pop-up-opens","0-bstage-opens-bigbang-official-fan-club-vip-6th-membership"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-launches-official-fan-community-membership-for-heonamjun-ko/"
 originalId: 1006

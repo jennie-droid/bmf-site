@@ -4,6 +4,7 @@ date: "2023-06-08T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "Thanks to their scalability, the products of IP have become an integral part of our daily lives. This method of expanding and monetizing your intangible IP into physical products is what we refer to as licensing or merchandising."
 image: "/uploads/news/8-fandom-101-post-83.jpg"
+cover: "/uploads/news/cover/8-fandom-101-post-83.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-101-post-83-en/"
 originalId: 305

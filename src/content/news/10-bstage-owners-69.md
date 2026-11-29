@@ -4,6 +4,8 @@ date: "2023-04-10T00:00:00.000Z"
 category: "success-stories"
 excerpt: "비마이프렌즈, 가수 이채연 비스테이지로 구축한 공식 홈페이지 오픈해 글로벌 팬덤과 소통 강화 지원 공식 콘텐츠뿐만 아니라 아티스트 스케줄 공지 등 활발한 소통 예정"
 image: "/uploads/news/ko/10-bstage-owners-69.jpg"
+cover: "/uploads/news/ko/cover/10-bstage-owners-69.jpg"
+related: ["9-bstage-owners-61","3-bstage-owners-56","10-bstage-owners-52"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-owners-69-kr/"
 originalId: 242

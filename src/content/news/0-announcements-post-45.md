@@ -4,6 +4,8 @@ date: "2023-01-19T00:00:00.000Z"
 category: "announcements"
 excerpt: "비마이프렌즈, 글로벌 팬덤 비즈니스 노하우 바탕으로 글로벌 비즈니스 본격화… 전략적 파트너로 美 메이저 에이전시 ‘UTA’ 선정 서우석 공동대표 “비마이프렌즈의 글로벌 K-POP 팬덤 비즈니스 성공 경험을 전 세계에 수출하고 다양한 산업으로 팬덤 비즈니스 확장 가능성을 증명할 것”"
 image: "/uploads/news/ko/0-announcements-post-45.jpg"
+cover: "/uploads/news/ko/cover/0-announcements-post-45.jpg"
+related: ["0-announcements-post-38","0-announcements-post-37","14-announcements-post-30"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-45-kr/"
 originalId: 115

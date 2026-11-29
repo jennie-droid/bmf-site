@@ -4,6 +4,8 @@ date: "2025-10-22T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "일본 미츠비시 브릭스펀드 전략적 투자에 이어 글로벌 투자사로부터 연이은 러브콜, 글로벌 확장 가속화 토스·당근 등 국내 유니콘 기업 발굴한 굿워터캐피탈, 비스테이지의 글로벌 성장성과 혁신적인 비즈니스 모델 높이 평가 <케이팝 데몬 헌터스>, 스노우맨 등과 협업하며 K-POP 넘어 다양한 장르로 팬덤 비즈니스 빠르게 확장"
 image: "/uploads/news/ko/22-global-investment-from-goodwater-capital.jpg"
+cover: "/uploads/news/ko/cover/22-global-investment-from-goodwater-capital.jpg"
+related: ["25-launches-bstage-account-service","13-expands-chinese-fandom-market-wechat-mini","21-partners-with-life-4-cuts"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/global-investment-from-goodwater-capital-ko/"
 originalId: 865

@@ -4,6 +4,8 @@ date: "2023-05-19T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "전 세계적으로 인기를 끌고 있는 e스포츠 산업, 리그에 참여하는 e스포츠 구단은 어떻게 수익을 낼까? 가장 큰 비중을 차지하는 것은 기업 후원이다. 하지만 장기적인 관점에서 e스포츠 구단은 스스로 기업이라는 인식을 갖고 수익을 창출하는 것이 중요할 것으로 보인다. e스포츠의 산업의 인기와 특징으로 새로운 비즈니스 모델을 모색해 보자."
 image: "/uploads/news/ko/19-fandom-101-post-77.jpg"
+cover: "/uploads/news/ko/cover/19-fandom-101-post-77.jpg"
+related: ["6-fandom-101-post-68","13-fandom-101-post-53","6-fandom-101-post-50","0-bstage-post-46","0-fandom-101-post-40"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-101-post-77-kr/"
 originalId: 278

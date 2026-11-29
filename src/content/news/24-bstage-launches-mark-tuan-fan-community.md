@@ -4,6 +4,8 @@ date: "2025-10-24T00:00:00.000Z"
 category: "success-stories"
 excerpt: "공식 팬 커뮤니티 'remark.marktuan.com' 론칭... 멤버십, 독점 콘텐츠, 팬 이벤트 등 글로벌 팬덤 경험 제공 비스테이지, 마크의 미국 매니지먼트와 파트너십 체결로 글로벌 팬덤 플랫폼 사업 확장 가속화"
 image: "/uploads/news/ko/24-bstage-launches-mark-tuan-fan-community.jpg"
+cover: "/uploads/news/ko/cover/24-bstage-launches-mark-tuan-fan-community.jpg"
+related: ["0-kpopdemonhunters-fan-community-open","22-launches-official-homepage-for-trot-queen-song-ga-in","10-kimmingi-bstage-open"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-launches-mark-tuan-fan-community-ko/"
 originalId: 862

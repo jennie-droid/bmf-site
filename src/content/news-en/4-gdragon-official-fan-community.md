@@ -4,6 +4,8 @@ date: "2025-02-04T00:00:00.000Z"
 category: "success-stories"
 excerpt: "G-DRAGON Shows Special Love for Fans: Official Communication Channel Opens February 3rd, Official Membership Coming Soon From Variety Show Appearance to Fan Community Launch... Anticipation Rises for G-DRAGON's 2025 Activities"
 image: "/uploads/news/4-gdragon-official-fan-community.jpg"
+cover: "/uploads/news/cover/4-gdragon-official-fan-community.jpg"
+related: ["3-infinite-launches-official-website","16-bstage-leads-fan-tech-industry","8-t1-launches-bstage-pop"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/gdragon-official-fan-community-en/"
 originalId: 720

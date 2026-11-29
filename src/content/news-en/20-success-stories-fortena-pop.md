@@ -4,6 +4,8 @@ date: "2024-03-20T00:00:00.000Z"
 category: "success-stories"
 excerpt: "The crossover quartet Fortena has been using b.stage to actively engage with fans ever since their formation in June last year. Leveraging the real-time communication feature b.stage POP, Fortena has achieved a 320% increase in fan sign-ups compared to the time before introducing the tool."
 image: "/uploads/news/20-success-stories-fortena-pop.jpg"
+cover: "/uploads/news/cover/20-success-stories-fortena-pop.jpg"
+related: ["18-companysoosoo-dohkyungsoo-fanclub","14-daesung-fanday-merchandise","13-ab6ix-popup-store"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/success-stories-fortena-pop-en/"
 originalId: 554

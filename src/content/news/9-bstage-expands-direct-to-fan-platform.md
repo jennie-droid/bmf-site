@@ -4,6 +4,8 @@ date: "2025-04-09T00:00:00.000Z"
 category: "announcements"
 excerpt: "비스테이지 플러스, 팬 맞춤형 콘텐츠와 기능 제공…팬간 소통의 장으로 거듭 팬들 사이에서 줄임말 ‘비플’로 불리며 관심 집중 4월 생일 최애 투표 이벤트에 17,000명 참여… 5월 이벤트도 치열한 경쟁 예정"
 image: "/uploads/news/ko/9-bstage-expands-direct-to-fan-platform.jpg"
+cover: "/uploads/news/ko/cover/9-bstage-expands-direct-to-fan-platform.jpg"
+related: ["6-strengthen-music-content-fandom-business","11-bstage-partners-with-800-stars","16-bstage-leads-fan-tech-industry"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-expands-direct-to-fan-platform-ko/"
 originalId: 749

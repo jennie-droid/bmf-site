@@ -4,6 +4,8 @@ date: "2026-07-29T00:00:00.000Z"
 category: "announcements"
 excerpt: "b.stage runs community, membership and merchandising for global IPs as one integrated \"Fandom Business 360\" operation Major global IPs including Netflix's \"KPop Demon Hunters\" and BIGBANG develop fandom businesses on the platform Client fandom businesses grow as multiple revenue engines run in paral"
 image: "/uploads/news/0-bemyfriends-swings-to-operating-profit-in-q2.jpg"
+cover: "/uploads/news/cover/0-bemyfriends-swings-to-operating-profit-in-q2.jpg"
+related: ["0-bemyfriends-secures-strategic-investment-from-amuse","0-bstage-opens-bigbang-official-fan-club-vip-6th-membership","0-kpop-demon-hunters-one-year-anniversary-official-pop-up-launches-in-seoul"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bemyfriends-swings-to-operating-profit-in-q2-en/"
 originalId: 1019

@@ -4,6 +4,8 @@ date: "2025-06-10T00:00:00.000Z"
 category: "success-stories"
 excerpt: "비스테이지, W.i.S.H. 공식 팬 플랫폼 론칭… 팬들을 위한 새롭고 인터랙티브한 공간 제공 I-POP 표현의 네오 퀸즈 W.i.S.H., 대담함과 진정성, 혁신으로 인도 팝의 미래를 형성하며 새로운 시대 열어가 비스테이지, 소니뮤직 인디아와의 파트너십… 차별화된 기술력과 사업성 바탕으로 글로벌 IP 확대 박차"
 image: "/uploads/news/ko/10-wish-launches-official-fan-platform.jpg"
+cover: "/uploads/news/ko/cover/10-wish-launches-official-fan-platform.jpg"
+related: ["26-jeonsomi-official-fan-community","21-kai-official-fan-community-open","14-mpmgmusic-touched-ydbb"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/wish-launches-official-fan-platform-ko/"
 originalId: 787

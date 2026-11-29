@@ -4,6 +4,8 @@ date: "2023-08-09T00:00:00.000Z"
 category: "announcements"
 excerpt: "The new upgrade will provide b.stage owners with a main company hub for their brand strategy, including branded covers, layouts, and social media links for a more seamless fan communication channel management experience. With individual branding capabilities distinct from those available on the majo"
 image: "/uploads/news/9-announcements-post-91.jpg"
+cover: "/uploads/news/cover/9-announcements-post-91.jpg"
+related: ["25-announcements-post-89","19-announcements-post-88","18-announcements-post-87"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-91-en/"
 originalId: 344

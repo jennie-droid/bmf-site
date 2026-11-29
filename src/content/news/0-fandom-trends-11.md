@@ -4,6 +4,8 @@ date: "2022-08-26T00:00:00.000Z"
 category: "fandom-trends"
 excerpt: "소비자는 SNS에서 정기적・비정기적으로 상품을 구매한다고 해요. 이들은 또한 브랜드에서 직접 내보내는 광고보다 크리에이터가 직접 만드는 콘텐츠에 반응합니다. 크리에이터와 팬덤을 얼마나 이해하는지, 소비자가 원하는 콘텐츠 유형은 무엇인지 파악하는 일이 중요한 화두로 떠오를 것 같습니다."
 image: "/uploads/news/ko/0-fandom-trends-11.jpg"
+cover: "/uploads/news/ko/cover/0-fandom-trends-11.jpg"
+related: ["0-fandom-trends-10","0-fandom-trends-9","0-fandom-trends-8","0-fandom-trends-7","0-fandom-trends-6","0-fandom-trends-5","0-fandom-trends-4","0-fandom-trends-3","0-fandom-trends-2","0-fandom-trends-1"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-trends-11-kr/"
 originalId: 405

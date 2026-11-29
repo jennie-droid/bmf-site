@@ -4,6 +4,8 @@ date: "2023-04-14T00:00:00.000Z"
 category: "announcements"
 excerpt: "비마이프렌즈, 국제표준화기구(ISO)가 지정한 관리·통제항목 모두 통과···올인원 SaaS 솔루션 비스테이지 개발 초기부터 글로벌 정보보호 관리 체계 구축한 결과 이기영 비마이프렌즈 대표 “비스테이지의 특장점이 데이터 소유권인만큼, 고객사의 안전한 팬덤 비즈니스 운영 위해 정보보호 강화해 나갈 것”"
 image: "/uploads/news/ko/14-announcements-post-71.jpg"
+cover: "/uploads/news/ko/cover/14-announcements-post-71.jpg"
+related: ["8-announcements-post-60","15-announcements-post-54","0-announcements-post-45"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-71-kr/"
 originalId: 254

@@ -4,6 +4,8 @@ date: "2026-09-21T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "Presentation and award ceremony held Sept. 18 at the TECHTAINMENT 2026 SEOUL forum at DDP Recognized for a structure that gives IP holders direct ownership of fandom activity data and digital products Opens fandom business infrastructure with the release of an SDK for building proprietary apps, lowe"
 image: "/uploads/news/0-bstage-receives-digital-asset-awards-techtainment.jpg"
+cover: "/uploads/news/cover/0-bstage-receives-digital-asset-awards-techtainment.jpg"
+related: ["0-bstage-expands-actor-lineup-with-sung-hoon","0-bstage-partners-with-mmusic","0-bstage-sdk-opens-fandom-business-infrastructure"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-receives-digital-asset-awards-techtainment-en/"
 originalId: 1041

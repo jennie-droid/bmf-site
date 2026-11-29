@@ -4,6 +4,7 @@ date: "2022-05-20T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "So you know you’ve got what it takes to become a successful creator, you understand that building your own platform will be key to unlocking the force of your fans, and you’ve read all about how bemyfriends’ bespoke platform builder, b.stage, helps you do just that. Now you’ve built yourself a shiny"
 image: "/uploads/news/20-bstage-post-20.jpg"
+related: ["19-bstage-post-30","11-bstage-post-26"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-post-20-en/"
 originalId: 69

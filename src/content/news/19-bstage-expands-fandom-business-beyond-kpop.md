@@ -4,6 +4,8 @@ date: "2025-05-19T00:00:00.000Z"
 category: "announcements"
 excerpt: "G-DRAGON, T1 팬덤 유입… 방문자·유료 사용자 급증하며 플랫폼 성장세 강화 스포츠·브랜드 등 비연예 IP도 팬덤 기반 커머스 가능성 확대"
 image: "/uploads/news/ko/19-bstage-expands-fandom-business-beyond-kpop.jpg"
+cover: "/uploads/news/ko/cover/19-bstage-expands-fandom-business-beyond-kpop.jpg"
+related: ["14-mpmgmusic-touched-ydbb","14-kwonjinah-recruits-official-membership","6-strengthen-music-content-fandom-business"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-expands-fandom-business-beyond-kpop-ko/"
 originalId: 772

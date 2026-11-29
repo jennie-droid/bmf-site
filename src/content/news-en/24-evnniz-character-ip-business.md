@@ -4,6 +4,8 @@ date: "2024-06-24T00:00:00.000Z"
 category: "success-stories"
 excerpt: "b.stage has partnered with Jellyfish Entertainment to offer official merchandise for EVNNE's 3rd mini album, offering special perks based on the purchase amount. b.stage will offer diverse support to bring the group and its fans closer together through EVNNIZ."
 image: "/uploads/news/24-evnniz-character-ip-business.jpg"
+cover: "/uploads/news/cover/24-evnniz-character-ip-business.jpg"
+related: ["19-nainwoo-global-fan-club","11-cjenm-musical","12-im-popup-store","13-ab6ix-popup-store"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/evnniz-character-ip-business-en/"
 originalId: 611

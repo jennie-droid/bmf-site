@@ -4,6 +4,7 @@ date: "2023-01-20T00:00:00.000Z"
 category: "fandom-trends"
 excerpt: "IP(Intellectual Property, 지식 재산)를 갖고 있는 사업장은 비즈니스에서도 유리한 입지를 가져갈 수 있습니다. 저가 경쟁만 하는 사업장에 비해 IP 보유 사업장은 가심비와 가성비를 모두 자극하며 다채로운 방안을 마련할 수 있습니다."
 image: "/uploads/news/ko/0-fandom-trends-26.jpg"
+cover: "/uploads/news/ko/cover/0-fandom-trends-26.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-trends-26-kr/"
 originalId: 434

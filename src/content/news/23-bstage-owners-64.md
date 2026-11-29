@@ -4,6 +4,8 @@ date: "2023-03-23T00:00:00.000Z"
 category: "success-stories"
 excerpt: "비마이프렌즈, 문화·예술 장르에 IT 솔루션 접목해 커뮤니티 경험 확대…간송미술관 비스테이지에서 라이브 스트리밍 진행 및 디지털 티켓 판매"
 image: "/uploads/news/ko/23-bstage-owners-64.jpg"
+cover: "/uploads/news/ko/cover/23-bstage-owners-64.jpg"
+related: ["0-owner-stories-51","0-owner-stories-48","0-owner-stories-44"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-owners-64-kr/"
 originalId: 220

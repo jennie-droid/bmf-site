@@ -4,6 +4,8 @@ date: "2025-05-21T00:00:00.000Z"
 category: "success-stories"
 excerpt: "Expands Digital Communication in Musical Fandom... Broadens Fandom Platform Utilization into Arts&Culture Provides Integrated Fan Experience... Deeper Communication Expected with 'Gyeolmuri' Fan Club"
 image: "/uploads/news/21-kai-official-fan-community-open.jpg"
+cover: "/uploads/news/cover/21-kai-official-fan-community-open.jpg"
+related: ["14-mpmgmusic-touched-ydbb","14-kwonjinah-recruits-official-membership","6-strengthen-music-content-fandom-business"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/kai-official-fan-community-open-en/"
 originalId: 778

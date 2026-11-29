@@ -4,6 +4,8 @@ date: "2024-02-06T00:00:00.000Z"
 category: "announcements"
 excerpt: "b.stage has launched the beta version of datalabs, enabling owners to run data-driven fandom businesses. The new service gives fandom business owners on b.stage access to critical information such as user information, sales trends, and product analysis. b.stage intends to position itself as an optim"
 image: "/uploads/news/6-announcements-post-114.jpg"
+cover: "/uploads/news/cover/6-announcements-post-114.jpg"
+related: ["16-announcements-post-109","3-announcements-post-108","8-bstage-owners-102"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-114-en/"
 originalId: 526

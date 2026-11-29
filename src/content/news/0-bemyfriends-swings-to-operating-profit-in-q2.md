@@ -4,6 +4,8 @@ date: "2026-07-29T00:00:00.000Z"
 category: "announcements"
 excerpt: "비스테이지, 글로벌 IP 대상 커뮤니티·멤버십·상품화까지 '팬덤 비즈니스 360' 통합 운영 넷플릭스 '케이팝 데몬 헌터스'·빅뱅 등 글로벌 대형 IP 팬덤 비즈니스 전개 고객 팬덤 비즈니스 성장…여러 수익 엔진 동시 가동해 지속가능한 수익 구조 진입"
 image: "/uploads/news/ko/0-bemyfriends-swings-to-operating-profit-in-q2.jpg"
+cover: "/uploads/news/ko/cover/0-bemyfriends-swings-to-operating-profit-in-q2.jpg"
+related: ["0-bemyfriends-secures-strategic-investment-from-amuse","0-bstage-opens-bigbang-official-fan-club-vip-6th-membership","0-kpop-demon-hunters-one-year-anniversary-official-pop-up-launches-in-seoul"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bemyfriends-swings-to-operating-profit-in-q2-ko/"
 originalId: 1018

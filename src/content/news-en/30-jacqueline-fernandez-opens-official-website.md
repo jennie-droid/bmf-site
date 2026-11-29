@@ -4,6 +4,8 @@ date: "2024-09-30T00:00:00.000Z"
 category: "success-stories"
 excerpt: "b.stage, the total fandom business solution, is excited to support the global fandom business of Jacqueline Fernandez, a Bollywood star with 86 million followers. Following its successful partnerships with global eSports teams, singer-songwriters, dance competitions, and Japanese idol groups, b.stag"
 image: "/uploads/news/30-jacqueline-fernandez-opens-official-website.jpg"
+cover: "/uploads/news/cover/30-jacqueline-fernandez-opens-official-website.jpg"
+related: ["30-the-creator-economy-2025-startup-landscape","11-launch-sticker-shop-feature","4-henry-opens-official-homepage"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/jacqueline-fernandez-opens-official-website-en/"
 originalId: 672

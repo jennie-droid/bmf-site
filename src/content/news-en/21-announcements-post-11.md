@@ -4,6 +4,8 @@ date: "2022-04-21T00:00:00.000Z"
 category: "announcements"
 excerpt: "bemyfriends Announces Global Launch of Bespoke Platform Builder b.stage, a New Software Service for Creators and Iconic Brands to Build, Own and Operate Their Own Platform The SaaS offering provides all the necessary tools to give creators control of their content and data so they can grow their bus"
 image: "/uploads/news/21-announcements-post-11.jpg"
+cover: "/uploads/news/cover/21-announcements-post-11.jpg"
+related: ["14-announcements-post-30","23-announcements-post-29","19-announcements-post-32"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-11-en/"
 originalId: 59

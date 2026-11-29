@@ -4,6 +4,8 @@ date: "2025-11-05T00:00:00.000Z"
 category: "success-stories"
 excerpt: "오는 12월 4일부터 28일까지 성수동서 개최…싱가포르, 방콕, 도쿄, 타이베이 순회 예정 글로벌 멤버십 팬 가장 먼저 초대해 특별한 경험 제공, 사전 예약 18일 오픈 공식 팬 커뮤니티 통해 팝업 예약 및 상품 사전 구매 가능"
 image: "/uploads/news/ko/0-netflix-kpopdemonhunters-official-popup-seoul-notice.jpg"
+cover: "/uploads/news/ko/cover/0-netflix-kpopdemonhunters-official-popup-seoul-notice.jpg"
+related: ["24-bstage-launches-mark-tuan-fan-community","0-kpopdemonhunters-fan-community-open","28-snowman-1st-popup"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/netflix-kpopdemonhunters-official-popup-seoul-notice-ko/"
 originalId: 874

@@ -4,6 +4,8 @@ date: "2021-10-27T00:00:00.000Z"
 category: "announcements"
 excerpt: "글로벌 팬덤 플랫폼 서비스 b.stage, 브랜드 머천다이징 전문기업과 클라이언트의 가치가 담긴 팬덤 굿즈 개발 가능"
 image: "/uploads/news/ko/11-announcements-post-10.jpg"
+cover: "/uploads/news/ko/cover/11-announcements-post-10.jpg"
+related: ["0-announcements-post-38","0-announcements-post-37","19-announcements-post-36"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-10-kr/"
 originalId: 38

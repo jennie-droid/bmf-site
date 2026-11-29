@@ -4,6 +4,8 @@ date: "2025-09-09T00:00:00.000Z"
 category: "success-stories"
 excerpt: "팬덤 라이프스타일에 특화된 맞춤형 기획전 첫선… 100원딜·특가 이벤트 연이어 성황 브랜드와 팬덤 직접 연결, 데이터 기반 커머스로 팬 경험 플랫폼 진화 가속"
 image: "/uploads/news/ko/9-bstageplus-plusdeal-launch.jpg"
+cover: "/uploads/news/ko/cover/9-bstageplus-plusdeal-launch.jpg"
+related: ["5-yunsiyun-fan-community-open","24-bstageplus-pop-voice-actor-special-content","8-partners-with-urban-break"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstageplus-plusdeal-launch-ko/"
 originalId: 835

@@ -4,6 +4,8 @@ date: "2024-10-30T00:00:00.000Z"
 category: "announcements"
 excerpt: "비마이프렌즈, ‘2025 크리에이터 이코노미 스타트업 전망’서 ‘수익화 커뮤니티’ 부문 주목할 만한 기업 선정 팬덤 비즈니스 토탈 솔루션 ‘비스테이지’, K-POP·e스포츠·문화예술 등 국내외 다양한 분야 190개 이상 고객사 성공적인 팬덤 비즈니스 지원 서우석 공동대표 “팬덤 테크 선도 기업으로서, IP 홀더들이 더욱 전략적으로 팬덤 비즈니스 강화할 수 있도록 지원할 것\""
 image: "/uploads/news/ko/30-the-creator-economy-2025-startup-landscape.jpg"
+cover: "/uploads/news/ko/cover/30-the-creator-economy-2025-startup-landscape.jpg"
+related: ["0-nakagawa-taishi-official-fan-club","11-launch-sticker-shop-feature","20-reaches-2million-mau"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/the-creator-economy-2025-startup-landscape-ko/"
 originalId: 668

@@ -4,6 +4,8 @@ date: "2023-03-03T00:00:00.000Z"
 category: "fandom-trends"
 excerpt: "챗GPT가 게임 체인저가 될 웹3의 시대에서도 크리에이터가 내 안에서 나온 콘텐츠가 최후의 장르라는 자부심으로 대담하게 문화를 생산하길 기대하며 이번 주 뉴스 큐레이션 준비했습니다."
 image: "/uploads/news/ko/0-fandom-trends-32.jpg"
+cover: "/uploads/news/ko/cover/0-fandom-trends-32.jpg"
+related: ["0-fandom-trends-31","0-fandom-trends-30","0-fandom-trends-29","0-fandom-trends-28","0-fandom-trends-27","0-fandom-trends-26","0-fandom-trends-25","0-fandom-trends-24","0-fandom-trends-23","0-fandom-trends-22","0-fandom-trends-21","0-fandom-trends-20","0-fandom-trends-19","0-fandom-trends-18","0-fandom-trends-17","0-fandom-trends-16","0-fandom-trends-15","0-fandom-trends-14","0-fandom-trends-13","0-fandom-trends-12","0-fandom-trends-11","0-fandom-trends-10","0-fandom-trends-9","0-fandom-trends-8","0-fandom-trends-7","0-fandom-trends-6","0-fandom-trends-5","0-fandom-trends-4","0-fandom-trends-3","0-fandom-trends-2","0-fandom-trends-1"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-trends-32-kr/"
 originalId: 440

@@ -4,6 +4,8 @@ date: "2023-09-26T00:00:00.000Z"
 category: "success-stories"
 excerpt: "On August 30, a rising K-POP girl group X:IN marked their comeback with their first mini-album \"SYNCHRONICITY.\" To celebrate their comeback, the group also launched their official website with b.stage, as their avenue to foster active communication with fans. Additionally, a range of K-Pop artists, "
 image: "/uploads/news/26-bstage-owners-97.jpg"
+cover: "/uploads/news/cover/26-bstage-owners-97.jpg"
+related: ["13-bstage-owners-96","31-bstage-owners-94","24-bstage-owners-92"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-owners-97-en/"
 originalId: 388

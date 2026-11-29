@@ -4,6 +4,8 @@ date: "2024-01-03T00:00:00.000Z"
 category: "announcements"
 excerpt: "b.stage has updated its eCommerce solution with the all-new “Onsite Pickup” feature, bridging the gap between online and offline fandom experiences. T1CON 2023 was the first to leverage the feature to its fullest, earning enthusiastic responses from its fandom and customers. b.stage \"will continue t"
 image: "/uploads/news/3-announcements-post-108.jpg"
+cover: "/uploads/news/cover/3-announcements-post-108.jpg"
+related: ["28-bstage-owners-107","31-announcements-post-101","16-announcements-post-98"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-108-en/"
 originalId: 502

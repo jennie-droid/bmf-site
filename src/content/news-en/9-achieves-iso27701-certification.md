@@ -4,6 +4,8 @@ date: "2024-04-09T00:00:00.000Z"
 category: "announcements"
 excerpt: "b.stage has been confirmed to meet with European General Data Protection Regulation (EU-GDPR) management standards, paving the way for global expansion. By obtaining the ISO 27001, ISO 27701, and ISMS-P certifications, b.stage reinforces its dedication to domestic and international security standard"
 image: "/uploads/news/9-achieves-iso27701-certification.jpg"
+cover: "/uploads/news/cover/9-achieves-iso27701-certification.jpg"
+related: ["2-spreads-global-fandom-business","22-2024-fandom-trend-report","20-2024-bstage-media-day"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/achieves-iso27701-certification-en/"
 originalId: 565

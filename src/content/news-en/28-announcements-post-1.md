@@ -4,6 +4,8 @@ date: "2021-04-28T00:00:00.000Z"
 category: "bfriends"
 excerpt: "‘bemyfriends is co-founded by Aaron Bae, CEO, and June Kay Kim, CTO, the former core leaders from Weverse which was the global fan community platform also known as the wildly successful“BTS fan platform.” They have extensive experience in creating the world’s largest fan platform and are now prepari"
 image: "/uploads/news/28-announcements-post-1.jpg"
+cover: "/uploads/news/cover/28-announcements-post-1.jpg"
+related: ["8-bfriends-post-31","30-bfriends-post-22","13-expert-insights-post-18"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-1-en/"
 originalId: 25

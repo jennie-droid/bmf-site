@@ -4,6 +4,8 @@ date: "2025-09-25T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "Connect all b.stage platforms with one account... Maximizing fan experience convenience and connectivity Secure fandom data management based on international security certifications including ISMS-P and ISO 27001 Creating fandom data-driven business models and accelerating global expansion"
 image: "/uploads/news/25-launches-bstage-account-service.jpg"
+cover: "/uploads/news/cover/25-launches-bstage-account-service.jpg"
+related: ["21-partners-with-life-4-cuts","24-presents-global-fandom-business-market-vision","19-fandom-101-post-86"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/launches-bstage-account-service-en/"
 originalId: 854

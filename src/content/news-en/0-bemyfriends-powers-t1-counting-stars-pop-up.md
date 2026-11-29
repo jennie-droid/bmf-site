@@ -4,6 +4,8 @@ date: "2026-07-01T00:00:00.000Z"
 category: "success-stories"
 excerpt: "Pop-up planning, operations, and merchandise development led with creative brand BBD Pre-orders and exclusive rewards via b.stage-powered T1 membership… on-site pickup pre-purchase connects online and offline fan experiences Expanding from Seoul to major Asian cities including Hong Kong and Taipei… "
 image: "/uploads/news/0-bemyfriends-powers-t1-counting-stars-pop-up.jpg"
+cover: "/uploads/news/cover/0-bemyfriends-powers-t1-counting-stars-pop-up.jpg"
+related: ["0-naver-webtoons-maru-the-puppy-pop-up","0-kpop-demon-hunters-one-year-anniversary-official-pop-up-opens","0-bstage-opens-bigbang-official-fan-club-vip-6th-membership"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bemyfriends-powers-t1-counting-stars-pop-up-en/"
 originalId: 999

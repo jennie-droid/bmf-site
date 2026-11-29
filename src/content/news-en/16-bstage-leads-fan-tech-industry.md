@@ -4,6 +4,8 @@ date: "2025-01-16T00:00:00.000Z"
 category: "announcements"
 excerpt: "■ Diversifies Business Portfolio Beyond K-POP into eSorts and Musical Theatre ■ Secures Series B Investment of 18.7 Billion Won(approximately 14 million USD) from Seven Institutions ■ Expands Enterprise Partnerships and Global Fandom Business"
 image: "/uploads/news/16-bstage-leads-fan-tech-industry.jpg"
+cover: "/uploads/news/cover/16-bstage-leads-fan-tech-industry.jpg"
+related: ["8-t1-launches-bstage-pop","20-neyo-launches-fan-engagement-platform","30-the-creator-economy-2025-startup-landscape"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-leads-fan-tech-industry-en/"
 originalId: 710

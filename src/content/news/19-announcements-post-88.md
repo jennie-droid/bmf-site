@@ -4,6 +4,8 @@ date: "2023-07-19T00:00:00.000Z"
 category: "announcements"
 excerpt: "㈜한진과 전략적 파트너십 맺고 북미 풀필먼트 서비스∙글로벌 LMD 등 올인원 물류 서비스 제공 서우석 비마이프렌즈 공동대표 ”다양한 고객사가 글로벌 팬덤과 함께 성장할 수 있도록 ㈜한진과 함께 고객사에 안정적인 물류 서비스 제공을 위해 최선 다할 것”"
 image: "/uploads/news/ko/19-announcements-post-88.jpg"
+cover: "/uploads/news/ko/cover/19-announcements-post-88.jpg"
+related: ["18-announcements-post-87","14-announcements-post-71","8-announcements-post-60"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-88-kr/"
 originalId: 333

@@ -4,6 +4,8 @@ date: "2024-08-02T00:00:00.000Z"
 category: "success-stories"
 excerpt: "비스테이지, 배우 ‘배인혁’ 공식 홈페이지 구축 및 글로벌 팬덤 소통 강화 지원 비스테이지, 글로벌 멤버십 서비스부터 MD 기획·판매, 팬미팅 기획·진행 등 팬덤 비즈니스 토탈 서비스 제공 “K-POP 팬덤 비즈니스 모델 배우로 확장돼…더 다양한 분야로 팬덤 비즈니스 확장해 나갈 것”"
 image: "/uploads/news/ko/2-baeinhyuk-actor.jpg"
+cover: "/uploads/news/ko/cover/2-baeinhyuk-actor.jpg"
+related: ["15-jungtaekwoon-vixx-leo","11-bang-jung-yoo-moon","19-nainwoo-global-fan-club"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/baeinhyuk-actor-ko/"
 originalId: 628

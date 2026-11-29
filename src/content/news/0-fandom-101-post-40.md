@@ -4,6 +4,7 @@ date: "2023-01-04T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "2023년에도 크리에이터 이코노미의 전망은 밝다. 하지만 크리에이터의 수익은 불안정한 것으로 보인다. 이에 크리에이터가 경쟁력을 얻을 수 있는 방법이 하나 있다. 그건 바로 커뮤니티 강화로 팬덤과의 소통을 늘리는 것이다."
 image: "/uploads/news/ko/0-fandom-101-post-40.jpg"
+cover: "/uploads/news/ko/cover/0-fandom-101-post-40.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-101-post-40-kr/"
 originalId: 150

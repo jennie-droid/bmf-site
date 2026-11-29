@@ -4,6 +4,8 @@ date: "2025-05-13T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "위챗 11억 사용자 대상 팬덤 커머스 본격화… 중국 팬들의 구매 접근성 대폭 강화 K-POP 중심 중국 팬덤 소비 시장 공략… 신규 유통 채널 확보"
 image: "/uploads/news/ko/13-expands-chinese-fandom-market-wechat-mini.jpg"
+cover: "/uploads/news/ko/cover/13-expands-chinese-fandom-market-wechat-mini.jpg"
+related: ["14-mpmgmusic-touched-ydbb","14-kwonjinah-recruits-official-membership","6-strengthen-music-content-fandom-business"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/expands-chinese-fandom-market-wechat-mini-ko/"
 originalId: 767

@@ -4,6 +4,8 @@ date: "2026-11-23T00:00:00.000Z"
 category: "success-stories"
 excerpt: "오늘(23일) 오후 6시 배우별 팬 커뮤니티 동시 개설… 소속사 단위 협업으로 배우 팬덤 비즈니스 확대 배우 이연 비스테이지도 운영 중… 작품 활동과 연계한 팬 소통 이어가"
 image: "/uploads/news/ko/0-ryu-seung-ryong-lee-joon-lee-yeon.jpg"
+cover: "/uploads/news/ko/cover/0-ryu-seung-ryong-lee-joon-lee-yeon.jpg"
+related: ["0-bbd-unveils-bigbang-daesung-character-daessong","0-lee-seung-chul-opens-official-fan-club","0-bstage-expands-actor-lineup-with-sung-hoon"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/ryu-seung-ryong-lee-joon-lee-yeon-ko/"
 originalId: 1064

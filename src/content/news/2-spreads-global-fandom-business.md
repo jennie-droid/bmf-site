@@ -4,6 +4,8 @@ date: "2024-04-02T00:00:00.000Z"
 category: "announcements"
 excerpt: "비스테이지, 미국 월드 오브 댄스 비롯한 뮤직 아티스트부터 일본 아이돌, K-컬처 커뮤니티까지 글로벌 고객사의 팬덤 비즈니스 솔루션으로 각광 비스테이지 “K-POP 팬덤 비즈니스 성공 노하우, 전 세계에 비즈니스 모델로 전파할 것”"
 image: "/uploads/news/ko/2-spreads-global-fandom-business.jpg"
+cover: "/uploads/news/ko/cover/2-spreads-global-fandom-business.jpg"
+related: ["18-companysoosoo-dohkyungsoo-fanclub","22-2024-fandom-trend-report","20-2024-bstage-media-day"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/spreads-global-fandom-business-kr/"
 originalId: 560

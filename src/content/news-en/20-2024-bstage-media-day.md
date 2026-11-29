@@ -4,6 +4,8 @@ date: "2024-02-20T00:00:00.000Z"
 category: "announcements"
 excerpt: "b.stage's first media day, “2024 b.stage Media Day: All About Fandom Business,” took place on February 20, 2024. The presenters and co-CEOs Brice Kiyoung Lee and Steve Wooseok Seo, alongside Aaron Sanghun Bae, CSO and CEO of the Japanese subsidiary, unveiled three years of achievements. b.stage is “"
 image: "/uploads/news/20-2024-bstage-media-day.jpg"
+cover: "/uploads/news/cover/20-2024-bstage-media-day.jpg"
+related: ["13-ab6ix-popup-store","6-announcements-post-114","16-announcements-post-109"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/2024-bstage-media-day-en/"
 originalId: 536

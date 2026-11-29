@@ -4,6 +4,8 @@ date: "2023-02-01T00:00:00.000Z"
 category: "bfriends"
 excerpt: "Top brand leaders and bemyfriends at Sundance 2023"
 image: "/uploads/news/1-bfriends-post-49.jpg"
+cover: "/uploads/news/cover/1-bfriends-post-49.jpg"
+related: ["22-bfriends-post-63","11-bfriends-post-42","8-bfriends-post-31","13-expert-insights-post-18"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bfriends-post-49-en/"
 originalId: 168

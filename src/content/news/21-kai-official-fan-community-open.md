@@ -4,6 +4,8 @@ date: "2025-05-21T00:00:00.000Z"
 category: "success-stories"
 excerpt: "뮤지컬 팬덤 디지털 소통 영역 확장... 공연예술 분야로 팬덤 플랫폼 활용 범위 넓혀 통합적 팬 경험 제공... 글로벌 팬덤과 더 깊은 소통 기대"
 image: "/uploads/news/ko/21-kai-official-fan-community-open.jpg"
+cover: "/uploads/news/ko/cover/21-kai-official-fan-community-open.jpg"
+related: ["14-mpmgmusic-touched-ydbb","14-kwonjinah-recruits-official-membership","6-strengthen-music-content-fandom-business"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/kai-official-fan-community-open-ko/"
 originalId: 776

@@ -4,6 +4,8 @@ date: "2023-03-03T00:00:00.000Z"
 category: "success-stories"
 excerpt: "드라마 ‘사주왕’으로 첫 연기 도전하는 홍의진, 비스테이지 오픈해 팬 소통 강화"
 image: "/uploads/news/ko/3-bstage-owners-56.jpg"
+cover: "/uploads/news/ko/cover/3-bstage-owners-56.jpg"
+related: ["10-bstage-owners-52","0-owner-stories-51","0-owner-stories-48"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-owners-56-kr/"
 originalId: 197

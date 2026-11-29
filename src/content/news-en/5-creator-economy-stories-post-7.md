@@ -4,6 +4,8 @@ date: "2022-01-05T00:00:00.000Z"
 category: "announcements"
 excerpt: "b.stage is a full-scale all in one solution built for creators and iconic brands to create their own platform, build their fanbase and grow monetization through fan interactions, content creation, service management, smart data intelligence, merchandising, e-commerce, NFTs, ad services and beyond."
 image: "/uploads/news/5-creator-economy-stories-post-7.jpg"
+cover: "/uploads/news/cover/5-creator-economy-stories-post-7.jpg"
+related: ["17-creator-stories-24","24-fandom-101-post-10","5-creator-economy-stories-post-6"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/creator-economy-stories-post-7-en/"
 originalId: 45

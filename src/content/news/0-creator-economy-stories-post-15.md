@@ -4,6 +4,8 @@ date: "2022-01-06T00:00:00.000Z"
 category: "success-stories"
 excerpt: "크리에이터를 위한 신개념 팬덤 플랫폼 서비스 b.stage의 1차 베타테스터 신청이 넘치는 관심과 사랑으로 조기 마감된 가운데, 오너가 되신 분들의 스테이지가 하나하나씩 멋지게 열리고 있습니다."
 image: "/uploads/news/ko/0-creator-economy-stories-post-15.jpg"
+cover: "/uploads/news/ko/cover/0-creator-economy-stories-post-15.jpg"
+related: ["0-owner-stories-28","3-fandom-101-post-23","0-fandom-101-post-22"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/creator-economy-stories-post-15-kr/"
 originalId: 46

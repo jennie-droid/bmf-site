@@ -4,6 +4,8 @@ date: "2022-05-30T00:00:00.000Z"
 category: "bfriends"
 excerpt: "Once dominated by entertainment and gaming companies, the creator economy, which enables skilled individuals to earn revenue from their creations online, is in the middle of a technological revolution."
 image: "/uploads/news/30-bfriends-post-22.jpg"
+cover: "/uploads/news/cover/30-bfriends-post-22.jpg"
+related: ["8-bfriends-post-31","13-expert-insights-post-18","27-announcements-post-13"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bfriends-post-22-en/"
 originalId: 71

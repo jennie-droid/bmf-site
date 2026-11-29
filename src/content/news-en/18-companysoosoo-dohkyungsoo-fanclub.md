@@ -4,6 +4,8 @@ date: "2024-03-18T00:00:00.000Z"
 category: "success-stories"
 excerpt: "The official fanclub of singer and actor Doh Kyungsoo, managed by Company Soosoo, is open for its first round of membership applications until March 22. b.stage will collaborate with Company Soosoo to enhance artist activities, foster fan communication, and expand business opportunities."
 image: "/uploads/news/18-companysoosoo-dohkyungsoo-fanclub.jpg"
+cover: "/uploads/news/cover/18-companysoosoo-dohkyungsoo-fanclub.jpg"
+related: ["14-daesung-fanday-merchandise","13-ab6ix-popup-store","13-bstage-owners-105"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/companysoosoo-dohkyungsoo-fanclub-en/"
 originalId: 550

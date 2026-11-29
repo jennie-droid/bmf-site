@@ -4,6 +4,8 @@ date: "2023-07-07T00:00:00.000Z"
 category: "fandom-trends"
 excerpt: "오프라인 공간을 구축한 e스포츠 팀이 구단 팬들과의 접점을 늘려 핵심 팬덤을 늘리고, 구단 수익화에 활로를 개척하길 기대하며 이번 주 뉴스 큐레이션 준비했습니다."
 image: "/uploads/news/ko/0-fandom-trends-50.jpg"
+cover: "/uploads/news/ko/cover/0-fandom-trends-50.jpg"
+related: ["0-fandom-trends-48","0-fandom-trends-47","0-fandom-trends-46","0-fandom-trends-45","0-fandom-trends-44","0-fandom-trends-43","0-fandom-trends-42","0-fandom-trends-41","0-fandom-trends-40","0-fandom-trends-39","0-fandom-trends-38","0-fandom-trends-37","0-fandom-trends-36","0-fandom-trends-35","0-fandom-trends-34","0-fandom-trends-33","0-fandom-trends-32","0-fandom-trends-31","0-fandom-trends-30","0-fandom-trends-29","0-fandom-trends-28","0-fandom-trends-27","0-fandom-trends-26","0-fandom-trends-25","0-fandom-trends-24","0-fandom-trends-23","0-fandom-trends-22","0-fandom-trends-21","0-fandom-trends-20","0-fandom-trends-19","0-fandom-trends-18","0-fandom-trends-17","0-fandom-trends-16","0-fandom-trends-15","0-fandom-trends-14","0-fandom-trends-13","0-fandom-trends-12","0-fandom-trends-11","0-fandom-trends-10","0-fandom-trends-9","0-fandom-trends-8","0-fandom-trends-7","0-fandom-trends-6","0-fandom-trends-5","0-fandom-trends-4","0-fandom-trends-3","0-fandom-trends-2","0-fandom-trends-1"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-trends-50-kr/"
 originalId: 460

@@ -4,6 +4,7 @@ date: "2023-01-11T00:00:00.000Z"
 category: "bfriends"
 excerpt: "Aiming to lead the global creator economy with diversified fandom business initiatives in 2023. bemyfriends will emerge as the No. 1 global fandom business builder. We will make that possible."
 image: "/uploads/news/11-bfriends-post-42.jpg"
+cover: "/uploads/news/cover/11-bfriends-post-42.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bfriends-post-42-en/"
 originalId: 152

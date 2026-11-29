@@ -4,6 +4,8 @@ date: "2022-07-27T00:00:00.000Z"
 category: "bfriends"
 excerpt: "하세정 CIPO, 넷마블∙CJ ENM∙빅히트 엔터테인먼트∙비알코리아 등 거치며 콘텐츠 및 캐릭터 IP 글로벌화 이끈 국내 최고 전문가 웹3.0 기반 크리에이터∙브랜드 IP 비즈니스 활성화 및 가치창출을 통해 크리에이터 이코노미 시장 확대 기여할 것"
 image: "/uploads/news/ko/0-bfriends-post-29.jpg"
+cover: "/uploads/news/ko/cover/0-bfriends-post-29.jpg"
+related: ["0-bfriends-post-32","8-bfriends-post-31","0-announcements-post-25"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bfriends-post-29-kr/"
 originalId: 84

@@ -4,6 +4,8 @@ date: "2023-01-17T00:00:00.000Z"
 category: "success-stories"
 excerpt: "KT 롤스터 '비스테이지' 통해 전 세계 e스포츠 팬과 소통한다"
 image: "/uploads/news/ko/0-owner-stories-44.jpg"
+cover: "/uploads/news/ko/cover/0-owner-stories-44.jpg"
+related: ["0-owner-stories-39","0-fandom-101-post-22","0-fandom-101-post-20"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/owner-stories-44-kr/"
 originalId: 114

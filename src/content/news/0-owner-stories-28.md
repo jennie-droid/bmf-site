@@ -4,6 +4,8 @@ date: "2022-06-21T00:00:00.000Z"
 category: "success-stories"
 excerpt: "카드 공식 홈페이지에서만 공개되는 인사 영상 업로드… 직접 소통 확대 및 글로벌 팬덤 확장 타이틀곡 ‘Ring The Alarm’... 군백기 이후 약 1년 10개월만에 다섯 번째 미니앨범 ‘Re:’ 발매"
 image: "/uploads/news/ko/0-owner-stories-28.jpg"
+cover: "/uploads/news/ko/cover/0-owner-stories-28.jpg"
+related: ["3-fandom-101-post-23","0-fandom-101-post-22","24-fandom-101-post-21"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/owner-stories-28-kr/"
 originalId: 75

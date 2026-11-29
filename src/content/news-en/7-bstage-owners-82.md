@@ -4,6 +4,8 @@ date: "2023-06-07T00:00:00.000Z"
 category: "success-stories"
 excerpt: "EVERLAST KOREA is proud to announce its official partnership with global fandom business startup, bemyfriends! Although the fandom business has been common in fields such as K-Pop, bemyfriends has emphasized the universality of fan experiences, while working to expand the fandom business beyond ente"
 image: "/uploads/news/7-bstage-owners-82.jpg"
+cover: "/uploads/news/cover/7-bstage-owners-82.jpg"
+related: ["5-bstage-owners-81","1-bstage-owners-80","24-bstage-owners-79"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-owners-82-en/"
 originalId: 301

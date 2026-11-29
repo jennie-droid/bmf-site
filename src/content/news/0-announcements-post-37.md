@@ -4,6 +4,8 @@ date: "2022-11-23T00:00:00.000Z"
 category: "announcements"
 excerpt: "대표 SaaS 솔루션 비스테이지의 운영 언어를 5개 국어로 확대, 전 세계 팬 이용자들의 국경 없는 플랫폼 사용성 제고 비스테이지 대시보드에서 국가별로 접속자 확인 기능 추가해 국경 없는 글로벌 팬덤 비즈니스의 기회 대폭 확대"
 image: "/uploads/news/ko/0-announcements-post-37.jpg"
+cover: "/uploads/news/ko/cover/0-announcements-post-37.jpg"
+related: ["0-announcements-post-38","19-announcements-post-36","0-announcements-post-35"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-37-kr/"
 originalId: 99

@@ -4,6 +4,8 @@ date: "2025-07-21T00:00:00.000Z"
 category: "success-stories"
 excerpt: "All-Japanese Global Girl Group 'cosmosy' Accelerates Global Activities After Korean Debut Providing Immersive Global Fan Experience Connected to cosmosy's Universe Through b.stage's Fan Communication Focus"
 image: "/uploads/news/21-partners-with-japanese-idol-cosmosy.jpg"
+cover: "/uploads/news/cover/21-partners-with-japanese-idol-cosmosy.jpg"
+related: ["18-launches-yoon-eun-hye-official-fan-community","13-enoch-official-fan-community","26-jeonsomi-official-fan-community"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/partners-with-japanese-idol-cosmosy-en/"
 originalId: 810

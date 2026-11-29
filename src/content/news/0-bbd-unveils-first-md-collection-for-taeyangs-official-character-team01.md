@@ -4,6 +4,8 @@ date: "2026-07-06T00:00:00.000Z"
 category: "success-stories"
 excerpt: "태양 공식 캐릭터 '팀영원(TEAM01)' 첫 MD 공개… 온라인 판매 시작 비비디(BBD), 캐릭터 기획부터 상품 개발까지… 라이프스타일 상품으로 팬 경험 확장 팬 취향 반영한 라이프스타일 MD로 호평…얼리버드 세트 판매 6분 만에 완판"
 image: "/uploads/news/ko/0-bbd-unveils-first-md-collection-for-taeyangs-official-character-team01.jpg"
+cover: "/uploads/news/ko/cover/0-bbd-unveils-first-md-collection-for-taeyangs-official-character-team01.jpg"
+related: ["0-bemyfriends-powers-t1-counting-stars-pop-up","0-naver-webtoons-maru-the-puppy-pop-up","0-creative-brand-bbd-unveils-taeyangs-official-character-team01"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bbd-unveils-first-md-collection-for-taeyangs-official-character-team01-ko/"
 originalId: 1002

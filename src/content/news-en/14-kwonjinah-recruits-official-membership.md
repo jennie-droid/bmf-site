@@ -4,6 +4,8 @@ date: "2025-03-14T00:00:00.000Z"
 category: "success-stories"
 excerpt: "Singer Kwon Jin-ah recruits membership through b.stage to strengthen communication with global fans Various benefits provided to membership subscribers Active schedule planned for this year including full-length album release and solo concert"
 image: "/uploads/news/14-kwonjinah-recruits-official-membership.jpg"
+cover: "/uploads/news/cover/14-kwonjinah-recruits-official-membership.jpg"
+related: ["7-sonheungmin-official-website","4-gdragon-official-fan-community","3-infinite-launches-official-website"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/kwonjinah-recruits-official-membership-en/"
 originalId: 741

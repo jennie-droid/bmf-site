@@ -4,6 +4,8 @@ date: "2025-05-13T00:00:00.000Z"
 category: "announcements"
 excerpt: "Launching fandom commerce targeting WeChat's 1.1 billion users... Significantly enhancing purchase accessibility for Chinese fans Targeting Chinese fandom consumption market centered on K-POP... Securing new distribution channels"
 image: "/uploads/news/13-expands-chinese-fandom-market-wechat-mini.jpg"
+cover: "/uploads/news/cover/13-expands-chinese-fandom-market-wechat-mini.jpg"
+related: ["14-mpmgmusic-touched-ydbb","14-kwonjinah-recruits-official-membership","6-strengthen-music-content-fandom-business"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/expands-chinese-fandom-market-wechat-mini-en/"
 originalId: 768

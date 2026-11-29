@@ -1,0 +1,74 @@
+---
+// 기사 상세 하단의 연관 기사 3건.
+// 기사에 지정된 related 를 먼저 쓰고, 3건이 안 되면 같은 분류의 최신 기사로 채운다.
+import type { CollectionEntry } from 'astro:content';
+import { NEWS_CATEGORY_LABEL } from '../lib/news';
+
+type News = CollectionEntry<'news'> | CollectionEntry<'news-en'>;
+interface Props {
+  entry: News;
+  all: News[];
+  lang: 'ko' | 'en';
+}
+const { entry, all, lang } = Astro.props;
+const byId = new Map(all.map((n) => [n.id, n]));
+const picked: News[] = [];
+for (const id of entry.data.related ?? []) {
+  const n = byId.get(id);
+  if (n && n.id !== entry.id && !picked.includes(n)) picked.push(n);
+}
+const newest = [...all].sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
+for (const n of newest) {
+  if (picked.length >= 3) break;
+  if (n.id !== entry.id && n.data.category === entry.data.category && !picked.includes(n)) picked.push(n);
+}
+const items = picked.slice(0, 3);
+const prefix = lang === 'en' ? '/en' : '';
+const fmt = (d: Date) => `${d.getFullYear()}.${String(d.getMonth() + 1).padStart(2, '0')}.${String(d.getDate()).padStart(2, '0')}`;
+---
+
+{items.length > 0 && (
+  <section class="related">
+    <div class="related-inner">
+      <h2>{lang === 'en' ? 'Related news' : '관련 기사'}</h2>
+      <ul class="related-list">
+        {items.map((n) => (
+          <li>
+            <a class="related-row" href={`${prefix}/newsroom/${n.id}`}>
+              <span class="rr-date">{fmt(n.data.date)}</span>
+              <span class="rr-cat">{NEWS_CATEGORY_LABEL[n.data.category] ?? n.data.category}</span>
+              <span class="rr-title">{n.data.title}</span>
+              <span class="rr-arrow" aria-hidden="true">→</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+)}
+
+<style>
+  /* 제목만 보이는 한 줄 목록 (홈의 최신 소식 목록과 같은 모양) */
+  .related-inner{max-width:960px;margin:0 auto;padding:48px 40px 8px}
+  .related h2{font-size:15px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;margin:0 0 12px}
+  .related-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--primary)}
+  .related-row{
+    display:grid;grid-template-columns:100px 150px 1fr 24px;align-items:baseline;gap:16px;
+    padding:18px 0;border-bottom:1px solid var(--line);color:var(--primary);transition:padding .3s var(--ease);
+  }
+  .related-row:hover{padding-left:10px}
+  .rr-date{font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}
+  .rr-cat{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+  .rr-title{font-size:17px;font-weight:600;letter-spacing:-.01em;line-height:1.45;
+    display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+  .rr-arrow{color:var(--dim);justify-self:end;transition:transform .3s var(--ease),color .3s var(--ease)}
+  .related-row:hover .rr-arrow{transform:translateX(6px);color:var(--primary)}
+  @media(max-width:640px){
+    .related-inner{padding:40px 24px 8px}
+    .related-row{grid-template-columns:1fr 20px;gap:4px 12px;padding:16px 0}
+    .rr-date{grid-column:1;grid-row:1;font-size:13px}
+    .rr-cat{display:none}
+    .rr-title{grid-column:1;grid-row:2;font-size:16px;-webkit-line-clamp:2}
+    .rr-arrow{grid-column:2;grid-row:1 / span 2;align-self:center}
+  }
+</style>

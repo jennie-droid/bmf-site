@@ -4,6 +4,8 @@ date: "2025-09-25T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "하나의 계정으로 모든 비스테이지 연결…팬 경험 편의성 ·연결성 극대화 ISMS-P, ISO 27001 등 국제 보안 인증 기반 안전한 팬덤 데이터 관리 팬덤 데이터 기반 비즈니스 모델 창출·글로벌 확장 가속화"
 image: "/uploads/news/ko/25-launches-bstage-account-service.jpg"
+cover: "/uploads/news/ko/cover/25-launches-bstage-account-service.jpg"
+related: ["13-expands-chinese-fandom-market-wechat-mini","21-partners-with-life-4-cuts","24-presents-global-fandom-business-market-vision"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/launches-bstage-account-service-ko/"
 originalId: 853

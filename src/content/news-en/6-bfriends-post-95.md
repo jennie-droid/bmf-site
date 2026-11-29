@@ -4,6 +4,8 @@ date: "2023-09-06T00:00:00.000Z"
 category: "bfriends"
 excerpt: "Hanna Park, CMO of bemyfriends, shared the insights to accelerating growth for content creators, esports, and brands at MAX SUMMIT 2023 Through a deep dive into global trends shaping fandom as the next-generation business strategy, Park emphasized that fandom transcends marketing."
 image: "/uploads/news/6-bfriends-post-95.jpg"
+cover: "/uploads/news/cover/6-bfriends-post-95.jpg"
+related: ["29-announcements-post-93","9-announcements-post-91","25-announcements-post-89"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bfriends-post-95-en/"
 originalId: 369

@@ -4,6 +4,8 @@ date: "2023-07-27T00:00:00.000Z"
 category: "success-stories"
 excerpt: "b.stage, an all-in-one fandom solution, is gaining traction not only in K-Pop but also across various industries, including esports, creators, and content. In July, K-Pop artists like BBGIRLS, CSR, and AIMC (a management company and a subsidiary of A Story) began leveraging b.stage to enhance their "
 image: "/uploads/news/27-bstage-owners-90.jpg"
+cover: "/uploads/news/cover/27-bstage-owners-90.jpg"
+related: ["25-announcements-post-89","18-announcements-post-87","12-bstage-owners-85"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-owners-90-en/"
 originalId: 340

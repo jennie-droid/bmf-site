@@ -4,6 +4,8 @@ date: "2025-02-03T00:00:00.000Z"
 category: "success-stories"
 excerpt: "인피니트컴퍼니, 비스테이지로 공식 홈페이지 오픈··· 글로벌 팬덤 결집 공간 마련 선예매, 단독 이벤트 등 멤버십 팬덤 대상 다양한 혜택 제공 예정"
 image: "/uploads/news/ko/3-infinite-launches-official-website.jpg"
+cover: "/uploads/news/ko/cover/3-infinite-launches-official-website.jpg"
+related: ["16-bstage-leads-fan-tech-industry","8-t1-launches-bstage-pop","30-musical-cyrano-launches-official-fan-community"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/infinite-launches-official-website-ko/"
 originalId: 717

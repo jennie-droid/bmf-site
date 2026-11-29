@@ -4,6 +4,8 @@ date: "2026-03-31T00:00:00.000Z"
 category: "announcements"
 excerpt: "노코드 기반 메인 페이지 전체 자유 설계…외부 디자인 소스도 그대로 적용 가능 커뮤니티·멤버십·커머스·CRM에 디자인까지…팬덤 비즈니스 풀스택 솔루션 완성 350개 이상 글로벌 고객사 기반, AI 활용한 IP 최적화 플랫폼 자동 구축도 준비"
 image: "/uploads/news/ko/31-bstage-brand-custom-builder-ai-powered-automatic-setup.jpg"
+cover: "/uploads/news/ko/cover/31-bstage-brand-custom-builder-ai-powered-automatic-setup.jpg"
+related: ["0-differentiates-commerce-market-with-fandom-specialized-logistics-infrastructure","15-bstage-surpasses-1-million-monthly-active-paid-subscribers","19-bstage-5million-total-users"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-brand-custom-builder-ai-powered-automatic-setup-ko/"
 originalId: 941

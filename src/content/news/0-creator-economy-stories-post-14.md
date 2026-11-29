@@ -4,6 +4,8 @@ date: "2022-01-05T00:00:00.000Z"
 category: "announcements"
 excerpt: "세상에 하나뿐인 크리에이터 개인 플랫폼 서비스 비스테이지 글로벌 베타서비스 시작진정한 의미의 크리에이터 이코노미 혁신 만들어… 우수 인재 확보에도 적극 힘쓸 것"
 image: "/uploads/news/ko/0-creator-economy-stories-post-14.jpg"
+cover: "/uploads/news/ko/cover/0-creator-economy-stories-post-14.jpg"
+related: ["0-announcements-post-38","0-announcements-post-37","19-announcements-post-36"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/creator-economy-stories-post-14-kr/"
 originalId: 43

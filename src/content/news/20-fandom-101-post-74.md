@@ -4,6 +4,8 @@ date: "2023-04-20T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "비마이프렌즈는 크리에이터, 아티스트, 브랜드의 팬덤 비즈니스를 지원하는 대표 솔루션인 비스테이지(b.stage)에 글로벌 간편 결제 서비스 ‘알리페이플러스(Alipay+)’를 추가 도입했다. 현재 알리페이플러스는 전 세계 50여 개국, 10억 명 이상의 고객과 연결할 수 있으며, 국내에서도 다양한 기업이 중국·동남아 고객을 확보하기 위해 알리페이플러스 간편 결제를 도입하고 있다."
 image: "/uploads/news/ko/20-fandom-101-post-74.jpg"
+cover: "/uploads/news/ko/cover/20-fandom-101-post-74.jpg"
+related: ["6-fandom-101-post-68","17-fandom-101-post-55","13-fandom-101-post-53","6-fandom-101-post-50","0-bstage-post-46","0-bstage-post-35"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-101-post-74-kr/"
 originalId: 264

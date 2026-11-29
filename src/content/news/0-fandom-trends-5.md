@@ -4,6 +4,8 @@ date: "2022-07-15T00:00:00.000Z"
 category: "fandom-trends"
 excerpt: "“Be Your Own Platform.” Inc. 매거진에서는 지금까지 크리에이터들이 대형 플랫폼에 필요 이상의 창의성과 데이터를 내주었다고 지적하며, 이제는 ‘스스로 플랫폼이 되어’ 상황을 바꿀 때라고 말합니다. 탈중앙화된 웹 3.0 경제에서 크리에이터의 소유권과 통제권, 그리고 직접 수익은 핵심 가치에 해당합니다."
 image: "/uploads/news/ko/0-fandom-trends-5.jpg"
+cover: "/uploads/news/ko/cover/0-fandom-trends-5.jpg"
+related: ["0-fandom-trends-4","0-fandom-trends-3","0-fandom-trends-2","0-fandom-trends-1"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-trends-5-kr/"
 originalId: 395

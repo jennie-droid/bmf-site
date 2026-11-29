@@ -4,6 +4,8 @@ date: "2025-09-30T00:00:00.000Z"
 category: "success-stories"
 excerpt: "빌보드 '핫 100' 1위 OST '골든'의 주인공… 전 세계 팬들을 위한 특별 혜택 무료 멤버십 가입으로 K-POP 팬덤 문화 몰입 경험 제공… 오는 2일 멤버십 키트 글로벌 출시 오는 연말 서울 팝업스토어 개최 예정… 다양한 공식 굿즈 선보일 예정"
 image: "/uploads/news/ko/0-kpopdemonhunters-fan-community-open.jpg"
+cover: "/uploads/news/ko/cover/0-kpopdemonhunters-fan-community-open.jpg"
+related: ["22-launches-official-homepage-for-trot-queen-song-ga-in","10-kimmingi-bstage-open","9-bstageplus-plusdeal-launch"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/kpopdemonhunters-fan-community-open-ko/"
 originalId: 858

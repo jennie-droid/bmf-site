@@ -4,6 +4,8 @@ date: "2025-09-05T00:00:00.000Z"
 category: "success-stories"
 excerpt: "Yun Si-yun's activities spanning dramas, films, theater, and variety shows are brought together to enhance global fandom communication Plans to support more intimate interactions with fans through real-time communication and diverse experiences"
 image: "/uploads/news/5-yunsiyun-fan-community-open.jpg"
+cover: "/uploads/news/cover/5-yunsiyun-fan-community-open.jpg"
+related: ["11-leesangjunshow-fan-community-open","28-snowman-1st-popup","24-bstageplus-pop-voice-actor-special-content"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/yunsiyun-fan-community-open-en/"
 originalId: 831

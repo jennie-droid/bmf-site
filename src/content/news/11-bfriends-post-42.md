@@ -4,6 +4,7 @@ date: "2023-01-11T00:00:00.000Z"
 category: "bfriends"
 excerpt: "2023년에는 글로벌 크리에이터 이코노미 시장을 선도하기 위해 3가지 전략으로 팬덤 비즈니스를 다각화했습니다. 글로벌 팬덤 비즈니스의 No.1으로 떠오를 비마이프렌즈! No.1의 가능성을 가능으로 만들겠습니다."
 image: "/uploads/news/ko/11-bfriends-post-42.jpg"
+cover: "/uploads/news/ko/cover/11-bfriends-post-42.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bfriends-post-42-kr/"
 originalId: 151

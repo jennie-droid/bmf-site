@@ -14,16 +14,13 @@ sections:
   ipwall:
     kicker: Our Clients
     title: Everyone is a fan of something.
-    ctaLabel: 400+ Global IPs →
+    ctaLabel: 450+ Global IPs →
   numbers:
     kicker: Who we are
     title: 팬이 있는 곳에 비즈니스가 있습니다.
   brands:
     kicker: Brand Architecture
     title: IP 성장을 위한 비즈니스 생태계를 구축합니다.
-  cases:
-    kicker: Success Stories
-    title: 팬덤 비즈니스 360이 만든 성과를 소개합니다.
   newsroom:
     kicker: Newsroom
     title: 최신 소식

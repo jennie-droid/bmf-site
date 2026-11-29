@@ -4,6 +4,8 @@ date: "2022-06-23T00:00:00.000Z"
 category: "fandom-trends"
 excerpt: "크리에이터가 산업의 한 축을 담당하게 된 지금, IT 기업은 어떻게 크리에이터를 위한 문화 비즈니스 생태계를 만들고 있을까요? 지난 20일 세계비즈에서는 크리에이터와 IT 기업의 만남을 조명했는데요. 스페이셜, 넷마블, KT와 함께 크리에이터와 팬덤을 연결하는 플랫폼을 구축하는 기업으로 비마이프렌즈가 소개되었습니다."
 image: "/uploads/news/ko/0-fandom-trends-2.jpg"
+cover: "/uploads/news/ko/cover/0-fandom-trends-2.jpg"
+related: ["0-fandom-trends-1"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-trends-2-kr/"
 originalId: 392

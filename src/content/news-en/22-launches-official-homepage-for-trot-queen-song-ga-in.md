@@ -4,6 +4,8 @@ date: "2025-09-22T00:00:00.000Z"
 category: "success-stories"
 excerpt: "First female trot singer to establish official homepage on b.stage... Song Ga-in's activities at a glance Various MD products from 2025 Again goods to new song Love Mambo merchandise scheduled for sale b.stage expands user base with trot fandom influx... Securing platform growth momentum"
 image: "/uploads/news/22-launches-official-homepage-for-trot-queen-song-ga-in.jpg"
+cover: "/uploads/news/cover/22-launches-official-homepage-for-trot-queen-song-ga-in.jpg"
+related: ["10-kimmingi-bstage-open","5-yunsiyun-fan-community-open","11-leesangjunshow-fan-community-open"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/launches-official-homepage-for-trot-queen-song-ga-in-en/"
 originalId: 849

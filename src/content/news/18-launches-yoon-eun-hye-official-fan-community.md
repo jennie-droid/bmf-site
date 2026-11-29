@@ -4,6 +4,8 @@ date: "2025-06-18T00:00:00.000Z"
 category: "success-stories"
 excerpt: "국내 팬 밋업 소식, 비스테이지 통해 최초 공개 드라마·예능·무대 넘나드는 스타성으로 글로벌 팬덤 결집 기대"
 image: "/uploads/news/ko/18-launches-yoon-eun-hye-official-fan-community.jpg"
+cover: "/uploads/news/ko/cover/18-launches-yoon-eun-hye-official-fan-community.jpg"
+related: ["13-enoch-official-fan-community","10-wish-launches-official-fan-platform","26-jeonsomi-official-fan-community"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/launches-yoon-eun-hye-official-fan-community-ko/"
 originalId: 795

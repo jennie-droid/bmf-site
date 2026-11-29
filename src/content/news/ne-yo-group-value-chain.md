@@ -4,6 +4,9 @@ date: "2026-11-24T00:00:00.000Z"
 category: "success-stories"
 excerpt: "美 R&B 스타 니요, 딩고 뮤직 '킬링보이스' 출연… 본편 공개 하루 만에 280만 뷰 FLO 니요 큐레이션·아티스트 페이지에서 공식 비스테이지로 바로 연결 콘텐츠 마케팅·음악 유통·팬덤 플랫폼 결합… 해외 IP의 한국·아시아 팬 기반 확장 지원"
 image: "/uploads/news/ko/ne-yo-group-value-chain.jpg"
+cover: "/uploads/news/ko/cover/ne-yo-group-value-chain.jpg"
+ogImage: "/uploads/news/ko/og/ne-yo-group-value-chain.jpg"
+related: ["20-neyo-launches-fan-engagement-platform", "23-bemyfriends-dreamus-integrate-music-ip-value-chain-with-fandom-business", "6-strengthen-music-content-fandom-business"]
 featured: false
 ---
 

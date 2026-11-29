@@ -4,6 +4,8 @@ date: "2023-03-23T00:00:00.000Z"
 category: "success-stories"
 excerpt: "bemyfriends applies an IT solution to the culture and art scene to enrichen the community experience as Kansong Museum hosts live streams and sells digital tickets on its b.stage."
 image: "/uploads/news/23-bstage-owners-64.jpg"
+cover: "/uploads/news/cover/23-bstage-owners-64.jpg"
+related: ["9-creator-stories-51","31-creator-stories-39","17-creator-stories-35","3-owner-stories-31"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-owners-64-en/"
 originalId: 221

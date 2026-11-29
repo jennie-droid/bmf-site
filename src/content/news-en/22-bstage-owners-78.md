@@ -4,6 +4,8 @@ date: "2023-05-22T00:00:00.000Z"
 category: "success-stories"
 excerpt: "LA POEM opens an official platform for fan engagement and live streaming by using the all-in-one solution, b.stage. bemyfriends will provide full technology and service support to help artists from the classical art scene, including LA POEM, expand their fandom businesses."
 image: "/uploads/news/22-bstage-owners-78.jpg"
+cover: "/uploads/news/cover/22-bstage-owners-78.jpg"
+related: ["18-bstage-owners-76","17-bstage-owners-75","23-bstage-owners-64"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-owners-78-en/"
 originalId: 283

@@ -4,6 +4,8 @@ date: "2022-03-21T00:00:00.000Z"
 category: "success-stories"
 excerpt: "팬, 출연진, 제작자 모여 콘텐츠 의미와 가치 더하는 소통의 장(場) 역할 기대"
 image: "/uploads/news/ko/24-fandom-101-post-21.jpg"
+cover: "/uploads/news/ko/cover/24-fandom-101-post-21.jpg"
+related: ["0-owner-stories-28","3-fandom-101-post-23","0-fandom-101-post-22"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-101-post-21-kr/"
 originalId: 55

@@ -4,6 +4,8 @@ date: "2022-07-08T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "디지털 콘텐츠 창작자가 플랫폼에 지불해야 하는 적정 수수료는 얼마일까? 플랫폼과 창작자 간 수익 배분은 꾸준히 불거지는 문제다."
 image: "/uploads/news/ko/0-fandom-101-post-28.jpg"
+cover: "/uploads/news/ko/cover/0-fandom-101-post-28.jpg"
+related: ["0-fandom-101-post-33","0-fandom-101-post-27"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-101-post-28-kr/"
 originalId: 79

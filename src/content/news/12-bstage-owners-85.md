@@ -4,6 +4,8 @@ date: "2023-06-12T00:00:00.000Z"
 category: "success-stories"
 excerpt: "오사사, 비스테이지로 단독 팬 플랫폼 구축·오사사 IP 강화·이커머스 비즈니스 등 비마이프렌즈와 팬덤 비즈니스 본격화 이기영 비마이프렌즈 공동대표 “크리에이터, 수익의 안정화와 다각화가 중대한 과제…비즈니스 파트너로서 오사사 IP 가치 향상 및 지속가능한 비즈니스 적극 지원할 것”"
 image: "/uploads/news/ko/12-bstage-owners-85.jpg"
+cover: "/uploads/news/ko/cover/12-bstage-owners-85.jpg"
+related: ["8-fandom-101-post-83","7-bstage-owners-82","1-bstage-owners-80"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-owners-85-kr/"
 originalId: 309

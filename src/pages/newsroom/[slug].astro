@@ -1,7 +1,8 @@
 ---
-import { NEWS_CATEGORY_LABEL } from '../../lib/news';
+import { NEWS_CATEGORY_LABEL, excerptRepeatsBody } from '../../lib/news';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { getCollection, render } from 'astro:content';
+import RelatedNews from '../../components/RelatedNews.astro';
 
 export async function getStaticPaths() {
   const news = await getCollection('news');
@@ -9,7 +10,11 @@ export async function getStaticPaths() {
 }
 
 const { entry } = Astro.props;
+const allNews = await getCollection('news');
+const cover = entry.data.cover ?? entry.data.image;          // 상단 배너가 없으면 썸네일
+const shareImage = entry.data.ogImage ?? entry.data.image;   // 공유용이 없으면 썸네일
 const { Content } = await render(entry);
+const showExcerpt = !excerptRepeatsBody(entry.data.excerpt, entry.body);
 const dateStr = new Intl.DateTimeFormat('ko-KR', { year: 'numeric', month: 'long', day: 'numeric' }).format(entry.data.date);
 
 const SITE = (Astro.site ?? new URL('https://bmf-preview.vercel.app/')).href.replace(/\/$/, '');
@@ -18,7 +23,7 @@ const articleLd = {
   '@type': 'NewsArticle',
   headline: entry.data.title,
   description: entry.data.excerpt,
-  image: entry.data.image ? [`${SITE}${entry.data.image}`] : undefined,
+  image: shareImage ? [`${SITE}${shareImage}`] : undefined,
   datePublished: entry.data.date.toISOString(),
   dateModified: entry.data.date.toISOString(),
   inLanguage: 'ko',
@@ -35,7 +40,7 @@ const articleLd = {
   active="newsroom"
   description={entry.data.excerpt}
   ogType="article"
-  ogImage={entry.data.image ?? '/uploads/sections/home/hero.jpg'}
+  ogImage={shareImage ?? '/uploads/sections/home/hero.jpg'}
   jsonLd={articleLd}
 >
   <article class="article">
@@ -47,16 +52,17 @@ const articleLd = {
         <div class="article-date">{dateStr}</div>
       </div>
     </div>
-    {entry.data.image && (
+    {cover && (
       <div class="article-cover">
-        <img src={entry.data.image} alt={entry.data.title} />
+        <img src={cover} alt={entry.data.title} />
       </div>
     )}
     <div class="article-body container">
-      <p class="article-excerpt">{entry.data.excerpt}</p>
+      {showExcerpt && <p class="article-excerpt">{entry.data.excerpt}</p>}
       <Content />
     </div>
-    <div class="container" style="padding:60px 40px;border-top:1px solid var(--line);margin-top:60px">
+    <RelatedNews entry={entry} all={allNews} lang="ko" />
+    <div class="container" style="padding:40px 40px 80px">
       <a href="/newsroom" class="cta-arrow">← 모든 소식 보기</a>
     </div>
   </article>
@@ -67,10 +73,10 @@ const articleLd = {
   .article-hero .container{position:relative;z-index:2}
   .article-cover{
     max-width:1100px;margin:0 auto 40px;padding:0 40px;
-    background:var(--primary);
   }
+  /* 상단 배너가 없는 옛 기사는 썸네일이 들어가 좌우가 남는다: 밝은 회색으로 채운다 */
   .article-cover img{
-    display:block;width:100%;
+    display:block;width:100%;background:var(--surf-high);
     max-height:520px;
     object-fit:contain;object-position:center;
   }

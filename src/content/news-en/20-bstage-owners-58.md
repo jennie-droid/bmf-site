@@ -4,6 +4,8 @@ date: "2022-10-20T00:00:00.000Z"
 category: "success-stories"
 excerpt: "3woosil, the office worker turned webtoon writer with 200,000 followers on Instagram, has opened a b.stage to connect more closely with fans of her content. To celebrate the opening of her b.stage, 3woosil will host exclusive events on the platform."
 image: "/uploads/news/20-bstage-owners-58.jpg"
+cover: "/uploads/news/cover/20-bstage-owners-58.jpg"
+related: ["3-owner-stories-31","25-bstage-owners-57","24-fandom-101-post-10"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-owners-58-en/"
 originalId: 206

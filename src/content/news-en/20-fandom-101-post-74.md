@@ -4,6 +4,8 @@ date: "2023-04-20T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "bemyfriends has announced the introduction of Alipay+ support to b.stage, a SaaS bespoke platform builder that enables creators, artists, and brands to build sustainable fandom businesses. Currently, Alipay+ connects more than 1 billion consumers around the world. Several Korean firms have also star"
 image: "/uploads/news/20-fandom-101-post-74.jpg"
+cover: "/uploads/news/cover/20-fandom-101-post-74.jpg"
+related: ["6-fandom-101-post-68","17-fandom-101-post-55","13-fandom-101-post-53","6-fandom-101-post-50","20-bstage-post-37","19-bstage-post-30","12-fandom-101-post-29","11-bstage-post-26"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-101-post-74-en/"
 originalId: 265

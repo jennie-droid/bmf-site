@@ -4,6 +4,8 @@ date: "2024-11-21T00:00:00.000Z"
 category: "success-stories"
 excerpt: "b.stage and Tappytoon enter into a strategic partnership to grow the global fandom for K-Webtoons. b.stage will provide Tappytoon with end-to-end support, including global e-commerce setup, logistics infrastructure, and fandom engagement tools. Recognized as a leading fandom platform in South Korea,"
 image: "/uploads/news/21-tappytoon-webtoon-fandom-business.jpg"
+cover: "/uploads/news/cover/21-tappytoon-webtoon-fandom-business.jpg"
+related: ["15-taeyang-opens-official-fan-community","30-the-creator-economy-2025-startup-landscape","11-launch-sticker-shop-feature"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/tappytoon-webtoon-fandom-business-en/"
 originalId: 685

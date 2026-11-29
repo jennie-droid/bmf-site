@@ -4,6 +4,8 @@ date: "2022-07-11T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "At bemyfriends, empowering creators is part of our DNA. Our bespoke platform builder, b.stage, is the product of our years of experience helping K-pop artists and global brands unleash the power of their fandom. Each update to b.stage adds new ways for creators to harness that power, bringing us clo"
 image: "/uploads/news/11-bstage-post-26.jpg"
+cover: "/uploads/news/cover/11-bstage-post-26.jpg"
+related: ["11-bfriends-post-70","8-announcements-post-60","17-fandom-101-post-55","19-announcements-post-36","24-fandom-101-post-25","20-bstage-post-20"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-post-26-en/"
 originalId: 81

@@ -4,6 +4,8 @@ date: "2024-03-14T00:00:00.000Z"
 category: "success-stories"
 excerpt: "대성, 16-17일 양일간 블루스퀘어 마스터카드 홀에서 팬미팅 ‘DAESUNG FAN DAY : D's ROAD in SEOUL’ 개최 알앤디컴퍼니-비스테이지 협업으로 기획·제작한 공식 MD 상품 현장 판매로 이벤트 현장 꾸밀 예정 비스테이지, 솔로 아티스트 대성의 팬덤 소통과 글로벌 팬덤 비즈니스 확장을 위한 맞춤형 솔루션 제시할 것"
 image: "/uploads/news/ko/14-daesung-fanday-merchandise.jpg"
+cover: "/uploads/news/ko/cover/14-daesung-fanday-merchandise.jpg"
+related: ["13-ab6ix-popup-store","6-announcements-post-114","3-announcements-post-108"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/daesung-fanday-merchandise-kr/"
 originalId: 544

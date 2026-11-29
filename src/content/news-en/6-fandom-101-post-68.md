@@ -4,6 +4,8 @@ date: "2023-04-06T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "Rewards make customers more likely to take certain actions. \"Liking something\" can motivate action in the fandom business, but other efforts are needed to activate these tendencies further. This calls for a scenario where fans are motivated to engage in fan activities, which we may call a reward cir"
 image: "/uploads/news/6-fandom-101-post-68.jpg"
+cover: "/uploads/news/cover/6-fandom-101-post-68.jpg"
+related: ["13-fandom-101-post-53","6-fandom-101-post-50","20-bstage-post-37"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-101-post-68-en/"
 originalId: 239

@@ -4,6 +4,8 @@ date: "2023-12-28T00:00:00.000Z"
 category: "success-stories"
 excerpt: "산타 크레즐 이즈 커밍 투 ‘비스테이지’ #크레즐, 요즘 가장 ‘핫’한 뮤지션들이 모이는 #바운드 공식 숍 오픈, 스트레이키즈 사촌 그룹 #올아워즈 오피셜 커뮤니티 오픈"
 image: "/uploads/news/ko/28-bstage-owners-107.jpg"
+cover: "/uploads/news/ko/cover/28-bstage-owners-107.jpg"
+related: ["13-bstage-owners-105","29-bstage-owners-103","8-bstage-owners-102"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-owners-107-kr/"
 originalId: 497

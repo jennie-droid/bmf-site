@@ -4,6 +4,8 @@ date: "2023-02-01T00:00:00.000Z"
 category: "bfriends"
 excerpt: "2023년 1월 20일(금), 미국에서 개최된 선댄스 영화제에서 스타트업 비마이프렌즈가 UTA(United Talent Agency, 이하 UTA)가 주관하는 브랜드 리더스 디너(Brand Leaders Dinner)에 호스트로 참여했다."
 image: "/uploads/news/ko/1-bfriends-post-49.jpg"
+cover: "/uploads/news/ko/cover/1-bfriends-post-49.jpg"
+related: ["22-bfriends-post-63","11-bfriends-post-42","0-bfriends-post-32"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bfriends-post-49-kr/"
 originalId: 167

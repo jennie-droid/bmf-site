@@ -4,6 +4,8 @@ date: "2026-06-04T00:00:00.000Z"
 category: "success-stories"
 excerpt: "비마이프렌즈 자체 크리에이티브 브랜드 ‘비비디’, 태양 공식 캐릭터 공개 태양이 직접 캐릭터 개발에 참여… 캐릭터 ‘영원(01)’ 중심 세계관 구축 비스테이지 기반 콘텐츠·스토리텔링 연계… 팬 경험형 IP 프로젝트 확장"
 image: "/uploads/news/ko/0-creative-brand-bbd-unveils-taeyangs-official-character-team01.jpg"
+cover: "/uploads/news/ko/cover/0-creative-brand-bbd-unveils-taeyangs-official-character-team01.jpg"
+related: ["0-bstage-opens-bigbang-official-fan-club-vip-6th-membership","0-epik-high-launches-its-official-fan-community-on-bstage","14-unveils-bbd-a-new-creative-brand-built-on-fandom-business-expertise"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/creative-brand-bbd-unveils-taeyangs-official-character-team01-ko/"
 originalId: 988

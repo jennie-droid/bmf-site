@@ -4,6 +4,8 @@ date: "2023-01-27T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "Tickets are a must-have when hosting events with your fans. You can use tickets as a tool to not only plan, but also improve the experience of fan events and make them more meaningful. That is why we are excited to say we have added a ticket feature to b.stage, our all-in-one SaaS fandom platform bu"
 image: "/uploads/news/27-bstage-post-38.jpg"
+cover: "/uploads/news/cover/27-bstage-post-38.jpg"
+related: ["6-bstage-post-32","19-bstage-post-30","11-bstage-post-26"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-post-38-en/"
 originalId: 160

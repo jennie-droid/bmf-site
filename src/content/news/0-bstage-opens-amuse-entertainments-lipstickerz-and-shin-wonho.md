@@ -4,6 +4,8 @@ date: "2026-10-23T00:00:00.000Z"
 category: "success-stories"
 excerpt: "립스티커즈, 첫 공식 팬클럽 출범… 신원호는 일본 외 지역 팬 요청에 글로벌 팬클럽 개설 ‘스타 스토리’로 아티스트 직접 소통… 멤버십 회원 전용 콘텐츠∙디지털 리워드 제공 비마이프렌즈, 해외 진출 희망 아뮤즈엔터테인먼트 아티스트 대상 협력 이어갈 계획"
 image: "/uploads/news/ko/0-bstage-opens-amuse-entertainments-lipstickerz-and-shin-wonho.jpg"
+cover: "/uploads/news/ko/cover/0-bstage-opens-amuse-entertainments-lipstickerz-and-shin-wonho.jpg"
+related: ["0-bemyfriends-partners-with-us-film-and-japanese-artist-ip","0-bstage-expands-actor-lineup-with-sung-hoon","0-bemyfriends-secures-strategic-investment-from-amuse"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-opens-amuse-entertainments-lipstickerz-and-shin-wonho-ko/"
 originalId: 1047

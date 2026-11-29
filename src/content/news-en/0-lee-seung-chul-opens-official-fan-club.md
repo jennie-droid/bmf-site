@@ -4,6 +4,8 @@ date: "2026-11-13T00:00:00.000Z"
 category: "success-stories"
 excerpt: "LEE SEUNG CHUL recruits official fan club members on b.stage at 12 p.m. on Nov. 13… Anyone can join for free From a nationwide tour and a duet project to an official fan club… An active 40th anniversary year Special launch event on b.stage… Signed merchandise for members selected by drawing"
 image: "/uploads/news/0-lee-seung-chul-opens-official-fan-club.jpg"
+cover: "/uploads/news/cover/0-lee-seung-chul-opens-official-fan-club.jpg"
+related: ["0-bstage-opens-amuse-entertainments-lipstickerz-and-shin-wonho","0-bstage-expands-actor-lineup-with-sung-hoon","0-bstage-launches-official-fan-community-membership-for-heonamjun"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/lee-seung-chul-opens-official-fan-club-en/"
 originalId: 1057

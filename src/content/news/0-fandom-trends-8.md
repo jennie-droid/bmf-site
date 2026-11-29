@@ -4,6 +4,8 @@ date: "2022-08-05T00:00:00.000Z"
 category: "fandom-trends"
 excerpt: "여러 플랫폼이 틱톡을 모방하려는 데는 이유가 있습니다. 월간 활성 이용자(MAU) 10억 명을 빠르게 돌파했고, 숏폼 위주로 콘텐츠의 흐름이 옮겨가고 있기 때문이죠. 하지만 이런 수치는 플랫폼이 가져가는 성과이지 콘텐츠를 만들어내는 크리에이터나 그들의 수익, 커뮤니티를 위한 일은 아닙니다."
 image: "/uploads/news/ko/0-fandom-trends-8.jpg"
+cover: "/uploads/news/ko/cover/0-fandom-trends-8.jpg"
+related: ["0-fandom-trends-7","0-fandom-trends-6","0-fandom-trends-5","0-fandom-trends-4","0-fandom-trends-3","0-fandom-trends-2","0-fandom-trends-1"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-trends-8-kr/"
 originalId: 400

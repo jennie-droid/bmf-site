@@ -7,3 +7,13 @@ export const NEWS_CATEGORY_LABEL: Record<string, string> = {
   'fandom-trends': 'Fandom Trends',
   bfriends: 'bfriends',
 };
+
+// 기사 상세에서 요약(excerpt)을 본문 위에 따로 보여줄지 정한다.
+// 보도자료는 요약 = 부제 불릿이고 본문도 같은 불릿으로 시작하는 경우가 많아,
+// 요약 문장이 본문 첫머리(앞 2,000자)에 이미 있으면 따로 보여주지 않는다.
+// 비교할 때는 글자·숫자만 남긴다(따옴표 ' ‘ ’, 굵게 ** 같은 차이를 무시).
+const letters = (s: string) => s.replace(/[^\p{L}\p{N}]+/gu, '');
+export function excerptRepeatsBody(excerpt: string, body = ''): boolean {
+  const head = letters(excerpt).slice(0, 60);
+  return head.length > 0 && letters(body.slice(0, 2000)).includes(head);
+}

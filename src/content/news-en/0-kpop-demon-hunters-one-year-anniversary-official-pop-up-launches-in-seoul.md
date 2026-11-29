@@ -4,6 +4,8 @@ date: "2026-05-12T00:00:00.000Z"
 category: "success-stories"
 excerpt: "bemyfriends to oversee operations of the official pop-up celebrating the One Year Anniversary of 〈KPop Demon Hunters〉 New official merchandise lineup developed by bemyfriends' in-house creative brand 'BBD' to be unveiled Following Seoul, the pop-up will visit Hong Kong, Taiwan, Singapore, and other "
 image: "/uploads/news/0-kpop-demon-hunters-one-year-anniversary-official-pop-up-launches-in-seoul.jpg"
+cover: "/uploads/news/cover/0-kpop-demon-hunters-one-year-anniversary-official-pop-up-launches-in-seoul.jpg"
+related: ["14-unveils-bbd-a-new-creative-brand-built-on-fandom-business-expertise","4-kpop-demon-hunters-official-bstage-pop-up-opens-in-seoul","13-kpop-demon-hunters-official-pop-up-merch"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/kpop-demon-hunters-one-year-anniversary-official-pop-up-launches-in-seoul-en/"
 originalId: 969

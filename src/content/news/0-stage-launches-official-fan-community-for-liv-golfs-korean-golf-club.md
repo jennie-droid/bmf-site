@@ -4,6 +4,8 @@ date: "2026-04-28T00:00:00.000Z"
 category: "success-stories"
 excerpt: "LIV 골프 최초의 한국 팀 KGC와 협업… K-컬처 기반 팬 경험을 글로벌 골프에 접목 선수·팬 직접 소통 중심의 '참여형 팬 플랫폼'으로 설계 5월 부산 ‘LIV 골프 코리아’ 대회 연계… 페기 구 공연 등 현장 팬 경험까지 확대"
 image: "/uploads/news/ko/0-stage-launches-official-fan-community-for-liv-golfs-korean-golf-club.jpg"
+cover: "/uploads/news/ko/cover/0-stage-launches-official-fan-community-for-liv-golfs-korean-golf-club.jpg"
+related: ["17-signs-mou-with-pro-golfer-kim-hyung-sung-to-enter-golf-fandom-business","28-bstageplus-launches-photocard-merchandise-for-mbcs-the-wonder-coach","19-geng-launches-membership-platform-with-bstage"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-launches-official-fan-community-for-liv-golfs-korean-golf-club-ko/"
 originalId: 958

@@ -4,6 +4,8 @@ date: "2022-07-25T00:00:00.000Z"
 category: "success-stories"
 excerpt: "The K-Pop girl group Purple Kiss has opened a stage ahead of their comeback to connect with their global fandom (also known as PLORY) on a deeper level."
 image: "/uploads/news/25-bstage-owners-57.jpg"
+cover: "/uploads/news/cover/25-bstage-owners-57.jpg"
+related: ["10-bstage-owners-52","3-owner-stories-31","24-fandom-101-post-10"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-owners-57-en/"
 originalId: 202

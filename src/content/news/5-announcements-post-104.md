@@ -4,6 +4,8 @@ date: "2023-12-05T00:00:00.000Z"
 category: "announcements"
 excerpt: "비마이프렌즈, ISO 27001 인증 획득에 이어 ISMS-P 인증 획득…글로벌 수준 정보보호 관리 역량 보유 입증 비마이프렌즈, 올인원 팬덤 솔루션 ‘비스테이지’ 개발 초기부터 최고 수준 보안 체계 구축 노력 이기영 공동대표 “비스테이지에서 고객사가 안전하게 팬덤 비즈니스 영위할 수 있도록 정보보호에 최선다할 것”"
 image: "/uploads/news/ko/5-announcements-post-104.jpg"
+cover: "/uploads/news/ko/cover/5-announcements-post-104.jpg"
+related: ["31-announcements-post-101","16-announcements-post-98","14-announcements-post-71"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-104-kr/"
 originalId: 483

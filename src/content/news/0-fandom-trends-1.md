@@ -4,6 +4,8 @@ date: "2022-06-17T00:00:00.000Z"
 category: "fandom-trends"
 excerpt: "국내 게임사들이 NFT 사업에 진출하고 있습니다. 블록체인 전문가인 고려대 정보보호대학원 김승주 교수는 성공의 조건으로 상징성과 역사성, 그리고 '강력한 팬덤'을 꼽았습니다. 크립토키티(CryptoKitties)를 예로 들며 팬덤을 구축한 뒤 이를 유지할 수 있어야 NFT의 가치를 지킬 수 있다고 말했습니다."
 image: "/uploads/news/ko/0-fandom-trends-1.jpg"
+cover: "/uploads/news/ko/cover/0-fandom-trends-1.jpg"
+related: ["0-fandom-trends-2"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-trends-1-kr/"
 originalId: 391

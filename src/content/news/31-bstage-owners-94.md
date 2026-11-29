@@ -4,6 +4,8 @@ date: "2023-08-31T00:00:00.000Z"
 category: "success-stories"
 excerpt: "올인원 팬덤 솔루션 ‘비스테이지(b.stage)’가 다양한 고객사의 팬덤 비즈니스에 적극 활용되고 있다. 8월에는 ‘I.M(아이엠)’, ‘TIOT(티아이오티)’, ‘멜로망스’ 등 K-POP 아티스트부터 음악 유통사 ‘포크라노스’ 등 다양한 분야의 고객사가 비스테이지를 통해 팬덤 소통을 강화하고, 공식 MD, 앨범 등을 판매하며 성공적으로 팬덤 비즈니스를 전개했다."
 image: "/uploads/news/ko/31-bstage-owners-94.jpg"
+cover: "/uploads/news/ko/cover/31-bstage-owners-94.jpg"
+related: ["29-announcements-post-93","24-bstage-owners-92","9-announcements-post-91"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-owners-94-kr/"
 originalId: 361

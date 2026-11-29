@@ -4,6 +4,8 @@ date: "2023-05-22T00:00:00.000Z"
 category: "success-stories"
 excerpt: "비마이프렌즈, 올인원 솔루션 ‘비스테이지’ 활용 라포엠 팬 소통 강화 및 팬 라이브 중계 지원 문화예술 장르 팬덤 비즈니스 확대 위해 경험과 노하우 바탕의 기술 및 서비스 전폭 지원 예정"
 image: "/uploads/news/ko/22-bstage-owners-78.jpg"
+cover: "/uploads/news/ko/cover/22-bstage-owners-78.jpg"
+related: ["18-bstage-owners-76","17-bstage-owners-75","23-bstage-owners-64"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-owners-78-kr/"
 originalId: 282

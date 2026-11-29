@@ -4,6 +4,8 @@ date: "2021-10-18T00:00:00.000Z"
 category: "bfriends"
 excerpt: "팬덤을 보유한 모든 비즈니스 영역에서 사용 가능한 글로벌 팬덤 비지니스 솔루션 스타트업 비마이프렌즈(이하 비마이프렌즈)가 이민구 전 삼성SDS 북미법인 최고사업책임자(CBO)를 사외이사로 선임했다."
 image: "/uploads/news/ko/0-announcements-post-9.jpg"
+cover: "/uploads/news/ko/cover/0-announcements-post-9.jpg"
+related: ["0-bfriends-post-32","8-bfriends-post-31","0-bfriends-post-29"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-9-kr/"
 originalId: 37

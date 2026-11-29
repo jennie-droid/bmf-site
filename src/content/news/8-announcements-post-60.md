@@ -4,6 +4,8 @@ date: "2023-03-08T00:00:00.000Z"
 category: "announcements"
 excerpt: "비마이프렌즈, 글로벌 성장성 및 사업 확장성 인정 받아 美 벤처캐피털(VC) ‘클리블랜드 애비뉴(Cleveland Avenue)’ 해외 투자 유치, 시리즈 A 누적투자액 379억 달성 서우석 대표 “클리블랜드 애비뉴의 현지 네트워크 활용해 미국 내 엔터테인먼트·스포츠·라이프스타일 등 다양한 분야에서 팬덤 비즈니스 확대하고 글로벌 입지 굳힐 것”"
 image: "/uploads/news/ko/8-announcements-post-60.jpg"
+cover: "/uploads/news/ko/cover/8-announcements-post-60.jpg"
+related: ["15-announcements-post-54","1-bfriends-post-49","0-announcements-post-45"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-60-kr/"
 originalId: 210

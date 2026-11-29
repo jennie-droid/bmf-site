@@ -4,6 +4,8 @@ date: "2025-05-26T00:00:00.000Z"
 category: "success-stories"
 excerpt: "Real-time communication and exclusive content provided through b.stage… Integrated operation of all fandom activities"
 image: "/uploads/news/26-jeonsomi-official-fan-community.jpg"
+cover: "/uploads/news/cover/26-jeonsomi-official-fan-community.jpg"
+related: ["21-kai-official-fan-community-open","14-mpmgmusic-touched-ydbb","14-kwonjinah-recruits-official-membership"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/jeonsomi-official-fan-community-en/"
 originalId: 781

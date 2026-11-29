@@ -4,6 +4,8 @@ date: "2024-08-20T00:00:00.000Z"
 category: "announcements"
 excerpt: "b.stage has surpassed 180 domestic and international clients, including leading global artists, reflected in the rapid growth of user engagement and monthly active users (MAUs). Emerging as a “must-have” platform for fandom businesses, b.stage is committed to continuously enhancing its solutions to "
 image: "/uploads/news/20-reaches-2million-mau.jpg"
+cover: "/uploads/news/cover/20-reaches-2million-mau.jpg"
+related: ["7-kangdaniel-global-fandom-business","2-baeinhyuk-actor","15-jungtaekwoon-vixx-leo"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/reaches-2million-mau-en/"
 originalId: 641

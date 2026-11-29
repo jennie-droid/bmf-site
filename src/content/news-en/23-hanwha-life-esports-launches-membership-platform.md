@@ -4,6 +4,8 @@ date: "2024-12-23T00:00:00.000Z"
 category: "success-stories"
 excerpt: "Hanwha Life Esports to start recruiting for their membership program on b.stage on December 30, following their best performance since the team’s founding. Members will enjoy various benefits, such as opportunities to pre-order official merchandise, a player-fan community, and fan events. Half of LC"
 image: "/uploads/news/23-hanwha-life-esports-launches-membership-platform.jpg"
+cover: "/uploads/news/cover/23-hanwha-life-esports-launches-membership-platform.jpg"
+related: ["20-neyo-launches-fan-engagement-platform","21-tappytoon-webtoon-fandom-business","15-taeyang-opens-official-fan-community"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/hanwha-life-esports-launches-membership-platform-en/"
 originalId: 696

@@ -4,6 +4,8 @@ date: "2026-09-17T00:00:00.000Z"
 category: "success-stories"
 excerpt: "From rounds with pros to meals, autographed goods and photo sessions — launch-commemorating 'VVIP Fan Meeting Package' available 19 professional golfers including Lim Min-guk, Moon Sung-mo, Ahn Ye-in and Kim Do-ha take part; fans select and apply for the pro of their choice Meets corporate demand fo"
 image: "/uploads/news/0-golf-platform-grounding-launches-pro-am-service.jpg"
+cover: "/uploads/news/cover/0-golf-platform-grounding-launches-pro-am-service.jpg"
+related: ["0-bstage-expands-fan-benefits-for-artist","0-naver-webtoons-maru-the-puppy-pop-up","0-kpop-demon-hunters-one-year-anniversary-official-pop-up-opens"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/golf-platform-grounding-launches-pro-am-service-en/"
 originalId: 1035

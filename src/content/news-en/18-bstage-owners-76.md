@@ -4,6 +4,8 @@ date: "2023-05-18T00:00:00.000Z"
 category: "success-stories"
 excerpt: "Sentinels has opened the membership platform \"Sensociety\" for global fan communication by actively leveraging bemyfriends’ IT solutions and services. Steve Wooseok Seo, CEO of bemyfriends, states, \"We look forward to growing together with our clients who seek to expand their businesses based on fand"
 image: "/uploads/news/18-bstage-owners-76.jpg"
+cover: "/uploads/news/cover/18-bstage-owners-76.jpg"
+related: ["20-bfriends-post-73","8-announcements-post-60","19-announcements-post-36"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-owners-76-en/"
 originalId: 275

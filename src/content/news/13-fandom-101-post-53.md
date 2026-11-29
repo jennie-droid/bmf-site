@@ -4,6 +4,8 @@ date: "2023-02-13T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "라이브 스트리밍 시장은 오늘의 한계점을 개선하며 더욱 커질 것으로 보이며, 이는 서비스의 공급자와 각 산업계의 사용자, 팬들까지 모두 윈윈으로 이끌 것이다. 이때 팬덤 비즈니스는 성장할 수 있다."
 image: "/uploads/news/ko/13-fandom-101-post-53.jpg"
+cover: "/uploads/news/ko/cover/13-fandom-101-post-53.jpg"
+related: ["6-fandom-101-post-50","0-bstage-post-46","0-fandom-101-post-40"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-101-post-53-kr/"
 originalId: 186

@@ -4,6 +4,8 @@ date: "2024-04-12T00:00:00.000Z"
 category: "success-stories"
 excerpt: "소니뮤직코리아-비스테이지 협업으로 I.M 팝업 스토어 기획부터 운영, 굿즈 개발 및 판매까지 총괄 운영 I.M 비스테이지, 팝업 스토어 공식 MD 판매에 ‘현장수령’ 기능 활용∙∙∙팬덤 편의성 극대화"
 image: "/uploads/news/ko/12-im-popup-store.jpg"
+cover: "/uploads/news/ko/cover/12-im-popup-store.jpg"
+related: ["18-companysoosoo-dohkyungsoo-fanclub","14-daesung-fanday-merchandise","13-ab6ix-popup-store"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/im-popup-store-kr/"
 originalId: 569

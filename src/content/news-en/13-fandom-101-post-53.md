@@ -4,6 +4,8 @@ date: "2023-02-13T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "If today’s limitations can be overcome, the live streaming market will continue to grow, creating to a win-win situation for service providers, users and fans in each industry. And so will the fandom business grow as well."
 image: "/uploads/news/13-fandom-101-post-53.jpg"
+cover: "/uploads/news/cover/13-fandom-101-post-53.jpg"
+related: ["6-fandom-101-post-50","20-bstage-post-37"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-101-post-53-en/"
 originalId: 187

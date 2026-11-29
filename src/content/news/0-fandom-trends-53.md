@@ -4,6 +4,8 @@ date: "2023-07-28T00:00:00.000Z"
 category: "fandom-trends"
 excerpt: "MZ세대의 팬덤 문화는 ‘좋아하는 대상’을 가리지 않고, ‘좋아하는 것’을 중심으로 팬들과 함께하는 놀이 문화로 발전해 나가고 있습니다. 이제 팬덤 비즈니스를 운영하는 기업들도 MZ세대의 팬덤 문화에 화답해야 할 때입니다. 놀이가 된 MZ세대의 팬덤 문화, 팬덤 비즈니스에 미칠 다채로운 영향력을 기대하며 이번 주 뉴스 큐레이션 준비했습니다."
 image: "/uploads/news/ko/0-fandom-trends-53.jpg"
+cover: "/uploads/news/ko/cover/0-fandom-trends-53.jpg"
+related: ["0-fandom-trends-52","0-fandom-trends-51","0-fandom-trends-50","0-fandom-trends-49","0-fandom-trends-48","0-fandom-trends-47","0-fandom-trends-46","0-fandom-trends-45","0-fandom-trends-44","0-fandom-trends-43","0-fandom-trends-42","0-fandom-trends-41","0-fandom-trends-40","0-fandom-trends-39","0-fandom-trends-38","0-fandom-trends-37","0-fandom-trends-36","0-fandom-trends-35","0-fandom-trends-34","0-fandom-trends-33","0-fandom-trends-32","0-fandom-trends-31","0-fandom-trends-30","0-fandom-trends-29","0-fandom-trends-28","0-fandom-trends-27","0-fandom-trends-26","0-fandom-trends-25","0-fandom-trends-24","0-fandom-trends-23","0-fandom-trends-22","0-fandom-trends-21","0-fandom-trends-20","0-fandom-trends-19","0-fandom-trends-18","0-fandom-trends-17","0-fandom-trends-16","0-fandom-trends-15","0-fandom-trends-14","0-fandom-trends-13","0-fandom-trends-12","0-fandom-trends-11","0-fandom-trends-10","0-fandom-trends-9","0-fandom-trends-8","0-fandom-trends-7","0-fandom-trends-6","0-fandom-trends-5","0-fandom-trends-4","0-fandom-trends-3"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-trends-53-kr/"
 originalId: 463

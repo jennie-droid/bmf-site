@@ -4,6 +4,8 @@ date: "2024-04-02T00:00:00.000Z"
 category: "announcements"
 excerpt: "b.stage stands out as a leading fandom business solution, serving global clients such as World of Dance, American artists, Japanese idols, and K-Culture communities. b.stage aims to “export its K-POP fandom business expertise, showcasing its successful business model to a global audience.”"
 image: "/uploads/news/2-spreads-global-fandom-business.jpg"
+cover: "/uploads/news/cover/2-spreads-global-fandom-business.jpg"
+related: ["18-companysoosoo-dohkyungsoo-fanclub","22-2024-fandom-trend-report","20-2024-bstage-media-day"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/spreads-global-fandom-business-en/"
 originalId: 561

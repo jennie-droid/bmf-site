@@ -4,6 +4,8 @@ date: "2026-02-26T00:00:00.000Z"
 category: "announcements"
 excerpt: "bemyfriends CEO Steve Seo Shares 'K-POP Fandom Business Model' at ILMC, the World's Largest Live Music Conference"
 image: "/uploads/news/26-bemyfriends-at-international-live-music-conference.jpg"
+cover: "/uploads/news/cover/26-bemyfriends-at-international-live-music-conference.jpg"
+related: ["23-bemyfriends-dreamus-integrate-music-ip-value-chain-with-fandom-business","12-ferentiates-commerce-market-with-fandom-specialized-logistics-infrastructure","15-bstage-surpasses-1-million-monthly-active-paid-subscribers"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bemyfriends-at-international-live-music-conference-en/"
 originalId: 929

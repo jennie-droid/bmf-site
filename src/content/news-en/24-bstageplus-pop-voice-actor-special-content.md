@@ -4,6 +4,8 @@ date: "2025-07-24T00:00:00.000Z"
 category: "success-stories"
 excerpt: "Voice actors Eom Sang-hyun, Jang Ye-na, and Sim Gyu-hyuk participate… Provides real-time immersive experience through fandom-specialized audio content b.stage+ evolves into content-centered platform, expanding beyond commerce to fan experience design"
 image: "/uploads/news/24-bstageplus-pop-voice-actor-special-content.jpg"
+cover: "/uploads/news/cover/24-bstageplus-pop-voice-actor-special-content.jpg"
+related: ["8-partners-with-urban-break","13-expands-chinese-fandom-market-wechat-mini","9-bstage-expands-direct-to-fan-platform"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstageplus-pop-voice-actor-special-content-en/"
 originalId: 814

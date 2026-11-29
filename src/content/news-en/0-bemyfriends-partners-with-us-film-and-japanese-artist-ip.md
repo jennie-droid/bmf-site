@@ -4,6 +4,8 @@ date: "2026-10-12T00:00:00.000Z"
 category: "announcements"
 excerpt: "Official b.stage opens for musical comedy film \"Rags 2 Richmond,\" starring Jonathan Wong and Hong Kong screen legends Eric Tsang and Nancy Sit... Japanese groups cosmosy and ENJIN, who took the stage at the \"Korea-Japan Festival,\" communicate with fans in Korea and abroad in real time through b.stag"
 image: "/uploads/news/0-bemyfriends-partners-with-us-film-and-japanese-artist-ip.jpg"
+cover: "/uploads/news/cover/0-bemyfriends-partners-with-us-film-and-japanese-artist-ip.jpg"
+related: ["0-bstage-receives-digital-asset-awards-techtainment","0-golf-platform-grounding-launches-pro-am-service","0-bstage-expands-actor-lineup-with-sung-hoon"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bemyfriends-partners-with-us-film-and-japanese-artist-ip-en/"
 originalId: 1043

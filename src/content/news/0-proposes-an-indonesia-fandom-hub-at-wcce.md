@@ -4,6 +4,8 @@ date: "2026-10-26T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "서우석 대표 \"팬과 함께 만드는 미래\"…K팝 팬덤 인프라 기반 연중 협력 모델 제시 '케이팝 데몬 헌터스'·베트남 '엠팬' 협력 사례 통해 팬덤 비즈니스의 글로벌 확장 가능성 강조 '인도네시아 팬덤 허브' 구축 구상 공개… 현지 창작자·기업·기관과 협력 확대 모색"
 image: "/uploads/news/ko/0-proposes-an-indonesia-fandom-hub-at-wcce.jpg"
+cover: "/uploads/news/ko/cover/0-proposes-an-indonesia-fandom-hub-at-wcce.jpg"
+related: ["0-bstage-opens-amuse-entertainments-lipstickerz-and-shin-wonho","0-bemyfriends-partners-with-us-film-and-japanese-artist-ip","0-bstage-receives-digital-asset-awards-techtainment"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/proposes-an-indonesia-fandom-hub-at-wcce-ko/"
 originalId: 1051

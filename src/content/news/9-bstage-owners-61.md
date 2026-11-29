@@ -4,6 +4,8 @@ date: "2023-03-09T00:00:00.000Z"
 category: "success-stories"
 excerpt: "컨셉돌 픽시, 비스테이지 오픈하고 네 번째 미니 앨범 ‘CHOSEN KARAM’ 활동 예고 공식 콘텐츠와 더불어 멤버들이 팬들을 위해 직접 녹음한 ‘보이스 레터’ 비스테이지 단독 공개"
 image: "/uploads/news/ko/9-bstage-owners-61.jpg"
+cover: "/uploads/news/ko/cover/9-bstage-owners-61.jpg"
+related: ["3-bstage-owners-56","10-bstage-owners-52","0-owner-stories-51"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-owners-61-kr/"
 originalId: 211

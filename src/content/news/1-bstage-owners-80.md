@@ -4,6 +4,8 @@ date: "2023-06-01T00:00:00.000Z"
 category: "success-stories"
 excerpt: "비보장지대, 사연 신청 및 비하인드 콘텐츠 제공…기존 홈페이지와 달리 팬과 스타의 양방향 소통 가능 콘텐츠 크리에이터의 지속가능한 비즈니스 위한 고민… 비스테이지로 수익화 방안 제시"
 image: "/uploads/news/ko/1-bstage-owners-80.jpg"
+cover: "/uploads/news/ko/cover/1-bstage-owners-80.jpg"
+related: ["24-bstage-owners-79","22-bstage-owners-78","18-bstage-owners-76"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-owners-80-kr/"
 originalId: 292

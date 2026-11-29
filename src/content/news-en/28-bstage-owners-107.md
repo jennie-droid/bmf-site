@@ -4,6 +4,8 @@ date: "2023-12-28T00:00:00.000Z"
 category: "success-stories"
 excerpt: "Santa CREZL Is Coming to b.stage #CREZL, The Hottest Musicians of Today Gather on #Baund, Stray Kids cousin group #ALL(H)OURS"
 image: "/uploads/news/28-bstage-owners-107.jpg"
+cover: "/uploads/news/cover/28-bstage-owners-107.jpg"
+related: ["13-bstage-owners-105","29-bstage-owners-103","8-bstage-owners-102"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-owners-107-en/"
 originalId: 498

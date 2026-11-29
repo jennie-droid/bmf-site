@@ -4,6 +4,8 @@ date: "2021-08-24T00:00:00.000Z"
 category: "announcements"
 excerpt: "김준헌 엑심베이 대표(사진 오른쪽)가 배상훈 바마이프렌즈 CEO와 MOU를 맺고 기념 촬영을 하고 있다. 글로벌 결제서비스 기업 엑심베이가 최근 D2C(소비자직접판매) SaaS(서비스형 소프트웨어) 개발 스타트업 비마이프렌즈와 글로벌 시장 개척을 위한 MOU(업무 협약)를 체결했다고 23일 밝혔다."
 image: "/uploads/news/ko/0-announcements-post-6.jpg"
+cover: "/uploads/news/ko/cover/0-announcements-post-6.jpg"
+related: ["0-announcements-post-38","0-announcements-post-37","19-announcements-post-36"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-6-kr/"
 originalId: 33

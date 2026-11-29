@@ -4,6 +4,8 @@ date: "2025-11-19T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "Social Login Features with KakaoTalk, Naver, Google, LINE, and Apple Drive Accelerated User Growth and Global Accessibility Fan-Centric Technology Innovation Accelerates Global Fandom Ecosystem Expansion"
 image: "/uploads/news/19-bstage-5million-total-users.jpg"
+cover: "/uploads/news/cover/19-bstage-5million-total-users.jpg"
+related: ["17-bstageplus-taggrip-collaboration","31-bemyfriends-dreamus-company-acquisition","22-global-investment-from-goodwater-capital"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-5million-total-users-en/"
 originalId: 886

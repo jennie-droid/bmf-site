@@ -4,6 +4,8 @@ date: "2023-04-03T00:00:00.000Z"
 category: "bfriends"
 excerpt: "팬덤은 더 이상 신조어가 아니지만 사람들은 그 어느 때보다 더 자주 팬덤에 대해 이야기한다. 음악이든 스포츠든 전 세계는 엔터테인먼트뿐만 아니라 기업⋅개인 브랜드에서도 팬들의 마음이 얼마나 강력할 수 있는지를 경험했다."
 image: "/uploads/news/ko/3-bfriends-post-67.jpg"
+cover: "/uploads/news/ko/cover/3-bfriends-post-67.jpg"
+related: ["31-bfriends-post-66","11-bfriends-post-42"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bfriends-post-67-kr/"
 originalId: 232

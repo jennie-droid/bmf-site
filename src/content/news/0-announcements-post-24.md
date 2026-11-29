@@ -4,6 +4,8 @@ date: "2022-04-22T00:00:00.000Z"
 category: "announcements"
 excerpt: "크리에이터 활동, 팬 소통에 필요한 모든 기능과 서비스 담아 모든 사용자에게 무료 제공 플랫폼은 물론 콘텐츠, 상호작용, 팬덤, 수익화까지 크리에이터에 온전한 주도권 보장… 혁신적인 크리에이터 이코노미 패러다임 제시 비마이프렌즈의 팬덤 비즈니스 전문성 녹인 ‘팬덤 매커니즘’으로 크리에이터-팬 유의미한 관계 형성"
 image: "/uploads/news/ko/0-announcements-post-24.jpg"
+cover: "/uploads/news/ko/cover/0-announcements-post-24.jpg"
+related: ["0-announcements-post-38","0-announcements-post-37","19-announcements-post-36"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-24-kr/"
 originalId: 60

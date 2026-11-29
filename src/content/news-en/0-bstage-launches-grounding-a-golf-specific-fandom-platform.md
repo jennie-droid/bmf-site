@@ -4,6 +4,8 @@ date: "2026-05-14T00:00:00.000Z"
 category: "success-stories"
 excerpt: "A single platform integrating fan communication, membership, and commerce, building a fandom ecosystem within the golf industry From rounds to fan-signing events: a multi-dimensional fan experience that blurs the lines between online and offline Collaboration with domestic and international partners"
 image: "/uploads/news/0-bstage-launches-grounding-a-golf-specific-fandom-platform.jpg"
+cover: "/uploads/news/cover/0-bstage-launches-grounding-a-golf-specific-fandom-platform.jpg"
+related: ["0-stage-launches-official-fan-community-for-liv-golfs-korean-golf-club","17-signs-mou-with-pro-golfer-kim-hyung-sung-to-enter-golf-fandom-business","28-bstageplus-launches-photocard-merchandise-for-mbcs-the-wonder-coach"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-launches-grounding-a-golf-specific-fandom-platform-en/"
 originalId: 973

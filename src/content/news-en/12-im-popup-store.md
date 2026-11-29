@@ -4,6 +4,8 @@ date: "2024-04-12T00:00:00.000Z"
 category: "success-stories"
 excerpt: "Sony Music Korea and b.stage will collaborate to oversee I.M's pop-up store from planning to execution, including merchandise development and sales. I.M’s b.stage to offer Onsite Pickup for official merchandise sales at the pop-up store, ensuring maximum convenience for fans."
 image: "/uploads/news/12-im-popup-store.jpg"
+cover: "/uploads/news/cover/12-im-popup-store.jpg"
+related: ["18-companysoosoo-dohkyungsoo-fanclub","14-daesung-fanday-merchandise","13-ab6ix-popup-store"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/im-popup-store-en/"
 originalId: 568

@@ -4,6 +4,8 @@ date: "2023-07-18T00:00:00.000Z"
 category: "announcements"
 excerpt: "KQ엔터테인먼트, 글로벌 팬덤 비즈니스 파트너로 비마이프렌즈 선정 비마이프렌즈, KQ엔터테인먼트와의 파트너십을 통해 글로벌 시장에서 비즈니스 시너지 창출"
 image: "/uploads/news/ko/18-announcements-post-87.jpg"
+cover: "/uploads/news/ko/cover/18-announcements-post-87.jpg"
+related: ["12-bstage-owners-85","7-bstage-owners-82","5-bstage-owners-81"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-87-kr/"
 originalId: 327

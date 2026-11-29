@@ -4,6 +4,8 @@ date: "2023-05-17T00:00:00.000Z"
 category: "success-stories"
 excerpt: "아이엠 비스테이지 16일 오후 7시 전 세계 오픈, 글로벌 팬 누구나 무료로 멤버십 가입 가능. 솔로 아티스트 정체성 가득 담은 로고로 브랜딩 된 아이엠 비스테이지, 팬덤과 직접 소통해 관계 강화 예정"
 image: "/uploads/news/ko/17-bstage-owners-75.jpg"
+cover: "/uploads/news/ko/cover/17-bstage-owners-75.jpg"
+related: ["10-bstage-owners-69","23-bstage-owners-64","9-bstage-owners-61"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-owners-75-kr/"
 originalId: 270

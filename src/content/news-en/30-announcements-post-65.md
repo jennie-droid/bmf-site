@@ -4,6 +4,8 @@ date: "2023-03-30T00:00:00.000Z"
 category: "announcements"
 excerpt: "FLNK will provide new value for artists and fans with a team of live streaming experts and comprehensive support for everything from planning and operating live streams to eCommerce and exclusive content. Aaron Bae, the COO of bemyfriends, states that \"FLNK will continue to enhance its technology an"
 image: "/uploads/news/30-announcements-post-65.jpg"
+cover: "/uploads/news/cover/30-announcements-post-65.jpg"
+related: ["8-announcements-post-60","15-announcements-post-54","19-announcements-post-36"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-65-en/"
 originalId: 229

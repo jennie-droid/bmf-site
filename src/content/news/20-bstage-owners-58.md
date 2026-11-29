@@ -4,6 +4,8 @@ date: "2022-10-20T00:00:00.000Z"
 category: "success-stories"
 excerpt: "‘20만 독자’ 사로잡은 직장인 인스타툰 삼우실, 비스테이지 오픈해 콘텐츠 팬 소통 강화 삼우실 비스테이지 오픈 기념 단독 이벤트 진행 등 찐팬과 관계 활성화 예정"
 image: "/uploads/news/ko/20-bstage-owners-58.jpg"
+cover: "/uploads/news/ko/cover/20-bstage-owners-58.jpg"
+related: ["3-fandom-101-post-23","0-fandom-101-post-22","0-fandom-101-post-20"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-owners-58-kr/"
 originalId: 205

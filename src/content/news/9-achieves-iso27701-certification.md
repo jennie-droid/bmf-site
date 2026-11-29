@@ -4,6 +4,8 @@ date: "2024-04-09T00:00:00.000Z"
 category: "announcements"
 excerpt: "비스테이지, 유럽 개인정보보호법 관리 기준 충족…글로벌 사업 확장 발판 마련 ISO 27001∙ISO 27701∙ISMS-P까지 국내외 권위있는 정보보안 인증 모두 보유…팬덤 비즈니스 선두 주자 책임 다할 것"
 image: "/uploads/news/ko/9-achieves-iso27701-certification.jpg"
+cover: "/uploads/news/ko/cover/9-achieves-iso27701-certification.jpg"
+related: ["2-spreads-global-fandom-business","22-2024-fandom-trend-report","20-2024-bstage-media-day"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/achieves-iso27701-certification-kr/"
 originalId: 564

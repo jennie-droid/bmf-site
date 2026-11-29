@@ -4,6 +4,8 @@ date: "2023-10-31T00:00:00.000Z"
 category: "announcements"
 excerpt: "비즈니스 목적에 따라 ‘메인 홈’ 자유롭게 섹션 구성하고 소셜 연동 기능 제공…’팬덤 허브’ 역할 강화 이기영 공동대표 “비스테이지, 다양한 산업에 팬덤 비즈니스가 적용될 수 있게 하는 범용 솔루션으로 입증 받고 있다”"
 image: "/uploads/news/ko/31-announcements-post-101.jpg"
+cover: "/uploads/news/ko/cover/31-announcements-post-101.jpg"
+related: ["19-bstage-owners-99","16-announcements-post-98","9-announcements-post-91"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-101-kr/"
 originalId: 465

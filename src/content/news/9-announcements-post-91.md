@@ -4,6 +4,8 @@ date: "2023-08-09T00:00:00.000Z"
 category: "announcements"
 excerpt: "브랜드 커버, 레이아웃 등 자체 비즈니스 전략 맞춤형 ‘메인 홈’ 구성 가능… 소셜 링크 연동으로 더욱 편리한 팬덤 소통 채널 관리 지원 플랫폼에 입점하는 것과 차별화된 개별 브랜딩 기능 제공… 다양한 고객사가 자신만의 공간에서 팬덤과 더 깊이있는 소통을 나눌 것으로 기대"
 image: "/uploads/news/ko/9-announcements-post-91.jpg"
+cover: "/uploads/news/ko/cover/9-announcements-post-91.jpg"
+related: ["25-announcements-post-89","19-announcements-post-88","18-announcements-post-87"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-91-kr/"
 originalId: 343

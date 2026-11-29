@@ -4,6 +4,8 @@ date: "2023-09-13T00:00:00.000Z"
 category: "success-stories"
 excerpt: "Since opening their b.stage to interact with fans across the globe, BLACKSWAN has seen a surge in sign-ups, particularly from key countries like the US, India, and Brazil. bemyfriends provides BLACKSWAN with data ownership to support their successful fandom business."
 image: "/uploads/news/13-bstage-owners-96.jpg"
+cover: "/uploads/news/cover/13-bstage-owners-96.jpg"
+related: ["31-bstage-owners-94","24-bstage-owners-92","9-announcements-post-91"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-owners-96-en/"
 originalId: 378

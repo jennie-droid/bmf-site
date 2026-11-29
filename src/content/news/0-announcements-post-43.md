@@ -4,6 +4,8 @@ date: "2023-01-16T00:00:00.000Z"
 category: "announcements"
 excerpt: "비마이프렌즈, 드림어스컴퍼니 투자 유치 및 MOU 체결에 이어 본격적으로 콘텐츠 기반 팬덤 비즈니스 강화나서 비스테이지와 플로(FLO)간 상호 서비스 연동, ‘WET!’ 비스테이지 오픈 등 양사 전략적 비즈니스 협업 관계 강화"
 image: "/uploads/news/ko/0-announcements-post-43.jpg"
+cover: "/uploads/news/ko/cover/0-announcements-post-43.jpg"
+related: ["0-announcements-post-38","0-announcements-post-25","0-creator-economy-stories-post-14"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-43-kr/"
 originalId: 113

@@ -4,6 +4,8 @@ date: "2023-01-27T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "팬과 함께하는 행사에 꼭 필요한 것, 티켓! 티켓을 도구로 의미 있는 만남을 계획할 수 있습니다. 올인원 SaaS 솔루션 비스테이지에 ‘티켓(Tickets)’ 기능이 추가되었습니다. 비스테이지 내 [SHOP] 페이지 안 티켓(Tickets) 기능으로 팬들이 예매를 할 수 있게 됐어요. 팬덤 비즈니스의 모든 것, 비스테이지 하나면 충분합니다."
 image: "/uploads/news/ko/0-bstage-post-47.jpg"
+cover: "/uploads/news/ko/cover/0-bstage-post-47.jpg"
+related: ["0-bstage-post-41","0-bstage-post-35","19-bstage-post-30"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-post-47-kr/"
 originalId: 158

@@ -4,6 +4,8 @@ date: "2023-09-06T00:00:00.000Z"
 category: "bfriends"
 excerpt: "비마이프렌즈 박한나 CMO, 마케터 위한 지속 가능한 엔터테인먼트사, 콘텐츠, e스포츠, 크리에이터, 브랜드 및 기업의 성장 동력 인사이트 제시 “팬덤은 차세대 패러다임… 마케팅 보다는 비즈니스 전략이 되어야 한다” 글로벌 팬덤 트렌드와 차세대 비즈니스 전략으로서 팬덤 비즈니스에 대한 통찰력 공유"
 image: "/uploads/news/ko/6-bfriends-post-95.jpg"
+cover: "/uploads/news/ko/cover/6-bfriends-post-95.jpg"
+related: ["29-announcements-post-93","9-announcements-post-91","25-announcements-post-89"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bfriends-post-95-kr/"
 originalId: 368

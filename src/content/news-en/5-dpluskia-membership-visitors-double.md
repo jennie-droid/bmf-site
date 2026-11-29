@@ -4,6 +4,8 @@ date: "2024-06-05T00:00:00.000Z"
 category: "success-stories"
 excerpt: "Starting today, June 5, Dplus KIA has launched the 2024 LCK Summer Season Tickets in partnership with b.stage, providing direct player-fan interactions, exclusive content, and match tickets. b.stage aims to actively support esports organizations in building sustainable business models."
 image: "/uploads/news/5-dpluskia-membership-visitors-double.jpg"
+cover: "/uploads/news/cover/5-dpluskia-membership-visitors-double.jpg"
+related: ["14-surpasses-1million-mau","3-hwangchansung-membership","15-geng-membership"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/dpluskia-membership-visitors-double-en/"
 originalId: 597

@@ -4,6 +4,8 @@ date: "2025-11-19T00:00:00.000Z"
 category: "fandom-business"
 excerpt: "카카오톡·네이버·구글·라인·애플 등 주요 SNS 계정 연동으로 글로벌 팬덤 접근성 업그레이드 팬 경험 중심 기술 혁신으로 글로벌 팬덤 생태계 확장 가속"
 image: "/uploads/news/ko/19-bstage-5million-total-users.jpg"
+cover: "/uploads/news/ko/cover/19-bstage-5million-total-users.jpg"
+related: ["17-bstageplus-taggrip-collaboration","31-bemyfriends-dreamus-company-acquisition","22-global-investment-from-goodwater-capital"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-5million-total-users-ko/"
 originalId: 885

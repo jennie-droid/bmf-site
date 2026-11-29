@@ -4,6 +4,8 @@ date: "2023-01-27T00:00:00.000Z"
 category: "fandom-trends"
 excerpt: "디깅 모멘텀(Digging Momentum), 자신의 취향에 맞는 한 분야에 깊이 파고드는 행위를 하는 사람들이 늘어나는 트렌드. 이제 사람들은 그저 유행하는 것을 사는 것이 아니라 본인 스스로의 취향을 파악하고 기준에 부합하는 것만 소비하려고 합니다. 하지만 그 한 가지에 몰입하면 확실한 투자를 합니다."
 image: "/uploads/news/ko/0-fandom-trends-27.jpg"
+cover: "/uploads/news/ko/cover/0-fandom-trends-27.jpg"
+related: ["0-fandom-trends-26","0-fandom-trends-25","0-fandom-trends-24","0-fandom-trends-23","0-fandom-trends-22","0-fandom-trends-21","0-fandom-trends-20","0-fandom-trends-19","0-fandom-trends-18","0-fandom-trends-17","0-fandom-trends-16","0-fandom-trends-15","0-fandom-trends-14","0-fandom-trends-13","0-fandom-trends-12","0-fandom-trends-11","0-fandom-trends-10","0-fandom-trends-9","0-fandom-trends-8","0-fandom-trends-7","0-fandom-trends-6","0-fandom-trends-5","0-fandom-trends-4","0-fandom-trends-3","0-fandom-trends-2","0-fandom-trends-1"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-trends-27-kr/"
 originalId: 435

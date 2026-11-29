@@ -4,6 +4,8 @@ date: "2022-11-11T00:00:00.000Z"
 category: "fandom-trends"
 excerpt: "웹 3.0 환경에서 시장에서 크리에이터는 큰 변화를 겪게 됩니다. 웹 3.0 환경에서는 전통적인 예술 시장에서 넘어야 할 사다리가 없습니다. 크리에이터의 예술 업계 진입이 쉬워지는 것은 물론이고 진정한 의미에서 콘텐츠의 오너십이 실현되는 것이죠."
 image: "/uploads/news/ko/0-fandom-trends-21.jpg"
+cover: "/uploads/news/ko/cover/0-fandom-trends-21.jpg"
+related: ["0-fandom-trends-20","0-fandom-trends-19","0-fandom-trends-18","0-fandom-trends-17","0-fandom-trends-16","0-fandom-trends-15","0-fandom-trends-14","0-fandom-trends-13","0-fandom-trends-12","0-fandom-trends-11","0-fandom-trends-10","0-fandom-trends-9","0-fandom-trends-8","0-fandom-trends-7","0-fandom-trends-6","0-fandom-trends-5","0-fandom-trends-4","0-fandom-trends-3","0-fandom-trends-2","0-fandom-trends-1"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-trends-21-kr/"
 originalId: 429

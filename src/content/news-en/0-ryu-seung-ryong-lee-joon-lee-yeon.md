@@ -4,6 +4,8 @@ date: "2026-11-23T00:00:00.000Z"
 category: "success-stories"
 excerpt: "Actor fan communities launch simultaneously today (Nov. 23) at 6 p.m.… agency-level collaboration expands the actor fandom business Actor Lee Yeon’s b.stage also in operation… fan communication tied to project activity"
 image: "/uploads/news/0-ryu-seung-ryong-lee-joon-lee-yeon.jpg"
+cover: "/uploads/news/cover/0-ryu-seung-ryong-lee-joon-lee-yeon.jpg"
+related: ["0-bbd-unveils-bigbang-daesung-character-daessong","0-lee-seung-chul-opens-official-fan-club","0-bstage-expands-actor-lineup-with-sung-hoon"]
 featured: false
 sourceUrl: "https://bemyfriends.com/article/ryu-seung-ryong-lee-joon-lee-yeon-en/"
 originalId: 1065
