@@ -8,6 +8,8 @@ const brandsUI = await getUI('brands', loc);
 
 const platforms = (await getCollection('platforms')).sort((a, b) => a.data.order - b.data.order);
 const units = (await getCollection('business-units')).sort((a, b) => a.data.order - b.data.order);
+// 사업 단위 소개 문장은 홈과 같은 문구(brands 컬렉션)를 쓴다
+const brandDesc: Record<string, string> = Object.fromEntries((await getCollection('brands')).map((b) => [b.id, b.data.description ?? '']));
 ---
 
 <BaseLayout title="Business — bemyfriends" active="business" ogImage={brandsUI.hero.image} lang={loc}>
@@ -44,7 +46,7 @@ const units = (await getCollection('business-units')).sort((a, b) => a.data.orde
             )}
             {p.data.ctaLabel && (
               p.data.ctaLink?.startsWith('http')
-                ? <a class="btn-outline" href={p.data.ctaLink} target="_blank" rel="noopener">{p.data.ctaLabel} ↗</a>
+                ? <a class="btn-outline keep-case" href={p.data.ctaLink} target="_blank" rel="noopener">{p.data.ctaLabel} ↗</a>
                 : <a class="btn-outline" href="/contact">{p.data.ctaLabel}</a>
             )}
           </div>
@@ -54,33 +56,41 @@ const units = (await getCollection('business-units')).sort((a, b) => a.data.orde
     </section>
   ))}
 
-  <!-- Business units -->
-  <section class="sec low">
-    <div class="container">
-      <div class="sec-head">
-        <span class="kicker">{brandsUI.page.unitsKicker}</span>
-        <h2>{brandsUI.page.unitsTitle}</h2>
-      </div>
-      <div class="unit-grid">
-        {units.map((u, i) => (
-          <div class="unit-card">
-            <div class="unit-visual" style={`background-image:url('${u.data.heroImage ?? '/uploads/hero/bmf-shot00' + (((i + 2) % 5) + 1) + '.jpg'}')`}></div>
-            <div class="unit-body">
-              <h3>{u.data.name}</h3>
-              <p>{u.data.tagline}</p>
+  <!-- Business units — 플랫폼과 같은 형식으로 하나씩 -->
+  {units.map((u, k) => {
+    const i = platforms.length + k;
+    return (
+      <section class={`sec ${i % 2 === 1 ? 'low' : ''}`} id={u.data.slug} style="scroll-margin-top:72px">
+        <div class="container">
+          <div class={`plat-row ${i % 2 === 1 ? 'flip' : ''}`}>
+            <div class="plat-copy">
+              <span class="kicker">{brandsUI.page.unitsKicker}</span>
+              <h2>{u.data.name}</h2>
+              <p class="plat-headline">{u.data.heroHeadline ?? u.data.tagline}</p>
+              {brandDesc[u.data.slug] && <p class="unit-desc">{brandDesc[u.data.slug]}</p>}
+              {u.data.features.length > 0 && (
+                <div class="plat-features">
+                  {u.data.features.slice(0, 4).map((f) => (
+                    <div class="pf"><b>{f.title}</b><span>{f.description}</span></div>
+                  ))}
+                </div>
+              )}
               {u.data.stats.length > 0 && (
-                <div class="unit-stats">
-                  {u.data.stats.slice(0, 2).map((s) => (
+                <div class="plat-stats">
+                  {u.data.stats.map((s) => (
                     <div><b>{s.value}</b><span>{s.label}</span></div>
                   ))}
                 </div>
               )}
+              {u.data.ctaLabel && u.data.ctaLink?.startsWith('http') && <a class="btn-outline keep-case" href={u.data.ctaLink} target="_blank" rel="noopener">{u.data.ctaLabel} ↗</a>}
+              {u.data.ctaLabel && u.data.ctaLink === '/contact' && <a class="btn-outline" href="/contact">{u.data.ctaLabel}</a>}
             </div>
+            <div class="plat-visual" style={`background-image:url('${u.data.heroImage ?? '/uploads/hero/bmf-shot00' + (((k + 2) % 5) + 1) + '.jpg'}')`}></div>
           </div>
-        ))}
-      </div>
-    </div>
-  </section>
+        </div>
+      </section>
+    );
+  })}
 
   <!-- Partners CTA -->
   <section class="sec biz-cta">
@@ -107,28 +117,23 @@ const units = (await getCollection('business-units')).sort((a, b) => a.data.orde
   .plat-headline{font-size:23px;color:var(--secondary);margin-bottom:40px}
   .plat-features{display:grid;grid-template-columns:1fr 1fr;gap:18px 24px;margin-bottom:32px}
   .pf b{display:block;font-size:18px;font-weight:700;letter-spacing:-.01em;margin-bottom:5px}
-  .pf span{font-size:16px;color:var(--muted);line-height:1.55}
+  .pf span{font-size:16px;color:var(--muted);line-height:1.55;word-break:keep-all}
+  .pf b,.plat-headline,.unit-desc{word-break:keep-all}
+  /* 브랜드 이름은 표기 그대로(bbd, b.stage+) 보이게 대문자 변환을 끈다 */
+  .keep-case{text-transform:none;letter-spacing:.02em}
   .plat-stats{display:flex;gap:36px;margin-bottom:36px;padding-top:22px;border-top:1px solid rgba(0,0,0,.1)}
   .plat-stats b{display:block;font-size:clamp(22px,2vw,30px);font-weight:700;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
   .plat-stats span{font-size:15px;color:var(--muted)}
-  .plat-visual{aspect-ratio:4/5;max-height:640px;background:var(--surf-high) center/cover no-repeat;width:100%}
-  .unit-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-  .unit-card{background:var(--surf-high);overflow:hidden;transition:transform .3s ease}
-  .unit-card:hover{transform:translateY(-4px)}
-  .unit-visual{aspect-ratio:16/10;background:var(--surf-base) center/cover no-repeat}
-  .unit-body{padding:28px}
-  .unit-body h3{font-family:var(--font-display);font-size:clamp(22px,2vw,30px);font-weight:700;letter-spacing:-.03em}
-  .unit-body p{color:var(--secondary);font-size:17px;margin-top:10px}
-  .unit-stats{display:flex;gap:28px;margin-top:20px;padding-top:16px;border-top:1px solid rgba(0,0,0,.1)}
-  .unit-stats b{display:block;font-size:21px;font-weight:700;font-variant-numeric:tabular-nums}
-  .unit-stats span{font-size:15px;color:var(--muted)}
+  /* 이미지는 모두 4:3(1600x1200), 같은 무채색 배경(--surf-highest)으로 준비한다. 자리도 4:3이라 어느 폭에서도 잘리지 않는다 */
+  .plat-visual{aspect-ratio:4/3;background:var(--surf-highest) center/cover no-repeat;width:100%}
+  .unit-desc{font-size:18px;line-height:1.7;color:var(--fg);max-width:46ch;margin:-16px 0 36px}
   .biz-cta-h{font-family:var(--font-display);font-size:clamp(40px,6vw,84px);font-weight:700;letter-spacing:-.04em;margin-bottom:56px}
   .biz-cta-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
   @media(max-width:1024px){
     .plat-row,.plat-row.flip{grid-template-columns:1fr}
     .plat-row.flip .plat-copy{order:1}
     .plat-row.flip .plat-visual{order:2}
-    .plat-visual{aspect-ratio:16/10;max-height:none}
-    .unit-grid{grid-template-columns:1fr}
+    .plat-row{gap:40px}
+    .plat-visual{max-width:560px}
   }
 </style>
