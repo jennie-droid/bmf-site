@@ -9,7 +9,8 @@ const loc = pageLocale(Astro.currentLocale);
 const ui = await getUI('newsroom', loc);
 
 const all = (await getCollection(loc === 'en' ? 'news-en' : 'news')).sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
-const featured = all.find((n) => n.data.featured) ?? all[0];
+// 큰 카드는 featured: true 로 지정한 기사가 있을 때만. 없으면 최신 기사도 다른 카드와 같은 크기로 나온다.
+const featured = all.find((n) => n.data.featured);
 const rest = all.filter((n) => n.id !== featured?.id);
 
 const categories = ['all', ...NEWS_CATEGORIES];

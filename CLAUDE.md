@@ -17,7 +17,8 @@ Claude Code로 이 사이트를 고칠 때 먼저 읽는 파일이다. 기획 �
 | 하고 싶은 일 | 고칠 곳 |
 |---|---|
 | 화면 문구 바꾸기 | `src/content/ui/<페이지>.md` (영문은 `<페이지>-en.md`) |
-| 뉴스 최신화 | `node scripts/sync-news.mjs` (미리보기) → `--apply --prune`. 운영 사이트 기사 전체를 KO·EN으로 맞춘다 |
+| 뉴스 새로 등록·수정·내리기 | 스킬 `.claude/skills/bmf-news` ("뉴스 올려줘"). `/admin` 으로 올리지 않는다 |
+| 옛 사이트 뉴스 가져오기 (도메인 전환 전까지만) | `node scripts/sync-news.mjs` (미리보기) → `--apply --prune` |
 | 파트너(IP) 최신화 | `python3 -I scripts/sync_partners.py` (미리보기) → `--apply`. bstage.in/owners 목록 기준 |
 | 뉴스 분류 라벨 | `src/lib/news.ts` (운영 사이트 분류 5종) |
 | 숫자(IP 수, 거래액 등) | `src/content/metrics/` |
