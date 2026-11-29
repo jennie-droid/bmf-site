@@ -171,6 +171,7 @@ const businessUnits = defineCollection({
     name: z.string(),
     slug: z.string(),
     tagline: z.string(),
+    heroHeadline: z.string().optional(),
     heroImage: z.string().optional(),
     features: z.array(z.object({ title: z.string(), description: z.string() })).default([]),
     stats: z.array(z.object({ value: z.string(), label: z.string() })).default([]),

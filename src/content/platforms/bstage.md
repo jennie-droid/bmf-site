@@ -2,7 +2,7 @@
 name: "b.stage"
 slug: "bstage"
 tagline: "Global Official Fan Platform"
-heroImage: "/uploads/hero/bmf-shot001.jpg"
+heroImage: "/uploads/brands/bstage.jpg"
 heroHeadline: "팬을 만나는 가장 빠른 길."
 features:
   - { title: "Community", description: "무제한 포스트, 실시간 라이브, 팬 소통 전용 타임라인" }
