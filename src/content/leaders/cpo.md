@@ -1,7 +1,8 @@
 ---
-nameKo: "이O진"
-nameEn: "CSO"
-roleKo: "CSO · 전략총괄"
-roleEn: "Chief Strategy Officer"
+nameKo: 배상훈
+nameEn: CSO
+roleKo: CSO · 전략총괄
+roleEn: Chief Strategy Officer
+quote: ''
 order: 2
 ---
