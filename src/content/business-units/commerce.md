@@ -8,5 +8,5 @@ stats:
   - { value: "24/7", label: "Operation" }
 ctaLabel: "Partner with us"
 ctaLink: "/contact"
-order: 20
+order: 30
 ---

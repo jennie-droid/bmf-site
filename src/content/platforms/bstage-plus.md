@@ -1,13 +1,15 @@
 ---
 name: "b.stage+"
 slug: "bstage-plus"
-tagline: "K-POP Premium Fan Service"
-heroHeadline: "가장 가까운 팬 경험."
+tagline: "Global Fan Commerce Platform"
+heroImage: "/uploads/brands/bstage-plus.jpg"
+heroHeadline: "Fan Experience, Plus Everything"
 features:
-  - { title: "1:1 Messages", description: "아티스트와 팬의 직접 메시지 채널" }
-  - { title: "Premium Content", description: "독점 컨텐츠 · 미공개 비하인드" }
-  - { title: "VIP Membership", description: "프리미엄 티어 멤버십 관리" }
-ctaLabel: "Learn more"
-ctaLink: "/what/bstage-plus"
+  - { title: "Albums", description: "앨범 판매와 앨범 연계 팬 이벤트" }
+  - { title: "Events", description: "팬사인회 · 영상통화 등 팬 참여 이벤트" }
+  - { title: "B2C Commerce", description: "팬을 위한 굿즈 · 기획전 커머스" }
+  - { title: "Partnerships", description: "브랜드 · IP와의 신규 사업 제휴" }
+ctaLabel: "Visit b.stage+"
+ctaLink: "https://bstageplus.com"
 order: 20
 ---

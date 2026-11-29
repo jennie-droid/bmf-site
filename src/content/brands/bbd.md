@@ -1,5 +1,5 @@
 ---
-name: "BBD"
+name: "bbd"
 nameKo: "비비디"
 tier: business
 tag: "Creative Goods NEW 2026"

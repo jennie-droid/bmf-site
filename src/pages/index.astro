@@ -120,7 +120,7 @@ const fmtDate = (d: Date) =>
       {brands.map((b, i) => {
         const primaryStat = b.data.stats?.[0];
         return (
-          <a class="brand-row" href="/business">
+          <a class="brand-row" href={b.id === 'bstage-plus' ? '/business#bstage-plus' : '/business'}>
             <span class="br-idx">{String(i + 1).padStart(2, '0')}</span>
             <h3 class="br-name">{b.data.name}</h3>
             <span class="br-tag">{b.data.tag}</span>

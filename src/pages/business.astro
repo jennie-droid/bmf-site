@@ -23,7 +23,7 @@ const units = (await getCollection('business-units')).sort((a, b) => a.data.orde
 
   <!-- Platforms — alternating visual blocks -->
   {platforms.map((p, i) => (
-    <section class={`sec ${i % 2 === 1 ? 'low' : ''}`}>
+    <section class={`sec ${i % 2 === 1 ? 'low' : ''}`} id={p.data.slug} style="scroll-margin-top:72px">
       <div class="container">
         <div class={`plat-row ${i % 2 === 1 ? 'flip' : ''}`}>
           <div class="plat-copy">
@@ -42,7 +42,11 @@ const units = (await getCollection('business-units')).sort((a, b) => a.data.orde
                 ))}
               </div>
             )}
-            {p.data.ctaLabel && <a class="btn-outline" href={p.data.ctaLink === '/contact' ? '/contact' : '/contact'}>{p.data.ctaLabel}</a>}
+            {p.data.ctaLabel && (
+              p.data.ctaLink?.startsWith('http')
+                ? <a class="btn-outline" href={p.data.ctaLink} target="_blank" rel="noopener">{p.data.ctaLabel} ↗</a>
+                : <a class="btn-outline" href="/contact">{p.data.ctaLabel}</a>
+            )}
           </div>
           <div class="plat-visual" style={`background-image:url('${p.data.heroImage ?? '/uploads/hero/bmf-shot00' + ((i % 5) + 1) + '.jpg'}')`}></div>
         </div>
