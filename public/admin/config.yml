@@ -22,14 +22,6 @@ public_folder: /uploads
 site_url: https://bmf-preview.vercel.app
 display_url: https://bmf-preview.vercel.app
 logo_url: /assets/bmf-emblem.png
-i18n:
-  structure: single_file
-  locales:
-  - ko
-  - en
-  - ja
-  - zh
-  default_locale: ko
 collections:
 - name: ui
   label: ✏️ 페이지 문구 (UI Copy)
@@ -150,16 +142,6 @@ collections:
           widget: string
       - name: brands
         label: 브랜드 (03)
-        widget: object
-        fields:
-        - name: kicker
-          label: 섹션명
-          widget: string
-        - name: title
-          label: 타이틀
-          widget: string
-      - name: cases
-        label: 성공사례 (04)
         widget: object
         fields:
         - name: kicker
@@ -887,16 +869,6 @@ collections:
         - name: title
           label: 타이틀
           widget: string
-      - name: cases
-        label: 성공사례 (04)
-        widget: object
-        fields:
-        - name: kicker
-          label: 섹션명
-          widget: string
-        - name: title
-          label: 타이틀
-          widget: string
       - name: newsroom
         label: 뉴스 (05)
         widget: object
@@ -1426,10 +1398,14 @@ collections:
 - name: news
   label: 📰 Newsroom — 뉴스 (KO)
   label_singular: Article
+  description: "새 기사는 처음 저장할 때 주소(slug)를 영문 소문자·하이픈으로 직접 적는다. 예) ne-yo-group-value-chain. 국문·영문은 같은 주소를 쓰고, 한 번 정하면 바꾸지 않는다."
   folder: src/content/news
   create: true
   delete: true
-  slug: '{{year}}-{{slug}}'
+  slug:
+    template: ''
+    editable:
+    - create
   identifier_field: title
   summary: '{{title}} · {{date | date("YYYY-MM-DD")}}'
   sortable_fields:
@@ -1440,59 +1416,124 @@ collections:
     field: category
   fields:
   - name: title
-    label: Title
+    label: 제목
     widget: string
+    hint: "보도자료 제목 그대로. 다듬거나 줄이지 않는다."
   - name: date
-    label: Publish Date
+    label: 게시일
     widget: datetime
+    time_format: false
   - name: category
-    label: Category
+    label: 분류
     widget: select
     options:
-    - label: Announcements
+    - label: Announcements (회사 소식)
       value: announcements
-    - label: Success Stories
+    - label: Success Stories (IP·브랜드 사례)
       value: success-stories
-    - label: Fandom Business
+    - label: Fandom Business (플랫폼·제휴·사업)
       value: fandom-business
-    - label: Fandom Trends
+    - label: Fandom Trends (트렌드·리포트)
       value: fandom-trends
-    - label: bfriends
+    - label: bfriends (사내 문화)
       value: bfriends
   - name: excerpt
-    label: Excerpt
+    label: 요약
     widget: text
+    pattern: ['^[\s\S]{1,300}$', '300자 이하']
+    hint: "목록 카드와 링크 미리보기에 쓰인다. 부제 2~3개를 한 줄로. 본문 첫머리와 같으면 기사 화면에서는 자동으로 숨겨진다."
   - name: image
-    label: Cover Image
+    label: 목록 썸네일
+    widget: image
+    hint: "뉴스룸 목록 카드. 올리면 가로 800px로 줄여 저장된다 (운영 사이트 썸네일 800x631 비율)."
+    media_folder: /public/uploads/news/ko
+    public_folder: /uploads/news/ko
+    media_libraries:
+      default:
+        config:
+          filename_template: '{{slug}}'
+          transformations:
+            raster_image:
+              format: webp
+              quality: 80
+              width: 800
+  - name: cover
+    label: 상단 이미지
     widget: image
     required: false
+    hint: "기사 화면 맨 위 가로 배너. 올리면 가로 1400px로 줄여 저장된다. 없으면 썸네일이 나온다."
+    media_folder: /public/uploads/news/ko/cover
+    public_folder: /uploads/news/ko/cover
+    media_libraries:
+      default:
+        config:
+          filename_template: '{{slug}}'
+          transformations:
+            raster_image:
+              format: webp
+              quality: 80
+              width: 1400
+  - name: ogImage
+    label: 공유 이미지 (OG)
+    widget: image
+    required: false
+    hint: "카카오톡·SNS 링크 미리보기. 올리면 가로 1200px로 줄여 저장된다. 없으면 썸네일이 쓰인다."
+    media_folder: /public/uploads/news/ko/og
+    public_folder: /uploads/news/ko/og
+    media_libraries:
+      default:
+        config:
+          filename_template: '{{slug}}'
+          transformations:
+            raster_image:
+              format: webp
+              quality: 80
+              width: 1200
+  - name: related
+    label: 연관 기사
+    widget: relation
+    collection: news
+    search_fields:
+    - title
+    value_field: '{{slug}}'
+    display_fields:
+    - title
+    multiple: true
+    required: false
+    hint: "기사 아래 '관련 기사'. 같은 IP·사업·시리즈 기사 3건 (화면에는 앞의 3건만 나온다). 비우면 같은 분류 최신 기사로 채워진다."
   - name: featured
-    label: Featured
+    label: 뉴스룸 맨 위 큰 카드
     widget: boolean
     default: false
+    hint: "한 건만 켠다. 새로 켜면 이전 기사의 표시를 끈다."
   - name: link
-    label: External Link
+    label: 외부 링크
     widget: string
     required: false
   - name: sourceUrl
-    label: Source URL (legacy)
-    widget: string
+    label: 옛 사이트 주소
+    widget: hidden
     required: false
   - name: originalId
-    label: Original ID
-    widget: number
+    label: 옛 사이트 번호
+    widget: hidden
     required: false
   - name: body
-    label: Body
+    label: 본문
     widget: markdown
     required: false
+    hint: "보도자료 문장 그대로. 맨 위에 부제 불릿, 문단 사이 빈 줄 하나. '# # #' 아래(회사 소개·문의처)는 넣지 않는다."
 - name: news-en
   label: 📰 Newsroom — 뉴스 (EN)
   label_singular: Article (EN)
+  description: "새 기사는 처음 저장할 때 주소(slug)를 영문 소문자·하이픈으로 직접 적는다. 예) ne-yo-group-value-chain. 국문·영문은 같은 주소를 쓰고, 한 번 정하면 바꾸지 않는다."
   folder: src/content/news-en
   create: true
   delete: true
-  slug: '{{year}}-{{slug}}'
+  slug:
+    template: ''
+    editable:
+    - create
   identifier_field: title
   summary: '{{title}} · {{date | date("YYYY-MM-DD")}}'
   sortable_fields:
@@ -1503,52 +1544,113 @@ collections:
     field: category
   fields:
   - name: title
-    label: Title (English)
+    label: 제목
     widget: string
+    hint: "Press release title as is."
   - name: date
-    label: Publish Date
+    label: 게시일
     widget: datetime
+    time_format: false
   - name: category
-    label: Category
+    label: 분류
     widget: select
     options:
-    - label: Announcements
+    - label: Announcements (회사 소식)
       value: announcements
-    - label: Success Stories
+    - label: Success Stories (IP·브랜드 사례)
       value: success-stories
-    - label: Fandom Business
+    - label: Fandom Business (플랫폼·제휴·사업)
       value: fandom-business
-    - label: Fandom Trends
+    - label: Fandom Trends (트렌드·리포트)
       value: fandom-trends
-    - label: bfriends
+    - label: bfriends (사내 문화)
       value: bfriends
   - name: excerpt
-    label: Excerpt
+    label: 요약
     widget: text
+    pattern: ['^[\s\S]{1,300}$', '300자 이하']
+    hint: "목록 카드와 링크 미리보기에 쓰인다. 부제 2~3개를 한 줄로. 본문 첫머리와 같으면 기사 화면에서는 자동으로 숨겨진다."
   - name: image
-    label: Cover Image
+    label: 목록 썸네일
+    widget: image
+    hint: "뉴스룸 목록 카드. 올리면 가로 800px로 줄여 저장된다 (운영 사이트 썸네일 800x631 비율)."
+    media_folder: /public/uploads/news
+    public_folder: /uploads/news
+    media_libraries:
+      default:
+        config:
+          filename_template: '{{slug}}'
+          transformations:
+            raster_image:
+              format: webp
+              quality: 80
+              width: 800
+  - name: cover
+    label: 상단 이미지
     widget: image
     required: false
+    hint: "기사 화면 맨 위 가로 배너. 올리면 가로 1400px로 줄여 저장된다. 없으면 썸네일이 나온다."
+    media_folder: /public/uploads/news/cover
+    public_folder: /uploads/news/cover
+    media_libraries:
+      default:
+        config:
+          filename_template: '{{slug}}'
+          transformations:
+            raster_image:
+              format: webp
+              quality: 80
+              width: 1400
+  - name: ogImage
+    label: 공유 이미지 (OG)
+    widget: image
+    required: false
+    hint: "카카오톡·SNS 링크 미리보기. 올리면 가로 1200px로 줄여 저장된다. 없으면 썸네일이 쓰인다."
+    media_folder: /public/uploads/news/og
+    public_folder: /uploads/news/og
+    media_libraries:
+      default:
+        config:
+          filename_template: '{{slug}}'
+          transformations:
+            raster_image:
+              format: webp
+              quality: 80
+              width: 1200
+  - name: related
+    label: 연관 기사
+    widget: relation
+    collection: news-en
+    search_fields:
+    - title
+    value_field: '{{slug}}'
+    display_fields:
+    - title
+    multiple: true
+    required: false
+    hint: "기사 아래 '관련 기사'. 같은 IP·사업·시리즈 기사 3건 (화면에는 앞의 3건만 나온다). 비우면 같은 분류 최신 기사로 채워진다."
   - name: featured
-    label: Featured
+    label: 뉴스룸 맨 위 큰 카드
     widget: boolean
     default: false
+    hint: "한 건만 켠다. 새로 켜면 이전 기사의 표시를 끈다."
   - name: link
-    label: External Link
+    label: 외부 링크
     widget: string
     required: false
   - name: sourceUrl
-    label: Source URL (legacy)
-    widget: string
+    label: 옛 사이트 주소
+    widget: hidden
     required: false
   - name: originalId
-    label: Original ID
-    widget: number
+    label: 옛 사이트 번호
+    widget: hidden
     required: false
   - name: body
-    label: Body
+    label: 본문
     widget: markdown
     required: false
+    hint: "보도자료 문장 그대로. 맨 위에 부제 불릿, 문단 사이 빈 줄 하나. '# # #' 아래(회사 소개·문의처)는 넣지 않는다."
 - name: partners
   label: 🤝 Partners — IP 목록
   label_singular: Partner
@@ -1895,11 +1997,16 @@ collections:
   - name: key
     label: Key (slug)
     widget: string
-    hint: e.g. total-ips, annual-gmv
+    hint: "예) total-ips, artists, total-countries, cumulative-users (홈에는 이 4개가 나온다)"
   - name: value
     label: Value
     widget: string
-    hint: Display string, e.g. "350+", "800억"
+    hint: "화면에 보이는 글자 그대로. 예) 450+, 1,400만"
+  - name: valueEn
+    label: Value (EN)
+    widget: string
+    required: false
+    hint: "영문 화면 표기가 다를 때만. 예) 14M+"
   - name: label
     label: Label
     widget: string
@@ -1910,75 +2017,6 @@ collections:
   - name: updatedAt
     label: Updated At
     widget: datetime
-    required: false
-- name: case-studies
-  label: 🏆 Home — 성공사례
-  label_singular: Case Study
-  folder: src/content/case-studies
-  create: true
-  delete: true
-  slug: '{{slug}}'
-  identifier_field: name
-  summary: '{{name}} · {{category}}'
-  fields:
-  - name: name
-    label: IP Name
-    widget: string
-  - name: tagline
-    label: Tagline
-    widget: string
-  - name: category
-    label: Category
-    widget: select
-    options:
-    - kpop
-    - esports
-    - sports
-    - entertainment
-    - brand
-    - actor
-    - creator
-  - name: heroImage
-    label: Hero Image
-    widget: image
-    required: false
-  - name: launchedAt
-    label: Launched At
-    widget: datetime
-    required: false
-  - name: highlights
-    label: Highlights (up to 3)
-    widget: list
-    fields:
-    - name: label
-      label: Label
-      widget: string
-    - name: value
-      label: Value
-      widget: string
-  - name: quote
-    label: 대표 인용문 (CEO 카드에 표시)
-    widget: text
-    required: false
-  - name: quoteAttrib
-    label: Quote Attribution
-    widget: string
-    required: false
-  - name: link
-    label: Story Link
-    widget: string
-    required: false
-  - name: featured
-    label: Featured on Homepage
-    widget: boolean
-    default: true
-  - name: order
-    label: Order
-    widget: number
-    default: 100
-  - name: body
-    label: Body
-    widget: markdown
     required: false
 - name: pages
   label: 📝 기타 페이지 (현재 미사용)
@@ -2006,3 +2044,50 @@ collections:
   - name: body
     label: Body
     widget: markdown
+- name: jobs
+  label: 💼 Careers — 채용 공고
+  label_singular: Job
+  description: "새 공고는 처음 저장할 때 주소(slug)를 영문 소문자·하이픈으로 적는다. 예) data-analyst. 마감하면 '모집 중'을 끈다."
+  folder: src/content/jobs
+  create: true
+  delete: true
+  slug:
+    template: ''
+    editable:
+    - create
+  identifier_field: title
+  summary: '{{title}} · {{team}} · {{location}}'
+  fields:
+  - name: title
+    label: 공고 제목
+    widget: string
+  - name: team
+    label: 팀
+    widget: select
+    options: [product, engineering, ai, business, design, global, ops]
+  - name: location
+    label: 근무지
+    widget: select
+    options: [seoul, tokyo, la, remote]
+  - name: type
+    label: 고용 형태
+    widget: select
+    default: fulltime
+    options: [fulltime, contract, intern]
+  - name: link
+    label: 지원 링크
+    widget: string
+    required: false
+  - name: postedAt
+    label: 게시일
+    widget: datetime
+    time_format: false
+    required: false
+  - name: isActive
+    label: 모집 중
+    widget: boolean
+    default: true
+  - name: body
+    label: 상세 내용
+    widget: markdown
+    required: false

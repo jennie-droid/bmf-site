@@ -17,13 +17,14 @@ Claude Code로 이 사이트를 고칠 때 먼저 읽는 파일이다. 기획 �
 | 하고 싶은 일 | 고칠 곳 |
 |---|---|
 | 화면 문구 바꾸기 | `src/content/ui/<페이지>.md` (영문은 `<페이지>-en.md`) |
-| 뉴스 새로 등록·수정·내리기 | 스킬 `.claude/skills/bmf-news` ("뉴스 올려줘"). `/admin` 으로 올리지 않는다 |
+| 뉴스 새로 등록·수정·내리기 | 두 가지: 스킬 `.claude/skills/bmf-news` ("뉴스 올려줘") 또는 관리화면 `/admin` 뉴스 메뉴. 올린 뒤 `python3 -I scripts/add_news.py --check` |
 | 옛 사이트 뉴스 가져오기 (도메인 전환 전까지만) | `node scripts/sync-news.mjs` (미리보기) → `--apply --prune`. 이미지까지 다시 받으려면 `--images` |
 | 기사 이미지 구조 | `image` 목록 썸네일 · `cover` 상단 배너 · `ogImage` 공유용, `related` 연관 기사 3건 (`src/content.config.ts`) |
 | 파트너(IP) 최신화 | `python3 -I scripts/sync_partners.py` (미리보기) → `--apply`. bstage.in/owners 목록 기준 |
 | 뉴스 분류 라벨 | `src/lib/news.ts` (운영 사이트 분류 5종) |
 | 숫자(IP 수, 아티스트 수, 누적 가입자 등) | `src/content/metrics/` (영문 표기가 다르면 `valueEn`). 홈에 나오는 4개는 `src/pages/index.astro` 의 목록 |
 | 파트너·투자사·리더·채용 | `src/content/partners|investors|leaders|jobs/` |
+| 관리화면 메뉴 | `public/admin/config.yml` (문구·숫자·뉴스·리더·투자사·오피스·브랜드·사업·채용). 프로그램 버전은 `public/admin/index.html` 에 고정 |
 | 메뉴·푸터 | `src/content/ui/global(-en).md`, 구조는 `src/layouts/BaseLayout.astro` |
 | JA·ZH 자동 번역에서 영어 그대로 둘 곳 | `BaseLayout.astro` 의 `keepEnglish` 목록. 한글이 없는 제목·소제목·메뉴·브랜드명만 번역에서 빠진다. 새 소제목 클래스를 만들면 여기에 넣는다 |
 | 홈 화면 구성·스타일 | `src/pages/index.astro` (스타일도 같은 파일 아래쪽) |

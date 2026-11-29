@@ -176,10 +176,14 @@ def check():
                 im = re.search(rf'^{field}:\s*"([^"]+)"', head, re.M)
                 if im and not os.path.exists(os.path.join(ROOT, 'public', im.group(1).lstrip('/'))):
                     problems.append(f'{cdir}/{fn}: {field} 이미지 없음 {im.group(1)}')
+            # related 는 한 줄 목록(이 스크립트) 또는 여러 줄 목록(관리화면) 둘 다 읽는다
             rel = re.search(r'^related:\s*(\[.*\])', head, re.M)
-            if rel:
+            block = re.search(r'^related:\s*\n((?:\s+-\s*.+\n?)+)', head + '\n', re.M)
+            rel_ids = json.loads(rel.group(1)) if rel else (
+                [x.strip().strip('"\'') for x in re.findall(r'^\s+-\s*(.+)$', block.group(1), re.M)] if block else [])
+            if rel_ids:
                 ids = {f[:-3] for f in os.listdir(os.path.join(ROOT, cdir)) if f.endswith('.md')}
-                for r in json.loads(rel.group(1)):
+                for r in rel_ids:
                     if r not in ids:
                         problems.append(f'{cdir}/{fn}: 연관 기사 없음 {r}')
     print(f'기사 {count}건 점검, 문제 {len(problems)}건')
