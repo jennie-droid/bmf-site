@@ -1,7 +1,7 @@
 ---
 title: "b.stage Surpasses 1 Million Monthly Active Paid Subscribers, Solidifying Position as Global Fandom Platform"
-date: 2026-01-14T15:00:00.000Z
-category: "product"
+date: "2026-01-15T00:00:00.000Z"
+category: "announcements"
 excerpt: "1 Million Monthly Active Paid Subscribers and 5.5 Million Cumulative Members - Superfan-Based Business Model Takes Root Annual GMV Reaches 80 Billion KRW, Establishing Comprehensive Revenue Structure Through 'Fandom Business 360' Continues Global Market Growth with 70% International Users"
 image: "/uploads/news/15-bstage-surpasses-1-million-monthly-active-paid-subscribers.jpg"
 featured: false

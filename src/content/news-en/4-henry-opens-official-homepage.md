@@ -1,8 +1,8 @@
 ---
 title: "b.stage Supports “Musical Genius” Henry in Building His Fandom Business,  Providing Full Support from Creating an Official Website to Enhancing Fan Engagement"
-date: 2024-09-03T15:00:00.000Z
-category: "ma"
-excerpt: "b.stage is set to support the Canadian singer-songwriter Henry in expanding his global fandom business.   On September 4, Henry’s b.stage platform will launch, featuring official schedules, exclusive content, and plans for a membership program.  A representative from b.stage states, \"We aim to offer"
+date: "2024-09-04T00:00:00.000Z"
+category: "success-stories"
+excerpt: "b.stage is set to support the Canadian singer-songwriter Henry in expanding his global fandom business. On September 4, Henry’s b.stage platform will launch, featuring official schedules, exclusive content, and plans for a membership program. A representative from b.stage states, \"We aim to offer co"
 image: "/uploads/news/4-henry-opens-official-homepage.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/henry-opens-official-homepage-en/"

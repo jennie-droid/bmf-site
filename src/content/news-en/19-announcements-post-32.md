@@ -1,8 +1,8 @@
 ---
 title: "bemyfriends and ALTAVA Group Sign Strategic Partnership to Expand the Global Fandom Business Connecting NFTs"
-date: 2022-10-18T15:00:00.000Z
-category: "product"
-excerpt: "Partnership to serve as a strategic partner for connecting NFT projects in real life (IRL) and building exclusive communities for NFT holders.  bemyfriends and ALTAVA Group have committed to exploring opportunities to enlarge the scale of their business in the creator economy market. "
+date: "2022-10-19T00:00:00.000Z"
+category: "announcements"
+excerpt: "Partnership to serve as a strategic partner for connecting NFT projects in real life (IRL) and building exclusive communities for NFT holders. bemyfriends and ALTAVA Group have committed to exploring opportunities to enlarge the scale of their business in the creator economy market."
 image: "/uploads/news/19-announcements-post-32.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-32-en/"

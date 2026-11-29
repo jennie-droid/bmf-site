@@ -1,7 +1,7 @@
 ---
 title: "Dplus KIA Launches Membership Platform To Enhance Brand Value"
-date: 2024-01-24T15:00:00.000Z
-category: "ma"
+date: "2024-01-25T00:00:00.000Z"
+category: "success-stories"
 excerpt: "Starting today (January 25), Dplus KIA officially launches its membership service with b.stage. Dplus KIA will leverage their b.stage to offer exclusive membership benefits, including an exclusive community, content, and merchandise. b.stage will help enhance Dplus KIA’s brand value while actively s"
 image: "/uploads/news/25-bstage-owners-112.jpg"
 featured: false

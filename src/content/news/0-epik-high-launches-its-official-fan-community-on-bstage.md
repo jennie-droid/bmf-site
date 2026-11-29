@@ -1,12 +1,12 @@
 ---
 title: "에픽하이, 비스테이지로 공식 팬 커뮤니티 오픈… 국내 첫 팬미팅 예고"
-date: 2026-05-03T15:00:00.000Z
-category: "product"
+date: "2026-05-04T00:00:00.000Z"
+category: "success-stories"
 excerpt: "‘Love Love Love’ 역주행 등 세대 초월 인기… 비스테이지 통해 글로벌 팬덤 소통 본격화 데뷔 23년 만에 첫 정기 라이브 방송… 멤버십·이용권으로 온·오프라인 팬 경험 확장 멤버십·콘텐츠·온오프라인 혜택 결합… 공연·콘텐츠 연계 팬 참여형 인터랙티브 경험 강화"
-image: "/uploads/news/0-epik-high-launches-its-official-fan-community-on-bstage.jpg"
+image: "/uploads/news/ko/0-epik-high-launches-its-official-fan-community-on-bstage.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/epik-high-launches-its-official-fan-community-on-bstage-ko/"
-originalId: 961
+originalId: 960
 ---
 
 *   **‘Love Love Love’ 역주행 등 세대 초월 인기… 비스테이지 통해 글로벌 팬덤 소통 본격화**

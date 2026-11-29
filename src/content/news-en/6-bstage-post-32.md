@@ -1,7 +1,7 @@
 ---
 title: "[How-to b.stage] Use Survey to Quickly and Easily Collect Feedback from Fans"
-date: 2023-01-05T15:00:00.000Z
-category: "product"
+date: "2023-01-06T00:00:00.000Z"
+category: "fandom-business"
 excerpt: "When you want to know how fans are using your platform, what they like, what needs to be improved, how they’re engaging with promotions, or what kinds of goods they want, try creating a survey with b.stage."
 image: "/uploads/news/6-bstage-post-32.jpg"
 featured: false

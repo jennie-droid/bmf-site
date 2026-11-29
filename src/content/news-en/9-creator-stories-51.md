@@ -1,8 +1,8 @@
 ---
 title: "Rock singer Jeong Hongil Opens b.stage To Connect Deeper with Superfans"
-date: 2023-02-08T15:00:00.000Z
-category: "ma"
-excerpt: "Jeong Hongil, rock singer and “Sing Again” runner-up, has opened a b.stage in preparation for his first solo concert. b.stage is a bespoke platform builder developed by the global fandom business company bemyfriends. Leveraging the platform’s built-in community and content uploading features,  Jeong"
+date: "2023-02-09T00:00:00.000Z"
+category: "success-stories"
+excerpt: "Jeong Hongil, rock singer and “Sing Again” runner-up, has opened a b.stage in preparation for his first solo concert. b.stage is a bespoke platform builder developed by the global fandom business company bemyfriends. Leveraging the platform’s built-in community and content uploading features, Jeong "
 image: "/uploads/news/9-creator-stories-51.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/creator-stories-51-en/"

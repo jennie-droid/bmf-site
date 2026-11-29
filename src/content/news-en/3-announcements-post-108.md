@@ -1,7 +1,7 @@
 ---
 title: "b.stage Introduces Seamless Fandom Experiences with Onsite Pickup, Marks Successful First Launch at T1CON"
-date: 2024-01-02T15:00:00.000Z
-category: "product"
+date: "2024-01-03T00:00:00.000Z"
+category: "announcements"
 excerpt: "b.stage has updated its eCommerce solution with the all-new “Onsite Pickup” feature, bridging the gap between online and offline fandom experiences. T1CON 2023 was the first to leverage the feature to its fullest, earning enthusiastic responses from its fandom and customers. b.stage \"will continue t"
 image: "/uploads/news/3-announcements-post-108.jpg"
 featured: false

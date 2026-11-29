@@ -1,7 +1,7 @@
 ---
 title: "b.stage Achieves ISO 27701 Certification and Passes ISO 27001 Surveillance Audit, Showcasing Top-Tier Privacy and Security Management"
-date: 2024-04-08T15:00:00.000Z
-category: "product"
+date: "2024-04-09T00:00:00.000Z"
+category: "announcements"
 excerpt: "b.stage has been confirmed to meet with European General Data Protection Regulation (EU-GDPR) management standards, paving the way for global expansion. By obtaining the ISO 27001, ISO 27701, and ISMS-P certifications, b.stage reinforces its dedication to domestic and international security standard"
 image: "/uploads/news/9-achieves-iso27701-certification.jpg"
 featured: false

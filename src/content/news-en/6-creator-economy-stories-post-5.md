@@ -1,7 +1,7 @@
 ---
 title: "Global Fandom Service b.stage is the New Platform for NFT Technology"
-date: 2021-12-05T15:00:00.000Z
-category: "product"
+date: "2021-12-06T00:00:00.000Z"
+category: "fandom-business"
 excerpt: "b.stage, the global fandom platform service for creators, announces today the introduction of NFT technology for new value creation to be launched with the global service in 2022. This launch enables fans to showcase, exchange, and sell NFTs on a creator’s b.stage platform."
 image: "/uploads/news/6-creator-economy-stories-post-5.jpg"
 featured: false

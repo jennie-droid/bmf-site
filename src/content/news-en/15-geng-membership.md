@@ -1,7 +1,7 @@
 ---
 title: "Gen.G Launches Membership Program “Gen.G Crew” with b.stage,  Strengthening Global Fandom"
-date: 2024-04-14T15:00:00.000Z
-category: "ma"
+date: "2024-04-15T00:00:00.000Z"
+category: "success-stories"
 excerpt: "Gen.G begins recruiting for its first official LCK membership program, \"Gen.G Crew,\" starting on-site at the LCK Spring Finals, aiming for its first podium finish. Members of the Gen.G Crew will enjoy exclusive perks, including interactive fan communication, access to exclusive content, and priority"
 image: "/uploads/news/15-geng-membership.jpg"
 featured: false

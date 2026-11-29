@@ -1,39 +1,21 @@
 ---
-title: "Beating Burnout, Part 1: Common Causes of Creator Stress"
-date: 2022-06-02T15:00:00.000Z
-category: "product"
-excerpt: "Many might view the life of a creator as symbolic of that saying. And depending on who you asked, many creators would likely agree. After all, you get to make your own hours, profit from your passion, and gain adoring fans who love what you do. To borrow another, more recent, saying, becoming a succ"
-image: "/uploads/news/3-fandom-101-post-23.jpg"
+title: "“프로 골퍼와 팬이 만나 골프로 더 가깝게 소통” 골프 팬 위한 ‘쉘위골프’ 플랫폼 오픈"
+date: "2022-04-05T00:00:00.000Z"
+category: "success-stories"
+excerpt: "쉘위골프 플랫폼은 프로 골퍼와 팬이 만나 소통하며 함께 즐기는 ‘골프 팬덤 플랫폼’으로, 비마이프렌즈의 비스포크 플랫폼 빌더 비스테이지 (b.stage)를 통해 구축했다. 쉘위골프만의 자체 플랫폼을 통해 골프 문화를 즐기는 팬들의 목소리를 직접 듣고 이야기 함으로써, 팬들이 원하는 것을 이해하고 더 좋은 콘텐츠를 제공하기 위해서다."
+image: "/uploads/news/ko/3-fandom-101-post-23.jpg"
 featured: false
-sourceUrl: "https://bemyfriends.com/article/fandom-101-post-23-ko/"
-originalId: 72
+sourceUrl: "https://bemyfriends.com/article/fandom-101-post-23-kr/"
+originalId: 58
 ---
 
-There’s an old saying that goes, “When you do what you love, you never work a day in your life.”  
- Many might view the life of a creator as symbolic of that saying. And depending on who you asked, many creators would likely agree. After all, you get to make your own hours, profit from your passion, and gain adoring fans who love what you do. To borrow another, more recent, saying, becoming a [successful creator](https://www.bemyfriends.com/article/fandom-101-post-16-en/) could be seen as “cracking the code” on life.  
- However, that wouldn’t be telling the full story. As fun and fulfilling as creating can be, it can also be just as difficult. Sure, you can make your own hours, but you can also find yourself tied to deadlines that you just can’t keep up. The pressure to continually produce high-quality content can take its toll, as can the fear of losing followers or ending up on the wrong side of an algorithm.  
- Those everyday pressures have given rise to an increasingly concerning problem for creators: burnout. Follow along as we examine what burnout is, how it’s affecting creators, and why it’s becoming more and more common.  
- **What is burnout?**Defined by the [American Psychological Association](https://dictionary.apa.org/burnout) as “physical, emotional or mental exhaustion accompanied by decreased motivation, lowered performance and negative attitudes toward oneself and others,” burnout is something that any of us can experience in our professional lives, and is unfortunately becoming [more common than ever](https://www.apa.org/monitor/2022/01/special-burnout-stress#:~:text=As%20in%202020%2C%20American%20workers,the%20month%20before%20the%20survey.).   
- Many of the stressors that are causing this rise can be traced back, like so many other things, to the COVID-19 pandemic. Research shows that in metropolitan areas around the world the average workday became [49 minutes](https://www.nber.org/papers/w27612) longer during the pandemic, and for many of us, remote work has blurred the lines between our personal and professional lives.  
- Creators are not immune to these changes, and have found themselves grappling with another noticeable effect of the pandemic: a vast increase in screen time. Around the world, lockdowns have led people to spend more time on their mobile devices, with social media apps and their creators becoming key sources of entertainment. With more people consuming content, the creator community has expanded, drawing more attention to an issue that stems from a need to keep countless social media users engaged and entertained.  
- Which brings us to where we are today: looking at a creator community that feels overworked and overstretched. Just how common has burnout become? According to Vibely’s recent [Creator Burnout Report](https://www.vibely.io/assets/pages/creator-burnout-report/Creator%20Burnout%20Report%20by%20Vibely.pdf?mc_cid=345d3acae4&mc_eid=6977b52b22), 90% of creators report having experienced burnout at some point, and 71% say they’ve considered quitting social media altogether.  
- Burnout is clearly taking a heavy toll on the creator community, which makes it all the more important to understand what’s causing creators to feel this way.  
- **What’s causing creators to burn out?**Content creators are experts, entrepreneurs, marketers, performers, editors … the list goes on and on. Not only do they need to juggle multiple roles, but they need to do so while keeping up with platforms where the flow of new content simply never stops.While each person’s experience may be different, here are some of the most common causes of creator burnout:
-
-![](https://bmf-web-cdn.static.astage.in/20221229/75b4e476-728d-4c78-9dce-6d7a90059516)
-
-**What are creators saying about burnout?**Over the last few years, prominent YouTubers [Alisha Marie](https://www.youtube.com/watch?v=bg8bZgxsXFc), [Lilly Singh](https://www.youtube.com/watch?v=-5OfFk5c01o) and [Elle Mills](https://www.youtube.com/watch?v=WKKwgq9LRgA) have all taken breaks from creating after sharing their struggles with burnout. Mills in particular was unflinchingly honest about how her anxiety and depression had gotten worse after reaching new heights of success.  
- TikTokkers too have been [open](https://www.nytimes.com/2021/06/08/style/creator-burnout-social-media.html) about dealing with the challenges that come with building and managing a following online. Brooklynne Webb, a TikTokker with roughly 11 million followers, told [ABC News](https://abcnews.go.com/Nightline/video/tiktok-content-creators-burntout-changing-trends-80784709) she felt like she “had to keep going and going because I didn’t want to take a break because then just one day off, that’s a day of engagement gone.” And even [Charli D’Amelio](https://www.insider.com/charli-damelio-says-she-has-lost-the-passion-for-tiktok-2021-3), TikTok’s biggest star with 141 million followers, said in 2021 that she’d “lost the passion” for creating videos after dealing with online negativity.  
- **How is the public responding?**While we wish we could say the public response to creator burnout has been roundly positive, that hasn’t quite been the case. Whereas creators’ fans tend to be supportive, the general public can find it hard to sympathize. Case in point, here’s a sampling of comments taken from a [Polygon](https://www.polygon.com/2018/6/1/17413542/burnout-mental-health-awareness-youtube-elle-mills-el-rubius-bobby-burns-pewdiepie) article about burnout from 2018:
-
-* * *
-
-“It’s as if their fun hobby that they turned into a career came with all the trappings of having a career.”“Gee I never get burned out at my job ever. That doesn’t happen to me or billions of other people every day.”“So they’re saying their get-rich-quick scheme isn’t as easy as they initially thought it would be?”
-
-* * *
-
-Those responses underline a common misconception that continues to make it difficult to properly address the “burnout” issue: the idea that being a creator isn’t a “real” career, and therefore the stress that creators face is less valid than it would be with another job. That fear of being judged can make creators hesitant to talk about how burnout is affecting them, taking a toll on both their minds and on the content that countless people consume every day.  
+**프로 골퍼-골프 팬 직접 소통… 골프 팬덤 강화 및 골프 문화 저변 확대**  
  
 
-**An ongoing discussion**Creator burnout is a serious problem, but not one without solutions. The fact of the matter is, there are things creators can do to beat burnout and reclaim their passion for their work, just as there are steps they can take to protect their mental health when engaging with others online.  
- We’ll explore both of those points in more detail as our “Beating Burnout” series continues. Until then, stay tuned to bemyfriends’ newsroom for more insights on all things fandom.
+**2022년 4월 5일** \- 쉘위골프 플랫폼은 프로 골퍼와 팬이 만나 소통하며 함께 즐기는 ‘골프 팬덤 플랫폼’으로, 비마이프렌즈의 비스포크 플랫폼 빌더 비스테이지 (b.stage)를 통해 구축했다. 쉘위골프만의 자체 플랫폼을 통해 골프 문화를 즐기는 팬들의 목소리를 직접 듣고 이야기 함으로써, 팬들이 원하는 것을 이해하고 더 좋은 콘텐츠를 제공하기 위해서다.   
+  
+쉘위골프 플랫폼에서 골프 팬들은 수준 높은 골프 영상 콘텐츠를 즐기며 골프를 쉽고 재밌게 배울 수 있을 뿐만 아니라, 프로 골퍼들과 라운드를 함께 하며 직접 코칭을 받을 수 있는 차별화된 기회도 얻을 수 있다. 또한 프로 골퍼들이 사진과 메시지로 직접 일상을 공유하며, 팬들은 댓글과 이모티콘을 통해 그들과 소통할 수 있게 된다.  
+  
+쉘위골프 박승준 대표는 “프로 골퍼뿐만 아니라 방송인, 모델, 인플루언서 등 다양한 분야로 골프 셀럽을 확장하고, 멤버십 서비스, 골프 커머스 등의 특별한 문화와 경험 제공을 통해 골프 스포츠 시장의 리더십을 구축할 것”이라고 목표를 밝혔다. 이어 “골프 팬들과의 소통을 위해 자체 어플리케이션 개발을 시도해 왔으나, 운영적인 면에서 한계를 경험했다. 비스테이지는 플랫폼 소유권을 온전히 크리에이터에게 부여하고, 플랫폼 운영에 필요한 팬덤 비즈니스 노하우를 제공하기 때문에 사업에 대한 깊은 이해가 수익화로 이어지며 신규 사업 가능성도 확장할 수 있을 것으로 기대된다”고 말했다.  
+  
+비마이프렌즈 서우석 공동대표는 “최근 골프가 라이프스타일 트렌드로 자리 잡으며 많은 관심을 받고 관련 시장도 크게 성장했다. 쉘위골프는 골프 팬덤 강화에 아주 이상적인 시기에 자체 플랫폼을 구축했다”며, “비마이프렌즈는 쉘위골프가 팬덤 비즈니스 메커니즘을 적극 활용해 골프 팬덤을 강화하고 신규 비즈니스 모델을 창출할 수 있도록 원활한 플랫폼 운영을 위한 지원을 아끼지 않을 것”이라고 전했다.

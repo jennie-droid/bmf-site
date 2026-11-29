@@ -9,5 +9,5 @@ nameFontColor: "#000000"
 maskColor: "#FF5839"
 maskType: "S"
 stageIdx: 321
-order: 3
+order: 79
 ---

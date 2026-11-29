@@ -1,26 +1,26 @@
 ---
-title: "bemyfriends Helps Osaka544, Popular YouTube Creator with Over 1 Million Followers, with Fandom Business Solution"
-date: 2023-06-11T15:00:00.000Z
-category: "ma"
-excerpt: "bemyfriends supports Osaka544 in expanding beyond content creation to the direct-to-fans business model with global eCommerce and merchandising. \"Earning stable and diversified revenue is a major challenge for creators,\" says Brice Lee, co-CEO of bemyfriends. \"As a partner to Osaka544, bemyfriends w"
-image: "/uploads/news/12-bstage-owners-85.jpg"
+title: "100만 유튜버 오사카에 사는 사람들, 비마이프렌즈와 크리에이터 팬덤 비즈니스 본격화"
+date: "2023-06-12T00:00:00.000Z"
+category: "success-stories"
+excerpt: "오사사, 비스테이지로 단독 팬 플랫폼 구축·오사사 IP 강화·이커머스 비즈니스 등 비마이프렌즈와 팬덤 비즈니스 본격화 이기영 비마이프렌즈 공동대표 “크리에이터, 수익의 안정화와 다각화가 중대한 과제…비즈니스 파트너로서 오사사 IP 가치 향상 및 지속가능한 비즈니스 적극 지원할 것”"
+image: "/uploads/news/ko/12-bstage-owners-85.jpg"
 featured: false
-sourceUrl: "https://bemyfriends.com/article/bstage-owners-85-ko/"
-originalId: 310
+sourceUrl: "https://bemyfriends.com/article/bstage-owners-85-kr/"
+originalId: 309
 ---
 
-*   **bemyfriends supports Osaka544 in expanding beyond content creation to the direct-to-fans business model with global eCommerce and merchandising.**
-*   **"Earning stable and diversified revenue is a major challenge for creators," says Brice Lee, co-CEO of bemyfriends. "As a partner to Osaka544, bemyfriends will actively support Osaka544 in enhancing the value of its IP and building a sustainable business."**
+*   **오사사, 비스테이지로 단독 팬 플랫폼 구축·오사사 IP 강화·이커머스 비즈니스 등 비마이프렌즈와 팬덤 비즈니스 본격화**
+*   **이기영 비마이프렌즈 공동대표 “크리에이터, 수익의 안정화와 다각화가 중대한 과제…비즈니스 파트너로서 오사사 IP 가치 향상 및 지속가능한 비즈니스 적극 지원할 것”**
 
-![](https://bmf-web-cdn.astage.in/20230609/a7bf63ff-90b1-4f4a-af38-f082ac4e57cb)  
-**SEOUL, Korea - June 12, 2023 (MON)** - bemyfriends is supporting the popular YouTube creator with over 1 million followers, Osaka544, in enhancing its fandom business. By offering the full range of fandom business services, bemyfriends will assist the creators in forming a closer relationship with fans and establishing sustainable revenue sources based on the direct-to-fans business model. In addition to strengthening the creator’s IP and eCommerce businesses, the partnership will also see Osaka544 creating an exclusive, owned platform by leveraging the company's bespoke platform builder, b.stage.   
+![](https://bmf-web-cdn.astage.in/20230609/6be3f914-f848-45f9-8493-82c26b9201d4)  
+ **2023년 6월 12일 (월)** - 글로벌 팬덤 비즈니스 기업 ‘비마이프렌즈(bemyfriends)’가 유튜브 크리에이터 ‘오사카에 사는 사람들(이하 오사사)’의 팬덤 비즈니스 강화에 나선다. 비마이프렌즈는 오사사가 팬들과 더 긴밀한 관계를 형성하고 그를 기반으로 크리에이터로서 지속가능한 수익 모델을 만들 수 있도록 ▲비스테이지로 단독 팬 플랫폼 구축 ▲오사사 IP(지식재산권) 강화 ▲이커머스 비즈니스 등 전방위적인 팬덤 비즈니스 서비스를 제공한다.   
   
-With a vision of forming a bridge between Korea and Japan, Osaka544 has amassed over 1 million followers on YouTube thanks to its authentic portrayal of Japanese culture through the eyes of the main hero, Director Matsuda. The creators behind the channel have selected bemyfriends as their global fandom business partner to help them continue to create high-quality content, while strengthening their position as a creator through special experiences and perks for fans. In doing so, bemyfriends will build "544 Story," a platform that will provide fans with access to exclusive content and experiences using the all-in-one fandom solution b.stage. The company will also offer consulting services from experts in the IP business and global eCommerce to help Osaka544 expand the reach of its fandom business.  
+한국과 일본을 잇는 가교가 되겠다는 비전을 가진 오사사는 대표 캐릭터인 ‘마츠다 부장’이 전하는 생생한 일본 현지 문화가 대중의 많은 관심을 받으며 현재 100만 명이 넘는 구독자를 보유하고 있다. 양질의 콘텐츠를 지속적으로 제작해 크리에이터로서 입지를 굳혀 나가는 한편 오사사를 사랑하는 팬들에게 더 특별한 경험과 혜택을 전달하기 위해, 오사사는 비마이프렌즈를 글로벌 팬덤 비즈니스 파트너로 선택했다. 비마이프렌즈는 SaaS(Software-as-a-service, 서비스형 소프트웨어) 기반 올인원 팬덤 솔루션 ‘비스테이지(b.stage)’로 오사사의 단독 팬 플랫폼인 ‘오사사 이야기'([544.bstage.in](http://544.bstage.in))를 구축해 찐팬에게 남다른 경험과 혜택을 제공하고, IP 비즈니스와 글로벌 이커머스 전문가의 컨설팅도 지원해 오사사 팬덤 비즈니스의 규모를 키워 나갈 예정이다.   
   
-On its b.stage, Osaka544 will provide fans with previously unseen content, including personal tips from Director Matsuda and footage from behind the scenes. In addition, they will introduce a rebranded logo and merchandise for fans developed in cooperation with the bemyfriends IP business team to reflect the creator's vision and the meaning of "starting in a new space."  bemyfriends' team of global eCommerce experts have also been brought on board to expand the worldwide reach of their business. Currently, Osaka544's b.stage ([544.bstage.in](http://544.bstage.in)) is offering fans a chance to win a highball cup to celebrate reaching 1 million followers. A total of 100 fans will receive a highball cup autographed by Director Matsuda through a random draw using the b.stage Survey feature. Other events to enhance fan engagement will also include the briefcase used by Director Matsuda.    
+먼저, 오사사는 비스테이지를 통해 유튜브에서 볼 수 없었던 마츠다 부장의 개인적인 팁 및 촬영장 뒷모습 콘텐츠 등을 제공해 팬에게 즐거움을 선사한다. 더불어 비마이프렌즈 IP 비즈니스팀과 협력해, 새로운 공간에서 시작하는 의미와 오사사의 비전을 함께 담아 리브랜딩한 오사사 신규 브랜드 로고 및 팬에게 증정하는 굿즈도 선보인다. 글로벌 콘텐츠 크리에이터인 오사사가 국경의 제한 없이 팬덤 비즈니스를 영위할 수 있도록, 비마이프렌즈의 글로벌 이커머스 전문가팀도 함께 했다. 현재 오사사 비스테이지(544.bstage.in)에서는 팬들을 위한 100만 구독자 달성 기념 하이볼잔 증정 이벤트가 진행중이다. 오사사 비스테이지 서베이에 참여한 팬들 중 추첨을 통해 총 100명에게 마츠다 부장의 친필 사인이 담긴 하이볼잔을 증정하며, 이외에도 마츠다 부장이 실제 사용하는 가방을 증정하는 등 풍성한 팬 참여 이벤트도 준비돼 있다.    
   
-"For platform-based content creators to be sustainable, they need to understand their fans, communicate with them on an authentic level, and build a stable revenue model," says Choi Hyun-Ju, the CEO of Osaka544. "We chose bemyfriends as our strategic partner to expand our fandom business because of their extensive market knowledge and expertise. Together with bemyfriends, we will build deeper relationships with our loyal fans and grow our business to become a bridge between Korea and Japan."   
+오사사의 최현주 대표는 “플랫폼 기반 콘텐츠 크리에이터가 지속가능한 비즈니스를 하기 위해서는 무엇보다 팬을 이해하고, 그들과 진정성 있는 소통이 필요한 동시에 안정적인 수익 모델 구축이 절실하다”고 말하며, 이어 “비마이프렌즈의 폭 넓은 팬덤 비즈니스 역량 및 전문성을 보고 비마이프렌즈를 오사사의 팬덤 비즈니스 확대를 위한 전략적 파트너로 선택했다. 비마이프렌즈와 함께 오사사를 사랑해 주시는 찐팬들과 깊은 관계를 구축하는 한편, 비즈니스를 확대해 한국과 일본을 잇는 가교가 되겠다”고 밝혔다.   
   
-"In order for professional creators to build a sustainable business that allows them to focus on their creative activities, they need trusted experts to help them with strategy and consulting," says Brice Lee, co-CEO of bemyfriends. "As a partner to Osaka544, bemyfriends will leverage our fandom business know-how to actively support Osaka544 in earning stable and diversified revenue, enhancing the value of its IP and building a sustainable business."   
+이기영 비마이프렌즈 공동대표는 “크리에이터가 창작 활동에 몰입하는 한편 지속가능한 비즈니스를 구축하기 위해서는 사업 전략 수립과 컨설팅을 위한 신뢰 있는 전문가가 필요하다”라고 말하며, 이어 “비마이프렌즈는 비스테이지에서 콘텐츠를 고도화해 크리에이터의 안정적인 수익화로 이어지게 하고, 그동안 쌓아 올린 팬덤 비즈니스 노하우를 바탕으로 오사사 IP의 가치를 높여 오사사가 지속가능한 비즈니스를 영위할 수 있도록 지원을 아끼지 않을 계획이다”라고 말했다.   
   
-Meanwhile, a wide range of Korean and international owners have adopted b.stage to enhance their fandom businesses in various industries, from K-Pop artists to eSports, media, and content.
+한편, 비스테이지를 통해 K-POP 아티스트 부터 e스포츠, 미디어·콘텐츠 등 다양한 산업에서 팬덤 비즈니스를 확장하는 국내외 고객사가 계속해서 증가하고 있다.

@@ -1,8 +1,8 @@
 ---
 title: "bemyfriends Takes Aim At The Global Creator Economy By Appointing Long Time Global Marketing Expert"
-date: 2022-01-24T15:00:00.000Z
-category: "etc"
-excerpt: "Hanna Park Brings Decades of Experience to Help Creators and Iconic Brands Unleash the Power of Their Fandom and Foster Meaningful Connections with Fans "
+date: "2022-01-25T00:00:00.000Z"
+category: "bfriends"
+excerpt: "Hanna Park Brings Decades of Experience to Help Creators and Iconic Brands Unleash the Power of Their Fandom and Foster Meaningful Connections with Fans"
 image: "/uploads/news/25-2022-01-25-bemyfriends-takes-aim-at-the-global-creator-economy-by-appointing-long-time-global-mar.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/2022-01-25-bemyfriends-takes-aim-at-the-global-creator-economy-by-appointing-long-time-global-marketing-expert/"

@@ -1,25 +1,27 @@
 ---
-title: "How a Rising K-POP Group Captivated the World with a Fandom Platform"
-date: 2023-09-25T15:00:00.000Z
-category: "ma"
-excerpt: "On August 30, a rising K-POP girl group X:IN marked their comeback with their first mini-album \"SYNCHRONICITY.\" To celebrate their comeback, the group also launched their official website with b.stage, as their avenue to foster active communication with fans. Additionally, a range of K-Pop artists, "
-image: "/uploads/news/26-bstage-owners-97.jpg"
+title: "“러시아∙인도가 여기서 왜나와?” 다국적 그룹이 팬덤 플랫폼으로 글로벌 사로잡은 비결"
+date: "2023-09-26T00:00:00.000Z"
+category: "success-stories"
+excerpt: "지난 8월 30일 첫 미니앨범 '싱크로니시티(SYNCHRONICITY)'로 컴백한 다국적 걸그룹 ‘엑신(X:IN)’에 대한 전 세계의 관심이 뜨겁다. 컴백과 동시에 ‘비스테이지(b.stage)’로 엑신 공식 홈페이지(xin.bstage.in)를 오픈하고 글로벌 팬덤과 활발히 소통 중이다. 이외에도 가수 ‘에일리’와 신예 아이돌 ‘POW(파우)’ 등 다양한 K-POP 아티스트가 비스테이지로 글로벌 팬덤 소통을 시작했다."
+image: "/uploads/news/ko/26-bstage-owners-97.jpg"
 featured: false
-sourceUrl: "https://bemyfriends.com/article/bstage-owners-97-ko/"
-originalId: 388
+sourceUrl: "https://bemyfriends.com/article/bstage-owners-97-kr/"
+originalId: 387
 ---
 
-**SEOUL, Korea - Tuesday, September 26, 2023** \- On August 30, a rising K-POP girl group X:IN marked their comeback with their first mini-album "SYNCHRONICITY." To celebrate their comeback, the group also launched their official website with b.stage([xin.bstage.in](https://xin.bstage.in/)), as their avenue to foster active communication with fans. But there's more—according to fandom data analyzed by their agency, escrowent, X:IN’s official website has drawn in fans from over 80 countries around the globe, including Russia, India, and Korea, underscoring their global appeal.  
+**2023년 9월 26일 (화)** \- 지난 8월 30일 첫 미니앨범 '싱크로니시티(SYNCHRONICITY)'로 컴백한 **다국적 걸그룹 ‘엑신(X:IN)’**에 대한 전 세계의 관심이 뜨겁다. 컴백과 동시에 ‘비스테이지(b.stage)’로 **엑신 공식 홈페이지(**[**xin.bstage.in**](https://xin.bstage.in/)**)**를 오픈하고 글로벌 팬덤과 활발히 소통 중이다. 소속사 에스크로기획이 비스테이지로 확인한 팬덤 데이터에 따르면 엑신 공식 홈페이지에 러시아, 인도, 한국 등 전 세계 80개 국 이상에서 글로벌 팬덤이 모이며 전 세계적인 인기를 입증했다.  
   
 ![](https://bmf-web-cdn.astage.in/20230925/4aabf219-80b6-47ac-9052-319aae977779)  
-Given the overwhelming interest, X:IN members have been actively engaging with fans worldwide through "Star Stories," dropping direct messages and responding to comments. The [greeting video](https://xin.bstage.in/contents/64ee96dcde6f2964ff84a43e) they released to mark the launch of the new website has been particularly popular, attracting a flurry of fan love through comments and emojis from all over the world.  
+뜨거운 관심에 부응하기 위해 엑신의 멤버들은 ‘스타 스토리’로 글로벌 팬덤에게 직접 메시지를 남기고, 팬들의 댓글에 답글을 남기는 등 활발한 소통을 이어가고 있다. 특히 공식 홈페이지 오픈을 기념해 공개한 멤버들의 [인사 영상](https://xin.bstage.in/contents/64ee96dcde6f2964ff84a43e)은 전 세계에서 폭발적인 관심을 받으며 많은 댓글과 이모지로 팬 참여를 이끌어 냈다.  
   
-Additionally, a range of K-Pop artists, like the singer Ailee ([ailee.bstage.in](https://ailee.bstage.in/)) and the new idol POW ([pow.bstage.in](https://pow.bstage.in/)), have started connecting with their international fans on b.stage ahead of their national tour, pre-debut, and comeback.  
+이외에도 가수 ‘**에일리(**[**ailee.bstage.in**](https://ailee.bstage.in/)**)’**와 신예 아이돌 ‘**POW(****파우)(**[**pow.bstage.in**](https://pow.bstage.in/)**)’** 등 다양한 K-POP 아티스트가 전국 투어, 프리 데뷔, 컴백 등을 앞두고 비스테이지로 글로벌 팬덤 소통을 시작했다.  
   
 ![](https://bmf-web-cdn.astage.in/20230925/ad54478c-f9cc-4ac6-895b-c2f5fbaab4d0)  
-The singer Ailee has launched her new official website ([ailee.bstage.in](https://ailee.bstage.in/)), powered by b.stage, gearing up for her 2023 National Tour, "I AM : COLORFUL." Via her website, she has shared a wide range of content and updates related to the concert, including the schedule for the national tour ticket releases, while hosting various events. Additionally, after a hiatus of a year and a half, she unveiled the music video for her latest song, "I'll Hold You," alongside videos for her hit singles like "Show Me," "Don’t Teach Me," and "Evening Sky," all of which have garnered considerable fan interest.  
+가수 **에일리**는 2023 전국투어 콘서트 ‘아이 엠 : 컬러풀(I AM : COLORFUL)’ 개최를 맞이해 비스테이지로 새로운 **공식 홈페이지(**[**ailee.bstage.in**](https://ailee.bstage.in/)**)**를 오픈했다. 에일리 공식 웹사이트에서는 전국투어 티켓 오픈 일정 등 공연 관련 다양한 콘텐츠 및 소식을 공유하고, 이벤트를 진행하고 있다. 이외에도 1년 6개월만의 신곡 ‘잡아줄게(I'll hold you)’의 뮤직비디오부터 보여줄게, 가르치지마, Evening Sky 등 에일리의 대표곡 뮤직비디오를 공개하며 많은 팬들의 관심을 받았다.  
   
 ![](https://bmf-web-cdn.astage.in/20230925/25b53780-8b6d-4abf-9357-862f214f4665)  
-**POW**, a five-member rookie boy group, has been engaging with their international fandom even before dropping their pre-debut single "Favorite," via their official fan community ([pow.bstage.in](https://pow.bstage.in/)) on b.stage. Within this community, POW has shared teaser and greeting videos for each member, and the members have been contributing Star Stories, generating buzz and enthusiastic responses from global fans. They also plan to ramp up global fan interaction through music streaming events, music download events, and music video viewing events, ensuring a steady and interactive journey for fans worldwide.  
-   
-To support the successful fandom business of K-POP artists, creators, and brands, bemyfriends continues to enhance its comprehensive range of services, spanning IT solutions, fandom consulting, e-commerce, and IP business. Recently, b.stage introduced b.stage POP, a feature fostering real-time interactive communication, enhancing its usability as a fandom hub, while also unveiling substantial upgrades to the Custom Branding features.
+프리 데뷔 싱글 ‘Favorite’을 발매하고 활발히 활동하고 있는 5인조 신인 보이그룹 ‘**파우(POW)**’도 데뷔 전부터 비스테이지로 **공식 커뮤니티(**[**pow.bstage.in**](https://pow.bstage.in/)**)**를 오픈하고 글로벌 팬덤과 적극 소통하고 있다. 파우 공식 커뮤니티에서는 멤버별 티저 영상, 인사 영상 등을 공개하고 멤버들이 직접 ‘스타 스토리’를 남기며 글로벌 팬들의 뜨거운 반응을 이끌어내고 있다. 또한 음원 스트리밍 이벤트, 음원 다운로드 이벤트, MV 시청 인증 이벤트 등을 진행하며 글로벌 팬 참여를 지속적을 높일 계획이다.  
+  
+비마이프렌즈는 K-POP 아티스트와 크리에이터, 브랜드 등의 성공적인 팬덤 비즈니스를 지원하기 위해 IT 솔루션, 팬덤 컨설팅과 이커머스, IP 비즈니스 등 토탈 서비스를 지속적으로 강화하고 있다. 최근 올인원 팬덤 솔루션 ‘비스테이지(b.stage)’에 팬덤 허브로써 사용성을 강화할 수 있는 실시간 양방향 소통 기능 ‘비스테이지 팝(b.stage POP)’을 추가하고 ‘브랜드 커스텀’ 기능을 대폭 업그레이드했다.  
+  
+영문 기사 확인하기 > [링크](https://bemyfriends.com/article/announcements-post-98-en/?hl=en)

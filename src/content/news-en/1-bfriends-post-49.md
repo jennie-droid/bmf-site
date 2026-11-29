@@ -1,7 +1,7 @@
 ---
 title: "Top brand leaders and bemyfriends at Sundance 2023"
-date: 2023-01-31T15:00:00.000Z
-category: "etc"
+date: "2023-02-01T00:00:00.000Z"
+category: "bfriends"
 excerpt: "Top brand leaders and bemyfriends at Sundance 2023"
 image: "/uploads/news/1-bfriends-post-49.jpg"
 featured: false

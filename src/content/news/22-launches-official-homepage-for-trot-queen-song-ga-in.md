@@ -1,12 +1,12 @@
 ---
 title: "비스테이지, ‘트로트 여제’ 송가인 공식 홈페이지 오픈…   공식 MD 판매・팬덤 소통 강화"
-date: 2025-09-21T15:00:00.000Z
-category: "ma"
+date: "2025-09-22T00:00:00.000Z"
+category: "success-stories"
 excerpt: "여성 트로트 가수 최초 비스테이지 공식 홈페이지 개설… 송가인 활동 소식 한눈에 2025 어게인 굿즈부터 신곡 사랑의 맘보 굿즈까지, 다양한 MD 상품 판매 예정 비스테이지, 트로트 팬덤 유입으로 신규 이용자 저변 확대… 플랫폼 성장 동력 확보"
-image: "/uploads/news/22-launches-official-homepage-for-trot-queen-song-ga-in.jpg"
+image: "/uploads/news/ko/22-launches-official-homepage-for-trot-queen-song-ga-in.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/launches-official-homepage-for-trot-queen-song-ga-in-ko/"
-originalId: 849
+originalId: 848
 ---
 
 *   **여성 트로트 가수 최초 비스테이지 공식 홈페이지 개설… 송가인 활동 소식 한눈에**

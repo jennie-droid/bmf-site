@@ -1,12 +1,12 @@
 ---
 title: "비스테이지, 배우 윤시윤 공식 팬 커뮤니티 오픈…   작품과 일상 잇는 팬 경험 확장"
-date: 2025-09-04T15:00:00.000Z
-category: "ma"
+date: "2025-09-05T00:00:00.000Z"
+category: "success-stories"
 excerpt: "드라마·영화·연극·예능 아우른 윤시윤의 활동 소식과 콘텐츠를 한데 모아 글로벌 팬덤 소통 본격화 실시간 소통 등 팬들과 더욱 밀도 있는 교류와 다채로운 경험 지원 예정"
-image: "/uploads/news/5-yunsiyun-fan-community-open.jpg"
+image: "/uploads/news/ko/5-yunsiyun-fan-community-open.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/yunsiyun-fan-community-open-ko/"
-originalId: 831
+originalId: 830
 ---
 
 *   **드라마·영화·연극·예능 아우른 윤시윤의 활동 소식과 콘텐츠를 한데 모아 글로벌 팬덤 소통 본격화**

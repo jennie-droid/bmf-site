@@ -1,7 +1,7 @@
 ---
 title: "b.stage Launches I.M Pop-Up, Enhancing Fandom Experiences  Across Online and Offline Spaces"
-date: 2024-04-11T15:00:00.000Z
-category: "ma"
+date: "2024-04-12T00:00:00.000Z"
+category: "success-stories"
 excerpt: "Sony Music Korea and b.stage will collaborate to oversee I.M's pop-up store from planning to execution, including merchandise development and sales. I.M’s b.stage to offer Onsite Pickup for official merchandise sales at the pop-up store, ensuring maximum convenience for fans."
 image: "/uploads/news/12-im-popup-store.jpg"
 featured: false

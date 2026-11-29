@@ -1,12 +1,12 @@
 ---
 title: "국내 발로란트 팀 최초! 비스테이지, e스포츠 명문 구단 '젠지' 발로란트 공식 멤버십 플랫폼 오픈"
-date: 2026-01-18T15:00:00.000Z
-category: "ma"
-excerpt: "2024 VCT 퍼시픽 정상 오른 '젠지' 발로란트, 국내 최초 멤버십 기반 팬덤 비즈니스 본격화 오늘(19일) 오후 2시부터 멤버십 혜택 및 팝(POP) 서비스 이용 가능  비스테이지, e스포츠 구단의 지속 가능한 팬덤 비즈니스 파트너로 입지 강화"
-image: "/uploads/news/19-geng-launches-membership-platform-with-bstage.jpg"
+date: "2026-01-19T00:00:00.000Z"
+category: "success-stories"
+excerpt: "2024 VCT 퍼시픽 정상 오른 '젠지' 발로란트, 국내 최초 멤버십 기반 팬덤 비즈니스 본격화 오늘(19일) 오후 2시부터 멤버십 혜택 및 팝(POP) 서비스 이용 가능 비스테이지, e스포츠 구단의 지속 가능한 팬덤 비즈니스 파트너로 입지 강화"
+image: "/uploads/news/ko/19-geng-launches-membership-platform-with-bstage.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/geng-launches-membership-platform-with-bstage-ko/"
-originalId: 911
+originalId: 910
 ---
 
 *   **2024 VCT 퍼시픽 정상 오른 '젠지' 발로란트, 국내 최초 멤버십 기반 팬덤 비즈니스 본격화**

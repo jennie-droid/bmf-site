@@ -1,7 +1,7 @@
 ---
 title: "How Fandom Drives Self-Sustaining Growth For Esports Teams"
-date: 2023-05-18T15:00:00.000Z
-category: "product"
+date: "2023-05-19T00:00:00.000Z"
+category: "fandom-business"
 excerpt: "Esports is growing in popularity worldwide—but how do esports teams that participate in leagues make money? Well, sponsorships are a big part of it. In the long term, it will be critical for esports teams to view themselves as companies in need of revenue. Considering the market’s wide appeal and un"
 image: "/uploads/news/19-fandom-101-post-77.jpg"
 featured: false

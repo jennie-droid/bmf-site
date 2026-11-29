@@ -1,7 +1,7 @@
 ---
 title: "bemyfriends Emphasizes the Need for the Fandom Business at SXSW 2023"
-date: 2023-03-21T15:00:00.000Z
-category: "etc"
+date: "2023-03-22T00:00:00.000Z"
+category: "bfriends"
 excerpt: "On March 11, 2023, bemyfriends was one of the main hosts of a networking party at SXSW 2023 in the US, alongside the global company Tripadvisor and the creator-focused media company Candle Media. The three-hour event at the Uptown Sports Club in Austin, Texas brought together more than 150 brand lea"
 image: "/uploads/news/22-bfriends-post-63.jpg"
 featured: false

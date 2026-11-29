@@ -1,27 +1,27 @@
 ---
-title: "Sentinels Opens Fan Membership Platform 'Sensociety' With bemyfriends"
-date: 2023-05-17T15:00:00.000Z
-category: "ma"
-excerpt: "Sentinels has opened the membership platform \"Sensociety\" for global fan communication by actively leveraging bemyfriends’ IT solutions and services. Steve Wooseok Seo, CEO of bemyfriends, states, \"We look forward to growing together with our clients who seek to expand their businesses based on fand"
-image: "/uploads/news/18-bstage-owners-76.jpg"
+title: "비마이프렌즈, 미국 e스포츠팀 '센티널즈'의 팬덤 비즈니스 전격 지원하며 글로벌 사업 본격화한다"
+date: "2023-05-18T00:00:00.000Z"
+category: "success-stories"
+excerpt: "센티널즈, 비마이프렌즈의 IT 솔루션 및 서비스 적극 활용해 비스테이지 구축ㆍ멤버십 등 글로벌 팬 소통 공간 마련 서우석 비마이프렌즈 대표 “글로벌 시장에서 팬덤 소통 기반 비즈니스 전개 원하는 고객사와 함께 성장하겠다”"
+image: "/uploads/news/ko/18-bstage-owners-76.jpg"
 featured: false
-sourceUrl: "https://bemyfriends.com/article/bstage-owners-76-ko/"
-originalId: 275
+sourceUrl: "https://bemyfriends.com/article/bstage-owners-76-kr/"
+originalId: 274
 ---
 
-*   **Sentinels has opened the membership platform "Sensociety" for global fan communication by actively leveraging bemyfriends’ IT solutions and services.**
-*   **Steve Wooseok Seo, CEO of bemyfriends, states, "We look forward to growing together with our clients who seek to expand their businesses based on fandom communication in the global market."**
+*   **센티널즈, 비마이프렌즈의 IT 솔루션 및 서비스 적극 활용해 비스테이지 구축ㆍ멤버십 등 글로벌 팬 소통 공간 마련**
+*   **서우석 비마이프렌즈 대표 “글로벌 시장에서 팬덤 소통 기반 비즈니스 전개 원하는 고객사와 함께 성장하겠다”**
 
-![](https://bmf-web-cdn.astage.in/20230517/bd04346e-09c3-495e-8ce4-a4ae83f5ee72)  
-**SEOUL, Korea - May 18, 2023** - bemyfriends has announced that it is supporting the fandom business of the US-based esports powerhouse team Sentinels, as part of its venture to accelerate the global fandom business in the United States.  
+![](https://bmf-web-cdn.astage.in/20230517/8e50ed55-0218-4a71-8256-efdec9a5c62e)  
+**2023년 5월 18일 (목)** - 미국을 시작으로 글로벌 팬덤 비즈니스를 가속화하고 있는 글로벌 팬덤 비즈니스 기업 ‘비마이프렌즈(bemyfriends)’가 미국 기반 e스포츠 명가 ‘센티널즈(Sentinels)’ 구단의 팬덤 비즈니스를 전격 지원한다.   
   
-Sentinels is an esports organization based in Los Angeles, USA, which has teams for games such as Valorant and Halo. As a longstanding Valorant powerhouse, the team has been contemplating sustainable business strategies for the longevity of the organization. While Sentinels has engaged with global fans through social media, the need for an exclusive and secure online space for players and fandom became clear. As a result, they were drawn to bemyfriends' fandom business model, which facilitates global two-way communication through IT technology and services, leading to them eventually choosing bemyfriends as their business partner.  
+센티널즈는 미국 LA에 기반을 둔 e스포츠 구단으로 발로란트(VALORANT)’와 ‘헤일로(Halo)’ 등 게임의 팀을 보유하고 있으며, 특히 발로란트 게임의 전통적 강호로서 구단의 지속 가능한 비즈니스를 위해 고민해 왔다. 센티널즈는 소셜 미디어를 통해 글로벌 팬들과 만났으나, 선수단과 팬덤만의 독자적이고 안전한 온라인 공간 구축이 필요해졌다. 그에 따라, IT 기술과 서비스로 글로벌 양방향 팬덤 소통을 가능하게 하는 비마이프렌즈의 팬덤 비즈니스 방법론에 크게 공감해 비마이프렌즈를 비즈니스 파트너로 선택했다.   
   
-Sentinels will operate its fandom business actively using the IT solutions and services developed by bemyfriends. As a first step, they will establish the membership platform ‘Sensociety ([sensociety.gg](http://sensociety.gg))’, which will provide fans with access to benefits like exclusive content, community features, and merchandise. By joining the monthly membership tier, offered at $5 (approximately 6,600 KRW), fans will be able to view real-time uploads of photos, articles, comments by players, behind-the-scenes videos, proprietary content, never-before-seen photos, and more. Additionally, Sentinels intends to sell official team merchandise to fans around the world using the "Shop" feature on Sensociety.  
+센티널즈는 비마이프렌즈가 개발하는 IT 솔루션 및 서비스를 활용해 적극적인 팬덤 비즈니스를 운영해 나간다. 먼저, 멤버십 팬을 위한 비스테이지([sensociety.gg](http://sensociety.gg))를 구축하고, 선수들의 독점 콘텐츠ㆍ커뮤니티ㆍ유형 상품(굿즈) 등을 제공해 비스테이지에 모이는 팬에게 특별한 혜택을 제공한다. 월 5달러(약 6600원)로 제공되는 상시 멤버십에 가입한 팬은 선수가 직접 업로드하는 사진, 글, 댓글 등을 실시간으로 확인하고, 비하인드 영상이나 자체 콘텐츠, 미공개 사진 등 전용 콘텐츠를 즐길 수 있다. 또한 센티널즈는 비스테이지의 ‘숍’ 기능을 통해 구단의 공식 굿즈도 글로벌로 판매할 계획이다.  
   
-![](https://bmf-web-cdn.astage.in/20230517/8bf3a82d-0d0a-45b8-aadf-de23034b5704)▲Hinting at the opening of Sensociety through its official Twitter account, Sentinels explains the unique experience it provides with the promotional slogan "Not safe for Twitter."  
-"A sustainable business model is essential to the successful operation of our organization,” says Rob Moore, the CEO of Sentinels. “We have been seeking optimized IT solutions to effectively manage Sentinels's global fandom. Through Sensociety, our membership platform with all the necessary features to operate a fandom business, we expect to run our business efficiently and engage more closely with our global fans who love Sentinels."  
+![](https://bmf-web-cdn.astage.in/20230517/a31a7579-2f33-464f-96c6-8c28f636bc73)▲공식 트위터를 통해 비스테이지 오픈을 예고한 센티널즈는 ‘Not safe for Twitter’ 라는 홍보문구를 통해 비스테이지에서만의 특별한 경험을 설명하고 있다.  
+롭 무어(Rob Moore) 센티널즈 CEO는 “안정적으로 구단을 운영하기 위해서는 지속가능한 비즈니스 모델이 필요하다. 전 세계에 있는 센티널즈의 팬덤을 효과적으로 관리하기 위해 최적화된 IT 솔루션을 모색해왔다”며 “글로벌 팬덤 비즈니스 운영에 필요한 모든 기능을 제공하는 비스테이지를 통해 비즈니스를 효율적으로 운영하고, 센티널즈를 사랑해주는 글로벌 팬과 더 친밀하게 소통해 나갈 것이다”고 밝혔다.   
   
-"Several esports teams, including SK T1, NS RedForce, and KT Rolster have successfully adopted b.stage as their fandom business solution, which has gained recognition for helping esports teams in developing a sustainable business model,” says Steve Wooseok Seo, co-CEO of bemyfriends. "Based on bemyfriends' success and expertise in fandom business, we will actively support Sentinels in their business expansion. We look forward to growing together with our clients who seek to expand their businesses based on fandom communication in the global market."  
+서우석 비마이프렌즈 공동대표는 “그 동안 비스테이지를 통해 SK T1, 농심 레드포스, KT 롤스터 등 다양한 e스포츠 팀이 성공적으로 팬덤 비즈니스를 진행하면서, 비스테이지가 e스포츠 업계에서 지속 가능한 비즈니스 모델 구축을 위한 솔루션으로 각광받고 있다.”며 “비마이프렌즈의 팬덤 비즈니스 성공 경험과 노하우를 바탕으로 센티널즈의 성공적인 비즈니스 전개를 적극 지원하는 한편, 글로벌 시장에서 팬덤 소통을 기반으로 비즈니스 강화를 원하는 고객사들과 함께 성장하겠다”고 말했다.   
   
-b.stage is a SaaS solution developed by bemyfriends that provides all the necessary features to run a fandom business, including content management, fan community building, global eCommerce, and live streaming. As an all-in-one platform builder that provides owners with complete ownership of the data generated on their platforms, it allows for the establishment of data-driven sustainable business strategies. Establishing a local corporation in the United States this year, bemyfriends is accelerating its global business expansion through strategic partnerships with leading entities in various industries, including entertainment, esports, creators, and Web3, in collaboration with the United Talent Agency (UTA), a prominent US talent agency.
+한편, 비마이프렌즈가 자체 개발하는 SaaS(Software-as-a-service, 서비스형 소프트웨어) 솔루션 ‘비스테이지(b.stage)’는 △콘텐츠 관리 △팬 커뮤니티 구축 △글로벌 이커머스 △라이브 스트리밍 등 팬덤 비즈니스에 필요한 모든 기능을 올인원으로 제공하며, 발생한 모든 데이터를 오너에게 제공해 데이터 기반의 지속 가능한 비즈니스 전략을 수립할 수 있도록 지원한다. 비마이프렌즈는 올해 미국에 현지 법인을 설립하고, 미국의 대표 탤런트 에이전시 ‘UTA(United Talent Agency)’와 전략적 파트너십을 체결해 엔터테인먼트ㆍe스포츠ㆍ크리에이터ㆍWeb3 등 다양한 업계 리더와 공격적인 비즈니스를 전개하고 있다.

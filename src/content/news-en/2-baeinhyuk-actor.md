@@ -1,7 +1,7 @@
 ---
 title: "Actor Bae In-hyuk to Connect with Global Fans via b.stage"
-date: 2024-08-01T15:00:00.000Z
-category: "ma"
+date: "2024-08-02T00:00:00.000Z"
+category: "success-stories"
 excerpt: "b.stage is supporting the South Korean actor Bae In-hyuk with an official website and fandom communication platform. b.stage provides a fandom business total solution, including services such as global fan club memberships, merchandise sales, and the planning and organization of fan meetings. The K-"
 image: "/uploads/news/2-baeinhyuk-actor.jpg"
 featured: false

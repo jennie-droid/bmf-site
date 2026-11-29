@@ -1,60 +1,69 @@
 ---
-title: "[Editorial] Why And How Creators Should Build Their Own Personalized Platforms"
-date: 2023-04-10T15:00:00.000Z
-category: "etc"
-excerpt: "Creators should consider creating their own personal platforms to unleash their ultimate fandom and reach new heights in their business. With the ability to directly monetize, authentically build a fan community and own data that can help grow their business, creators can work toward developing a po"
-image: "/uploads/news/11-bfriends-post-70.jpg"
+title: "[기고문] 크리에이터에게는 자신만의 맞춤형 플랫폼이 필요하다"
+date: "2023-04-11T00:00:00.000Z"
+category: "bfriends"
+excerpt: "크리에이터가 주체적으로 팬덤과 비즈니스를 키우기 위해 각자의 성격에 맞는 맞춤형 플랫폼을 고려해야 합니다. 자신만의 플랫폼은 다양한 경로로 직접 수익을 만들 수 있는 통로이자 팬들과 소통할 수 있는 커뮤니티인 동시에, 콘텐츠와 팬덤, 비즈니스에 대한 데이터를 온전히 소유할 수 있는 수단입니다."
+image: "/uploads/news/ko/11-bfriends-post-70.jpg"
 featured: false
-sourceUrl: "https://bemyfriends.com/article/bfriends-post-70-ko/"
-originalId: 248
+sourceUrl: "https://bemyfriends.com/article/bfriends-post-70-kr/"
+originalId: 247
 ---
 
-![](https://image.static.bstage.in/cdn-cgi/image/metadata=none/creators/e575fb0b-2e24-4476-acfc-0020261a7a00/56036643-0a34-4073-b245-eb7d9298de1d/ori.png)
+![](https://image.static.bstage.in/cdn-cgi/image/metadata=none/creators/828e8fba-c257-40ba-923c-40e0253ddd54/b0b4bd86-d2d1-49c9-9adc-981d7746aa5b/ori.png)
 
 * * *
 
   
-At the core of all social media platforms are creators working hard to crank out content that follows the guidelines and matches the style of each app. For over a decade, creators have shared content on these platforms without total control over the content they produce. While this approach has worked since the inception of social media apps, I think it’s time for creators to be in complete control. As the CMO of a company that offers a platform builder for creators, I believe creators should consider creating their own personal platforms to unleash their ultimate fandom and reach new heights in their business. With the ability to directly monetize, authentically build a fan community and own data that can help grow their business, creators can work toward developing a powerful voice in the creator economy.  
+**소셜 미디어 플랫폼의 핵심은 무엇일까요?**  
   
-Here are three reasons why creators should develop their own customizable and personalized platform, and my advice for doing so:  
+두말할 것 없이 크리에이터입니다. 그냥 크리에이터가 아니라 ‘플랫폼의 형식과 가이드라인에 맞는 콘텐츠를 올리기 위해 고군분투하는 모든 크리에이터'요.  
   
-**1\. Addressing The Causes Of Burnout**  
+10년이 넘는 시간 동안 크리에이터들은 자신의 콘텐츠를 대형 플랫폼에서 공유해왔습니다. 하지만 이들이 놓치고 있던 사실이 하나 있습니다. 콘텐츠에 대한 통제권을 소유할 수 없었다는 것이죠.  
   
-![](https://bmf-web-cdn.astage.in/20230411/5d75f4d5-5537-48bc-9471-9ecccb32791d)  
-Burnout for creators is real. According to Vibely data ([via ION](https://www.ion.co/90-percent-of-content-creators-report-experiencing-burnout-vibely)), the most-cited causes of creator burnout include:
+플랫폼에서 활동하는 크리에이터들은 콘텐츠에 대한 데이터를 온전히 소유하기 어렵습니다. 정확한 데이터 대신 알고리즘에 초점을 맞추다 보니 본인이 원하는 콘텐츠를 제작하기보다 조회수나 도달률을 높이는 데 집중하게 됩니다. 또한 ‘좋아요'와 팔로워 수에 의존하는 평가는 획일적일 수밖에 없습니다. 나의 팬, 팔로워, 팔로워가 아닌 이들의 피드백이 섞여 있으니 콘텐츠에 대한 기준을 제대로 세우지 못해 개성에 무뎌지거나 번아웃이 오는 경우도 있습니다.  
+  
+이제 크리에이터와 팬덤, 시장의 선순환을 위해 크리에이터가 콘텐츠에 대한 주도권을 가져올 때입니다. 더 구체적으로 말하자면 크리에이터가 주체적으로 팬덤과 비즈니스를 키우기 위해 각자의 성격에 맞는 맞춤형 플랫폼을 고려해야 합니다. 자신만의 플랫폼은 다양한 경로로 직접 수익을 만들 수 있는 통로이자 팬들과 소통할 수 있는 커뮤니티인 동시에, 콘텐츠와 팬덤, 비즈니스에 대한 데이터를 온전히 소유할 수 있는 수단입니다.   
+  
+  
+**크리에이터들이 개인화된 맞춤형 플랫폼을 개발해야 하는 이유는 무엇일까요?**  
+  
+![](https://image.static.bstage.in/cdn-cgi/image/metadata=none/creators/93d1f38f-e188-43de-a1d1-31bab1eb4cd5/b1323b20-77ae-4521-b3cc-836d66255680/ori.png)  
+  
+**1\. 번아웃 방지**  
+창작자의 번아웃은 실체 없는 소문이 아니라 이들이 맞닥뜨린 ‘현실’입니다. Vibely 데이터에 따르면 크리에이터 번아웃의 주요 요인은 다음과 같습니다.
 
-*   **Changes to the algorithm (65%).**
-*    **Making a living (59%).**
-*   **Constantly having to come up with new ideas and post to new platforms (51%). Creating steady streams of content on each platform and staying within each respective platform’s guidelines while keeping up with frequent changes can be very stressful.**
+*   알고리즘 변화 (65%)
+*   생계유지 (59%) 
+*   끊임없이 새로운 아이디어를 내고, 다양한 플랫폼에 콘텐츠를 올려야 한다는 압박감 (51%)
+
+앞서 말했듯 각 플랫폼은 각기 다른 지침과 형식을 요구합니다. 이를 고려하며 지속적인 콘텐츠를 만들어내고, 동시에 시시각각 변하는 알고리즘에 대응하는 것은 크리에이터에게 커다란 스트레스일 수밖에 없죠.   
+자신만의 플랫폼을 운영한다는 의미는 이와는 반대입니다. 크리에이터가 직접 플랫폼 운영 방식, 콘텐츠 형태, 업로드 주기 등을 정할 수 있으니까요. 크리에이터들은 자신만의 플랫폼에 올린 콘텐츠를 대형 소셜 미디어 플랫폼으로 퍼트려 홍보 채널로 활용할 수 있습니다. 이는 알고리즘에서 해방된다는 의미에서도 고무적입니다.  
+  
+**2\. 비즈니스 의사 결정을 위한 통합 데이터**  
+데이터가 크리에이터의 비즈니스를 혁신할 수 있다는 사실은 더 이상 비밀이 아닙니다. 현재 크리에이터들의 데이터는 플랫폼마다 분산되어 있고 제한적으로 제공됩니다. 데이터를 볼 수 있다 하더라도 수치 뒤에 숨은 의미를 이해하기 어려울 수 있고요.  
+비즈니스의 성공에서 데이터는 필수 요소입니다. 신속하고 효율적인 의사 결정을 위해 크리에이터들은 여러 데이터 유형을 분석해야 합니다. 자신만의 플랫폼을 운영하면 한 곳에서 데이터를 수집할 수 있고, 여러 플랫폼에 분산된 데이터를 연구하는 데 수많은 시간을 소비하지 않을 수 있습니다.  
+  
+**3\. 다양한 직접 수익 창출 기회**  
+크리에이터에게 수익 창출을 위한 브랜드 광고는 일종의 기회입니다. 하지만 그것이 수익화로 가는 유일한 길은 아닙니다. 크리에이터들은 종종 콘텐츠를 이러한 사실을 잊곤 합니다. 자신만의 플랫폼을 운영하는 크리에이터는 창업자나 다름없습니다. 자신만의 플랫폼에서 어떤 수익화 방식을 시도해볼 수 있을까요?
+
+*   머천다이징 및 이커머스: 콘텐츠를 활용해 다양한 굿즈와 상품 판매를 고려해 보세요.
+*   다이렉트 메시지: 팬의 소중한 순간순간을 축하하기 위해 개인화된 프라이빗 메시지를 준비해 보세요.
+*   기부 버튼: 팬들이 크리에이터를 쉽게 마음을 표현하고 지원할 기회를 주세요.
+*   독점 콘텐츠: 찐팬들을 위해 크리에이터의 플랫폼에서만 볼 수 있는 유료 콘텐츠를 기획해 보세요.
+*   구독 모델: 콘텐츠의 장점을 활용해 구독 콘텐츠나 상품을 제공해 보세요.
 
   
-**2\. Aggregated Data To Inform Business Decisions**  
-It’s no secret that data from each social media platform can help inform impactful decisions that can transform a creator’s business. But what about when the data is spread across multiple sources and you have difficulty understanding the meaning behind each figure? Data is only helpful with a streamlined way to understand it.  
-To facilitate quick and efficient decision-making, creators should analyze large amounts of various data types. Operating on one platform means creators will no longer have to spend countless hours studying data from multiple platforms; rather, they can gather it in one place.  
   
-**3\. Increased Opportunities For Direct Monetization**  
-Lucrative brand deals are incredible for creators, but there are numerous other ways to monetize content. If creators develop their own platforms, they can completely control the way they monetize and may be able to take advantage of more avenues for earning.  
-Various monetization tools creators can consider implementing on their platforms include, but are not limited to:
-
-*   **Merchandizing and e-commerce: Consider selling custom merchandise, goods and items.**
-*   **Direct messages: Arrange for personalized messages to celebrate fans’ life moments, big or small.**
-*   **Donation buttons: Provide the opportunity for fans to easily support their favorite creators.**
-*   **Exclusive content: Share content fans can only see on your own platform for a fee.**
-*   **Subscription models: Customize subscription programs that cater to your strengths.**
-
+**자신만의 플랫폼 개설을 앞둔 크리에이터를 위한 5가지 질문**  
   
-If you’re a creator and looking to make the exciting decision to operate from your very own platform, there are several areas of research that can help guide you toward creating the ideal experience for you and your fans.  
+**1\. 당신의 팔로워, 즉 팬에게 가장 중요한 것은 무엇인가요?** 독점 콘텐츠, 크리에이터와 팬의 1:1 소통 창구, 팬들에게만 선공개하는 상품 등… 당신의 ‘찐팬’들이 무엇을 원하는지 이해한다면 플랫폼의 방향을 잡는 데 도움이 될 거예요.  
   
-**Questions To Address As You Build Your Platform**  
-1\. What is most important to your followers, also known as your fans? Is it getting exclusive content, having that one-to-one communication available, or having access to merchandise before it is available to the general public? Understanding this type of information will help shape your platform to cater to your most diehard fans.  
+**2\. 당신의 팬은 어떤 사람들인가요?** 새로운 테크놀로지에 익숙한 Gen Z 세대인가요, 아니면 새로운 사이트나 앱을 사용할 때 쉽고 다정한 안내가 필요한 이들인가요? 지금까지 팬들과 어떻게 소통해왔는지, 그들의 어려움이 무엇인지는 파악해보면 플랫폼에서 사용할 기능과 레이아웃 결정에 도움이 될 거예요.  
   
-2\. What are your fan demographics? Is it mostly the Gen Z crowd who are comfortable with technology, or do you also have folks who need guidance upon opening a site or app? Knowing how your fans interact will help you determine the layout of your homepage.  
+**3\. 당신의 가장 큰 수입원은 무엇인가요?** 수익성이 가장 높은 콘텐츠나 상품은 수익 창출을 위한 기회를 넓히는 데 도움이 돼요. 나만의 플랫폼은 팬들이 갈망하는 콘텐츠를 줄 수 있는 공간이자, 지속 가능한 창작 생활을 할 수 있는 경제적 기반이 될 거예요.  
   
-3\. What are your largest revenue drivers? Figuring out your most lucrative offerings will help you determine the best opportunities for monetization. Your platform should give the fans what they crave while making you more money in return.  
+**4\. 현재 당신과 팬들에게 어떤 경험이 부족한가요?** 팬들이 꾸준히 원해온 콘텐츠나 이벤트가 있나요? 서로 유대감을 쌓고, 더 깊은 관계로 나아가기 위해 팬들의 이야기를 적극적으로 들어보세요.  
   
-4\. What’s missing from your current experience? Is there something your fans have been asking for but you haven’t been able to fulfill? Take any time you gain back with your new approach to give the fans what they want.  
+**5\. 팬들에게 특별한 순간을 선물하기 위해 어떤 일을 할 수 있을까요?** 당신의 팬들이 당신과 더 가까이 있다고 느낄 수 있으려면 어떤 활동을 해야 할까요? 작고 사소한 일이라도, 감동을 주기 위해 고민해 보세요. 자신을 사랑하고 응원하는 사람들을 한곳으로 모을 수 있다는 건 감동적이고 신나는 일이니까요!  
   
-5\. What can you do to make fans feel more special and add a personal touch to their engagement with you? Being the common thread that brings people together is an exciting honor that you should celebrate.  
-  
-  
-This article is a Korean translation of Forbes articles by bemyfriends Hanna Park, CMO, a member of Forbes Communications Council. ([Original text](https://www.forbes.com/sites/forbescommunicationscouncil/2022/07/14/why-and-how-creators-should-build-their-own-personalized-platforms/?sh=3f318bcd49fe))
+\*이 글은 포브스 커뮤니케이션 카운슬(Forbes Communications Council) 멤버인, 비마이프렌즈(bemyfriends) 박한나 CMO의 포브스 아티클을 한글로 번역한 아티클입니다. ([원문](https://www.forbes.com/sites/forbescommunicationscouncil/2022/07/14/why-and-how-creators-should-build-their-own-personalized-platforms/?sh=623feaa449fe))

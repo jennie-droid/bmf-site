@@ -1,7 +1,7 @@
 ---
 title: "b.stage Launches \"Grounding,\" a Golf-Specific Fandom Platform — Bringing Fandom Business Expertise to the Golf Industry"
-date: 2026-05-13T15:00:00.000Z
-category: "product"
+date: "2026-05-14T00:00:00.000Z"
+category: "success-stories"
 excerpt: "A single platform integrating fan communication, membership, and commerce, building a fandom ecosystem within the golf industry From rounds to fan-signing events: a multi-dimensional fan experience that blurs the lines between online and offline Collaboration with domestic and international partners"
 image: "/uploads/news/0-bstage-launches-grounding-a-golf-specific-fandom-platform.jpg"
 featured: false

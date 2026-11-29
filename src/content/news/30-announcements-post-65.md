@@ -1,26 +1,26 @@
 ---
-title: "bemyfriends Launches New Live Streaming-Based Service FLNK To Offer Exclusive Global Fan Experiences"
-date: 2023-03-29T15:00:00.000Z
-category: "product"
-excerpt: "FLNK will provide new value for artists and fans with a team of live streaming experts and comprehensive support for everything from planning and operating live streams to eCommerce and exclusive content. Aaron Bae, the COO of bemyfriends, states that \"FLNK will continue to enhance its technology an"
-image: "/uploads/news/30-announcements-post-65.jpg"
+title: "비마이프렌즈, 라이브 스트리밍 기반 신규 서비스 ‘플링크(FLNK)’ 론칭"
+date: "2023-03-30T00:00:00.000Z"
+category: "announcements"
+excerpt: "비마이프렌즈, 라이브 스트리밍 전문팀 구성해 라이브 이벤트 기획·운영부터 이커머스, 독점 콘텐츠까지 고객사와 팬덤 위한 새로운 가치 제공 비마이프렌즈 “플링크는 글로벌 엔터테인먼트사 고객에게 새로운 가치를 제공하는 독보적인 신규 서비스··· 기술·서비스 지속 강화 예정”"
+image: "/uploads/news/ko/30-announcements-post-65.jpg"
 featured: false
-sourceUrl: "https://bemyfriends.com/article/announcements-post-65-ko/"
-originalId: 229
+sourceUrl: "https://bemyfriends.com/article/announcements-post-65-kr/"
+originalId: 228
 ---
 
-*   **FLNK will provide new value for artists and fans with a team of live streaming experts and comprehensive support for everything from planning and operating live streams to eCommerce and exclusive content.**
-*   **Aaron Bae, the COO of bemyfriends, states that "FLNK will continue to enhance its technology and services to bring new value to customers in the global entertainment industry."**
+*   **라이브 스트리밍 전문가로 팀 구성…라이브 스트리밍 기획·운영 및 이커머스, 독점 콘텐츠까지 고객사와 팬을 위한 새로운 가치 제공**
+*   **비마이프렌즈 “플링크는 글로벌 엔터테인먼트사 고객에게 새로운 가치를 주는 독보적 신규 서비스로 지속적으로 기술·서비스 강화 예정”**
 
-![](https://bmf-web-cdn.static.astage.in/20230329/dcfe01d3-3d15-434b-b036-17e265260772)  
-**SEOUL, Korea - March 30, 2023** - The global fandom business experts bemyfriends has announced the launch of FLNK ([https://www.flnk.io/](http://www.flnk.io)), a new live streaming-based service that will help global entertainment companies succeed with their fandom businesses.  
+![](https://bmf-web-cdn.static.astage.in/20230329/025ae8c0-a666-41be-8c67-5d09f39e956b)  
+**2023년 3월 30일** - 글로벌 팬덤 비즈니스 기업 ‘비마이프렌즈(bemyfriends)’가 글로벌 엔터테인먼트사의 성공적인 팬덤 비즈니스를 위한  라이브 스트리밍 기반 신규 서비스 ‘플링크(FLNK, [https://www.flnk.io/](http://www.flnk.io))’를 론칭했다.  
   
-FLNK is a service that enables real-time interaction between global artists and fans through live streaming. With a name that combines the words "Fandom" and "Link" to represent the connections between artists and fans worldwide, FLNK allows them to communicate more authentically and build closer relationships. Global entertainment companies can operate live events on the FLNK website, which fans can access via desktop and mobile devices.   
+‘팬덤(Fandom)’과 아티스트를 ‘연결(Link)’한다는 의미를 담은 ‘플링크(FLNK)’는 실시간 소통이 가능한 라이브 스트리밍을 기반으로 글로벌 팬덤과 아티스트가 긴밀히 소통하며 관계를 구축할 수 있도록 지원하는 서비스다. 플링크 전용 웹사이트를 통해 글로벌 엔터테인먼트사는 라이브 이벤트를 진행할 수 있으며, 글로벌 팬덤은 PC와 모바일 등을 통해 라이브 스트리밍을 시청할 수 있다.   
   
-bemyfriends has formed a professional team of live streaming experts to support global entertainment companies plan and operate online fan meetings, fan signing events, and other types of live events quickly and easily. Beyond live event planning, FLNK will go even further to cater to the needs of its global customers, such as by setting up and monitoring high-definition video. In addition, FLNK provides real-time subtitling features in Korean, English, and Japanese to enable two-way communication with global fandom.   
+비마이프렌즈는 고객사가 플링크를 통해 온라인 팬미팅, 팬사인회 등 다양한 라이브 이벤트를 쉽고 빠르게 진행할 수 있도록 라이브 스트리밍 전문팀도 구성·운영한다. 전문팀을 통해 비마이프렌즈는 라이브 이벤트 기획부터 고화질 영상 송출 세팅, 모니터링 등 고객사의 니즈에 맞는 다양한 부가 서비스도 제공한다. 더불어 한국어와 영어, 일본어 등 ‘실시간 자막’을 제공해 글로벌 팬덤과 양방향 소통이 가능하다.  
   
-FLNK includes comprehensive services that can enhance the value of live streaming, such as global eCommerce and multilingual content. Fans all over the world can purchase products such as merchandise or digital vouchers linked to live streaming through global eCommerce support for 208 countries. On FLNK, entertainment companies can even can produce their own content in multiple languages, such as interviews with artists. In doing so, they can offer exclusive benefits to their global fans who gather on FLNK. Currently, leading global artists like KARA, TRENDZ, and trippleS are using FLNK.  
+플링크는 글로벌 이커머스, 자체 다국어 콘텐츠 등 라이브 스트리밍의 가치를 제고할 수 있는 다양한 서비스도 갖췄다. 글로벌 팬덤은 전 세계 208개국 대상 글로벌 이커머스를 통해 라이브 스트리밍과 연계된 굿즈 등 유형상품과 디지털 이용권 등을 구매할 수 있다. 또, 플링크에 모이는 글로벌 팬덤을 위해 아티스트 인터뷰 등의 독점 콘텐츠를 다국어로 제공한다. 현재 카라(KARA), 트렌드지(TRENDZ), 트리플에스(tripleS) 등 유수의 글로벌 아티스트가 플링크를 통해 팬덤과 활발하게 소통하고 있다.   
   
-"The global live streaming market has rapidly grown since the pandemic. FLNK is a unique new service that provides new value to its users as it allows them to plan, host, and operate live events, sell tie-in products, and produce exclusive content," says Aaron Bae, Chief Operating Officer (COO) of bemyfriends. "As the leading global fandom business company, bemyfriends will continue to enhance our technology and services to help more artists, brands, and creators to connect with their fans and build their businesses through FLNK."  
+배상훈 비마이프렌즈 COO(최고운영책임자)는 “팬데믹 이후 글로벌 라이브 스트리밍 시장은 빠르게 성장했다. 플링크는 라이브 이벤트의 기획∙운영부터 굿즈 등 연계상품 판매와 독점 콘텐츠까지 제공해 고객사와 팬덤에게 새로운 가치를 선사하는 독보적인 신규 서비스다”며 “비마이프렌즈는 글로벌 팬덤 비즈니스 전문 기업으로써 플링크를 통해 더 많은 아티스트와 브랜드, 크리에이터가 다양한 방법으로 팬덤과 소통하고 성공적인 비즈니스를 전개할 수 있도록 기술과 서비스를 강화해 나갈 예정이다”고 말했다.  
   
-Last year, bemyfriends globally launched the web-based SaaS solution b.stage, which enables brands, companies, artists, and creators worldwide to build successful fandom businesses through their owned platforms. bemyfriends also provides consulting and agency services from experts in the fandom business, IP business, and eCommerce.
+한편, 비마이프렌즈는 전 세계 브랜드와 아티스트, 크리에이터의 성공적인 팬덤 비즈니스를 지원하기 위해 웹 기반 SaaS 솔루션 ‘비스테이지(b.stage)’를 개발하고 팬덤 비즈니스·이커머스·IP 비즈니스 등 각 분야의 전문가들이 컨설팅∙대행 서비스를 제공하고 있다.

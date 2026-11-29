@@ -1,7 +1,7 @@
 ---
 title: "b.stage Opens 'Musical Trot King' Enoch Fan Community, Expanding to Trot Fandom"
-date: 2025-06-12T15:00:00.000Z
-category: "ma"
+date: "2025-06-13T00:00:00.000Z"
+category: "success-stories"
 excerpt: "Musical actor and trot singer Enoch launches official fan community First trot artist case on b.stage... Expanding fandom business territory"
 image: "/uploads/news/13-enoch-official-fan-community.jpg"
 featured: false

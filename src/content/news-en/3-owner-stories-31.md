@@ -1,7 +1,7 @@
 ---
 title: "Singer Kim Sung-kyu Opens New Home for Global Fan Communication with b.stage"
-date: 2023-01-02T15:00:00.000Z
-category: "ma"
+date: "2023-01-03T00:00:00.000Z"
+category: "success-stories"
 excerpt: "Global fandom business startup bemyfriends’ b.stage solution provides new home for Kim Sung-kyu to communicate with global fandom using content, community, and membership functions bemyfriends will support artists to expand fandom business with their own platform powered-by b.stage, a safe zone for "
 image: "/uploads/news/3-owner-stories-31.jpg"
 featured: false

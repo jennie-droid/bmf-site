@@ -1,7 +1,7 @@
 ---
 title: "AB6IX Provides Integrated Fandom Experience with Data on b.stage"
-date: 2023-08-23T15:00:00.000Z
-category: "ma"
+date: "2023-08-24T00:00:00.000Z"
+category: "success-stories"
 excerpt: "AB6IX intends to communicate with global fans in their own exclusive space on b.stage rather than using a number of other platforms, with further plans to merge their official website and fan café for seamless engagement. bemyfriends will provide the full range of support, including comprehensive se"
 image: "/uploads/news/24-bstage-owners-92.jpg"
 featured: false

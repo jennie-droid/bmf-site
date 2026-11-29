@@ -1,12 +1,12 @@
 ---
 title: "비스테이지, ‘B.A.P’ 출신 방용국&정대현&유영재&문종업 글로벌 팬덤 비즈니스 지원"
-date: 2024-07-10T15:00:00.000Z
-category: "ma"
+date: "2024-07-11T00:00:00.000Z"
+category: "success-stories"
 excerpt: "방용국&정대현&유영재&문종업, 오는 31일까지 비스테이지로 공식 멤버십 모집…얼리버드 가입자 팬 콘서트 선예매 특별 혜택 제공 비스테이지 “팬덤 비즈니스 노하우 바탕으로 방용국&정대현&유영재&문종업의 성공적인 컴백 활동 전폭 지원할 것”"
-image: "/uploads/news/11-bang-jung-yoo-moon.jpg"
+image: "/uploads/news/ko/11-bang-jung-yoo-moon.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bang-jung-yoo-moon-ko/"
-originalId: 617
+originalId: 616
 ---
 
 *   **방용국&정대현&유영재&문종업, 오는 31일까지 비스테이지로 공식 멤버십 모집…얼리버드 가입자 팬 콘서트 선예매 특별 혜택 제공**

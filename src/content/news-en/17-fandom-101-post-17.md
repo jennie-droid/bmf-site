@@ -1,8 +1,8 @@
 ---
 title: "3 Creator Economy Trends You Should Be Watching"
-date: 2022-05-16T15:00:00.000Z
-category: "product"
-excerpt: "The creator community is growing at an unprecedented rate, with more than 50 million people considering themselves to be creators. With that growth comes a need for increased support and resources to empower this creative community to reach its full potential."
+date: "2022-05-17T00:00:00.000Z"
+category: "fandom-business"
+excerpt: "The creator community is growing at an unprecedented rate, with more than 50 million people considering themselves to be creators. With that growth comes a need for increased support and resources to empower this creative community to reach its full potential."
 image: "/uploads/news/17-fandom-101-post-17.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-101-post-17-en/"

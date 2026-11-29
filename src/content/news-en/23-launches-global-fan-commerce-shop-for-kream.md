@@ -1,7 +1,7 @@
 ---
 title: "b.stage Launches Global Fan Commerce Shop for 'KREAM' To Establish Foundation for Global Expansion"
-date: 2025-06-22T15:00:00.000Z
-category: "ma"
+date: "2025-06-23T00:00:00.000Z"
+category: "success-stories"
 excerpt: "Selling tripleS and ATEEZ collaboration products... Expanding use cases for b.stage-based global commerce platform Strengthening brand and product-centric participation design... b.stage expands fandom platform into retail and fashion industries"
 image: "/uploads/news/23-launches-global-fan-commerce-shop-for-kream.jpg"
 featured: false

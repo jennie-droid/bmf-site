@@ -1,12 +1,12 @@
 ---
 title: "비마이프렌즈, 드림어스컴퍼니 인수 완료 ‘글로벌 음악 산업의 새로운 표준’으로 팬덤 비즈니스 제시"
-date: 2025-11-27T15:00:00.000Z
-category: "product"
+date: "2025-11-28T00:00:00.000Z"
+category: "fandom-business"
 excerpt: "흑자 기업 드림어스컴퍼니와 결합, 글로벌 투자자 신뢰 기반 안정적 인수 완료 비스테이지-플로 연계해 '음원+팬덤+커머스+공연' 생태계 구축 누적 가입자 500만·230개국 팬덤 생태계, 글로벌 음악 산업 표준 제시"
-image: "/uploads/news/28-bemyfriends-dreamus-acquisition.jpg"
+image: "/uploads/news/ko/28-bemyfriends-dreamus-acquisition.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bemyfriends-dreamus-acquisition-ko/"
-originalId: 892
+originalId: 891
 ---
 
 *   **흑자 기업 드림어스컴퍼니와 결합, 글로벌 투자자 신뢰 기반 안정적 인수 완료**

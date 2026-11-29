@@ -1,7 +1,7 @@
 ---
 title: "INFINITE Launches Official Website through b.stage To Offer a New Global Fan Engagement Platform"
-date: 2025-02-02T15:00:00.000Z
-category: "ma"
+date: "2025-02-03T00:00:00.000Z"
+category: "success-stories"
 excerpt: "INFINITE Company opens official website on b.stage... Creating space for global fandom convergence Plans to offer various benefits for membership fans including pre-sale tickets and exclusive events"
 image: "/uploads/news/3-infinite-launches-official-website.jpg"
 featured: false

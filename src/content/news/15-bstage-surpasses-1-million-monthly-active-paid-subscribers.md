@@ -1,12 +1,12 @@
 ---
 title: "비스테이지, 월간 활성화 유료 구독자 100만 명 돌파… 글로벌 팬덤 플랫폼 입지 확립"
-date: 2026-01-14T15:00:00.000Z
-category: "product"
+date: "2026-01-15T00:00:00.000Z"
+category: "announcements"
 excerpt: "월간 활성화 유료 구독자 100만 명·누적 회원 550만 명… 슈퍼팬 기반 비즈니스 모델 안착 연간 GMV 800억 원 기록, '팬덤 비즈니스 360' 통한 전방위 수익 창출 구조 구축 글로벌 유저 70%로 해외 시장 성장세 이어가"
-image: "/uploads/news/15-bstage-surpasses-1-million-monthly-active-paid-subscribers.jpg"
+image: "/uploads/news/ko/15-bstage-surpasses-1-million-monthly-active-paid-subscribers.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-surpasses-1-million-monthly-active-paid-subscribers-ko/"
-originalId: 907
+originalId: 906
 ---
 
 *   **월간 활성화 유료 구독자 100만 명·누적 회원 550만 명… 슈퍼팬 기반 비즈니스 모델 안착**

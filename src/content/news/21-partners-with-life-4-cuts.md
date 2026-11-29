@@ -1,12 +1,12 @@
 ---
 title: "비스테이지, ‘인생네컷’과 전략적 파트너십 체결… 팬덤 라이프스타일 강화 나선다"
-date: 2025-04-20T15:00:00.000Z
-category: "product"
+date: "2025-04-21T00:00:00.000Z"
+category: "fandom-business"
 excerpt: "비스테이지, 팬덤 경험에 ‘포토 프레임’ 접목해 팬덤 라이프스타일 더욱 풍성하게 지원 스타 스토리부터 팝(POP) 메시지까지…비스테이지 팬 콘텐츠, 포토 프레임으로 확장"
-image: "/uploads/news/21-partners-with-life-4-cuts.jpg"
+image: "/uploads/news/ko/21-partners-with-life-4-cuts.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/partners-with-life-4-cuts-ko/"
-originalId: 762
+originalId: 761
 ---
 
 *   **비스테이지, 팬덤 경험에 ‘포토 프레임’ 접목해 팬덤 라이프스타일 더욱 풍성하게 지원**

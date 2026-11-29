@@ -1,12 +1,12 @@
 ---
 title: "비스테이지서 115개국 팬덤·조회수 300% 급증한 키스오브라이프··· 글로벌 대세 입증하며 멤버십 모집"
-date: 2024-08-26T15:00:00.000Z
-category: "ma"
-excerpt: "키스오브라이프 비스테이지 전 세계 115개국 팬덤 가입 이어져…조회수도 300% 증가 키스오브라이프, 첫 글로벌 공식 멤버십 ‘키씨’ 모집···오는 30일까지 비스테이지서 가입 가능   비스테이지 “키스오브라이프 성공 ‘글로벌 팬덤 소통’이 주요해···글로벌 팬덤 비즈니스 적극 지원할 것”"
-image: "/uploads/news/27-kissoflife-official-membership.jpg"
+date: "2024-08-27T00:00:00.000Z"
+category: "success-stories"
+excerpt: "키스오브라이프 비스테이지 전 세계 115개국 팬덤 가입 이어져…조회수도 300% 증가 키스오브라이프, 첫 글로벌 공식 멤버십 ‘키씨’ 모집···오는 30일까지 비스테이지서 가입 가능 비스테이지 “키스오브라이프 성공 ‘글로벌 팬덤 소통’이 주요해···글로벌 팬덤 비즈니스 적극 지원할 것”"
+image: "/uploads/news/ko/27-kissoflife-official-membership.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/kissoflife-official-membership-ko/"
-originalId: 645
+originalId: 644
 ---
 
 *   **키스오브라이프 비스테이지 전 세계 115개국 팬덤 가입 이어져…조회수도 300% 증가**

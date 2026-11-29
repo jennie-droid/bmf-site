@@ -1,12 +1,12 @@
 ---
 title: "비스테이지플러스, 팬 투표로 아티스트 응원 광고 제공… 팬 리워드 강화"
-date: 2026-03-16T15:00:00.000Z
-category: "product"
+date: "2026-03-17T00:00:00.000Z"
+category: "fandom-business"
 excerpt: "비스테이지플러스, 팬 투표 코너 '비플픽' 3월 1위 T1 도란·2위 한화생명e스포츠 구마유시 누적 가입자 600만명 비스테이지, 팬덤과 아티스트 직접 연결하는 팬 참여형 응원 모델 제시 앱 팝업 배너·네이버 팬덤광고로 아티스트에게 응원 메시지 보내는 특별한 팬 경험 제공"
-image: "/uploads/news/17-bstageplus-delivers-direct-to-fan-experience-through-fan-vote.jpg"
+image: "/uploads/news/ko/17-bstageplus-delivers-direct-to-fan-experience-through-fan-vote.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstageplus-delivers-direct-to-fan-experience-through-fan-vote-ko/"
-originalId: 933
+originalId: 932
 ---
 
 *   **비스테이지플러스, 팬 투표 코너 '비플픽' 3월 1위 T1 도란·2위 한화생명e스포츠 구마유시**

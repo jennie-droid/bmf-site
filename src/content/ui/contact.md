@@ -10,11 +10,7 @@ sections:
   channels:
     title: "Inquiry Channels."
     items:
-      - { label: "Partnership", value: "partnership@bemyfriends.io" }
-      - { label: "Press", value: "press@bemyfriends.io" }
-      - { label: "Investor Relations", value: "ir@bemyfriends.io" }
-      - { label: "Careers", value: "careers@bemyfriends.io" }
-      - { label: "General", value: "hello@bemyfriends.io" }
+      - { label: "Email", value: "contact@bemyfriends.com" }
   form:
     nameLabel: "Name"
     emailLabel: "Email"

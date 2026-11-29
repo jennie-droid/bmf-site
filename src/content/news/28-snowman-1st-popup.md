@@ -1,12 +1,12 @@
 ---
 title: "비스테이지, ‘Snow Man’ 첫 국내 팝업 연다… 日 국민 아이돌 성수 상륙"
-date: 2025-07-27T15:00:00.000Z
-category: "ma"
+date: "2025-07-28T00:00:00.000Z"
+category: "success-stories"
 excerpt: "‘한여름 속 한겨울’ 이색 콘셉트로 그룹 정체성 구현… 연동형 팬 경험으로 몰입도 극대화 굿즈는 사전 예약·현장 수령 방식… 플랫폼 기반 운영 효율성 높여"
-image: "/uploads/news/28-snowman-1st-popup.jpg"
+image: "/uploads/news/ko/28-snowman-1st-popup.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/snowman-1st-popup-ko/"
-originalId: 819
+originalId: 817
 ---
 
 *   **‘한여름 속 한겨울’ 이색 콘셉트로 그룹 정체성 구현… 연동형 팬 경험으로 몰입도 극대화**

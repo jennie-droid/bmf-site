@@ -1,26 +1,25 @@
 ---
-title: "KARA Opens b.stage To Connect With Fans Across the World"
-date: 2022-11-28T15:00:00.000Z
-category: "ma"
-excerpt: "The K-Pop group KARA hosts a fan event on b.stage ahead of their comeback. b.stage becomes the official gathering space for fans anticipating the seven-year-awaited reunion."
-image: "/uploads/news/29-bstage-owners-59.jpg"
+title: "카라, 비스테이지 오픈해 전 세계 팬들과 시공간 초월하는 소통 강화"
+date: "2022-11-29T00:00:00.000Z"
+category: "success-stories"
+excerpt: "그룹 카라, 컴백 앞두고 비스테이지에서 팬 참여 이벤트 진행 비스테이지를 통해 7년만의 재결합에 화력을 더하는 글로벌 공식 팬 집결 공간 마련"
+image: "/uploads/news/ko/29-bstage-owners-59.jpg"
 featured: false
-sourceUrl: "https://bemyfriends.com/article/bstage-owners-59-ko/"
-originalId: 208
+sourceUrl: "https://bemyfriends.com/article/bstage-owners-59-kr/"
+originalId: 207
 ---
 
-*   **The K-Pop group KARA hosts a fan event on b.stage ahead of their comeback.**
-*   **b.stage becomes the official gathering space for fans anticipating the seven-year-awaited reunion.**
+*   **그룹 카라, 컴백 앞두고 비스테이지에서 팬 참여 이벤트 진행**
+*   **비스테이지를 통해 7년만의 재결합에 화력을 더하는 글로벌 공식 팬 집결 공간 마련**
 
-![](https://bmf-web-cdn.static.astage.in/20230306/406ddf99-9032-4174-b795-1ea0b7c386fd)  
-**SEOUL, Korea - November 29, 2022** - The K-Pop girl group KARA has adopted b.stage, a fandom business builder developed by b.stage, to capitalize on the global reach of the K-Pop fandom and connect with fans all over the world.  
+![](https://bmf-web-cdn.static.astage.in/20230306/f469c0d0-d762-46e1-9590-456455fc7f9d)  
+ **2022년 11월 29일** - 그룹 카라가 비마이프렌즈의 팬덤 비즈니스 솔루션 비스테이지(b.stage)를 전 세계 팬들과 소통하는 창구로 이용하며 K-POP 팬덤의 막강한 글로벌 영향력을 펼치고 있다.   
   
-KARA is hosting an event for global fans through their official b.stage ([http://karaofficial.kr/](http://karaofficial.kr)) to celebrate the group's comeback today, November 29, with the title track "WHEN I MOVE" from the special album "MOVE AGAIN." Starting from 3pm today, the group will host the "KARA 15th Anniversary MOVE AGAIN Album Giveaway Event" on b.stage. Using the Community board, fans can easily upload photos and videos of KARA merchandise to share their memories, which will enter them into a drawing to win a copy of KARA's new album. Participation is open to all of their fans around the world who register on their official website and upload a post to the Community.  
+오늘(29일) 완전체로 컴백하는 그룹 ‘카라(KARA)’가 ‘카라 비스테이지([karaofficial.kr](http://karaofficial.kr))’를 통해 글로벌 팬들을 위한 이벤트를 진행한다. 스페셜 앨범 ‘무브 어게인(MOVE AGAIN)’의 타이틀곡 ‘웬 아이 무브(WHEN I MOVE)’로 컴백을 앞둔 카라는, 비스테이지를 통해 팬들을 위한 ‘KARA 15주년 기념 MOVE AGAIN 앨범 증정 이벤트’를 오늘 오후 3시부터 진행한다. 공식 홈페이지의 커뮤니티 게시판에서 팬들이 자유롭게 카라 굿즈의 사진과 영상을 업로드 해 추억을 공유하면, 추첨을 통해 카라의 새앨범을 받을 수 있게 된다. 참여 대상은 공식 홈페이지에 가입 후 커뮤니티 이벤트 게시판에 글을 업로드 하는 전 세계 모든 카밀리아 팬이다.   
+ 비마이프렌즈의 대표 솔루션 ‘비스테이지(b.stage)’는 올인원 비스포크 플랫폼 빌더로 아티스트가 글로벌 팬덤을 대상으로 한 비즈니스에 필요한 서비스를 SaaS 형태로 제공한다. 비스테이지 오너는 콘텐츠 업로드, 커뮤니티 운영, 멤버십 서비스 운영, 글로벌 이커머스 등 팬덤 비즈니스에 필요한 모든 기능을 활용할 수 있다.  
   
-bemyfriends' hero SaaS solution, b.stage, is an all-in-one platform builder that provides artists with the services they need to run a global fandom business. b.stage allows owners to enjoy features like content management, community management, membership services, global eCommerce, and more all in one place.   
+특히 비스테이지는 한국어, 영어, 일본어, 중국어(번체/간체), 스페인어의 5개국어로 지원돼 글로벌 팬덤을 공략하는 아티스트의 효과적인 활동을 돕고 있다. 전 세계의 팬들은 비스테이지의 서비스를 선택한 언어로 쉽게 확인할 수 있으며 비스테이지 오너들은 기본으로 제공되는 데이터 대시보드로 국가별 방문자 통계 데이터를 손쉽게 확인할 수 있어 비즈니스 영향력이 높은 국가를 빠르게 파악해 비즈니스 전략에 반영할 수 있다.   
   
-b.stage is available in five languages, including Korean, English, Japanese, Chinese (Traditional/Simplified), and Spanish. This multilingual accessibility allows artists to effectively engage with fans around the world, who can easily access b.stage in the language of their choice. b.stage owners can also view visitor statistics by country with the built-in data dashboard, allowing them to quickly identify countries with a high business impact and incorporate them into their strategy.  
+카라는 지난 7일, 데뷔 이후 최초로 팬들과 함께 소통할 수 있는 ‘카라 비스테이지([karaofficial.kr](http://karaofficial.kr))’를 오픈했다. 카라 비스테이지에서는 카라의 소식을 팬들에게 가장 먼저 전하고, 컴백 티저 및 하이라이트 메들리 영상 등을 가장 처음으로 공개하고 있다. 더불어 카라는 약 7년 6개월 만에 선보이는 앨범을 준비하며, 공식 홈페이지를 통해 카라 멤버들이 직접 준비 과정 등을 생생하게 전달하며 글로벌 팬들과 활발하게 소통하고 있다. 카라 멤버들은 셀카를 찍어 글과 함께 업로드 하며 멤버들의 소식을 전하고 팬들이 남긴 댓글에 대댓글도 남기는 등 이전에 없던 새로운 소통으로 많은 팬들로부터 뜨거운 반응을 얻고 있다.  
   
-KARA opened an official b.stage on November 7, giving them a space to interact with fans for the first time since their debut. KARA's fans will be the first to receive news, watch comeback teasers, and highlight medley videos. Moreover, as KARA prepares for the first album release in seven years, group members have been actively communicating with global fans on the platform while delivering updates on the preparation process. Members of KARA have uploaded selfies along with their posts, shared news about each other, and responded to comments left by fans, garnering enthusiastic responses.  
-  
-bemyfriends will keep working to enhance the fandom businesses of KARA and other K-Pop artists who have opened b.stages through providing full platform ownership and all-around support.
+비마이프렌즈는 카라 이외에도 K-POP 아티스트를 향한 글로벌 팬덤 비즈니스 지원을 아끼지 않을 예정이며, 특히 비스테이지로 플랫폼을 구축한 오너 카라에게 진정한 ‘팬덤 오너십’을 제공하고 다방면의 글로벌 팬덤 비즈니스를 지원할 것이라고 밝혔다.

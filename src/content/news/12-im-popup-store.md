@@ -1,26 +1,27 @@
 ---
-title: "b.stage Launches I.M Pop-Up, Enhancing Fandom Experiences  Across Online and Offline Spaces"
-date: 2024-04-11T15:00:00.000Z
-category: "ma"
-excerpt: "Sony Music Korea and b.stage will collaborate to oversee I.M's pop-up store from planning to execution, including merchandise development and sales. I.M’s b.stage to offer Onsite Pickup for official merchandise sales at the pop-up store, ensuring maximum convenience for fans."
-image: "/uploads/news/12-im-popup-store.jpg"
+title: "비스테이지, I.M 팝업서 온∙오프라인 팬덤 경험 혁신 나선다"
+date: "2024-04-12T00:00:00.000Z"
+category: "success-stories"
+excerpt: "소니뮤직코리아-비스테이지 협업으로 I.M 팝업 스토어 기획부터 운영, 굿즈 개발 및 판매까지 총괄 운영 I.M 비스테이지, 팝업 스토어 공식 MD 판매에 ‘현장수령’ 기능 활용∙∙∙팬덤 편의성 극대화"
+image: "/uploads/news/ko/12-im-popup-store.jpg"
 featured: false
-sourceUrl: "https://bemyfriends.com/article/im-popup-store-ko/"
-originalId: 568
+sourceUrl: "https://bemyfriends.com/article/im-popup-store-kr/"
+originalId: 569
 ---
 
-*   **Sony Music Korea and b.stage will collaborate to oversee I.M's pop-up store from planning to execution, including merchandise development and sales.**
-*   **I.M’s b.stage to offer Onsite Pickup for official merchandise sales at the pop-up store, ensuring maximum convenience for fans.**
+*    **소니뮤직코리아-비스테이지 협업으로 I.M 팝업 스토어 기획부터 운영, 굿즈 개발 및 판매까지 총괄 운영**
+*   **I.M 비스테이지, 팝업 스토어 공식 MD 판매에 ‘현장수령’ 기능 활용∙∙∙팬덤 편의성 극대화**
 
-![](https://bmf-web-cdn.astage.in/20240411/b42e349f-eb09-429d-9d3b-62707b2d4092)  
-**SEOUL, Korea - Friday April 12, 2024** - b.stage, a fandom business total solution, announced today the launch of "IMVITATION - on the low," a pop-up store dedicated to MONSTA X's I.M. Starting from April 12, b.stage will oversee the store’s planning, operations, and the development and sales of exclusive merchandise. The initiative is drawing significant fan interest, as I.M's record label, Sony Music Korea, partners with b.stage's IPX to offer a new fan experience that connects the artist's online fan platform with physical event spaces.  
+![](https://bmf-web-cdn.astage.in/20240411/306d92bb-672c-481a-a578-be462fa1daf0)  
+**2024년 4월 12일 (금)** \- 팬덤 비즈니스 토탈 솔루션 ‘비스테이지(b.stage)’가 오늘(12일)부터 그룹 몬스타엑스 ‘아이엠(I.M)’의 팝업 스토어 ‘IMVITATION - on the low’의 기획∙운영부터 굿즈 개발 및 판매를 총괄한다고 밝혔다. 이번 팝업 스토어는 아이엠 소속사 소니뮤직코리아가 비스테이지 IPX와의 협업으로 아티스트의 팬덤 플랫폼과 오프라인 이벤트 현장을 연계해 새로운 팬덤 경험을 제공하는 만큼 팬들의 이목이 집중되고 있다.  
   
-The pop-up store, celebrating the launch of I.M's third mini-album, "Off The Beat,"  offers fans an immersive space reflecting I.M's unique branding. Located near Sinsa Station in Seoul, the store will run from April 12 to April 21. Access will be entirely by reservation, with tickets obtainable through [imnameim.com](http://imnameim.com).  
+아이엠의 세 번째 미니앨범 ‘Off The Beat(오프 더 비트)’ 발매를 기념해 진행되는 이번 팝업 스토어는 아이엠만의 브랜딩이 가득한 공간에 팬덤을 초대하는 컨셉으로 기획됐다. 아이엠의 팝업 스토어는 오늘(12일)부터 21일까지 신사역 인근에서 진행되며, 아이엠 비스테이지([imnameim.com](http://imnameim.com))를 통해 입장 티켓을 예매하는 100% 사전 예약제로 운영된다.  
   
-At the pop-up store, visitors will experience the charm of I.M's unique style and title track, "LURE," alongside exclusive content from I.M himself. The VOICE MAIL ZONE on the first floor features voice mails from I.M, expressing his love and gratitude to fans. In the REPLY ZONE, fans have the opportunity to interact and convey their messages directly to I.M. Additionally, the store includes spaces like the MEDIA ROOM, where fans can view videos exclusively released at the pop-up, and the TRACK ROOM, where the new album's title track "LURE" and other songs can be listened to track by track, enriching the fan experience.  
+이번 팝업 스토어에서는 아이엠의 독보적인 무드와 타이틀곡 ‘루어(LURE)’의 유니크한 매력을 느낄 수 있을 뿐만 아니라, 아이엠이 직접 참여한 독점 콘텐츠를 즐길 수 있다. 1층에 마련된 ‘보이스 메일 존(VOICE MAIL ZONE)’에서는 아이엠의 팬들을 향한 애정과 감사의 마음이 담긴 음성 메일을 확인할 수 있으며, ‘리플라이 존(REPLY ZONE)’에서는 팬들이 아이엠에게 하고싶은 말을 직접 전달할 수 있도록 해, 팬과 아이엠의 색다른 소통 경험도 제공한다. 이외에도 팝업 스토어에서만 단독으로 공개되는 영상을 확인할 수 있는 ‘미디어 룸(MEDIA ROOM)’과 새 앨범 타이틀 곡 ‘루어(LURE)’를 트랙별로 감상할 수 있는 ‘트랙 룸(TRACK ROOM)’ 등의 공간이 마련되어 팬덤에게 다채로운 경험을 선사한다.   
 ![](https://bmf-web-cdn.astage.in/20240411/47e7f2c7-659c-47b6-865a-a513312dc80c)  
-The pop-up store, including its wide range of official merchandise such as doll keyrings, pearl necklaces, strap pouches, and Palo Santo sets, was conceptualized and brought to life by the b.stage IPX. All of the merchandise will be available through b.stage's Onsite Pickup feature, which allows fans to pre-purchase the products through the I.M b.stage Shop and pick them up at the pop-up store site. This eliminates the need for fans to wait in long lines at the event, enhancing the overall fan experience with efficiency and convenience.   
+아이엠 비스테이지와 오프라인 이벤트 현장이 연계된 이번 팝업 스토어는 비스테이지 IPX가 기획∙운영을 총괄했다. 또한, 비스테이지 IPX가 기획∙제작한 인형 키링부터 진주 목걸이, 스트랩 파우치, 팔로산토 세트 등 팝업 스토어 ‘공식 MD’ 상품도 판매된다. 공식 MD 상품들은 모두 아이엠 비스테이지 ‘숍’을 통해 사전에 구매하고, 팝업 스토어 현장에 방문해 바로 수령할 수 있는 비스테이지의 ‘현장수령’ 기능을 통해 판매된다. 이를 통해, 팬들이 오프라인 이벤트 현장에서 오랫동안 기다릴 필요 없이, 미리 상품을 구매하고 현장에서 수령하는 시스템으로 보다 편리한 팬덤 경험을 할 수 있게 된다.  
 ![](https://bmf-web-cdn.astage.in/20240411/6edfbda8-8d5d-485d-944e-fe8f69d04ca0)![](https://bmf-web-cdn.astage.in/20240411/78aec2c7-be4e-428b-a0ae-68fbb7d17a4c)  
-"As a leading 'fandom tech' company, b.stage provides all the necessary solutions for the fandom business, from IT infrastructure to IP business and commerce, thereby innovating the fandom experience in both online and offline spaces," states Sejung Ha, b.stage's CIPO. “With our extensive experience and expertise in the global fandom business, we will actively support our customers' fandom business to increase the brand value of artists."  
+비스테이지 하세정 CIPO는 “비스테이지는 ‘팬덤 테크’를 선도하는 기업으로, IT 인프라부터 IP 비즈니스, 커머스 등 팬덤 비즈니스에 필요한 모든 솔루션을 제공하며, 온라인과 오프라인 모든 방면에서 팬덤 경험을 혁신하고 있다”며 “글로벌 팬덤 비즈니스에 대한 풍부한 경험과 노하우를 바탕으로 아티스트의 브랜드 가치를 높일 수 있도록 고객사의 팬덤 비즈니스를 적극 지원할 것”이라고 전했다.  
   
-Since May last year, I.M. has been strengthening communication with global fans by opening his official website and recruiting memberships through b.stage. Through b.stage's Star Story feature and comments section, I.M has fostered interactive communication with fans worldwide, offering a wealth of content, including behind-the-scenes videos, interviews, and official music videos.
+한편, 아이엠은 지난해 5월 비스테이지로 공식 홈페이지를 오픈하고 멤버십을 모집하는 등 글로벌 팬덤과의 소통을 강화하고 있다. 아이엠은 비스테이지 ‘스타 스토리’와 댓글 등을 통해 글로벌 팬덤과 양방향으로 소통하고 있으며, 비하인드 영상, 인터뷰 영상, 공식 뮤직비디오 등 다채로운 콘텐츠를 제공하고 있다.  
+ ​​​​​​​

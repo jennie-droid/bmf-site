@@ -1,7 +1,7 @@
 ---
 title: "b.stage Successfully Holds Na Inwoo's First Fan Meeting “August in Love” in Korea"
-date: 2024-08-11T15:00:00.000Z
-category: "ma"
+date: "2024-08-12T00:00:00.000Z"
+category: "success-stories"
 excerpt: "b.stage handled the concept planning, official merchandise production, fan booths, and more for South Korean actor Na Inwoo's first fan meeting. Official merchandise was sold through on-site pickup, maximizing convenience for fans. \"b.stage will provide all-round support to enhance communication and"
 image: "/uploads/news/12-nainwoo-fanmeeting.jpg"
 featured: false

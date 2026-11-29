@@ -1,7 +1,7 @@
 ---
 title: "[Editorial] Fans and Followers: How They Differ and What it Means for Content Creators"
-date: 2023-04-17T15:00:00.000Z
-category: "etc"
+date: "2023-04-18T00:00:00.000Z"
+category: "bfriends"
 excerpt: "The terms “fans” and “followers” are often used interchangeably these days, but they have stark contrasts when it comes to what they are and how they interact with content. While creators are certainly looking for monetization through posting content on various platforms (as they should), what is ju"
 image: "/uploads/news/18-bfriends-post-72.jpg"
 featured: false

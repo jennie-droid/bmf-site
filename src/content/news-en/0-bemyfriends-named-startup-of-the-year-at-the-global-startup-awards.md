@@ -1,7 +1,7 @@
 ---
 title: "bemyfriends Named \"Startup of the Year\" at the Global Startup Awards"
-date: 2026-05-07T15:00:00.000Z
-category: "press"
+date: "2026-05-08T00:00:00.000Z"
+category: "announcements"
 excerpt: "- Awarded at the Grand Finale held alongside EU-Startups Summit 2026 in Malta (May 7–8) - Recognized for innovation and scalability in setting a global standard for fandom business"
 image: "/uploads/news/0-bemyfriends-named-startup-of-the-year-at-the-global-startup-awards.jpg"
 featured: false

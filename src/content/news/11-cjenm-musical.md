@@ -1,12 +1,12 @@
 ---
 title: "비스테이지, CJ ENM과 뮤지컬 팬덤 비즈니스 강화를 위한 파트너십… “’뮤지컬 팬’ 설레게 할 특별한 경험 제공”"
-date: 2024-06-10T15:00:00.000Z
-category: "product"
-excerpt: "팬덤 비즈니스 토탈 솔루션 비스테이지, 뮤지컬 영역으로 팬덤 비즈니스 확장 ‘어쩌면 해피엔딩’, ‘킹키부츠’ 등 CJ ENM 2024 뮤지컬 라인업에 순차 도입 예정∙∙∙코어 팬덤 위한 다양한 활동 전개 나서  비스테이지 “온∙오프라인 통합한 편리한 팬덤 경험 선사해 뮤지컬 시장 팬덤 확대할 것”"
-image: "/uploads/news/11-cjenm-musical.jpg"
+date: "2024-06-11T00:00:00.000Z"
+category: "announcements"
+excerpt: "팬덤 비즈니스 토탈 솔루션 비스테이지, 뮤지컬 영역으로 팬덤 비즈니스 확장 ‘어쩌면 해피엔딩’, ‘킹키부츠’ 등 CJ ENM 2024 뮤지컬 라인업에 순차 도입 예정∙∙∙코어 팬덤 위한 다양한 활동 전개 나서 비스테이지 “온∙오프라인 통합한 편리한 팬덤 경험 선사해 뮤지컬 시장 팬덤 확대할 것”"
+image: "/uploads/news/ko/11-cjenm-musical.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/cjenm-musical-ko/"
-originalId: 603
+originalId: 602
 ---
 
 *   **팬덤 비즈니스 토탈 솔루션 비스테이지, 뮤지컬 영역으로 팬덤 비즈니스 확장**

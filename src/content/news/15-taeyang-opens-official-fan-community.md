@@ -1,12 +1,12 @@
 ---
 title: "가수 태양, 비스테이지로 공식 팬 커뮤니티 오픈···글로벌 팬덤 소통 강화"
-date: 2024-11-14T15:00:00.000Z
-category: "ma"
+date: "2024-11-15T00:00:00.000Z"
+category: "success-stories"
 excerpt: "태양, 오늘(15일) 오후 1시 비스테이지로 공식 팬 커뮤니티 오픈 비스테이지 “태양의 글로벌 팬덤 소통 강화 및 성공적인 팬덤 비즈니스 적극 지원할 것”"
-image: "/uploads/news/15-taeyang-opens-official-fan-community.jpg"
+image: "/uploads/news/ko/15-taeyang-opens-official-fan-community.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/taeyang-opens-official-fan-community-ko/"
-originalId: 681
+originalId: 679
 ---
 
 *   **태양, 오늘(15일) 오후 1시 비스테이지로 공식 팬 커뮤니티 오픈**

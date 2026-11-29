@@ -1,26 +1,26 @@
 ---
-title: "KQ Entertainment Launches Their Own App ‘TOKTOQ’ by Strengthening Partnership with bemyfriends"
-date: 2023-07-17T15:00:00.000Z
-category: "product"
-excerpt: "KQ Entertainment selects bemyfriends as its global fandom business partner. bemyfriends partners with KQ entertainment to drive business growth and foster synergistic outcomes in global markets."
-image: "/uploads/news/18-announcements-post-87.jpg"
+title: "KQ엔터테인먼트, 에이티즈ㆍ싸이커스 글로벌 팬덤 비즈니스 강화... 팬덤 전용 앱 출시"
+date: "2023-07-18T00:00:00.000Z"
+category: "announcements"
+excerpt: "KQ엔터테인먼트, 글로벌 팬덤 비즈니스 파트너로 비마이프렌즈 선정 비마이프렌즈, KQ엔터테인먼트와의 파트너십을 통해 글로벌 시장에서 비즈니스 시너지 창출"
+image: "/uploads/news/ko/18-announcements-post-87.jpg"
 featured: false
-sourceUrl: "https://bemyfriends.com/article/announcements-post-87-ko/"
-originalId: 328
+sourceUrl: "https://bemyfriends.com/article/announcements-post-87-kr/"
+originalId: 327
 ---
 
-*   **KQ Entertainment selects bemyfriends as its global fandom business partner**
-*   **bemyfriends partners with KQ entertainment to drive business growth and foster synergistic outcomes in global markets.**
+*   **KQ엔터테인먼트, 글로벌 팬덤 비즈니스 파트너로 비마이프렌즈 선정**
+*   **비마이프렌즈, KQ엔터테인먼트와의 파트너십을 통해 글로벌 시장에서 비즈니스 시너지 창출**
 
-![](https://bmf-web-cdn.astage.in/20230717/729434bd-6b0a-4857-8da5-44288df8e173)  
-**Seoul, Korea - Tuesday 18 July, 2023** \- KQ Entertainment has entered into a strategic partnership with bemyfriends to launch exclusive fan platforms and a dedicated app aimed at enhancing the fandom business of groups ATEEZ and xikers. Through this collaboration, KQ Entertainment will leverage bemyfriends' IT technology and extensive fandom business expertise to accelerate the growth of its global K-Pop fandom.  
+![](https://bmf-web-cdn.astage.in/20230717/7d35f6c2-58d9-4c26-8f94-acddc1e3ee7e)  
+**2023년 7월 18일 (화)** - KQ엔터테인먼트가 소속 아티스트 ‘에이티즈(ATEEZ)’, ‘싸이커스(xikers)’의 팬덤 비즈니스 본격화를 위해 글로벌 팬덤 비즈니스 전문 기업 ‘비마이프렌즈(bemyfriends)’와 전략적 파트너십을 맺고 단독 플랫폼과 전용 앱을 출시했다. 글로벌 팬덤 비즈니스 성공 노하우와 높은 IT 기술력을 보유한 비마이프렌즈와 협업해, KQ엔터테인먼트는 글로벌 K-POP 팬덤의 대세 굳히기에 박차를 가한다.  
   
-ATEEZ and xikers are both K-Pop groups that dominate the market with their extensive global fandoms. In order to gather fans all over the world into a single place with exclusive communities for ATEEZ ([ateez.kqent.com](http://ateez.kqent.com)) and xikers ([xikers.kr](http://xikers.kr)), KQ Entertainment has adopted b.stage, the all-in-one fandom business solution developed by bemyfriends. b.stage offers a wide range of features such as memberships, global eCommerce, and community. KQ Entertainment will also launch their own app called TOKTOQ as part of its partnership with bemyfriends.   
+K-POP 시장을 선도하는 그룹 에이티즈와 싸이커스는 글로벌 시장에서 대형 팬덤을 보유하고 있다. 이에 KQ엔터테인먼트는 소속 아티스트의 전 세계 팬덤을 한 곳에 모으기 위해 비마이프렌즈가 개발하는 팬덤 비즈니스를 위한 올인원 솔루션 ‘비스테이지(b.stage)’로 에이티즈([ateez.kqent.com](http://ateez.kqent.com))와 싸이커스 비스테이지([xikers.kr](http://xikers.kr))를 구축하고 비스테이지 멤버십 서비스ㆍ글로벌 이커머스ㆍ커뮤니티 등 다양한 기능을 활용 중이다. 그에 이어, 비마이프렌즈와의 전략적인 파트너십 하에 KQ엔터테인먼트만의 단독 플랫폼 ‘TOKTOQ’ 앱까지 출시했다.  
     
-TOKTOQ, KQ Entertainment's dedicated app, will provide a unique space for artists and fans around the world to enjoy a more convenient b.stage experience. At first, TOKTOQ will enable users to view the latest news from their favorite artists, starting with ATEEZ and xikers, in one place, and receive push notifications of newly released content before anyone else. The entertainment company intends to expand its unique service offerings on TOKTOQ to eventually include a variety of artists and global fan communities.  
-   
-"b.stage is a SaaS-based fandom solution that empowers business owners with complete ownership of the data on their platforms," says Brice Lee, co-CEO of bemyfriends. "With access to data from a wide range of fans across the globe, businesses can strategically shape their future business initiatives and craft content that delights fans. As a fellow emerging company in the global market, bemyfriends will make every effort to support KQ Entertainment with features, services, and consulting to generate business synergies via our partnership."  
-   
-bemyfriends is a global fandom business company founded on extensive expertise and advanced technology in the industry. The company developed and continues to improve the ultimate fandom business solution b.stage, while also providing consulting services related to global eCommerce and the IP business to help b.stage owners grow their businesses.  
-   
-bemyfriends has proved the scalability of the fandom business by acquiring clients in a variety of industries in Korea and beyond, from K-Pop to eSports, media, and content. Earlier this year, it also formed a strategic partnership with UTA (United Talent Agency), a major US talent agency, as part of its ongoing efforts to promote the fandom business around the world.
+KQ엔터테인먼트 전용 앱 ‘TOKTOQ’은 에이티즈와 싸이커스를 시작으로 아티스트와 전 세계 팬덤이 보다 편리하게 비스테이지를 이용할 수 있는 독자적인 공간을 제공한다. 먼저 TOKTOQ에서 소속 아티스트들의 최신 소식을 한꺼번에 모아 볼 수 있고, 아티스트가 업로드하는 콘텐츠를 푸시 알림을 통해 누구보다 빠르게 확인할 수 있다. KQ엔터테인먼트는 추후 다양한 아티스트와 글로벌 팬덤만의 공간으로 확장될 TOKTOQ에서 특별한 서비스를 지속 확대할 예정이다.   
+  
+이기영 비마이프렌즈 공동대표는 “비스테이지는 SaaS 기반 팬덤 솔루션으로, 플랫폼에 쌓인 모든 데이터를 고객사가 온전히 소유할 수 있다. 비스테이지를 통해 전 세계 대규모 팬덤의 데이터를 분석하고 이를 비즈니스에 적용하는 과정에서 팬덤을 더 행복하게 하는 콘텐츠 및 다음 비즈니스 기획이 가능해진다”라고 말하며, “글로벌 시장에서 뛰고 있는 KQ엔터테인먼트와 비마이프렌즈 양사가 파트너십을 통해 비즈니스 시너지를 창출할 수 있도록 기능, 서비스, 컨설팅 등 다각도의 지원을 아끼지 않을 것이다”고 말했다.   
+  
+비마이프렌즈는 성공적인 팬덤 비즈니스 경험과 기술력을 바탕으로 설립된 글로벌 팬덤 비즈니스 전문 기업으로, 팬덤 비즈니스 토탈 솔루션 ‘비스테이지(b.stage)’를 개발 및 지속 업데이트 하고 있으며, 고객사의 팬덤 비즈니스 강화를 위한 글로벌 이커머스, IP 비즈니스 등 전략 수립과 관련된 다양한 컨설팅 서비스도 제공한다.  
+  
+한편, K-POP부터 e스포츠, 미디어∙콘텐츠 등 국내외 다양한 분야의 고객사를 확보해 나가며 팬덤 비즈니스의 확장성을 입증해 나가고 있는 비마이프렌즈는 올해 미국의 대표 탤런트 에이전시 ‘UTA(United Talent Agnecy)’와 전략적 파트너십을 맺고 전 세계에 성공적으로 팬덤 비즈니스의 가치를 알리고 있다.

@@ -1,12 +1,12 @@
 ---
 title: "비스테이지플러스, ‘비플팝 성우 스페셜’ 론칭…성우-팬 소통하는 팟캐스트형 콘텐츠 선보여"
-date: 2025-07-23T15:00:00.000Z
-category: "ma"
+date: "2025-07-24T00:00:00.000Z"
+category: "success-stories"
 excerpt: "성우 엄상현·장예나·심규혁 등 참여… 팬덤 특화 오디오 콘텐츠로 실시간 몰입형 경험 제공 비스테이지플러스, 커머스를 넘어 팬 경험 설계까지, 콘텐츠 중심 플랫폼으로 진화 중"
-image: "/uploads/news/24-bstageplus-pop-voice-actor-special-content.jpg"
+image: "/uploads/news/ko/24-bstageplus-pop-voice-actor-special-content.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstageplus-pop-voice-actor-special-content-ko/"
-originalId: 814
+originalId: 813
 ---
 
 *   **성우 엄상현·장예나·심규혁 등 참여… 팬덤 특화 오디오 콘텐츠로 실시간 몰입형 경험 제공**

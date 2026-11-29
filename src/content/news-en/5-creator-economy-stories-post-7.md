@@ -1,7 +1,7 @@
 ---
 title: "Interested in Becoming a b.stage Beta Tester? All of your questions are answered here!"
-date: 2022-01-04T15:00:00.000Z
-category: "product"
+date: "2022-01-05T00:00:00.000Z"
+category: "announcements"
 excerpt: "b.stage is a full-scale all in one solution built for creators and iconic brands to create their own platform, build their fanbase and grow monetization through fan interactions, content creation, service management, smart data intelligence, merchandising, e-commerce, NFTs, ad services and beyond."
 image: "/uploads/news/5-creator-economy-stories-post-7.jpg"
 featured: false

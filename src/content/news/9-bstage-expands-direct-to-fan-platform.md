@@ -1,12 +1,12 @@
 ---
 title: "비스테이지, 팬 중심 플랫폼 ‘비스테이지플러스’ 서비스 본격화"
-date: 2025-04-08T15:00:00.000Z
-category: "product"
-excerpt: "비스테이지 플러스, 팬 맞춤형 콘텐츠와 기능 제공…팬간 소통의 장으로 거듭  팬들 사이에서 줄임말 ‘비플’로 불리며 관심 집중   4월 생일 최애 투표 이벤트에 17,000명 참여… 5월 이벤트도 치열한 경쟁 예정"
-image: "/uploads/news/9-bstage-expands-direct-to-fan-platform.jpg"
+date: "2025-04-09T00:00:00.000Z"
+category: "announcements"
+excerpt: "비스테이지 플러스, 팬 맞춤형 콘텐츠와 기능 제공…팬간 소통의 장으로 거듭 팬들 사이에서 줄임말 ‘비플’로 불리며 관심 집중 4월 생일 최애 투표 이벤트에 17,000명 참여… 5월 이벤트도 치열한 경쟁 예정"
+image: "/uploads/news/ko/9-bstage-expands-direct-to-fan-platform.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-expands-direct-to-fan-platform-ko/"
-originalId: 750
+originalId: 749
 ---
 
 *   **비스테이지플러스, 팬 맞춤형 콘텐츠와 기능 제공…팬간 소통의 장으로 거듭** 

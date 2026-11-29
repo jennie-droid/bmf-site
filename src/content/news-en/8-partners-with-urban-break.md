@@ -1,7 +1,7 @@
 ---
 title: "b.stage+ Partners with Asia's Largest Urban & Street Art Festival 'URBAN BREAK'"
-date: 2025-07-07T15:00:00.000Z
-category: "ma"
+date: "2025-07-08T00:00:00.000Z"
+category: "success-stories"
 excerpt: "b.stage+ strengthens K-Culture lifestyle content curation for global fans Beyond traditional art fair format to become a 'hip art playground'... expansion into fan-centered lifestyle platform"
 image: "/uploads/news/8-partners-with-urban-break.jpg"
 featured: false

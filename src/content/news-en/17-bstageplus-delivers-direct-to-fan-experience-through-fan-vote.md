@@ -1,7 +1,7 @@
 ---
 title: "b.stage+ Delivers Direct-to-Fan Experiences Through Fan-Voted Support Messages to Artists"
-date: 2026-03-16T15:00:00.000Z
-category: "product"
+date: "2026-03-17T00:00:00.000Z"
+category: "fandom-business"
 excerpt: "b.stage+'s fan participation voting corner 'b+PICK' brings fan support to life as a tangible fan experience Integrated with b.stage app banners (6M+ registered users) and Naver Fandom Ads — a new support model bridging fandoms and platforms"
 image: "/uploads/news/17-bstageplus-delivers-direct-to-fan-experience-through-fan-vote.jpg"
 featured: false

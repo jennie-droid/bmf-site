@@ -1,7 +1,7 @@
 ---
 title: "Taeyang Launches Official Fan Community with b.stage to Connect with Global Fans"
-date: 2024-11-14T15:00:00.000Z
-category: "ma"
+date: "2024-11-15T00:00:00.000Z"
+category: "success-stories"
 excerpt: "Taeyang will open his official fan community on b.stage today (November 15) at 1 PM, offering content and opportunities for community engagement. b.stage offers a variety of features for Taeyang’s global fans to connect with him on a deeper level and support his fandom business activities."
 image: "/uploads/news/15-taeyang-opens-official-fan-community.jpg"
 featured: false

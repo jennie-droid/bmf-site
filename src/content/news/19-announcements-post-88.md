@@ -1,26 +1,26 @@
 ---
-title: "bemyfriends and Hanjin Strengthen the Global  Logistics Business in the US"
-date: 2023-07-18T15:00:00.000Z
-category: "product"
-excerpt: "The strategic partnership will allow bemyfriends to provide clients with all-in-one logistics services, including North American fulfilment and worldwide LMD. \"We will do our best to provide stable logistics services to our customers together with Hanjin so that various clients can grow together wit"
-image: "/uploads/news/19-announcements-post-88.jpg"
+title: "비마이프렌즈, ㈜한진과 미국 중심 글로벌 팬덤 비즈니스 확산 위한 전략적 파트너십 체결"
+date: "2023-07-19T00:00:00.000Z"
+category: "announcements"
+excerpt: "㈜한진과 전략적 파트너십 맺고 북미 풀필먼트 서비스∙글로벌 LMD 등 올인원 물류 서비스 제공 서우석 비마이프렌즈 공동대표 ”다양한 고객사가 글로벌 팬덤과 함께 성장할 수 있도록 ㈜한진과 함께 고객사에 안정적인 물류 서비스 제공을 위해 최선 다할 것”"
+image: "/uploads/news/ko/19-announcements-post-88.jpg"
 featured: false
-sourceUrl: "https://bemyfriends.com/article/announcements-post-88-ko/"
-originalId: 331
+sourceUrl: "https://bemyfriends.com/article/announcements-post-88-kr/"
+originalId: 333
 ---
 
-*   **The strategic partnership will allow bemyfriends to provide clients with all-in-one logistics services, including North American fulfilment and worldwide LMD.**
-*   **"We will do our best to provide stable logistics services to our customers together with Hanjin so that various clients can grow together with their global fandom," says Steve Seo, co-CEO of bemyfriends.**
+*   **㈜한진과 전략적 파트너십 맺고 북미 풀필먼트 서비스∙글로벌 LMD 등 올인원 물류 서비스 제공**
+*   **서우석 비마이프렌즈 공동대표 ”다양한 고객사가 글로벌 팬덤과 함께 성장할 수 있도록 ㈜한진과 함께 고객사에 안정적인 물류 서비스 제공을 위해 최선 다할 것”**
 
-![](https://bmf-web-cdn.astage.in/20230718/5c46cc7e-bdac-41aa-8dfa-3a322070b9bf)  
-**Seoul, Korea - Wednesday 19 July, 2023** -  bemyfriends, a global fandom business company, announced the signing of a memorandum of understanding (MOU) with Hanjin, with a focus on enhancing logistics operations primarily in North America. This strategic collaboration will enable bemyfriends to provide stable logistics services to fans and business owners all over the world, while also accelerating the growth of the global fandom business.  
+![](https://bmf-web-cdn.astage.in/20230719/c1731844-0ebd-4947-b2ca-eec99d969796)  
+**2023년 7월 19일 (수)** \- 글로벌 팬덤 비즈니스 기업 ‘비마이프렌즈(bemyfriends)’가 19일, ㈜한진과 북미 지역 중심 물류 활성화를 위한 상호 협력 업무 협약(MOU)를 체결했다고 밝혔다. 비마이프렌즈는 팬덤 비즈니스를 영위하는 모든 고객사와 글로벌 팬덤에 안정적인 물류 서비스를 제공하고, 글로벌 팬덤 비즈니스 확장에 박차를 가하기 위해 ㈜한진과 전략적 파트너십을 결정했다.  
   
-This partnership comes at a time when both companies are actively exploring avenues for global business expansion, with a particular focus on the United States. Throughout the year, bemyfriends has been pursuing its U.S.-based global business, obtaining financing from a U.S. venture capital firm in March. Meanwhile, Hanjin has been making investments in new logistics industries, including the successful launch of "HOOT TOWN"—a worldwide C2C direct sales platform—in April.  
+본 협약은 양사가 미국을 중심으로 글로벌 비즈니스 확장 기회를 모색하는 가운데 성사됐다. 비마이프렌즈는 올해 미국 현지 기반 글로벌 비즈니스를 본격화 한 데 이어 3월에는 미국 벤처 캐피탈로 부터 투자를 유치하며 활발한 미국 현지 사업을 추진하고 있다. ㈜한진은 지난 4월 글로벌 C2C 직구 플랫폼인 '훗타운'을 런칭하는 등 새로운 물류 분야에 관심을 갖고 지속 투자를 벌여왔다.  
   
-Moving forward, both companies will collaborate to offer comprehensive logistics services, including fulfillment services in North America and global last mile delivery (LMD) from North America to bemyfriends' clients. Notably, Hanjin will establish a dedicated fulfillment center specifically catered to the needs of the fandom business in North America. Through this agreement, bemyfriends will enhance its already successful fandom business by integrating Hanjin's extensive global fulfillment infrastructure and eCommerce expertise with their own deep knowledge of the fandom industry. As a result, its clients will benefit from the convenience of streamlined distribution services within the United States.  
-   
-"bemyfriends provides the full range of support and services to help clients grow together with their fandoms around the world," says Steve Seo, co-CEO of bemyfriends. "Stable global eCommerce and logistics infrastructure are both essential for the seamless operation of all fandom business owners. bemyfriends will do its best to provide exceptional global logistics services for owners through our partnership with Hanjin, leveraging their rich experience and know-how in the field."  
-   
-Aside from K-Pop, bemyfriends works with clients in a variety of industries, including eSports, entertainment, content and media. Their comprehensive suite of services includes everything needed to operate a successful fandom company, including technology and consulting solutions. bemyfriends caters to a broad variety of needs for fandom business owners with offers such as b.stage—an all-in-one fandom solution—FLNK—a live streaming service—as well as specialised services such as fandom business consulting, worldwide eCommerce, IP-based business, and operational agency services.  
-   
-Meanwhile, bemyfriends has been proactively expanding its global client base by establishing a local subsidiary in the United States this year. It has supported the b.stage openings and overall fandom business of global esports team Sentinels and K-Content media creator EVERLAST KOREA. The company has also participated in global events such as the Sundance Film Festival and SXSW 2023, interacting with global leaders across industries to demonstrate the scalability of the fandom business.
+향후 양사는 비마이프렌즈의 고객사를 대상으로 ▲북미 지역 풀필먼트 서비스 ▲북미 지역발 글로벌 LMD(Last Mile Delivery) 등 올인원 물류 서비스를 제공한다. 특히 ㈜한진은 북미 지역에 팬덤 비즈니스 전용 풀필먼트 센터를 구축해 지원을 강화할 예정이다. 이 협약으로, 비마이프렌즈는 자체 보유한 풍부한 팬덤 비즈니스 노하우에 ㈜한진의 글로벌 풀필먼트 거점과 이커머스 노하우를 더해 미국내 유통 편의성까지 고객에게 제공하며 성공적인 팬덤 비즈니스를 강화할 수 있게 됐다.   
+  
+서우석 비마이프렌즈 공동대표는 “비마이프렌즈는 다양한 고객사가 전 세계 팬덤과 함께 성장할 수 있도록 전폭적인 지원을 아끼지 않는다. 팬덤 비즈니스를 영위하는 모든 고객사의 만족도 높은 사업 운영을 위해서 안정적인 글로벌 이커머스와 물류 인프라는 필수 요소다”며 “풍부한 글로벌 물류 서비스 경험과 노하우를 가진 ㈜한진과 함께 모든 고객사에게 최상의 물류 서비스를 제공하기 위해 최선을 다하겠다”고 말했다.  
+  
+비마이프렌즈는 K-POP과 더불어 e스포츠, 콘텐츠ㆍ미디어 등 다양한 업계의 고객사와 협업하며 팬덤 비즈니스에 필요한 기술 및 컨설팅을 포괄하는 토탈 서비스를 지원하고 있다. 특히 올인원 팬덤 솔루션 ‘비스테이지(b.stage)’, 라이브 스트리밍 기반 서비스 ‘플링크(FLNK)’, 팬덤 컨설팅ㆍ글로벌 이커머스ㆍIP 비즈니스 및 운영 대행 서비스 등 고객사의 성공적인 팬덤 비즈니스를 지원하는 다양한 솔루션과 서비스를 제공한다.   
+  
+한편, 비마이프렌즈는 올해 미국 현지 법인을 설립하고 글로벌 e스포츠 구단 ‘센티널즈(Sentinels)’, K콘텐츠 미디어 크리에이터 ‘에버라스트 코리아(EVERLAST KOREA)’의 비스테이지 오픈 및 팬덤 비즈니스를 지원하며 활발한 글로벌 고객사 확보 중이다. 또한, ‘선댄스 영화제(Sundance Film Festivial)’, ‘사우스바이사우스웨스트(SXSW 2023)’ 등 글로벌 행사에 참여해 다양한 업계의 글로벌 리더들과 소통하며 팬덤 비즈니스의 확장성을 입증해 나가고 있다.

@@ -1,7 +1,7 @@
 ---
 title: "b.stage Records 5x Growth in Paid Users in One Year Expanding Fandom Business Beyond K-POP into Sports and Brands"
-date: 2025-05-18T15:00:00.000Z
-category: "product"
+date: "2025-05-19T00:00:00.000Z"
+category: "announcements"
 excerpt: "Influx of G-DRAGON and T1 fans accelerates platform growth with surge in visitors and paid users Non-entertainment IPs in sports and brands show increased potential for fandom-based commerce"
 image: "/uploads/news/19-bstage-expands-fandom-business-beyond-kpop.jpg"
 featured: false

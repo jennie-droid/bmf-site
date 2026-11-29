@@ -1,7 +1,7 @@
 ---
 title: "'Coach Kim Yeon-koung' Announces First Solo Fan Meeting Exclusively on Official Fan Page 'Wonder Dogs b.stage'"
-date: 2026-05-25T15:00:00.000Z
-category: "product"
+date: "2026-05-26T00:00:00.000Z"
+category: "success-stories"
 excerpt: "Fan meeting schedule, ticketing details, and key updates revealed exclusively via the official fan page First offline fan event following the show's Baeksang Variety Program of the Year win Official merchandise also available on 'Wonder Dogs b.stage'"
 image: "/uploads/news/0-coach-kim-yeon-koung-announces-first-fan-meeting-on-bstage.jpg"
 featured: false

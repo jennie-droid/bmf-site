@@ -1,7 +1,7 @@
 ---
 title: "Chung Ha, Rocky, NTX - b.stage Owners' News"
-date: 2023-11-28T15:00:00.000Z
-category: "ma"
+date: "2023-11-29T00:00:00.000Z"
+category: "success-stories"
 excerpt: "#Chung Ha Marks Comeback With New Fandom Hub, Going solo! b.stage is rooting for you! #Rocky, Connect with your favorite idols using b.stage POP! #NTX"
 image: "/uploads/news/29-bstage-owners-103.jpg"
 featured: false

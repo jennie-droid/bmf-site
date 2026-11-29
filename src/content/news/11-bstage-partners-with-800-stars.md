@@ -1,12 +1,12 @@
 ---
 title: "‘팬 테크’ 선도 비스테이지, 가파른 성장세로 누적 스타 약 800명 달성"
-date: 2025-02-10T15:00:00.000Z
-category: "product"
-excerpt: "T1, G-DRAGON→손흥민, 장르 경계 없는 글로벌 스타 합류 K-POP·스포츠·뮤지컬…등 다각화된 포트폴리오로 차별화 신규 멤버십·팝(POP) 등 글로벌 팬덤 서비스 이용 증가 "
-image: "/uploads/news/11-bstage-partners-with-800-stars.jpg"
+date: "2025-02-11T00:00:00.000Z"
+category: "announcements"
+excerpt: "T1, G-DRAGON→손흥민, 장르 경계 없는 글로벌 스타 합류 K-POP·스포츠·뮤지컬…등 다각화된 포트폴리오로 차별화 신규 멤버십·팝(POP) 등 글로벌 팬덤 서비스 이용 증가"
+image: "/uploads/news/ko/11-bstage-partners-with-800-stars.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-partners-with-800-stars-ko/"
-originalId: 728
+originalId: 727
 ---
 
 *   **T1, G-DRAGON→손흥민, 장르 경계 없는 글로벌 스타 합류**

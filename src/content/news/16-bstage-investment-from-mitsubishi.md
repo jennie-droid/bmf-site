@@ -1,12 +1,12 @@
 ---
 title: "비스테이지, 일본 미츠비시 부동산 CVC ‘BRICKS FUND TOKYO’  전략적 투자 유치…한일 간 팬덤 비즈니스 교두보 확보"
-date: 2025-09-15T15:00:00.000Z
-category: "product"
+date: "2025-09-16T00:00:00.000Z"
+category: "announcements"
 excerpt: "한국 기업 최초 투자 사례… 일본 내 신뢰도 강화 및 글로벌 사업 확장 가속화 도시 공간·문화 인프라와 결합해 팬 경험 고도화… ‘스노우맨’ 사례를 비롯한 일본 현지 프로젝트와 시너지 창출"
-image: "/uploads/news/16-bstage-investment-from-mitsubishi.jpg"
+image: "/uploads/news/ko/16-bstage-investment-from-mitsubishi.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-investment-from-mitsubishi-ko/"
-originalId: 845
+originalId: 844
 ---
 
 *   **한국 기업 최초 투자 사례… 일본 내 신뢰도 강화 및 글로벌 사업 확장 가속화**

@@ -1,4 +1,5 @@
 ---
+import { NEWS_CATEGORY_LABEL as catLabel } from '../lib/news';
 interface Props {
   title: string;
   date: Date;
@@ -10,15 +11,6 @@ interface Props {
 }
 const { title, date, category, excerpt, image, href, featured = false } = Astro.props;
 const dateStr = new Intl.DateTimeFormat('ko-KR', { year: 'numeric', month: '2-digit', day: '2-digit' }).format(date);
-const catLabel: Record<string, string> = {
-  ma: 'M&A',
-  product: 'Product',
-  partnership: 'Partnership',
-  global: 'Global',
-  investment: 'Investment',
-  press: 'Press',
-  etc: 'Etc',
-};
 ---
 
 <a class={featured ? 'news-feat' : 'news-item'} href={href}>

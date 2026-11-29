@@ -1,26 +1,26 @@
 ---
-title: "TRI.BE Opens b.stage To Enhance Global Fan Engagement"
-date: 2023-02-09T15:00:00.000Z
-category: "ma"
-excerpt: "The girl group TRI.BE has announced that they will open a b.stage as an exclusive platform for their fandom TRUE, strengthening communication with global fans. b.stage provides all of the technology and services needed to increase fan engagement worldwide in one place."
-image: "/uploads/news/10-bstage-owners-52.jpg"
+title: "걸그룹 트라이비, 비스테이지에서 글로벌 팬덤 소통 강화"
+date: "2023-02-10T00:00:00.000Z"
+category: "success-stories"
+excerpt: "걸그룹 트라이비, 팬덤 트루만을 위한 소통 공간인 비스테이지 오픈하고 글로벌 팬덤과 본격적인 직접 소통 강화 비스테이지, 글로벌 팬 참여 제고하는 모든 기술과 서비스 한 공간에서 제공… 아티스트와 팬덤의 안정적 소통 지원"
+image: "/uploads/news/ko/10-bstage-owners-52.jpg"
 featured: false
-sourceUrl: "https://bemyfriends.com/article/bstage-owners-52-ko/"
-originalId: 181
+sourceUrl: "https://bemyfriends.com/article/bstage-owners-52-kr/"
+originalId: 180
 ---
 
-*   **The girl group TRI.BE has announced that they will open a b.stage as an exclusive platform for their fandom TRUE, strengthening communication with global fans.**
-*   **b.stage provides all of the technology and services needed to increase fan engagement worldwide in one place.**
+*   **걸그룹 트라이비, 팬덤 트루만을 위한 소통 공간인 비스테이지 오픈하고 글로벌 팬덤과 본격적인 직접 소통 강화**
+*   **비스테이지, 글로벌 팬 참여 제고하는 모든 기술과 서비스 한 공간에서 제공… 아티스트와 팬덤의 안정적 소통 지원**
 
-![](https://bmf-web-cdn.static.astage.in/20230210/80963a16-b953-4a9e-b294-0a99a92527df)  
-**SEOUL, Korea - February 10, 2023** - TRI.BE is a seven-member, multinational girl group under TR Entertainment. The group has announced that they will open a b.stage as an exclusive fan platform ahead of their comeback. The move will serve to enhance direct communication with TRI.BE's fandom (also referred to as TRUE) worldwide.  
+![](https://bmf-web-cdn.static.astage.in/20230210/5a913dd5-9573-4969-b1d1-43cf682f5d22)  
+**2023년 2월 10일** \- 티알엔터테인먼트 소속 7인조 다국적 걸그룹 트라이비(TRI.BE)가 컴백을 앞두고 팬덤 트루(TRUE)만을 위한 공간인 트라이비 비스테이지(b.stage)를 오픈하고 글로벌 팬덤과 활발한 직접 소통 강화를 예고했다.  
   
-TRI.BE's b.stage ([http://www.tri-be.kr](http://www.tri-be.kr)) is set to open today afternoon (February 10). b.stage is a bespoke platform builder developed by bemyfriends, a global company specializing in the fandom business. b.stage provides all of the technology and services necessary for anyone with fans to build their own platform, increase fan engagement, and run a fandom business all in one place.  
+오늘(10일) 오후 오픈하는 트라이비 비스테이지([http://www.tri-be.kr](http://www.tri-be.kr))는 글로벌 팬덤 비즈니스 전문 기업 비마이프렌즈(bemyfriends)의 대표 솔루션인 비스포크 플랫폼 빌더 비스테이지(b.stage)로 구축됐다. 비스테이지는 팬이 있는 모든 주체가 나만의 플랫폼을 구축해 글로벌 팬 참여를 높이고 팬덤 비즈니스를 운영할 수 있도록 모든 기술과 서비스를 한 공간에서 제공한다.   
   
-To support the b.stage owners' global fandom business, bemyfriends has strived to make the platform accessible to global fans. As a result, b.stage supports five different languages, including Korean, English, Japanese, Chinese (Simplified and Traditional), and Spanish. That means TRI.BE's global fandom can also use b.stage in various languages. Moreover, since all data and content generated on b.stage is 100% owned by the owner, artists and fans can communicate without concerns about things like service termination.  
+비스테이지는 글로벌 팬덤 비즈니스를 위해 한국어, 영어, 일본어, 중국어(간/번체) 그리고 스페인어까지 5개 국의 운영 언어를 지원해 글로벌 팬들의 편리한 사용성을 제고했다. 트라이비의 글로벌 팬들 역시 다양한 사용 언어로 비스테이지를 활용할 수 있다. 또한, 비스테이지에서 발생하는 모든 콘텐츠와 데이터를 아티스트가 소유할 수 있어, 서비스 종료 등의 불편 없이 아티스트와 팬덤이 안정적으로 소통할 수 있다.  
   
-On their b.stage, TRI.BE will upload various content, run fan community boards, and conduct fan surveys to enable direct and deeper communication with their members and fans. They will also host events where TRI.BE members will interact with fans in real-time on b.stage. For more information, please check out TRI.BE's post on b.stage.  
+트라이비 비스테이지에서는 멤버들과 팬들이 직접 소통하고 더 가까이 연결될 수 있도록 다양한 콘텐츠 업로드·팬 커뮤니티 게시판 운영·팬 서베이 등 다양한 서비스를 제공할 예정이다. 트라이비 멤버들이  비스테이지에서 팬들과 실시간 댓글로 소통하는 이벤트도 진행될 예정이다. 자세한 이벤트 내용은 트라이비 비스테이지 게시물로 확인할 수 있다.  
   
-TRI.BE is preparing to make a full comeback with their second mini album "W.A.Y." on the 14th. The newest move to emphasize closer communication with fans has raised anticipation for their comeback to the highest level.  
+트라이비는 오는 14일 두 번째 미니앨범 ‘W.A.Y’로 전격 컴백을 앞두고 활발한 활동을 준비중이다. 더불어 글로벌 팬덤과 함께 직접 소통 강화를 예고해 컴백 기대감을 최고조로 끌어올리고 있다.   
   
-bemyfriends will continue to enhance b.stage with various new features and services for owners who have built their platforms with b.stage. TRI.BE's global fans will be able to easily enjoy the content available on b.stage and participate in events directly through the desktop and mobile apps.
+한편, 비마이프렌즈는 비스테이지로 플랫폼을 구축한 오너들의 글로벌 팬덤 비즈니스를 위한 다양한 신규 기능과 서비스를 지속적으로 강화해 나갈 예정이다. 트라이비의 글로벌 팬들은 PC와 모바일 앱을 통해 비스테이지로 제공되는 콘텐츠를 손쉽게 즐기고 이벤트에 직접 참여할 수 있다.

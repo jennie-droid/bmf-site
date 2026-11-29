@@ -1,8 +1,8 @@
 ---
 title: "b.stage+ and Taggrip Launch First Brand Commerce Collaboration  with Fandom Lifestyle Merchandise"
-date: 2025-11-16T15:00:00.000Z
-category: "product"
-excerpt: "First brand collaboration case involving participation in entire process from product planning and production to distribution  Acrylic holder merchandise with transportation card functionality combines practicality, design, and fandom sentiment  Exclusive launch on b.stage+ with special pricing avai"
+date: "2025-11-17T00:00:00.000Z"
+category: "fandom-business"
+excerpt: "First brand collaboration case involving participation in entire process from product planning and production to distribution Acrylic holder merchandise with transportation card functionality combines practicality, design, and fandom sentiment Exclusive launch on b.stage+ with special pricing availa"
 image: "/uploads/news/17-bstageplus-taggrip-collaboration.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstageplus-taggrip-collaboration-en/"

@@ -1,12 +1,12 @@
 ---
 title: "비스테이지, 인피니트 공식 홈페이지 오픈…  새로운 글로벌 팬덤 소통 공간 제공"
-date: 2025-02-02T15:00:00.000Z
-category: "ma"
+date: "2025-02-03T00:00:00.000Z"
+category: "success-stories"
 excerpt: "인피니트컴퍼니, 비스테이지로 공식 홈페이지 오픈··· 글로벌 팬덤 결집 공간 마련 선예매, 단독 이벤트 등 멤버십 팬덤 대상 다양한 혜택 제공 예정"
-image: "/uploads/news/3-infinite-launches-official-website.jpg"
+image: "/uploads/news/ko/3-infinite-launches-official-website.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/infinite-launches-official-website-ko/"
-originalId: 718
+originalId: 717
 ---
 
 *   **인피니트컴퍼니, 비스테이지로 공식 홈페이지 오픈··· 글로벌 팬덤 결집 공간 마련**

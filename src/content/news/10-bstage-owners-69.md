@@ -1,22 +1,22 @@
 ---
-title: "Lee Chaeyeon Opens b.stage to Strengthen Global Fan Engagement"
-date: 2023-04-09T15:00:00.000Z
-category: "ma"
-excerpt: "bemyfriends supports the singer Lee Chaeyeon in opening an official hompage powered by b.stage to enhance communication with her global fandom. To announce schedules and official news, Lee Chaeyeon plans to leverage b.stage's wide range of features to enhance fan participation, including uploading c"
-image: "/uploads/news/10-bstage-owners-69.jpg"
+title: "가수 이채연, 비스테이지 오픈해 글로벌 팬덤과 소통하고 팬 참여 높인다"
+date: "2023-04-10T00:00:00.000Z"
+category: "success-stories"
+excerpt: "비마이프렌즈, 가수 이채연 비스테이지로 구축한 공식 홈페이지 오픈해 글로벌 팬덤과 소통 강화 지원 공식 콘텐츠뿐만 아니라 아티스트 스케줄 공지 등 활발한 소통 예정"
+image: "/uploads/news/ko/10-bstage-owners-69.jpg"
 featured: false
-sourceUrl: "https://bemyfriends.com/article/bstage-owners-69-ko/"
-originalId: 243
+sourceUrl: "https://bemyfriends.com/article/bstage-owners-69-kr/"
+originalId: 242
 ---
 
-*   **bemyfriends supports the singer Lee Chaeyeon in opening an official hompage powered by b.stage to enhance communication with her global fandom.**
-*   **To announce schedules and official news, Lee Chaeyeon plans to leverage b.stage's wide range of features to enhance fan participation, including uploading content**
+*   **비마이프렌즈, 가수 이채연 비스테이지로 구축한 공식 홈페이지 오픈해 글로벌 팬덤과 소통 강화 지원** 
+*   **공식 콘텐츠뿐만 아니라 아티스트 스케줄 공지 등 활발한 소통 예정**
 
-![](https://bmf-web-cdn.astage.in/20230410/06b9d6c3-6268-4796-a692-5f8ddc2b864e)  
-**SEOUL, Korea - April 10, 2023** – bemyfriends, the global fandom business experts, has announced that it will support the singer Lee Chaeyeon in opening an official homepage powered by b.stage on April 10. The singer plans to actively use her b.stage to engage with fans worldwide ahead of her upcoming comeback.  
+![](https://bmf-web-cdn.astage.in/20230410/45275716-0015-4c92-96e0-cf556969b277)  
+**2023년 4월 10일** – 글로벌 팬덤 비즈니스 전문 기업 ‘비마이프렌즈(bemyfriends)’는 컴백을 앞둔 솔로 가수 이채연이 10일 00시 ‘비스테이지(b.stage)’로 공식 홈페이지를 오픈하고 전 세계 팬들과 활발한 소통에 나선다고 밝혔다.  
+   
+비마이프렌즈의 대표 솔루션 비스테이지는 올인원 비스포크 플랫폼 빌더로, 아티스트 및 브랜드가 팬덤과 깊은 관계를 맺기 위해 필요한 모든 기능을 한 곳에서 제공한다. 특히 비스테이지의 서비스 운영 언어는 한국어, 영어, 일본어, 중국어(번체/간체), 스페인어의 5개국어로 지원돼 글로벌 팬덤을 보유한 아티스트의 효과적인 팬덤 소통을 돕고 있다.   
   
-b.stage is an all-in-one bespoke platform builder developed by bemyfriends. The solution provides all the features artists and brands need to develop deeper bonds with their fans in one place. To help artists with global fandoms communicate efficiently with their fans in different locations around the world, b.stage is available in five different service languages: Korean, English, Japanese, Chinese (Simplified/Traditional), and Spanish.   
+비스테이지로 구축한 이채연 공식 홈페이지([lcy-official.com](http://lcy-official.com))에서는 아티스트 일정 관리에 특화된 ‘스케줄’ 기능을 통해 아티스트의 공식 소식을 가장 빨리 만나볼 수 있을 뿐만 아니라 추후 올인원 솔루션 비스테이지의 기능을 풍부히 활용한 팬 참여 활동이 진행될 예정이다. 이채연은 글로벌 팬들과 한 데 모여 직접 소통하며 이번 활동에 박차를 가할 계획이다.  
   
-Fans will be able to quickly access the singer's official announcements using b.stage's Schedule feature. Going forward, the singer will make use of b.stage's ultimate features to enhance fan engagement in a wide range of ways. Particularly in the time leading up to her comeback, Lee plans to gather her global fans on her official homepage([lcy-official.com](http://lcy-official.com)) powered by b.stage to build awareness and excitement for her upcoming fan activities through direct communication.  
-  
-Fans all over the world have been anticipating the singer's comeback since she announced the release of her second mini-album, "Over the Moon," on April 12. Global fans will be able to access the content she posts on b.stage easily through both desktop and mobile.
+한편, 가수 이채연은 12일 두 번째 미니 앨범 ‘Over The Moon’으로 컴백을 앞두고 다양한 국적의 글로벌 팬덤의 뜨거운 관심을 받고 있다. 이채연의 글로벌 팬덤은 PC와 모바일 앱을 통해 비스테이지로 제공되는 콘텐츠를 손쉽게 즐길 수 있다.

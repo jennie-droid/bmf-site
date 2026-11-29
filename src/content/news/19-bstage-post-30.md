@@ -1,49 +1,80 @@
 ---
-title: " Introducing b.stage Boards: a Better Way to Boost Engagement and Build Community"
-date: 2022-08-18T15:00:00.000Z
-category: "product"
-excerpt: " Introducing b.stage Boards: a Better Way to Boost Engagement and Build Community"
-image: "/uploads/news/19-bstage-post-30.jpg"
+title: "비스테이지가 그리는 미래, 웹 3.0 시대의 주인은 크리에이터다"
+date: "2022-07-11T00:00:00.000Z"
+category: "fandom-business"
+excerpt: "다가오는 웹 3.0 시대, 크리에이터 이코노미 시장은 크리에이터에게 창작의 주도권과 경제적 자유를 주는 방향으로 진화하고 있다. 콘텐츠의 성공이 플랫폼의 알고리즘이 아닌 콘텐츠의 가치에 달려 있고, 소셜 토큰과 NFT를 활용해 팬과 의미 있는 상호작용을 하는 세상. 이 모든 것의 중심에는 ‘오너십’이 있다."
+image: "/uploads/news/ko/19-bstage-post-30.jpg"
 featured: false
-sourceUrl: "https://bemyfriends.com/article/bstage-post-30-ko/"
-originalId: 89
+sourceUrl: "https://bemyfriends.com/article/bstage-post-30-kr/"
+originalId: 83
 ---
 
-Whether it’s Facebook groups, subreddits or Discord servers, online communities are everywhere these days.
+![비스테이지가 그리는 미래, 웹 3.0 시대의 주인은 크리에이터다](https://bmf-web-cdn.static.astage.in/20221229/7b64e608-3d1e-48b9-b8e1-5a2fc71dda4f)
 
-Such communities have become powerful tools for building fandom, and it’s easy to see why more brands and creators are investing in them. After all, offering a place for fans to connect with each other over their shared interest can help build loyalty to your brand or IP and encourage word-of-mouth growth.
+다가오는 웹 3.0 시대, 크리에이터 이코노미 시장은 크리에이터에게 창작의 주도권과 경제적 자유를 주는 방향으로 진화하고 있다. 콘텐츠의 성공이 플랫폼의 알고리즘이 아닌 콘텐츠의 가치에 달려 있고, 소셜 토큰과 NFT를 활용해 팬과 의미 있는 상호작용을 하는 세상. 이 모든 것의 중심에는 ‘오너십’이 있다. 비스테이지는 크리에이터에게 이러한 오너십, 즉 콘텐츠와 팬덤, 데이터에 대한 주도권을 부여하는 플랫폼 빌더다.
 
-When you toss in support for things like memberships, subscriptions and e-commerce, you can make fans’ experience in your community even more special while making your business’s foundation more solid and sustainable.
+최근 비스테이지는 웹 3.0의 주인이 될 수 있도록 두 가지 기능을 추가했다. 바로 암호화폐 지갑 로그인과 NFT, 소셜 토큰 인증이다. 이 기능은 크리에이터에게 콘텐츠 수익화, 팬덤 강화, 비즈니스 구축에 새로운 길을 열어준다.
 
-bemyfriends’ bespoke platform builder, [b.stage](https://www.bstage.in/), combines all these features and more to set brands and creators up for lasting success. Now, b.stage’s new Community feature and built-in Boards are taking fan engagement a step further. Here’s everything you need to know about building more active and engaged communities with Boards.
+비스테이지의 새로운 기능에 대해 살펴보기 전, 먼저 웹 3.0에 대해 알아보자.
 
-##   
-What are Boards?
+  
 
-Introduced in b.stage’s latest [update](https://www.bemyfriends.com/article/announcements-post-28-en/), Boards are the foundation of the platform builder’s new Community feature. They’re feeds that allow users of b.stage-powered platforms to communicate directly with each other or with the platform’s owners or administrators.
+## 패러다임의 전환, 웹 3.0
 
-But Boards are more than simply a communication tool. When you combine them with features that help creators turn fans into [superfans](https://www.bemyfriends.com/article/fandom-101-post-21-en/) and open up new ways for creators and fans to show their appreciation for one another, Boards offer yet another powerful tool for keeping people engaged. They help brands and creators activate their community by creating a place for fans to freely discuss anything and everything related to their common interest: your brand.
+현재 우리가 사용하는 인터넷은 웹 2.0이다. 웹페이지에서 일방향 정보 제공만 이루어졌던 웹 1.0과는 달리, 웹 2.0은 플랫폼의 형태로 발전했다. 사용자가 직접 콘텐츠를 생산하고, 공유하고, 참여하며 양방향으로 소통하는 일이 가능해진 것이다. 페이스북, 구글, 유튜브와 같은 플랫폼 사업자들은 이런 환경을 제공하는 대신 사용자 데이터를 수집하고 그 소유권을 가져갔다. 사용자 간 연결 또한 플랫폼 안에서 이루어지기에 이들의 힘은 점점 막강해졌다. 웹 3.0에서는 이 힘이 대형 플랫폼에서 개인에게 이동한다. 이러한 ‘탈중앙화’는 블록체인 기술을 기반으로 실현된다.
 
-![bstage\_community\_01](https://bmf-web-cdn.static.astage.in/20221229/7bda2867-b78a-42c7-b901-55d5efa526b7)
+현재 인터넷 생태계가 직면한 가장 큰 문제는 데이터 개인 정보 보호와 보안이다. 지금은 플랫폼이 사용자의 허가 없이 데이터를 수집하고 수익을 창출할 수 있다. 그러나 탈중앙화를 가치로 삼는 웹 3.0 환경에서는 이런 일이 쉽게 벌어질 수 없다. 사용자가 콘텐츠와 데이터를 암호화하고 직접 소유할 수 있기 때문이다. 바로 이것이 웹 2.0과 웹 3.0의 주요한 차이점이자 웹 3.0가 크리에이터에게 제공하는 가장 큰 이점이다.
 
-## How do they work?
+그렇다면 크리에이터는 어떻게 비스테이지의 기능을 활용해 웹 3.0의 이점을 누릴 수 있을까?
 
-The beauty of Boards is that they can be added to any b.stage-powered platform and can be customized to suit your specific needs. You can integrate up to 20 Boards into your platform and label them in ways that are consistent with your brand. You also have the choice to make them open to everyone or exclusive to certain membership tiers.
+  
 
-Boards are optimized to support the functions you need to drive conversation in your community. You can pin up to five posts at the top of a Board, and those who comment on or reply to posts will be notified of any additional activity.
+**첫 번째 기능, 암호화폐 지갑 로그인**
 
-![bstage\_community\_02](https://bmf-web-cdn.static.astage.in/20221229/5db179e7-95d6-4070-bfc1-d7a6837bc9df)
+이제 비스테이지로 구축한 플랫폼을 방문하는 사용자는 자신의 암호화폐 지갑 주소를 사용해 로그인할 수 있다. 웹사이트에서 사용자가 소셜 미디어 계정을 통해 로그인하는 것처럼 말이다.
 
-## How do Boards drive engagement?
+비스테이지는 메타마스트(MetaMast), 클러치(Klutch), 카이카스(Kaikas) 등 이더리움과 클레이튼을 기반으로 한 암호화폐 지갑을 지원한다. 이 기능은 빠르고 안전한 로그인을 보장하는 것 외에도 크리에이터가 팬에게 소셜 토큰, NFT 등 다양한 디지털 보상을 제공할 수 있는 토대를 마련한다.
 
-Say you’re a [TikTok creator](https://www.bemyfriends.com/article/creator-stories-24-en/) who just launched your own platform to offer fans access to exclusive content. With b.stage, each aspect of your platform is finely tuned to offer you and your fans a more rewarding experience. That includes Boards, too.
+  
 
-Creating a place for fans to freely engage with each other can help strengthen their connection to your brand, building loyalty. Tying Boards to certain memberships or subscriptions adds another layer of exclusivity to fans’ experience. Once you lay the foundation for your community to interact, you may find that it takes on a life of its own – growing organically as more users connect with one another and share their enthusiasm for your brand.
+**암호화폐 지갑 로그인 기능을 추가하는 법**
 
-## Community is key
+  
+1\. 비스테이지에 로그인한다.  
+2\. 비스테이지 대시보드에서 ‘일반 설정’을 클릭한다.  
+3\. ‘회원가입 항목’을 클릭한다.  
+4\. ‘간편 로그인 설정’에서 ‘+추가하기'를 클릭한다.  
+5\. 플랫폼에서 지원할 암호화폐 지갑을 선택해 연결한다.  
+6\. 암호화폐 지갑이 연결되면 플랫폼 로그인 화면에 해당 옵션이 나타난다.
 
-Ultimately, building community is a great way to add an extra layer of value to your brand. Your fandom is an asset, and fostering more engagement among fans can help you tap into its power.
+![bstage\_latest\_updates\_KR\_01\_rev\_1](https://bmf-web-cdn.static.astage.in/20221229/4fb0b8da-c338-43df-ae69-156a61db9873)
 
-By combining community support with features that make it easy to monetize your work and carry out global e-commerce, b.stage offers creators the tools they need to make their business more sustainable and experience a whole new level of creative ownership.
+**두 번째 기능, NFT와 소셜 토큰 인증 멤버십**
 
-Visit [bstage.in](https://www.bstage.in/) to learn more about how to build the perfect platform for your brand.
+비스테이지의 NFT 및 소셜 토큰 인증 지원은 크리에이터의 팬덤과 멤버십에 새로운 가치를 불어넣는다.
+
+이제 자체 NFT를 만들고 판매하거나, Fanto와 같은 솔루션을 활용해 자신의 소셜 토큰을 발행하는 비스테이지 오너들은 이러한 디지털 자산을 소유한 팬만을 위한 멤버십을 만들 수 있다. 크리에이터는 이 자산을 인증한 팬에 한해 멤버십에 대한 접근 권한과 독점적인 혜택을 줄 수 있다.
+
+지금까지 크리에이터들은 충성도 높은 팬들과 교류하기 위해 디스코드나 슬랙과 같은 메시징 앱에 의존해왔다. 비스테이지 플랫폼 안에서 소셜 토큰과 NFT 인증 멤버십을 활용하면 이러한 타사 앱에 의존하지 않아도 된다. 같은 공간에서 멤버십 회원만을 위한 VIP 환경을 만들 수 있는 것이다.
+
+이렇게 크리에이터가 소셜 토큰과 NFT 인증 멤버십을 적절히 사용하면, 팬의 충성도와 참여를 끌어내는 것은 물론 더 높은 수익을 올릴 수 있다. 크리에이터의 성장은 소셜 토큰과 NFT, 그리고 멤버십의 성장과 가치 향상으로 이어지기 때문이다.
+
+  
+
+**소셜 토큰, NFT 인증 멤버십 설정 방법**
+
+  
+1\. 플랫폼에서 숍을 설정한 후 비스테이지에 로그인한다.  
+2\. ‘Products’에서 ‘멤버십’ 메뉴를 클릭한다.  
+3\. ‘추가하기'를 클릭하고 멤버십 세부 정보를 입력한다.  
+4\. ‘등급/혜택’에서 ‘토큰/NFT 인증 전용’을 선택한다.  
+5\. 토큰/NFT 인증 방법 및 네트워크를 선택한다.  
+6\. ‘Contract Address’를 입력하고 토큰/NFT 인증에 필요한 최소 수량을 지정한다.  
+7\. 멤버십 이름 및 혜택과 등급에 대한 상세 설명(선택 가능)을 지정한다.  
+8\. 멤버십 표시 및 판매 방법을 선택한 후, '멤버십 열기'를 클릭한다.
+
+![bstage\_latest\_updates\_KR\_02\_rev\_2](https://bmf-web-cdn.static.astage.in/20221229/14d60487-3841-4f9f-a7d3-81d0240d8933)
+
+## 웹 3.0로 가는 첫걸음, 비스테이지
+
+비스테이지의 새로운 기능은 크리에이터들은 지속가능한 비즈니스를 구축하고, 팬덤의 가치를 높일 수 있도록 돕는다. 하지만 이것은 시작에 불과하다. 비스테이지는 앞으로도 새로운 파트너십과 혁신적인 기능을 통해 크리에이터 오너십을 강화할 예정이다. 이를 활용하면 크리에이터들은 창작물은 물론 플랫폼, 팬덤, 수익에 대한 주도권을 가진 웹 3.0의 진정한 주체로 거듭나게 될 것이다.

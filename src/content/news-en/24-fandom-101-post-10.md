@@ -1,8 +1,8 @@
 ---
 title: "T1 Opens Fandom Membership Platform via b.stage to Strengthen Communication Between Players and Fans"
-date: 2022-03-23T15:00:00.000Z
-category: "ma"
-excerpt: "Membership platform launched today(24th)… To provide communication channels for players and fans, exclusive content, and various online-offline events  Looking forward to a meaningful connection with fans around the world… To create unique value with differentiated membership services "
+date: "2022-03-24T00:00:00.000Z"
+category: "success-stories"
+excerpt: "Membership platform launched today(24th)… To provide communication channels for players and fans, exclusive content, and various online-offline events Looking forward to a meaningful connection with fans around the world… To create unique value with differentiated membership services"
 image: "/uploads/news/24-fandom-101-post-10.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-101-post-10-en/"

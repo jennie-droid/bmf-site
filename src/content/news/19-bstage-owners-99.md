@@ -1,27 +1,27 @@
 ---
-title: "Pop Artist Jamie Miller Connects with Global Fans on Official Fan Platform Powered by b.stage"
-date: 2023-10-18T15:00:00.000Z
-category: "ma"
-excerpt: "Jamie Miller, a British pop artist, has launched a fan platform powered by b.stage to offer a global fan membership service.  Fans attending his U.S. tour can sign up via QR codes at concert venues, while global fans can look forward to post-show live interactions via the b.stage POP feature. bemyfr"
-image: "/uploads/news/19-bstage-owners-99.jpg"
+title: "비마이프렌즈, 글로벌 고객사 영입 러시∙∙∙글로벌 팝 스타 ‘제이미 밀러’ 비스테이지 오픈"
+date: "2023-10-19T00:00:00.000Z"
+category: "success-stories"
+excerpt: "글로벌 팝 스타 ‘제이미 밀러’, 비스테이지로 팬 플랫폼 오픈하고 글로벌 팬 멤버십 모집 미국 월드 투어 현장서 QR코드로 가입자 모집 진행∙∙∙공연 후 ‘비스테이지 팝’으로 글로벌 팬덤과 라이브 소통도 진행 예정 비마이프렌즈 “글로벌 고객사 영입 박차∙∙∙팬덤 비즈니스의 글로벌 경쟁력 입증해 나갈 것”"
+image: "/uploads/news/ko/19-bstage-owners-99.jpg"
 featured: false
-sourceUrl: "https://bemyfriends.com/article/bstage-owners-99-ko/"
-originalId: 413
+sourceUrl: "https://bemyfriends.com/article/bstage-owners-99-kr/"
+originalId: 412
 ---
 
-*   **Jamie Miller, a British pop artist, has launched a fan platform powered by b.stage to offer a global fan membership service.** 
-*   **Fans attending his U.S. tour can sign up via QR codes at concert venues, while global fans can look forward to post-show live interactions via the b.stage POP feature.**
-*   **bemyfriends anticipates this partnership "will accelerate the recruitment of global clients and prove the global competitiveness of the fandom business"**
+*   **글로벌 팝 스타 ‘제이미 밀러’, 비스테이지로 팬 플랫폼 오픈하고 글로벌 팬 멤버십 모집** 
+*   **미국 월드 투어 현장서 QR코드로 가입자 모집 진행∙∙∙공연 후 ‘비스테이지 팝’으로 글로벌 팬덤과 라이브 소통도 진행 예정**
+*   **비마이프렌즈 “글로벌 고객사 영입 박차∙∙∙팬덤 비즈니스의 글로벌 경쟁력 입증해 나갈 것”**
 
-![](https://bmf-web-cdn.astage.in/20231019/ca6dba12-2286-42ef-8b3b-566725c9128a)  
-**SEOUL, Korea - October 19, 2023 (THU)** \- The singer-songwriter Jamie Miller has launched a global fan communication space through b.stage, the all-in-one fandom solution, ahead of his U.S. tour alongside singer Eric Nam. Starting today, global fans can join an “Official Jam Fam”, a fan membership service on Jamie Miller’s official fan platform.  
+![](https://bmf-web-cdn.astage.in/20231019/aae3643c-e9ba-4d7a-9f84-efe717de10e5)  
+**2023년 10월 19일 (목)** \- 영국 싱어송라이터 ‘제이미 밀러(Jamie Miller)’가 가수 ‘에릭남’과 함께 하는 미국 투어를 앞두고 올인원 팬덤 솔루션 ‘비스테이지(b.stage)’로 글로벌 팬 플랫폼을 구축했다. 오늘(19일)부터 제이미 밀러의 글로벌 팬 멤버십 ‘Official Jam Fam’ 모집도 비스테이지를 통해 진행된다.    
   
-Jamie Miller is a British singer-songwriter and global pop star with a total of 1 billion streams on Spotify, including 350 million streams of his signature song, "Here's Your Perfect.” In Korea, he is known for his participation in the original soundtrack of the JTBC drama "Snowdrop” and his collaboration with YOUNG K of DAY6 for the new song "Maybe Next Time.” Starting from October 18, Jamie will be supporting Eric Nam for the second half of his 39-city North America tour, playing in key markets such as Chicago, Vancouver, San Francisco, and Los Angeles.  
+제이미 밀러는 영국 출신의 싱어송라이터로 전 세계 최대 음원 스트리밍 플랫폼 ‘스포티파이’에서 대표곡 ‘Here’s Your Perfect’ 의 3억 5천만 스트리밍을 포함해 총 10억 스트리밍을 기록한 글로벌 팝 스타다. 국내에서는 JTBC의 드라마 ‘설강화’ OST에 참여해 화제를 모았으며, 그룹 ‘데이식스(DAY6)’의 멤버 영케이가 제이미 밀러의 신곡 ‘Maybe Next Time’의 피처링부터 작사, 작곡에 참여한 것으로 잘 알려져 있다. 제이미는 에릭남의 39개 도시 북미 투어 후반에 참가해 시카고, 밴쿠버, 샌프란시스코 및 로스앤젤레스 등 주요 시장에서 글로벌 팬들을 만날 예정이다.   
   
-With more than 5 million+ followers across instagram, YouTube, TikTok, Jamie Miller has connected his existing social media presence to the main homepage of his official fan platform ([jamiemillermusic.com](http://jamiemillermusic.com)) powered by b.stage. This offers his global fandom a convenient way to stay connected to him on one platform. The official music video, world tour dates, and more are now available on the fan platform, as well as a greeting video from the artist to celebrate the launch. Also, international fans have the opportunity to take part in surveys and express their opinions freely.  
+인스타그램, 유튜브, 틱톡 등 500만 이상의 팔로워를 보유한 제이미 밀러는 기존 운영하던 소셜 미디어를 비스테이지로 구축한 공식 팬 플랫폼([jamiemillermusic.com](http://jamiemillermusic.com))의 메인 홈에 연결해, 글로벌 팬덤이 하나의 플랫폼에서 편리하게 아티스트의 소식을 확인할 수 있게 했다. 현재 비스테이지를 통해 뮤직비디오, 월드투어 일정 등 다양한 공식 콘텐츠를 제공하고 있다. 더불어 제이미 밀러는 팬 플랫폼 오픈을 기념해 직접 인사 영상을 올렸으며, 글로벌 팬들이 자유롭게 참여할 수 있는 서베이도 진행 중이다.  
   
-As part of Miller’s active outreach on the tour, fans attending the concerts can quickly and easily sign up for his fan platform by scanning a QR code. In return, they can receive a digital reward—an autographed photo of Miller. Furthermore, b.stage's interactive communication feature, b.stage POP, will facilitate closer communication with fans worldwide following the shows. Additionally, "Official Jam Fam" can be subscribed to for $4.99 per month via paypal, providing members with access to exclusive content, discounts on merchandise, entry to the members-only fan forums, and other benefits.  
+에릭남과 함께하는 투어 현장에서 제이미 밀러의 팬 플랫폼 가입자를 적극 모집한다. 콘서트 현장의 QR코드를 스캔해 팬 플랫폼에 가입이 가능하며, 제이미 밀러의 친필 사인이 담긴 사진을 디지털 리워드로 받을 수 있는 혜택도 제공된다. 또한 공연 종료 후, 비스테이지의 양방향 팬덤 소통 기능 ‘비스테이지 팝(b.stage POP)’을 활용해 글로벌 팬덤과 긴밀한 소통도 진행할 계획이다. 제이미 밀러의 글로벌 팬 멤버십 ‘Official Jam Fam’은 비스테이지의 글로벌 간편 결제 시스템을 통해 월 4.99달러에 구매할 수 있으며, 멤버십 가입자에게는 단독 콘텐츠, 굿즈 할인, 멤버십 전용 팬 커뮤니티 이용 등 다채로운 혜택이 주어진다.   
   
-"We are excited to be able to provide global pop star Jamie Miller with a global fan communication space through b.stage," said Steve Seo, co-CEO of bemyfriends. "The need for international pop artists and entertainment clients to build their own platforms and take ownership of their business in the US continues to grow. We will continue to enhance our solutions and services to attract more diverse global clients and export our fandom business expertise globally."   
+비마이프렌즈 서우석 공동대표는 “글로벌 팝 스타 ‘제이미 밀러’에게 비스테이지로 글로벌 팬덤 소통 공간을 제공할 수 있게 되어 기쁘다”며 “미국 현지에서 해외 팝 아티스트 및 엔터테인먼트 고객사들이 자체 플랫폼을 구축해 비즈니스 오너십을 갖는 것에 대한 니즈가 계속해서 증가하고 있다. 앞으로 더 다양한 글로벌 고객사를 적극적으로 영입하고 팬덤 비즈니스 전문성을 글로벌로 수출하기 위해 솔루션 및 서비스를 지속적으로 강화해 나갈 것이다”고 밝혔다.   
   
-bemyfriends established a local subsidiary in the U.S. this year, aiming to spread its fandom business expertise around the world. The effort has been underscored by securing prominent clients such as Sentinels, a global esports company, and the U.S. K-content media creator EVERLAST KOREA, showcasing the global competitiveness of the fandom business.
+한편, 올해 미국에 현지 법인을 설립하고 팬덤 비즈니스 노하우를 전 세계로 알리기 위해 노력하고 있는 비마이프렌즈는 글로벌 e스포츠 명가 ‘센티널즈(Sentinels)’와 미국 K-콘텐츠 전문 미디어 크리에이터 ‘에버라스트 코리아(EVERLAST KOREA)’ 등 글로벌 고객사를 확보하며 팬덤 비즈니스의 글로벌 경쟁력을 입증해 나가고 있다.

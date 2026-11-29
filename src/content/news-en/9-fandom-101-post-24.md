@@ -1,8 +1,8 @@
 ---
 title: "Beating Burnout, Part 2: Tips to Help Creators Cope with Stress"
-date: 2022-06-08T15:00:00.000Z
-category: "product"
-excerpt: "We’re back with the second installment of our series covering the ins and outs of creator burnout. Whereas part one delved into common causes of burnout, here, we’ll go over steps creators can take to decompress and reclaim their passion for their work.   Before diving into those tips, however, let’"
+date: "2022-06-09T00:00:00.000Z"
+category: "fandom-business"
+excerpt: "We’re back with the second installment of our series covering the ins and outs of creator burnout. Whereas part one delved into common causes of burnout, here, we’ll go over steps creators can take to decompress and reclaim their passion for their work. Before diving into those tips, however, let’s "
 image: "/uploads/news/9-fandom-101-post-24.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-101-post-24-en/"

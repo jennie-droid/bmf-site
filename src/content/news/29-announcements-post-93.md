@@ -1,27 +1,27 @@
 ---
-title: "bemyfriends and TREASURE HUNTER Join Forces to Drive Shift from Creators to Entrepreneurs"
-date: 2023-08-28T15:00:00.000Z
-category: "product"
-excerpt: "bemyfriends teams up with TREASURE HUNTER to build the next generation of the creator business model and drive entrepreneurship among creators in the fandom business. \"True growth in the creator economy will come from creators' self-driven business development,\" says Brice Lee, co-CEO of bemyfriends"
-image: "/uploads/news/29-announcements-post-93.jpg"
+title: "비마이프렌즈 X 트레져헌터, 크리에이터 사업 공동 추진∙∙∙ ‘크리에이터를 창업가로’ 비즈니스 생태계 혁신 일으킨다"
+date: "2023-08-29T00:00:00.000Z"
+category: "announcements"
+excerpt: "비마이프렌즈, 트레져헌터와 함께 크리에이터가 ‘창업가’로 거듭날 수 있도록 차세대 크리에이터 비즈니스 모델 구축 사업 추진 이기영 공동대표 “크리에이터의 독자적 비즈니스 전개가 진정한 의미의 크리에이터 이코노미 확장”"
+image: "/uploads/news/ko/29-announcements-post-93.jpg"
 featured: false
-sourceUrl: "https://bemyfriends.com/article/announcements-post-93-ko/"
-originalId: 356
+sourceUrl: "https://bemyfriends.com/article/announcements-post-93-kr/"
+originalId: 355
 ---
 
-*   **bemyfriends teams up with TREASURE HUNTER to build the next generation of the creator business model and drive entrepreneurship among creators in the fandom business.**
-*   **"True growth in the creator economy will come from creators' self-driven business development," says Brice Lee, co-CEO of bemyfriends.**
+*   **비마이프렌즈, 트레져헌터와 함께 크리에이터가 ‘창업가’로 거듭날 수 있도록 차세대 크리에이터 비즈니스 모델 구축 사업 추진**
+*   **이기영 공동대표 “크리에이터의 독자적 비즈니스 전개가 진정한 의미의 크리에이터 이코노미 확장”**
 
-![](https://bmf-web-cdn.astage.in/20230828/55b6ea73-3c99-4958-95fd-31427b1152b3)**Seoul, Korea - Tuesday 29 August 2023** - bemyfriends, a global fandom business company, has announced it is launching a joint project with Korea's leading creator economy company, TREASURE HUNTER, led by the aim of creating a next-generation creator business model. The collaboration aims to provide creators with an autonomous platform in order to address the limitations inherent in the current creator industry, which is characterized by platform reliance and subscriber-centric dynamics. In doing so, the collaboration aims to transform creators into entrepreneurs and introduce a new business model to revolutionize the fandom business's existing value chain.  
+![](https://bmf-web-cdn.astage.in/20230828/0492a31c-4eeb-4bec-9a69-4c4f7db6db5f)**2023년 8월 29일 (화)** \- 글로벌 팬덤 비즈니스 기업 ‘비마이프렌즈(bemyfriends)’가 대한민국을 대표하는 크리에이터 이코노미 기업 ‘트레져헌터’와 차세대 크리에이터 비즈니스 모델 구축을 위한 공동 사업 추진에 나섰다. 플랫폼에 종속되고 구독자 의존도가 높은 기존 크리에이터 산업의 문제점을 해결하고 크리에이터가 주체적으로 비즈니스를 전개하는 ‘창업가’로 거듭날 수 있도록 단독 플랫폼과 솔루션을 제공하며 기존 밸류체인을 혁신할 수 있는 신규 사업 모델을 선보일 예정이다.  
   
-TREASURE HUNTER is currently South Korea's leading MCN (multi-channel network) company, with over 1000 creator teams worldwide engaged in content, new media marketing, and commerce. With a focus on evolving into a creator business company, it's actively scaling its operations in collaboration with domestic and international deep-tech firms.  
+트레져헌터는 현재 글로벌로 1,000여 개의 크리에이터 팀과 함께 하는 국내 1호 MCN 기업으로, 콘텐츠 사업과 뉴미디어 마케팅, 커머스 사업을 전개하고 있다. 국내외 딥테크 기업과 함께 크리에이터 비즈니스 기업으로 사업 영역을 확장에 박차를 가하고 있다.  
    
-bemyfriends and TREASURE HUNTER intend to leverage their expertise to establish a "virtuous cycle" that empowers creators to establish dependable revenue models and generate high-quality content. Serving as startup mentors for aspiring creators, the two companies will collaborate to develop innovative service offerings that encompass technical solutions and profound insights into the fandom business. Notably, they will offer an all-encompassing solution based on b.stage, enabling creators to construct their personalized direct-to-consumer (D2C) platforms, thus circumventing the need to align with external platforms.  
+비마이프렌즈와 트레져헌터는 양사의 노하우를 적극 활용해 크리에이터가 안정적인 수익 모델을 구축하고, 양질의 콘텐츠를 제작할 수 있는 ‘선순환 구조’를 만들 계획이다. 양사는 크리에이터의 창업 멘토로서, 기술 솔루션을 비롯해 팬덤 비즈니스 노하우가 담긴 신규 서비스 상품을 공동으로 만들어 크리에이터에게 제공한다는 설명이다. 특히, 크리에이터가 플랫폼에 입점하던 기존 방식에서 벗어나 직접 D2C 플랫폼을 구축할 수 있도록 ‘비스테이지(b.stage)’를 기반으로 한 올인원 솔루션을 제공할 예정이다.  
   
-Furthermore, the two companies will collaborate on developing tailored business models that cater to the unique needs of creators across diverse sectors. Specialized teams, made up of experts in areas such as fandom business, IP business, and global eCommerce, will be assembled to offer tailored consulting and operational services. These services will be built to meet the specific characteristics of each creator and their fandom, with the aim of accelerating growth and enhancing ownership. Through this collaboration, the companies aim to set a new standard for business models within the creator economy.  
+양사가 협업하는 신규 사업 모델은 다양한 분야의 크리에이터의 특성에 맞춰 커스터마이징 돼 제공된다. 팬덤 비즈니스∙IP비즈니스∙글로벌 이커머스 등 각 분야 별 전문가로 전담팀을 구성해 각 크리에이터와 크리에이터의 팬덤 특성에 맞는 컨설팅 및 오퍼레이션 서비스를 제공, 크리에이터의 성장 동력을 제고하고 오너십을 높일 예정이다. 이를 통해, 양사는 크리에이터 이코노미의 차세대 비즈니스 모델을 제시하고자 한다.  
   
-"TREASURE HUNTER and bemyfriends share a common vision, one that extends beyond creators to view them as self-reliant entrepreneurs," says Jae-Ryong Song, CEO of TREASURE HUNTER. "Drawing from our decade-long engagement in fostering diverse creators within the creative economy, we look forward to collaborating actively with bemyfriends to establish a virtuous cycle within the creative economy landscape, empowering creators to independently manage their customers."  
+트레져헌터 송재룡 대표는 “트레져헌터와 비마이프렌즈는 크리에이터가 단순 ‘창작자’를 넘어 독립적인 ‘창업가’가 되어야 한다는 공통된 비전을 갖고있다”며 “지난 10여년 간 크리에이터 이코노미의 최전방에서 다양한 크리에이터들을 적극 지원해 온 경험과 노하우를 바탕으로, 비마이프렌즈와 함께 크리에이터가 그들의 고객을 직접 관리하는 크리에이터 이코노미의 선순환 구조를 만들어 나가기 위해 적극 노력해 나갈 것이다”고 밝혔다.  
   
-"The expansion of the creator economy depends on how much autonomy creators have and how well they develop their own businesses as entrepreneurs," states Brice Lee, co-CEO of bemyfriends. "It's crucial for creators to not be dependent on platforms while relying on their subscriber base, as this influences both their ability to secure stable revenue and the quality of their content. We anticipate that the synergy between bemyfriends' expertise in IT technology and fandom business strategy, coupled with TREASURE HUNTER's in-depth understanding of the creator industry, will have a transformative impact on the creator economy."   
+비마이프렌즈 이기영 공동대표는 “크리에이터 산업의 확장은 결국 크리에이터가 주체성을 얼마나 가지느냐, 창업가로서 독자적인 비즈니스를 잘 전개하고 있느냐에 달려 있다. 크리에이터가 플랫폼에 종속되지 않고, 구독자 의존도를 적정하게 유지하는 것이 안정적인 수익 확보와 콘텐츠의 질에 영향을 미치기 때문이다”며 “비마이프렌즈가 가진 IT 기술력과 팬덤 비즈니스 노하우가 트레져헌터의 크리에이터 산업 노하우와 만나 크리에이터 이코노미에 폭발적인 영향을 미칠 것으로 기대한다”고 말했다.   
   
-In the past two years, bemyfriends has successfully expanded the fandom business across various sectors, ranging from K-Pop to media and individual creators, thereby demonstrating the scalability of the fandom business. The company has been particularly active in supporting popular YouTube creator Osaka544 on their official b.stage platform, most prominently through the release of special merchandise to celebrate the creator's milestone of reaching 1 million subscribers. Additionally, bemyfriends has accrued various success stories, notably planning, producing, and selling official tour merchandise for MONSTA X member I.M., a move that has garnered widespread attention from global fans.
+한편, 비마이프렌즈는 K-POP부터 미디어, 크리에이터 등 다양한 분야에서 성공적으로 팬덤 비즈니스를 전개하며 ‘팬덤 비즈니스’의 무한한 확장성을 입증해 나가고 있다. 특히, 인기 유튜브 크리에이터 ‘오사카에 사는 사람들’이 비스테이지를 통해 100만 구독자 기념 굿즈를 출시하며 팬덤과 호흡하도록 적극 지원하고, 몬스타엑스의 멤버 ‘I.M(아이엠)’의 공식 투어 MD 기획·제작 및 판매를 통해 글로벌 팬덤의 뜨거운 관심을 받으며 다양한 성공 사례를 확보해 나가고 있다.

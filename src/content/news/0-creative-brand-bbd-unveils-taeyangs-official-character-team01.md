@@ -1,12 +1,12 @@
 ---
 title: "비마이프렌즈 ‘비비디(BBD)’, 태양 공식 캐릭터 ‘팀영원(TEAM01)’ 공개"
-date: 2026-06-03T15:00:00.000Z
-category: "product"
+date: "2026-06-04T00:00:00.000Z"
+category: "success-stories"
 excerpt: "비마이프렌즈 자체 크리에이티브 브랜드 ‘비비디’, 태양 공식 캐릭터 공개 태양이 직접 캐릭터 개발에 참여… 캐릭터 ‘영원(01)’ 중심 세계관 구축 비스테이지 기반 콘텐츠·스토리텔링 연계… 팬 경험형 IP 프로젝트 확장"
-image: "/uploads/news/0-creative-brand-bbd-unveils-taeyangs-official-character-team01.jpg"
+image: "/uploads/news/ko/0-creative-brand-bbd-unveils-taeyangs-official-character-team01.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/creative-brand-bbd-unveils-taeyangs-official-character-team01-ko/"
-originalId: 989
+originalId: 988
 ---
 
 *   **비마이프렌즈 자체 크리에이티브 브랜드 ‘비비디’, 태양 공식 캐릭터 공개**

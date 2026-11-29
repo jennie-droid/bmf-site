@@ -1,12 +1,12 @@
 ---
 title: " 비스테이지, 전소미 공식 팬 커뮤니티 오픈… 글로벌 팬덤 소통 본격 가동"
-date: 2025-05-25T15:00:00.000Z
-category: "ma"
+date: "2025-05-26T00:00:00.000Z"
+category: "success-stories"
 excerpt: "비스테이지 통해 실시간 소통 및 독점 콘텐츠 제공… 팬덤 활동 전 과정 통합 운영"
-image: "/uploads/news/26-jeonsomi-official-fan-community.jpg"
+image: "/uploads/news/ko/26-jeonsomi-official-fan-community.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/jeonsomi-official-fan-community-ko/"
-originalId: 781
+originalId: 780
 ---
 
 *   **비스테이지 통해 실시간 소통 및 독점 콘텐츠 제공… 팬덤 활동 전 과정 통합 운영**

@@ -1,12 +1,12 @@
 ---
 title: "비스테이지, ‘스티커 샵’ 기능 출시 “밀도 높은 팬소통-추가 수익화 지원”"
-date: 2024-09-10T15:00:00.000Z
-category: "product"
+date: "2024-09-11T00:00:00.000Z"
+category: "announcements"
 excerpt: "비스테이지, 실시간 양방향 소통 기능 ‘비스테이지 팝’에 스티커 샵 기능 추가 비스테이지, 자체 기획∙제작한 캐릭터 스티커 3종 무료 제공∙∙∙아티스트 협업 유료 스티커도 출시 예정 비스테이지 “글로벌 팬덤의 플레이그라운드로 거듭날 수 있도록 진화할 것”"
-image: "/uploads/news/11-launch-sticker-shop-feature.jpg"
+image: "/uploads/news/ko/11-launch-sticker-shop-feature.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/launch-sticker-shop-feature-ko/"
-originalId: 654
+originalId: 655
 ---
 
 *   **비스테이지, 실시간 양방향 소통 기능 ‘비스테이지 팝’에 스티커 샵 기능 추가**

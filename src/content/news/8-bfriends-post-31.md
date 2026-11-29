@@ -1,73 +1,30 @@
 ---
-title: "Top 5 Takeaways From bemyfriends’ CMS 2022 Keynote"
-date: 2022-09-07T15:00:00.000Z
-category: "etc"
-excerpt: "On August 23 at the 2022 Content Marketing Summit in Seoul, bemyfriends’ co-CEO, Steve Seo, discussed how Web3 technologies are opening up the creator economy by empowering brands and creators to own their platform.  But what does owning your platform really mean, why is it becoming so important now"
-image: "/uploads/news/8-bfriends-post-31.jpg"
+title: "비마이프렌즈, 투자∙금융 전문가 박성욱 CFO 영입 조직 운영 전반 총괄, 전략 구축 및 투자 유치를 통한 글로벌 시장 공략 박차"
+date: "2022-08-17T00:00:00.000Z"
+category: "bfriends"
+excerpt: "박성욱 CFO, M&A, IPO, 투자 전 분야 두루 경험한 글로벌 투자 및 금융 전문가 글로벌 크리에이터 이코노미 솔루션으로서 비마이프렌즈의 성장 잠재력 현실화, 팬덤 비즈니스의 확장 지원 예정"
+image: "/uploads/news/ko/8-bfriends-post-31.jpg"
 featured: false
-sourceUrl: "https://bemyfriends.com/article/bfriends-post-31-ko/"
-originalId: 92
+sourceUrl: "https://bemyfriends.com/article/bfriends-post-31-kr/"
+originalId: 88
 ---
 
-On August 23 at the 2022 [**Content Marketing Summit**](https://contentseoul.com/) in Seoul, bemyfriends’ co-CEO, Steve Seo, discussed how Web3 technologies are opening up the creator economy by empowering brands and creators to own their platform.
+*   **박성욱 CFO, M&A, IPO, 투자 전 분야 두루 경험한 글로벌 투자 및 금융 전문가**
+*   **글로벌 크리에이터 이코노미 솔루션으로서 비마이프렌즈의 성장 잠재력 현실화, 팬덤 비즈니스의 확장 지원 예정**  
 
-But what does owning your platform really mean, why is it becoming so important now, and what can you do to get started on your journey toward online independence? Seo answered all those questions and more over the course of a keynote speech entitled “The Future of Fandom: How Platform Ownership Will Revolutionize the Creator Economy.”
+  
+![Sean](https://bmf-web-cdn.static.astage.in/20221229/edfec9b4-3caf-4a0f-a22d-600c660feaaa)
 
-Read on for five key takeaways from that presentation, including insights on how content creation is evolving, and how platform ownership can help you stay ahead of the curve.
-
-## 1\. The creator economy is expanding at a record pace
-
-The [**creator economy**](https://www.bemyfriends.com/article/fandom-101-post-17-en/) is growing, and it’s growing fast. How fast? Over the last decade, the creator economy’s year-on-year growth has increased from $600,000 in 2012 to a whopping $143 million in 2020. With an estimated 50 million global creators and a market size of $104 billion, the creator economy’s reach is wider than ever.
-
-![cms2022\_01](https://bmf-web-cdn.static.astage.in/20221229/df2297cf-3838-4c37-9a78-5860e804e2f5)
-
-As the creator economy has expanded, the line between creators and businesses has blurred. Creators have become businesses by building brands online, and businesses have become creators by leveraging content to reach their customers. Now, with so many platforms out there and so much competition for content, we’ve had to rethink how we build followings online. Which brings us to our next point:
-
-## 2\. Connections have become the currency of the creator economy
-
-[**True fans**](https://www.bemyfriends.com/article/fandom-101-post-21-en/) are worth their weight in gold, and they’re changing the calculus of how creators – both big and small – build businesses based on fandom.
-
-For many creators, the question isn’t “How many followers do you have?” It’s “How many loyal fans do you have?” How are you monetizing your relationships with those fans, and what else could you be doing to bring them closer to your brand? 
-
-The true value of fandom has never been clearer. Those who recognize that value and take steps to enhance it are setting themselves up for lasting success.
-
-![cms2022\_02](https://bmf-web-cdn.static.astage.in/20221229/f38763cd-989b-452b-9a97-630e1d928174)
-
-## 3. Ownership means everything in a Web3 world
-
-For too long, if you built a presence online, you didn’t have full control over it – Big Tech companies did. Because they owned the social media platforms, they set the algorithms and revenue shares, and they decided what content was allowed and what wasn’t.
-
-![cms2022\_03](https://bmf-web-cdn.static.astage.in/20221229/9f4fdc0c-1364-45ec-b46f-33d821cb9c32)
-
-For years, we’ve accepted this dynamic as a necessary reality of using social media to grow our brand. But not anymore. The next evolution of the internet – a decentralized, blockchain-based internet known as [**Web3**](https://www.bemyfriends.com/article/bstage-post-26-en/) – has opened a door for us to finally get around these gatekeepers of the online world.
-
-Web3 will offer a chance to reimagine the internet and rebuild platforms based on fresh principles. While there are still plenty of questions about what the Web3 era will look like, experts agree that ownership will be key.
-
-![cms2022\_04](https://bmf-web-cdn.static.astage.in/20221229/31633b00-c729-455b-a55b-7d5e10bbf208)
-
-## 4\. The benefits of platform ownership are clear
-
-One of the key benefits of platform ownership is the ability to take control over how content is monetized. Owning your own platform allows you to directly monetize your relationships with followers by selling things like memberships and subscriptions.
-
-Revenue streams like these allow you to take the middlemen (platforms) out of the equation. This can reduce your reliance on shares of ad sales, which have always favored social media platforms. So now, instead of selling advertisers indirect access to your fans, you can sell your fans direct access to you.
-
-But the benefits go well beyond monetization. Owning your own platform also gives you access to all its data, which you can use to identify your biggest fans and most loyal customers. On top of that, gathering content and fans on a single platform is a great way to build community, and much more convenient than producing content on multiple channels and tailoring it to cater to other platforms’ guidelines and algorithms. This means you can create the content you want, how you want, and when you want.  
-![cms2022\_05](https://bmf-web-cdn.static.astage.in/20221229/e0e76f81-d116-4954-9395-13ff1f927d9b)
-
-## 5\. Ownership is for everyone
-
-You don’t need to have tens of thousands of fans to build a sustainable business through platform ownership. Creators of all sizes can unlock the true power of their fandom by taking advantage of the fundamental freedoms that owning your own platform brings. 
-
-When you’re ready to take control of your platform, put yourself in your fans or customers’ shoes and ask yourself these questions first:
-
-· What’s missing from your current website experience? Is there something that fans have asked for?
-
-·  Who are your fans and what is most important to them? Do they want exclusive content? Direct communication? Early access to merchandise?
-
-·  What can you do to make your fans feel more special?
-
-·  What are your biggest revenue drivers? (This will help you determine the best opportunities for monetization.)
-
-## Take control of your platform
-
-Visit [**bstage.in**](https://www.bstage.in/) to find out how bemyfriends’ bespoke platform builder, b.stage, can help you turn your followers into lifelong fans and enjoy a simpler and more rewarding creative experience.
+**2022년 8월 17일** – 글로벌 팬덤 비즈니스 전문 스타트업 비마이프렌즈가 투자∙금융 전문가 박성욱씨를 최고재무관리자(Chief Financial Officer, 이하 CFO)로 영입했다고 밝혔다. 박성욱 CFO는 비마이프렌즈에 합류해 조직 운영 전반을 총괄하며 전략 구축, 투자 유치 및 글로벌 사업 확대에 기여할 예정이다.  
+  
+박성욱 CFO는 15년 이상 글로벌 투자 은행과 사모펀드, 벤처캐피털에서 인수합병, 기업상장, 투자 전 분야를 두루 경험한 재무 분야 전문가다. 그는 연세대학교 컴퓨터산업공학과를 거쳐 미국 UC버클리 경영학과를 졸업한 뒤, UBS Investment Bank 샌프란시스코의 Global Technology Group에서 글로벌 비즈니스 역량을 축적했다. 이후 국내 Citigroup Global Markets에서 추가적인 IB 경력을 쌓은 뒤, H&Q Asia Pacific/H&Q Korea에서 사모펀드 바이아웃 투자로, LB인베스트먼트에서 벤처캐피탈 투자자로 근무한 바 있다.   
+  
+비마이프렌즈는 글로벌 투자 및 자금 운용 역량을 갖춘 박성욱 CFO와 함께 비마이프렌즈의 글로벌 운영 목표 달성을 위한 전략 활동을 이어 나갈 계획이다. 현재 비마이프렌즈는 글로벌 크리에이터를 대상으로 무료로 서비스를 제공하고 있으며, 최근 확장된 이커머스, 커뮤니티 등을 기반으로 크리에이터 이코노미 및 팬덤 비즈니스 확장을 드라이브 하고 있다. 박성욱 CFO는 글로벌 사업 확대를 위한 조직 운영 총괄, 투자 유치, 전략 구축 등 업무를 담당하며 비마이프렌즈의 글로벌 행보에 힘을 더할 예정이다.  
+  
+비마이프렌즈 이기영 공동대표는 “인수합병, 기업상장, 투자 경험이 풍부한 금융 전문가 박성욱 CFO가 합류해 기쁘다. 비마이프렌즈는 박성욱 CFO와 함께 견실한 경영 관리 기반을 구축하고 글로벌 경쟁력 강화, 해외사업 확장에 속도를 낼 것"이라고 밝혔다.  
+  
+박성욱 CFO는 “국내외 다양한 산업군에 걸쳐 플랫폼, 커머스, 기술 기업들을 검토하고 투자하면서 국내 기업으로서 글로벌에서 화려하게 꽃을 피울 수 있는 기업의 기준을 알게 되었다. 바로 콘텐츠,  크리에이터 이코노미와 맞닿아 있고, 비즈니스 모델로서는 소프트웨어 SaaS가 국경이 없이 확장 가능하다는 점이다. 이 기준에 정확히 부합하는 기업이 비마이프렌즈라고 생각되어 주저없이 조인하게 되었다”고 말했다. 또, “비마이프렌즈가 가진 글로벌 크리에이터 이코노미 솔루션으로서의 성장 잠재력을 오퍼레이터로서 직접 현실화하고 싶다”고 포부를 밝혔다.  
+  
+한편, 누구나 손쉽게 세상에 하나뿐인 자신만의 크리에이터/브랜드 플랫폼을 구축할 수 있도록 지원하는 비마이프렌즈는 최근 비스포크 플랫폼 빌더 비스테이지의 글로벌 ‘이커머스’와 ‘커뮤니티’ 서비스를 오픈했다. 비스테이지의 ‘이커머스’를 활용하면 크리에이터∙브랜드는 각 플랫폼 운영에 맞게 직접 상품 등록, 출고 및 배송 등 총체적인 샵 운영과 효율적인 관리가 가능하며, 이커머스와 함께 오픈한 ‘커뮤니티’ 서비스는 크리에이터와 팬 간의 진정성 있는 소통과 참여를 더욱 활발히 할 수 있게 지원한다. 이커머스와 커뮤니티를 운영하는 대표적인 비스테이지 오너로는 드라마 '이상한 변호사 우영우'와 e스포츠 구단 ‘T1’이 있다.  
+  
+비스테이지는 크리에이터가 자신을 표현하고, 콘텐츠를 공유하고, 팬과 소통하며, 수익을 창출하는 크리에이터 활동 전반을 모두 지원하며 크리에이터와 팬의 유의미한 관계를 형성하고, 진정한 크리에이터 이코노미 시대를 실현한다. 비스테이지에 대한 자세한 정보는 비스테이지 웹사이트([bstage.in](http://bstage.in))에서 확인할 수 있다.

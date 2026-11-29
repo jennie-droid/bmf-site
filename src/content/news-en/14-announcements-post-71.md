@@ -1,7 +1,7 @@
 ---
 title: "bemyfriends Takes Data Ownership to the Global Fandom Business with ISO 27001 Certification"
-date: 2023-04-13T15:00:00.000Z
-category: "product"
+date: "2023-04-14T00:00:00.000Z"
+category: "announcements"
 excerpt: "As a startup, bemyfriends has invested in global information security management to accelerate its global business and has a CISO division dedicated to data security. Brice Lee, CEO of bemyfriends, states that “Data ownership is b.stage's unique advantage, and we are committed to strengthening infor"
 image: "/uploads/news/14-announcements-post-71.jpg"
 featured: false

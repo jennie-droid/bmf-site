@@ -1,7 +1,7 @@
 ---
 title: "b.stage Surpasses 1 Million Monthly Active Users, Demonstrating Global Usability for Core Fans"
-date: 2024-05-13T15:00:00.000Z
-category: "product"
+date: "2024-05-14T00:00:00.000Z"
+category: "announcements"
 excerpt: "b.stage rapidly expands its global client base, acquiring users in Korea, the U.S., Japan, and the U.K., and significantly increasing monthly active users (MAUs). With users spread across 224 countries and a 70% retention rate, b.stage demonstrates strong global loyalty and presence. b.stage reinfor"
 image: "/uploads/news/14-surpasses-1million-mau.jpg"
 featured: false

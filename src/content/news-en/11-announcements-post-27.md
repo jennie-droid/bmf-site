@@ -1,8 +1,8 @@
 ---
 title: "bemyfriends Signs MoU With Social Token Platform Fanto to Strengthen Creative Ownership for Web3 Era"
-date: 2022-07-10T15:00:00.000Z
-category: "product"
-excerpt: "MoU allows creators to establish their own digital economy using bemyfriends’ bespoke platform builder, b.stage Adding social token support to b.stage opens up new ways for platform-independent creators to monetize content, boost engagement and reward fans  MoU will accelerate transition to a sustai"
+date: "2022-07-11T00:00:00.000Z"
+category: "announcements"
+excerpt: "MoU allows creators to establish their own digital economy using bemyfriends’ bespoke platform builder, b.stage Adding social token support to b.stage opens up new ways for platform-independent creators to monetize content, boost engagement and reward fans MoU will accelerate transition to a sustain"
 image: "/uploads/news/11-announcements-post-27.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-27-en/"

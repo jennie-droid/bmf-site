@@ -1,95 +1,84 @@
 ---
-title: "How Rewards Influence the Fandom Business"
-date: 2023-04-05T15:00:00.000Z
-category: "product"
-excerpt: "Rewards make customers more likely to take certain actions. \"Liking something\" can motivate action in the fandom business, but other efforts are needed to activate these tendencies further. This calls for a scenario where fans are motivated to engage in fan activities, which we may call a reward cir"
-image: "/uploads/news/6-fandom-101-post-68.jpg"
+title: "팬덤 비즈니스에 미치는 리워드의 영향력"
+date: "2023-04-06T00:00:00.000Z"
+category: "fandom-business"
+excerpt: "팬들을 대상으로 하는 팬덤 비즈니스에서는 ‘좋아함’이 행동의 동기가 될 수 있지만 이를 더욱 활성화시키기 위해서는 다른 노력이 필요하다. 팬들이 팬 활동을 반복하도록 동기를 부여하는 시나리오, 즉 보상 회로(Reward Circuit)를 발굴해야 한다. 리워드 프로그램을 팬덤 비즈니스에서는 어떻게 적용하는지 살펴 보자."
+image: "/uploads/news/ko/6-fandom-101-post-68.jpg"
 featured: false
-sourceUrl: "https://bemyfriends.com/article/fandom-101-post-68-ko/"
-originalId: 239
+sourceUrl: "https://bemyfriends.com/article/fandom-101-post-68-kr/"
+originalId: 238
 ---
 
-The American psychologist Skinner became famous for his animal experiments exploring the theory that human behavior is motivated by rewards. Skinner argued that people will always work to elevate themselves in order to receive rewards. It makes no difference whether those rewards are extrinsic, intrinsic, material, psychological, or gained to obtain or protect something.  
+미국의 심리학자 스키너는 동물실험을 통해 ‘인간은 보상 없이 행동하지 않는다’는 이론으로 명성을 떨쳤다. 외재적인 보상이나 내재적인 보상, 물질적인 보상이나 심리적인 보상, 무언가를 얻기 위한 보상이나 지키기 위한 보상 등을 가리지 않고, 인간은 보상을 목표로 자신을 격상시켜 나가는 존재라고 그는 말했다.  
   
-Perhaps because of these natural human tendencies, more businesses have started providing compensation in the name of rewards. In this article, we will have a look at the business impact of providing rewards to customers.  
+이런 인간의 특성 때문일까? 이미 비즈니스에서는 보상을 ‘리워드(Reward)’란 이름으로 익숙하게 활용해 왔다. 제품 혹은 서비스의 고객에게 시의적절하게 보상을 제공하며 스키너만큼 비즈니스에 미치는 영향을 집중적으로 살펴본 것이다. 결론부터 얘기하면 보상은 고객의 행동 빈도를 높여준다.   
   
-Rewards make customers more likely to take certain actions. "Liking something" can motivate action in the fandom business, but other efforts are needed to activate these tendencies further. This calls for a scenario where fans are motivated to engage in fan activities, which we may call a reward circuit. That being said, let's find out how to implement a reward program in the fandom business.  
+팬들을 대상으로 하는 팬덤 비즈니스에서는 ‘좋아함’이 행동의 동기가 될 수 있지만 이를 더욱 활성화시키기 위해서는 다른 노력이 필요하다. 팬들이 팬 활동을 반복하도록 동기를 부여하는 시나리오, 즉 보상 회로(Reward Circuit)를 발굴해야 한다. 리워드 프로그램을 팬덤 비즈니스에서는 어떻게 적용하는지 살펴 보자.  
   
-One question before we begin, though—why do businesses offer rewards to their customers? Well, rewards carry a whole range of benefits to a business, and we'll have a look at some of them.   
-  
-  
-**Why do businesses offer rewards to their customers?**   
-In the gaming industry, small achievements can add up quickly to help players reach big achievements. Whenever a new game is released, players get the huge reward of "Levelling up" from the beginning. This allows new users to get over their anxiety and take on challenges with an assertive attitude. Even small rewards can help games and businesses grow.  
-  
-Online shopping websites encourage customer engagement through the achievement of tasks or missions. According to the market research institute Macromill Embrain, 79% of consumers decide whether to make a purchase after reading product reviews. Companies will therefore give rewards in the form of points and coupons to customers who write product reviews. The companies gain from this as reviews encourage potential consumers to make a purchase.  
-  
-Platform companies that have grown into communities distribute profits as rewards to loyal customers as a way to revitalize the community. As the number of loyal participants increases, so does the quantity and quality of services, which attracts new users.  
-  
-The food and beverage industry uses rewards in an omnichannel\* retail strategy that connects online and offline spaces. For example, Starbucks has been connecting its offline services with its online app through the My Starbucks Rewards program. The app records the purchase history whenever a customer buys coffee in-store, and customers can earn online rewards for subsequent orders. In doing so, Starbucks bridges the gap between online and offline and enables seamless in-store redemption of rewards, creating a consistent customer experience.  
-  
-In the advertising industry, reward video ads are frequently used to showcase the characteristics of a product or service. If a user watches a video ad from beginning to end, they can be rewarded with game items or cash. Encouraged by the single purpose of receiving a reward, reward ads lead potential consumers to learn about the brand.  
-**\* Omnichannel:** A service that allows consumers to search for and purchase products across a range of channels, including online, offline, and mobile.  
+그 전에 비즈니스에서는 왜 고객에게 리워드를 제공할까? 리워드가 비즈니스 전반에 활용되는 데는 다양한 이점이 있다.   
   
   
-The advantages of such reward programs also apply to the fandom business.   
+**비즈니스에서는 왜 고객에게 리워드를 제공할까**  
+먼저 게임 업계에서는 작은 성과를 빠르게 이루어 큰 성과에 도달하게 한다. 새로운 게임을 출시할 때 초반에 레벨업이라고 하는 엄청난 보상을 주는데, 이는 신규 이용자들이 불안감을 내려 놓고 적극적인 자세로 도전에 임할 수 있게 한다. 작은 보상은 게임과 기업을 성장시키는 데 도움을 준다.  
   
-1) It can motivate fans who are new to fandom by offering incremental challenges to enhance their enjoyment of the fan experience.   
-2) It can encourage fan engagement through interactive comments and emoticons, as well as fan-curated content.   
-3) By granting emblems, badges, and digital rewards to highly engaged fans, it is possible to foster the expansion of the fan community.   
-4) It reinforces the notion that there is no distinct boundary between online and offline engagement, as fans can attend in-person events hosted by their favorite brands and receive online rewards.  
- 5) Lastly, the brand's values can be communicated through rewards by connecting them with the brand's products and services.  
+쇼핑몰의 경우 과업 달성(미션)을 통해 고객 참여를 유도한다. 시장조사전문기관 마크로밀 엠브레인의 트렌드모니터에 따르면  소비자들의 79%가 상품의 리뷰를 보고 구매 여부를 결정하기 때문에 제품 리뷰 작성에 적립급, 쿠폰 형태의 리워드를 지급하고 있다. 리뷰에 대한 보상으로 잠재 소비자들의 구매를 촉진시키는 효과를 준다.  
   
-In this way, rewards contribute to both encouraging fan interaction and maintaining a record of fan activities. Then, at what point is it optimal to distribute rewards in order to get fans engaged? What are the typical missions and reward categories used to determine distribution?  
+커뮤니티로 성장한 플랫폼 사들은 로열티 높은 고객에게 수익을 리워드로 나눠주며 다시 커뮤니티를 활성화한다. 충성도 높은 참여자가 많아질수록 서비스의 양과 질이 높아져서 신규 사용자의 유입도 함께 늘릴 수 있다.   
   
-![](https://bmf-web-cdn.astage.in/20230405/7d79fe7e-8a87-4832-ab31-c365631483d7)  
+식음료 업계는 온∙오프라인을 연계한 옴니채널(Omni Channel)\* 리테일 전략에 리워드를 활용한다. 스타벅스는 ‘마이 스타벅스 리워드(My Starbucks Rewards)' 프로그램을 통해 오프라인의 실물 서비스를 온라인(앱)과 연결해왔다. 오프라인으로 커피를 구매하면 앱에 히스토리가 쌓이고, 계속된 주문으로 온라인으로 발급된 리워드는 오프라인에서 다시 사용할 수 있도록 온∙오프라인의 경계를 지우고 고객에게 일관된 경험을 하게하는 단초가 된다.  
   
+광고 업계에서는 보상형 동영상 광고(리워드 광고)로 제품과 서비스의 특징을 효과적으로 각인시킨다. 유저가 동영상 광고를 끝까지 시청하면 게임 아이템이나 캐시 등으로 리워드를 지급하는 형식이다. 보상을 얻기 위해 잠재 소비자는 끝까지 브랜드를 학습하게 된다.  
+**\* 옴니채널(Omni Channel):** 소비자가 온라인, 오프라인, 모바일 등 다양한 경로를 넘나들며 상품을 검색하고 구매할 수 있도록 한 서비스  
   
-**The timing and types of reward distribution in the fandom business**  
-First, let's have a look at the best timing for awarding rewards. Depending on the brand's preference, rewards can be used as an element that arouse fans' excitement from the beginning or as the outcome at the end of a mission. The former is suitable for attracting new fans, whereas the latter may be more fitting for enhancing engagement among existing fans.   
+이와 같은 리워드 프로그램의 장점은 팬덤 비즈니스에서도 그대로 적용된다.   
+1) 팬 활동 초기에 있는 팬에게 작은 미션을 연이어 달성하게 하며 팬 활동에 재미를 붙이게 한다거나 2) 댓글과 이모티콘을 이용한 상호작용, 팬이 직접 작성한 큐레이션 콘텐츠를 통해 다른 팬의 참여를 이끌어낼 수도 있다. 3) 또 이처럼 적극적으로 활동하는 팬들에게 앰블럼이나 배지, 그들만을 위한 디지털 리워드를 부여함으로써 팬 커뮤니티의 성장을 이끌어낼 수 있다. 4) 팬이 좋아하는 브랜드의 오프라인 행사에 참여하고 온라인으로 보상을 받으며, 온∙오프라인이 따로 있지 않음을 상기시켜 주기도 한다. 5) 또 브랜드의 제품이나 서비스와 연계된 리워드를 통해, 리워드 자체로 브랜드의 세계관을 전달할 수도 있다.  
   
-However, the brand image can suffer if the reward is given out too soon and without proper consideration. That's because fans seek out a brand for its authenticity and values. If you engage in the fandom business, you can choose between strategically placing rewards at the beginning or end of the process.  
+이렇듯 리워드는 팬과의 상호작용(interaction)을 위해 계속 이야깃거리를 제공하는 동시에 팬 활동의 히스토리를 간직할 수 있게 한다. 그럼 팬 활동에 동기를 부여할 리워드는 언제 지급하는 것이 좋을까? 리워드 지급에 기준이 되는 미션과 리워드 종류는 어떤 것이 있을까?  
   
-It is important to set clear parameters for the rewards—whether they are given early or late. Fans will have to participate in a mission or activity task to participate in a reward program. This lets you treat fans fairly by providing different benefits to groups of fans based on how actively they participate in your content.   
+![](https://bmf-web-cdn.astage.in/20230405/6f41480c-ffe0-4136-babd-d23eddce6473)  
   
-Then, what rewards can fans get when they complete the mission? Types of rewards can include leveling up, emblems or badges that indicate level, gifts in the form of points/coupons/discounts, cash rewards for specific actions, NFTs for loyal customers, tangible products, as well as digital assets such as images, videos, voices, and emojis.  
+ **팬덤 비즈니스에 적용되는 리워드 지급 시기/미션/종류**  
+우선, 리워드 지급 시기부터 알아보자. 브랜드가 짠 시나리오에 따라 보상이 마중물처럼 앞에 있기도 하고, 미션의 결과물처럼 뒤에 있기도 하다. 전자는 신규 팬을 유입시킬 때 해당되고, 후반은 기존 팬의 참여도를 높일 때 적합할 수 있다.   
+하지만 리워드가 초반에 제공돼 팬들의 주목을 끄는 방식으로 무분별하게 진행된다면, 보상은 오히려 브랜드 이미지를 해치는 요인으로 작용할 수 있다. 팬이란 브랜드의 진정성을 찾아 온 사람들로 가치 지향적인 면모를 보이기 때문이다. 따라서 팬덤 비즈니스 관계자는 브랜드의 전략에 따라 보상을 앞 혹은 뒤에 배치할 수 있다.  
   
+리워드가 초반에 있든 후반에 있든, 보상이 진행되기 위해서는 분명한 기준이 필요하다. 이를 팬들의 활동 과업, 즉 미션이라 하는데 미션은 리워드 프로그램에 필수 조건이다. 팬들에게 사심없이 공평하게 대하고 팬 활동에 따라 세분화된 팬들에게 개인화된 혜택을 제공할 수 있기 때문이다.   
   
-**Fan engagement is essential in the fandom business**  
-What is the biggest difference between the fandom business and other industries? The nature of the target audience. In the fandom business, customers are fans. As opposed to "customers" who purchase goods and services based on needs, fans are primarily driven by their affinity towards a company or individual brand.   
-  
-Therefore, the core purpose and impact of implementing a reward program in the fandom business is to encourage "increased fan engagement." As fans become more involved in the fandom business, their actions move to the next level.   
-  
-So, how can you enhance fan engagement? By looking at the characteristics of rewards, we can analyze their influence on the fandom business.  
+그렇다면 미션을 달성하면 어떤 리워드를 받을 수 있을까? 리워드의 종류에는 레벨업, 레벨업을 보장하는 엠블럼이나 배지, 수익을 나눠주는 경우나 선물처럼 지급하는 포인트/쿠폰/할인, 특정 행동으로 주는 캐시, 로열티 고객을 위한 NFT, 유형 제품, 이미지∙동영상∙음성∙이모티콘 등 디지털 자산 형태의 리워드가 있다.  
   
   
-**Different types of rewards and how they apply to the fandom business**  
-Each reward has the following characteristics.  
+**팬 참여가 중요한 팬덤 비즈니스**  
+다른 업계와 팬덤 비즈니스의 가장 큰 차이점은 무엇일까? 그건 바로 타깃의 성격이 다르다는 점이다. 팬덤 비즈니스에서 고객은 ‘팬(fan)’을 의미한다. 물품과 서비스의 필요에 따라 소비하는 ‘고객’과는 달리, 팬들은 기업이나 개인 브랜드를 향해 좋아하는 마음을 기본 동기로 움직인다.   
+따라서 팬덤 비즈니스에서 리워드 프로그램을 적용하는 가장 큰 이유이자 기대하는 핵심 효과는 ‘더 높은 팬 참여(Fan Engagement)’를 이끌어내는 것이다. 팬덤 비즈니스에서 팬들의 관여도가 깊어질수록, 팬들의 행동은 다음 단계로 나아간다.   
   
-**Firstly, implementing missions to receive rewards enhances fans' sense of achievement.**  
-Brands can create direct missions to encourage fan activity. It is possible to tailor missions to include things like making a purchase, filling out a survey, becoming a member, paying the initial fee, or even just leaving a comment or emoticon. By increasing fan activity and completing missions, fans can get reach a higher tier. This activates engagement from fans as they are motivated by achieving goals.  
-   
-**Secondly, acquiring rewards through missions creates a long-term habit for fans.**  
-Fandom business is a time-consuming business strategy. Just as it takes a long time for a fandom to form, it takes a long time for rewards to be paid out as fan activity accumulates. However, the effect is addictive enough to form a habit among fans through missions. Rewards boost fan activity.  
-   
-**Thirdly, fans can decorate, share, and brag about their rewards.**  
-Rewards issued by a fandom business include digital rewards in the form of videos/images/audio, point rewards that can be used for purchases, NFTs that provide ownership of content to fans, and emblems/badges that appear for each mission accomplished. All of this can stimulate fans' desire to collect. If you set up a space online where fans can display the results of the rewards they have collected, they can share and boast about their fan activities.  
-   
-**Fourth, rewards get fans more involved in the community and serve as a symbol of unity.**  
-The community deepens the relationship not only between brands and fans but also between the fans themselves. In addition, the data generated from these connections—which owning your own platform gives you access to—can provide you with invaluable hints for developing your reward program strategy. In particular, NFTs are granted as rewards to users who actively engage in community activities. This allows for the digitization of content ownership through the issuance of NFTs to fans. Rather than just being an investment, NFTs have become a way to strengthen communication and unity between brands, consumers, and fans by building communities.  
-   
-Reward programs increase fan engagement and loyalty by providing incentives with appropriate limits. In addition, showcasing the rewards within the community provides both the tangible and intangible rewards that fans want for their activities.  
+팬 참여는 어떻게 이루어낼 수 있을까? 리워드의 특징을 살펴 보며, 팬덤 비즈니스에서 리워드가 미치는 영향력을 분석해 볼 수 있다.  
   
-![](https://bmf-web-cdn.astage.in/20230405/ff71f5cf-ca05-4236-bd72-5187b2c177d1)  
   
-Reward programs make it easier for companies to manage fan communities while also encouraging organic fan engagement. In addition, fans can be categorized in accordance with their fan activities through the use of distinct reward benefits. When fans are broken down into smaller groups, it's easier to give them individualized benefits. This, in turn, fosters a virtuous circle by enhancing the loyalty of fans. Rewards enable advanced fandom management where fans can also benefit.  
-   
-Fans can prove their loyalty to the brands they like with records of their fan activities. Collecting rewards is also a means of reminiscing and sharing experiences that creates a feeling of closeness with the brand.  
-   
-If you are a brand engaging in the fandom business, be sure to find both significant and minor rewards that can make your fans happy. Fans appreciate being rewarded, and it helps the fandom business grow. The higher the fan engagement, the bigger the fandom business.  
+**리워드의 특징으로 본 팬덤 비즈니스 활용 전망**  
   
- \* Reference:  
+리워드는 각각 이런 특징이 있다.   
+**하나, 리워드를 위한 미션은 적극적인 팬 참여를 유도해 팬의 성취감을 높인다.**  
+브랜드는 리워드의 기준이 되는 미션을 직접 생성할 수 있다. 미션의 종류에는 상품 구매, 설문 참여, 회원 가입, 멤버십 최초 결제, 포스트 댓글 혹은 이모티콘 작성 등의 미션으로 다양하게 구성할 수 있는데, 팬들은 미션을 수행하며 팬 활동의 혜택을 등급별로 받을 수도 있다. 팬 활동을 늘려 미션을 연이어 달성하면 팬 등급이 상향될 수 있는데, 이는 팬들에게 목표를 제시해 팬 참여를 활성화하는 데 도움이 된다.  
+  
+**둘, 미션을 통한 리워드 취득은 팬들에게 장기적인 습관을 만들어 준다.**  
+팬덤 비즈니스는 시간이 오래 걸리는 비즈니스 전략이다. 팬덤이 형성되는 데 오랜 시간이 걸리는 것처럼, 팬 활동이 쌓일 때 지급받을 수 있는 리워드의 오고 감도 장시간이 걸린다. 하지만 미션을 통해 팬들에게 습관을 형성해줄 수 있을 만큼 효과는 중독적이다. 리워드는 팬 활동을 고양시킨다.  
+  
+**셋, 지급받은 리워드는 꾸미고 공유하고 자랑할 수 있다.**  
+팬덤 비즈니스에서 발행할 수 있는 리워드는 영상/이미지/음성 타입의 디지털 리워드, 구매에 이용할 수 있는 포인트 리워드, 팬들에게 콘텐츠의 소유를 제공할 수 있는 NFT, 미션 달성마다 나오는 앰블럼/배지 등을 통해 팬들의 수집욕을 자극할 수 있다. 이렇게 차곡차곡 모은 리워드 결과물들을 전시할 수 있는 공간을 온라인에 마련해 둔다면, 팬들끼리 팬 활동을 공유하고 자랑할 수 있다.  
+  
+**넷, 리워드는 커뮤니티 안에서 심화되고 결속을 확인하는 수단이 된다.**  
+커뮤니티는 브랜드와 팬, 팬과 팬의 관계를 심화시키고 그 사이에서 벌어지는 데이터를 통해 리워드 프로그램을 구축할 힌트를 제공해 준다. 특히, 커뮤니티 활동을 적극적으로 하는 사용자에게 NFT를 리워드로 제공하기도 하는데 이는 팬들에게 NFT를 발행함으로써 콘텐츠 ‘소유’를 디지털화하게 할 수 있다. NFT 자체를 활성화 시키는 방법도 ‘커뮤니티’에 있는데 이는 NFT가 투자 수단보다는 브랜드와 소비자, 그리고 팬들 간에 소통과 결속을 확인하는 수단으로 자리를 잡았기 때문이다.  
+  
+리워드 프로그램은 적절한 한계와 보상을 통해 팬 참여를 높이고 로열티를 제공한다. 또한 커뮤니티 내에서 지급한 리워드를 자랑함으로써 팬 활동에 대한 물질적 보상과 심리적 보상을 동시에 채워주기도 한다.   
+![](https://bmf-web-cdn.astage.in/20230405/cce51bdb-6232-4b12-8abb-1b09c92e3dbe)  
+ 리워드 프로그램을 통해 비즈니스 관계자는 팬 참여, 팬덤 활성화를 자연스럽게 이끌어 내면서 팬 커뮤니티 운영 부담을 줄일 수 있다. 또한 리워드 혜택을 차등화 함으로써 팬 활동에 따른 팬들을 분류할 수도 있다. 이렇게 팬들을 그룹핑하면 팬들에게 더 개인화된 혜택을 제공할 수 있다. 이는 다시 팬들의 로열티를 높이며 선순환을 만들어낸다. 이렇듯 리워드는 진화된 팬덤 관리를 가능하게 한다.  
+  
+팬들에게도 이점이 있다. 팬이 된 대상인 브랜드에게 팬 활동에 대한 히스토리를 증명할 수 있다. 그동안 받은 리워드를 수집해 추억을 공유하는 매개체로 활용하는 것이다. 이는 브랜드와 친밀감을 느끼게 한다.  
+  
+팬덤 비즈니스를 한다면 팬들을 기쁘게 해줄 수 있는, 크고 작은 보상들을 아낌없이 발굴해보자. 리워드에 대한 이점은 팬들을 위한 이점이자 팬덤 비즈니스의 성장에도 보상을 줄 것이다. 팬 참여도가 높아질수록 팬덤 비즈니스는 커진다.  
+  
+ **\* 참고자료:**  
 [NFT의 성공에는 커뮤니티가 있다](https://creators.bstage.in/contents/64141bb8bdbf390b886c0341) | 크리에이터스  
 [2022년 리워드(X2E) 앱 18종 분석](https://www.openads.co.kr/content/contentDetail?contsId=8909&koost=search_pbyk&koost_search=%EB%A6%AC%EC%9B%8C%EB%93%9C) | 다이티  
 [\[콘.스.프\] '좋아요'와 '댓글'은 돈이 됩니다](https://www.openads.co.kr/content/contentDetail?contsId=10305) | 문화편의점  
 HughesON <LEARN THE THREE Rs OF CUSTOMER LOYALTY PROGRAMS>  
-Pat Flynn, 『SUPERFANS』, Get Smart Books
+팻플린, 『슈퍼팬(SUPERFANS)』, 이영래 옮김, 알에이치코리아(RHK)

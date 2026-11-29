@@ -1,7 +1,7 @@
 ---
 title: "Grammy Award-Winning Hitmaker NE-YO Teams Up with b.stage To Launch Fan Engagement Platform Website"
-date: 2024-12-19T15:00:00.000Z
-category: "ma"
+date: "2024-12-20T00:00:00.000Z"
+category: "success-stories"
 excerpt: "NE-YO partners with b.stage to launch fan engagement platform website as he releases new music b.stage is rapidly expanding in the U.S. and Japan, widely recognized as a leading global platform for artists to engage fans with exclusive experience."
 image: "/uploads/news/20-neyo-launches-fan-engagement-platform.jpg"
 featured: false

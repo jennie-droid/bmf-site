@@ -1,8 +1,8 @@
 ---
 title: "bemyfriends' Creative Brand 'BBD' Unveils TAEYANG's Official Character 'TEAM01'"
-date: 2026-06-03T15:00:00.000Z
-category: "product"
-excerpt: "bemyfriends' In-House Creative Brand 'BBD' Reveals TAEYANG's Official Character  TAEYANG Personally Joins Character Development… Worldview Built Around 'YOUNGWON (01)' Connected with b.stage-Based Content and Storytelling… Expanding Fan-Experience-Driven IP Projects"
+date: "2026-06-04T00:00:00.000Z"
+category: "success-stories"
+excerpt: "bemyfriends' In-House Creative Brand 'BBD' Reveals TAEYANG's Official Character TAEYANG Personally Joins Character Development… Worldview Built Around 'YOUNGWON (01)' Connected with b.stage-Based Content and Storytelling… Expanding Fan-Experience-Driven IP Projects"
 image: "/uploads/news/0-creative-brand-bbd-unveils-taeyangs-official-character-team01.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/creative-brand-bbd-unveils-taeyangs-official-character-team01-en/"

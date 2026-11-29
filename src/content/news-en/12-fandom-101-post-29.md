@@ -1,8 +1,8 @@
 ---
 title: "How E-commerce Helps Creators Grow Their Business"
-date: 2022-08-11T15:00:00.000Z
-category: "product"
-excerpt: "From single content sales to memberships, social tokens and NFTs, there are many ways for creators to monetize content online and grow their business.  In a world that’s growing more digital by the day, tangible products are still a key source of revenue for many creators. In fact, according to the "
+date: "2022-08-12T00:00:00.000Z"
+category: "fandom-business"
+excerpt: "From single content sales to memberships, social tokens and NFTs, there are many ways for creators to monetize content online and grow their business. In a world that’s growing more digital by the day, tangible products are still a key source of revenue for many creators. In fact, according to the I"
 image: "/uploads/news/12-fandom-101-post-29.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/fandom-101-post-29-en/"

@@ -1,26 +1,26 @@
 ---
-title: "Popular Webtoon Creator 3woosil Opens Fan Platform With b.stage"
-date: 2022-10-19T15:00:00.000Z
-category: "ma"
-excerpt: "3woosil, the office worker turned webtoon writer with 200,000 followers on Instagram, has opened a b.stage to connect more closely with fans of her content. To celebrate the opening of her b.stage, 3woosil will host exclusive events on the platform."
-image: "/uploads/news/20-bstage-owners-58.jpg"
+title: "인스타툰 삼우실 & 시골삼우실, 비스테이지로 팬 플랫폼 오픈"
+date: "2022-10-20T00:00:00.000Z"
+category: "success-stories"
+excerpt: "‘20만 독자’ 사로잡은 직장인 인스타툰 삼우실, 비스테이지 오픈해 콘텐츠 팬 소통 강화 삼우실 비스테이지 오픈 기념 단독 이벤트 진행 등 찐팬과 관계 활성화 예정"
+image: "/uploads/news/ko/20-bstage-owners-58.jpg"
 featured: false
-sourceUrl: "https://bemyfriends.com/article/bstage-owners-58-ko/"
-originalId: 206
+sourceUrl: "https://bemyfriends.com/article/bstage-owners-58-kr/"
+originalId: 205
 ---
 
-*   **3woosil, the office worker turned webtoon writer with 200,000 followers on Instagram, has opened a b.stage to connect more closely with fans of her content.**
-*   **To celebrate the opening of her b.stage, 3woosil will host exclusive events on the platform.**
+*   **‘20만 독자’ 사로잡은 직장인 인스타툰 삼우실, 비스테이지 오픈해 콘텐츠 팬 소통 강화**
+*   **삼우실 비스테이지 오픈 기념 단독 이벤트 진행 등 찐팬과 관계 활성화 예정**
 
-![](https://bmf-web-cdn.static.astage.in/20230306/0afa896e-cf79-46d5-a329-32868ad2fc03)  
-**SEOUL, Korea - October 20, 2022** - 3woosil (@3woosil), a webtoon writer on Instagram whose content resonates with office workers, has opened a b.stage to provide services like full episodes and a space to communicate with content fans.  
+![](https://bmf-web-cdn.static.astage.in/20230306/8a732013-a145-41b6-ba39-c4c6ff744892)  
+ **2022년 10월 20일** \- 직장인들의 공감을 자아내며 큰 호응을 얻고 있는 인스타툰(인스타그램 웹툰)을 연재하고 있는 크리에이터, ‘삼우실(@3woosil)'이 비스테이지(b.stage)를 오픈하고 전편 몰아보기 등 서비스를 제공하며 콘텐츠 팬들과 소통을 위한 공간을 마련했다.   
   
-Kim Hyoeun, the creator of 3woosil, is a journalist and writer who has built a following by sharing stories and workplace know-how on Instagram. In 2018, the writer published a book based on her Instagram content called "How to Pay Back People Who Treat You Badly."  
+삼우실을 연재하는 김효은 작가는 기자 겸 작가로, 직장인들이라면 누구나 한 번쯤 겪었던 에피소드들과 직장생활의 다양한 노하우를 인스타툰으로 공유하며 팬덤을 형성하고 있다. 그는 삼우실의 인기에 힘입어 인스타툰을 재구성한 <함부로 대하는 사람에게 조용히 갚아주는 법(2018)> 책을 출간하기도 했다.  
   
-3woosil will use b.stage ([https://3woosil.bstage.in/](http://3woosil.bstage.in)) to upload popular webtoon content from Instagram, such as "Workplace Self-Defense," "Workplace Self-Defense One-Cut Cartoon," and "Countryside 3woosil." The creator will also post content like interviews and behind-the-scenes stories that fans can access directly on the platform. Additionally, her b.stage will feature a Community space that allows her to communicate and share news with fans and host events from time to time to enhance fan engagement.  
+삼우실 비스테이지([https://3woosil.bstage.in/](http://3woosil.bstage.in))에서는 ‘직장생활 호신술’, ‘직장생활 호신술 한컷만화’, ‘시골삼우실’ 등 인기 인스타툰 콘텐츠들이 업로드 된다. 또한 삼우실 작가의 인터뷰와 비하인드 스토리 등 콘텐츠들도 게재될 예정으로, 다양한 콘텐츠를 팬 플랫폼에서 바로 만나볼 수 있다. 또한 ‘찐팬’들에게 소식을 전달하고 소통할 수 있는 ‘커뮤니티’ 공간이 마련되어 있으며 ‘찐팬’과의 관계 활성화를 위해 비정기적으로 이벤트도 진행 중이다.  
   
-bemyfriends, a global fandom business company, has developed b.stage, a bespoke platform builder that enables individual creators to build and own their own platforms. By allowing creators to take ownership of their platforms, b.stage helps them create sustainable businesses. b.stage provides an all-in-one service for fandom businesses that includes content management, global eCommerce, and community, as well as merchandising, shop operations, and global agency logistics for physical products.  
+글로벌 팬덤 비즈니스 전문 기업 비마이프렌즈는 개인 크리에이터가 플랫폼을 직접 구축하고 소유할 수 있도록 하는 비스포크 플랫폼 빌더 ‘비스테이지(b.stage)’ 솔루션을 제공한다. 개인 크리에이터가 자신만의 플랫폼에서 오너십을 발휘하며 지속가능한 비즈니스를 창출할 수 있도록 도움을 준다. 비스테이지는 멤버십을 기반으로 콘텐츠, 글로벌 이커머스, 커뮤니티 등 팬덤 비즈니스에 필요한 다양한 서비스를 올인원으로 제공하고 있으며 유형상품의 기획(Merchandising)·샵 운영·글로벌 물류 대행 등 부가서비스도 제공하고 있다.  
   
-To celebrate the b.stage opening, 3woosil will host an exclusive event until October 22. Ten winners will be selected as part of the event to receive a voucher for the Korean photo booth company "Life Four Cuts."  
+한편, 삼우실 비스테이지는 오픈 기념으로 25일까지 비스테이지 단독 이벤트를 진행한다. 시골삼우실 오행시 댓글 이벤트로, 당첨자로 선정된 10명에게는 인생네컷 촬영권을 증정할 예정이다.  
   
-![](https://bmf-web-cdn.static.astage.in/20230306/e266f23b-75da-4b36-bc99-52996e7e74d3)
+![](https://bmf-web-cdn.static.astage.in/20230306/93a0d146-ec64-45e1-a716-380a4987cfb3)

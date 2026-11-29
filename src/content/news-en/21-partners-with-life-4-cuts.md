@@ -1,7 +1,7 @@
 ---
 title: "b.stage Partners with 'Life 4 Cuts' to Enhance Fandom Lifestyle Experience"
-date: 2025-04-20T15:00:00.000Z
-category: "product"
+date: "2025-04-21T00:00:00.000Z"
+category: "fandom-business"
 excerpt: "b.stage integrates 'photo frames' into fandom experiences to enrich fan lifestyle engagement From Star Stories to POP messages...b.stage fan content expands to photo frames"
 image: "/uploads/news/21-partners-with-life-4-cuts.jpg"
 featured: false

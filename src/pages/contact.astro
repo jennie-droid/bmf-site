@@ -52,7 +52,6 @@ const ui = await getUI('contact', loc);
   .page-hero h1{font-family:var(--font-display);font-size:clamp(56px,8vw,120px);font-weight:700;letter-spacing:-.045em;line-height:.92;margin:0}
   .sub{color:var(--secondary);font-size:22px;margin-top:32px;max-width:56ch;line-height:1.6}
   .sec{padding:100px 0}
-  .container{max-width:1320px;margin:0 auto;padding:0 40px}
   .contact-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:80px;align-items:start}
   .contact-info h2{font-family:var(--font-display);font-size:clamp(32px,4vw,56px);font-weight:700;letter-spacing:-.03em;margin:0 0 40px}
   dl{display:grid;grid-template-columns:auto 1fr;gap:16px 32px;margin:0}
@@ -66,4 +65,13 @@ const ui = await getUI('contact', loc);
   .contact-form textarea{resize:vertical}
   .contact-form button{align-self:flex-start;margin-top:12px;padding:16px 28px}
   @media(max-width:1024px){.contact-grid{grid-template-columns:1fr;gap:48px}}
+  .contact-info,.contact-form{min-width:0}
+  dd{overflow-wrap:anywhere}
+  .contact-form input,.contact-form select,.contact-form textarea{width:100%;min-width:0;border-radius:0}
+  @media(max-width:640px){
+    dl{grid-template-columns:1fr;gap:4px 0}
+    dd{margin-bottom:16px;font-size:17px}
+    .contact-form{padding:24px 20px}
+    .contact-form button{align-self:stretch;justify-content:center}
+  }
 </style>

@@ -1,80 +1,28 @@
 ---
-title: "How to Turn Fans Into Superfans"
-date: 2022-05-23T15:00:00.000Z
-category: "product"
-excerpt: "As social media expands and creators compete for consumers’ attention, one group in particular is becoming more important by the day: superfans.   While all fans are important, what separates these particular fans from the rest is the fact that they go above and beyond to support what you do. They’r"
-image: "/uploads/news/24-fandom-101-post-21.jpg"
+title: "“최정상 댄서들과 직접 소통할 수 있는 단 하나의 공간” 男 댄스 서바이벌 후즈더보스, 자체 플랫폼 오픈"
+date: "2022-03-21T00:00:00.000Z"
+category: "success-stories"
+excerpt: "팬, 출연진, 제작자 모여 콘텐츠 의미와 가치 더하는 소통의 장(場) 역할 기대"
+image: "/uploads/news/ko/24-fandom-101-post-21.jpg"
 featured: false
-sourceUrl: "https://bemyfriends.com/article/fandom-101-post-21-ko/"
-originalId: 70
+sourceUrl: "https://bemyfriends.com/article/fandom-101-post-21-kr/"
+originalId: 55
 ---
 
-As social media expands and creators compete for consumers’ attention, one group in particular is becoming more important by the day: superfans.  
- 
-
-While all fans are important, what separates these particular fans from the rest is the fact that they go above and beyond to support what you do. They’re the superheroes of your fanbase – more powerful than the Avengers, more energized than the X-Men, and endlessly loyal to you and your business.  
- 
-
-Whether you’ve just started creating or you’ve been building a fanbase for quite some time, you’ll want to make sure you’re doing everything you can to encourage your followers to become superfans. This article will tell you how to do just that, and how you can harness your fans’ power to grow your business.
-
-![](https://bmf-web-cdn.static.astage.in/20230120/ad1b98bf-faa7-4bbb-b4c5-1dee7ec9a73e)
-
-**What are superfans?**
-
-Your superfans are the core group of people who won’t hesitate to support you in any way they can.
-
-They don’t just love what you do and who you are; they feel personally invested in your success and they show it with their words and their wallets. They’re your most enthusiastic and regular customers – the ones who make sure to view (or buy) everything you create and will follow you wherever you go.
-
-Superfans offer a variety of big-time benefits, but they’re especially important when it comes to revenue and marketing. Allow us to explain.
-
+**팬, 출연진, 제작자 모여 콘텐츠 의미와 가치 더하는 소통의 장(場) 역할 기대**  
   
- 
-
-**Your most valuable supporters**
-
-Superfans are absolutely vital to building a sustainable business.
-
-The financial benefits of superfans are perhaps best summed up in the “true fan” theory described by experts like Wired editor [Kevin Kelly](https://kk.org/thetechnium/1000-true-fans/) and venture capitalist Li Jin. In a nutshell, the theory states that the creator economy has made it possible for creators to make a living off their work with just 1,000 – and even as little as 100 – devoted fans. The idea is that if you persuaded 1,000 (or 100) superfans to pay you $100 (or $1,000) a year, you would realize a total annual income of $100,000.
-
-If the prospect of reaching those figures seems unlikely, consider this: as Li Jin [notes](https://li-jin.co/2020/02/19/100-true-fans/), the number of people paying creators triple digits or more for content each month continues to rise, and if you converted just one new superfan a day, you’d have 100 in around three months and 1,000 in less than three years.
-
-![](https://bmf-web-cdn.static.astage.in/20230120/cccfb4f1-2be9-4837-a9f0-9109d7c4e219)
-
-_Li Jin's "100 True Fans" theory suggests creators can lead fans to become high-value purchasers by offering them bonus content, exclusive access and direct communication. (Source:_ _[a16z](https://future.a16z.com/1000-true-fans-try-100/)__)_
-
-* * *
-
+**2022년 3월 21일** - 팬덤 비즈니스 전문 스타트업 비마이프렌즈는 최정상 남자 댄서 13인의 서바이벌 콘텐츠 ‘WHO’S THE BOSS (이하 후즈더보스)’가 자체 플랫폼을 오픈했다고 전했다.   
   
+[후즈더보스 플랫폼](https://studiogrr.bstage.in/)은 해당 콘텐츠 제작사인 ‘334 제작소’가 비마이프렌즈의 비스포크 플랫폼 빌더 비스테이지(b.stage)를 활용해 구축했다. 팬들이 제작사 또는 다른 팬들과 소통하며 콘텐츠에 의미와 가치를 더하고, 나아가 출연진과 직접 연결될 수 있는 하나뿐인 후즈더보스만의 공간을 마련하기 위해서다.   
  
 
-As intriguing as those numbers are, the opportunities to earn become even more exciting when you build your own platform with solutions like [b.stage](https://bstage.in/). Whereas traditional platforms might keep a sizable share of fans’ payments to creators, b.stage offers more control over such payments and opens up more opportunities for off-platform monetization. Together, these solutions allow fans to support creators more directly.
-
-Monetization is just one of the many ways that superfans can add stability to the creating process. With a strong community of superfans, you won’t need to constantly stress over finding new followers. And whereas platforms’ algorithms can prevent typical fans from seeing your latest updates and creations, you can rest assured that your superfans will always be up to date on what you’re up to.
-
-  
+앞으로 제이블랙 등 후즈더보스 출연진이 자체 플랫폼에 직접 메시지를 남길 예정이며, 팬들은 이모티콘과 댓글을 통해 출연진과 소통할 수 있게 된다. 여러 채널을 번갈아 방문하는 번거로움 없이 한 플랫폼 안에서 출연진 다수와 이야기를 나눌 수 있어 팬들에게 특별한 경험을 제공할 것으로 기대된다. 후즈더보스 플랫폼에 유튜브 공식 영상을 임베드하는 형식으로 제공하는 지난 영상 콘텐츠도 확인할 수 있다. 단일 공간에서 출연진, 다른 팬들과 소통하면서 콘텐츠도 다시 보고 즐길 수 있어 확장적인 콘텐츠 경험을 누릴 수 있다.  
  
 
-**Your greatest ambassadors**
-
-The great thing about superfans is that they’re more than simply loyal followers; they’re also your greatest ambassadors. 
-
-Word of mouth has always been one of the most effective forms of marketing. By spreading the word about your content or brand wherever they can – which includes promoting your work with their own followers on social media – superfans take the word-of-mouth concept to a whole new level.
-
-The result is a benevolent cycle that helps grow your business. Here’s how it works. As you gain superfans, their enthusiasm for your work will inspire them to share it with more people. Those recommendations will lead more individuals to become members of your community, eventually resulting in more customers to purchase exclusive content and more superfans to spread the word about what you do.
-
-  
+334제작소 정재형대표는 “하나의 콘텐츠가 탄생하기까지 제작자, 출연진 등 많은 이가 노력과 애정을 쏟아붓는다. 이러한 콘텐츠를 더 많은 이들과 나눔으로써 콘텐츠에 담긴 열정과 가치가 더 많이 전파될 수 있기를 늘 바래왔다”며, “비마이프렌즈의 비스테이지는 콘텐츠를 만드는 크리에이터가 콘텐츠와 맞닿은 모든 접점에 대해 온전한 주도권을 갖고 스스로에게 최적화된 플랫폼을 설계할 수 있는 솔루션”이라고 말했다.  
  
 
-**How to turn fans into superfans**
+비마이프렌즈 배상훈 공동대표는 “팬덤은 엔터테인먼트의 심장과도 같다. 흥미로운 콘텐츠를 제작하고 생산하는 데서 그치지 않고, 팬과 의미있는 관계를 구축해 팬덤을 발전시킬 수 있는 역량이 날로 중요해지고 있다. 334제작소는 이를 정확히 인지하고 팬을 최우선으로 생각한 플랫폼을 구축했다”며, “비마이프렌즈가 지닌 팬덤에 대한 전문지식과 최상위 기술로 앞으로 더 많은 엔터테인먼트 콘텐츠 크리에이터와 팬들을 연결해나가겠다”고 밝혔다.  
+ 
 
-From exclusive content to collectible NFT-enabled rewards, [b.stage](https://bstage.in/) offers all the tools you need to turn fans into superfans. Here are five things platform owners can do to strengthen their connections to their fans.
-
-![](https://bmf-web-cdn.static.astage.in/20230120/1cb9a320-0c89-4dad-9aed-cee76c54c72b)
-
-**Seize your superpower**
-
-Superfans may be the superheroes of your fanbase, but don’t forget that as a creator in this rapidly evolving industry, you too have a superpower that’s growing more important by the day. 
-
-That’s right, with solutions like b.stage at your disposal, you have the power to reduce your reliance on traditional platforms by embracing independence and building your own. 
-
-It’s time to seize your superpower. Build your own bespoke platform with b.stage today to take charge of your content and data and connect with fans on a more meaningful level.
+334제작소는 향후 멤버십 등 비스테이지가 지원하는 다채로운 기술과 기능을 활용해 플랫폼에서의 소통을 더욱 강화하고 경험을 극대화할 수 있는 방안을 모색할 예정이다.

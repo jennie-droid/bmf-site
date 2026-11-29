@@ -1,75 +1,72 @@
 ---
-title: "Fandom Business Takes Center Stage at the Super Bowl"
-date: 2023-02-05T15:00:00.000Z
-category: "product"
-excerpt: "The Super Bowl has become a mecca for the fandom businesses of people worldwide. Let's find out why the Super Bowl, a brand in its own right, has captured the attention of global fans and companies beyond the US."
-image: "/uploads/news/6-fandom-101-post-50.jpg"
+title: "슈퍼볼, 거대한 팬덤 비즈니스의 중심이 되다"
+date: "2023-02-06T00:00:00.000Z"
+category: "fandom-business"
+excerpt: "슈퍼볼은 전 세계인들의 팬덤 비즈니스의 성지가 되었다. 존재 자체가 브랜드가 된 슈퍼볼, 슈퍼볼이 미국인을 넘어 전 세계 팬들과 기업의 관심을 끌어낸 비결을 알아보자."
+image: "/uploads/news/ko/6-fandom-101-post-50.jpg"
 featured: false
-sourceUrl: "https://bemyfriends.com/article/fandom-101-post-50-ko/"
-originalId: 170
+sourceUrl: "https://bemyfriends.com/article/fandom-101-post-50-kr/"
+originalId: 169
 ---
 
-![](https://bmf-web-cdn.static.astage.in/20230206/df1606ab-7e79-40dd-802b-394cc3ea883a)  
-Do you know which event has the most expensive advertising in the world? None other than the annual championship game of the US National Football League, famously known as the Super Bowl. As the biggest single-game sports event in the world, the Super Bowl charges a unit price of $7 million for its advertising spots in 2023, according to estimates by Ad Age.  
+![](https://bmf-web-cdn.static.astage.in/20230206/d2e6bc2d-2b2b-4fec-8717-f69904c67053)세계에서 가장 광고 단가가 센 행사는 어디일까? 바로 미국 국내 프로 풋볼(NFL, National Football League) 챔피언 결정전, 일명 슈퍼볼(Super Bowl)이다. 이는 세계 최대 규모의 단일 경기 스포츠 이벤트로, 글로벌 광고 전문 매체 애드에이지(Ad Age) 보도에 따르면 슈퍼볼의 광고 단가는 2023년 최대 700만 달러(한화 약 86억 2050만 원)를 호가한다.   
   
-Then, what would be the most spectacular celebration stage? The Super Bowl halftime show, of course. Headlined by the biggest names in contemporary music, the halftime show never fails to draw global attention. Despite its 15-minute run time, the show is executed with the same care and precision as a full-fledged concert.  
+그럼 세계에서 가장 화려한 축하무대는 무엇일까? 이 역시 슈퍼볼의 하프타임쇼다. 동시대 가장 인기 있고 영향력 있는 가수가 헤드라이너로 등장해 전 세계의 이목을 집중시킨다. 15분간의 공연은 콘서트 못지않게 정성스레 진행된다.  
   
-If you are wondering why the entertainment industry puts so much effort into sporting events in the US, the viewership figure of 100 million might be a good hint. In fact, fans from countries outside of the US are usually more interested in ads, halftime shows, and gossip than in the game itself. As a result, the Super Bowl has become a mecca for the fandom businesses of people worldwide. Let's find out why the Super Bowl, a brand in its own right, has captured the attention of global fans and companies beyond the US.  
-  
-  
-**Americans’ enormous passion for football captures the attention of fans and businesses all over the world  
-  
-■ The American football championship is highly anticipated in the US.**  
-It makes no difference whether the game is played in high school, college, or the professional league - Americans adore American football. The Super Bowl is the final playoff game that determines the league champion of the National Football League (NFL). Held on the second Sunday in February, it has also been referred to as “Super Bowl Sunday”. As the most-watched single-game sports event in the world, the Super Bowl is attracting the attention of global viewers.  
-  
-**■ With an average of more than 40% of US audiences and 100 million viewers, the Super Bowl is also a huge event in the advertising world.**  
-The stadium where the Super Bowl is held accommodates up to 100,000 people. But, the number of viewers increases dramatically if you count people watching the broadcast. As the game is watched by one-third of the US population, the publicity effect is huge—you can reach 100 million people with a brief ad on a screen. Sold-out ticket sales and solid viewership figures have made companies want to pay up for ad spots in the expectation of significant marketing effects. Both the price and the content of Super Bowl ads are hot topics. Each ad costs millions of dollars, and the price of a 30-second ad spot increases every year(Refer to image).  
-  
-![](https://bmf-web-cdn.static.astage.in/20230206/1bcb465a-4431-43a7-83ed-bf1a6fae8b59)  
-  
-The Super Bowl advertisements last from a minimum of 15 seconds to a maximum of 90 seconds. Each ad costs 3.5 to 20 million USD (around 225.000 USD per second in 2023). Despite the steep price, the companies that buy Super Bowl ads consider the impact on brand awareness worth the investment.   
-  
-According to Conviva, a market research firm specializing in streaming media, around 60 Super Bowl commercials (including trailers and teasers) have received about 600 million views on social media.  
-A survey by Forbes found that paying 5 million USD for Super Bowl advertisements brings in twice that amount (10 million USD) in brand awareness.  
+광고와 엔터테인먼트 업계에서 미국 내 스포츠 행사에 이토록 공을 들이는 이유는 이를 눈여겨보는 시청자가 1억이 넘기 때문이다. 인상적인 지점은 미국을 제외한 전 세계 팬들은 미식축구 자체보다는 광고와 하프타임쇼, 그 외 부수적으로 일어나는 가십에 지대한 관심을 갖는다. 이런 파급력으로 인해 슈퍼볼은 전 세계인들의 팬덤 비즈니스의 성지가 되었다. 존재 자체가 브랜드가 된 슈퍼볼, 슈퍼볼이 미국인을 넘어 전 세계 팬들과 기업의 관심을 끌어낸 비결을 알아보자.  
   
   
-**■ The Super Bowl halftime show is a time to excite fans, not rest**  
-The Super Bowl is played in four 15-minute quarters. The halftime show takes place in the 20-minute break between the first and second half, and only the biggest stars in contemporary music are invited to perform.  
+**미국인들의 지대한 관심이  
+전 세계 팬들과 기업의 관심을 끌어내다  
   
-However, The halftime show did not always have such a big-name lineup. Cheerleading teams, marching bands, and performance groups had performed since the early days of the halftime show, which started in 1967. It wasn't until the 25th Super Bowl in 1991 that idols started appearing on stage, with the performance of New Kids on the Block, the most popular boy band at the time. The Super Bowl halftime show truly became a hot topic two years later, when Michael Jackson performed. Jackson's performance went down in history as one of the most legendary halftime shows of all time. This was also the first time the ratings of the halftime show actually exceeded those of the game itself.  
+■ 미식축구 결승전, 미국인들의 열렬한 관심을 받다**  
+미식축구는 고등학교 리그, 대학 리그(College), 프로 리그를 가리지 않고, 미국인들에게 사랑받는 스포츠다. 미국 미식축구 국내 리그(NFL)의 시즌 챔피언을 가리는 결승전이 슈퍼볼이다. 매년 2월 두 번째 일요일에 열려 ‘슈퍼볼 선데이’라는 용어도 생겨났으며, 해마다 단일 경기 시청자 수 1위를 기록하며 전 세계인들의 주목을 받는 행사가 되었다.  
   
-The love for American football, the huge advertisement reach, and high-quality concert performances that cater to fans' interests have come together to make the Super Bowl more than just a sports final. It is a mega brand. Now, other industries also use the arena as a place to compete with fandom businesses all over the world.  
+**■ 美 평균 시청률 40% 이상, 1억 명의 홍보효과 광고 시장에서도 큰 행사가 되다**  
+슈퍼볼이 열리는 스타디움은 최대 10만 명까지 입장 가능하지만 중계를 포함하면 지켜보는 사람은 훨씬 많아진다. 미국 인구의 1/3이 지켜보는 이 경기는, 중계 화면에 잠깐 비치기만 해도 1억 명에게 홍보 효과를 낸다. 매진 행렬의 티켓 파워, 시청자 수의 증가는 마케팅 효과를 기대하는 기업들의 광고비 지출로 이어진다.  그래서 슈퍼볼 경기에 들어가는 광고는 가격 면, 내용 면에서 또 다른 화제를 낳는다. 이런 화제성과 홍보 효과  때문에 슈퍼볼 광고는 초당 수억 원을 호가하며 경쟁이 붙는다. 슈퍼볼 광고의 30초당 가격은 매해 늘어난다(이미지 1 참고).  
+![](https://bmf-web-cdn.static.astage.in/20230206/137079b0-5707-4440-8bc3-c5dcf1b98f40)  
+슈퍼볼 광고는 최소 15초에서 최대 90초에 해당하는데, 2023년 기준 초당 225달러로 환산했을 때 광고 한 편에 350~2000달러(원화 기준, 초당 2.8억 원으로 환산했을 때 43~258억 원)이 들지만 기업 입장에서 브랜드 인지도 제고 효과는 광고 지출비를 뛰어넘고도 남는다. 아무리 가격이 높아도 그만큼의 광고 효과를 보고 있다는 분석이다.  
   
-  
-**Fandom business starts where fans gather  
-Companies seek business opportunities in the spaces that bring people together  
-  
-■ The Super Bowl has a big impact on the music industry**  
-The Super Bowl makes an astronomical amount of money every year. Yet, they don't pay their headliners. Michael Jackson was the only artist who got paid to perform at the Super Bowl, with the purpose of donating the entire sum to charity. Instead, you could say the artists are paid in publicity. From the moment an artist appears on the halftime stage, their lifetime revenue potential is hard even to estimate. Katy Perry delivered the most-watched halftime show of all time in 2015, with 118.5 million viewers. The show, lasting only 15 minutes, is a hot topic in the time before and after the event–but it will also be forever talked about in the history of the Super Bowl.   
-The impact of the Super Bowl event, starting with the sports fandom, has spread to the entertainment industry. It stands as an example of how the fandom business is expanding into many different industries.  
-  
-**■ Increasing fan engagement/participation through live streaming**  
-As you would expect, the number of spectators on-site dramatically decreased during COVID-19, but the interest in the event was as big as ever. Rather, the number of channels where you could watch the Super Bowl live broadcast increased, and viewership figures stayed at the same level. Apart from 2019, the number of Super Bowl viewers has not dropped below 100 million in 12 years. Traditional TV viewership may have declined, but online live-streaming viewers are rising, with 3.4 million in 2020 and 5.7 million in 2021.  
-  
-A number of factors can explain this trend, including Generation Z's preference for short-form videos, the decline in traditional TV viewing, and the shift to watching streaming videos. The live-streaming format is becoming more popular in places where people gather, attracting fan engagement and discussion on hot topics. If this keeps up, live streaming will be a big part of the Super Bowl fandom in the future.  
-  
-The Super Bowl is a huge event that breaks down business boundaries and causes a stir in other industries. It is also a day where food consumption is as high as at Thanksgiving in the United States. People love to watch the game while comfortably sharing food, snacks, and drinks. As you can see, the Super Bowl goes beyond the fandom business, even impacting the food and beverage industry.  
-  
-![](https://bmf-web-cdn.static.astage.in/20230206/b96bfd8f-52c9-4f38-9967-9c9f90b2cc49)  
-  
-**Fandom business starts where fans gather**  
-  
-Companies' efforts to attract business through fan engagement will start in the spaces that bring fans together. This has turned the Super Bowl halftime show into the greatest event on earth, bringing joy to American football fans. Fans' interest has brought huge advertisement revenue to sports games. The Super Bowl has evolved into a brand and fandom business that attracts participation from fans and businesses outside of sports. In turn, this has a tremendous commercial effect on each industry. It all goes down in history as a butterfly effect caused by the passion of fandom.  
-  
-Everyone is a fan of something. Fans who like football, fans who like artists, and fans who like brands. When fans gather, you get the power of fandom. The Super Bowl is a good example of how businesses can arise from the spaces that bring fans together.   
-  
-American football originated during the Civil War in the United States. Ever since then, the Super Bowl has grown in influence to have a ripple effect on advertising, culture, society, and politics. Let's look forward to the business opportunities coming from the Super Bowl in 2023–which is just around the corner!  
+• 스트리밍 미디어 전문 시장조사업체인 콘비바(Conviva)에 따르면 약 60개의 슈퍼볼 광고는 트레일러와 티저를 포함하여 소셜 미디어에서 약 6억 회의 시청이 일어났다.  
+• 포브스 조사에 의하면 슈퍼볼 60억 원의 광고는 그 두 배인 120억 원 상당의 브랜드 인지도 제고 효과를 가져간다.  
   
   
-**Reference**  
-dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?SITE\_NO=3&MENU\_ID=180&CONTENTS\_NO=1&bbsGbn=243&bbsSn=243&pNttSn=193465  
-www.marketingdive.com/news/by-the-numbers-super-bowl-lvi-2022/618696/  
-www.melon.com/musicstory/detail.htm?mstorySeq=12114  
-www.madtimes.org/news/articleView.html?idxno=6919  
-www.nielsen.com/ko/news-center/2020/super-bowl-liv-draws-nearly-100-million-tv-viewers-44-million-social-media-interactions/  
-cmobile.g-enews.com/view.php?ud=2022021606501368586b49b9d1da\_1
+**■ 슈퍼볼 하프타임쇼, 쉬는 시간이 아닌 팬들을 열광시킬 시간으로 만들다**  
+슈퍼볼은 쿼터당 15분씩 4 쿼터제로 진행된다. 두 쿼터 사이 20분의 하프타임에는 고유명사가 된 ‘슈퍼볼 하프타임쇼’가 열린다. 이 무대에는 전 세계에서 인기 있는 최고의 스타만이 오를 수 있다.   
+  
+하지만 하프타임쇼를 처음부터 이렇게 메가톤급 라인업으로 진행했던 건 아니다. 1967년 1회로 시작된 슈퍼볼의 초창기 하프타임쇼에는 치어리딩 팀이나 마칭 밴드, 퍼포먼스 그룹들이 나왔지만 1991년 25회 슈퍼볼에서 당대 최고의 아이돌그룹 뉴 키즈 온 더 블록이 나오면서 인기를 끌기 시작했다. 2년 뒤 1993년 마이클잭슨의 공연을 정점으로 슈퍼볼 하프타임쇼는 매해 이슈가 되었다. 이는 슈퍼볼 역사에도, 마이클 잭슨에게도, 팬들에게도 레전드 공연으로 회자된다. 하프타임쇼의 시청률이 본 경기의 시청률을 넘어선 때도 이때부터다.   
+  
+미국인들의 열렬한 미식축구 사랑, 이목이 집중된 곳에 투입된 광고, 팬들의 관심에 부응하는 스타들의 콘서트급 공연은 서로 상승작용을 하며, 슈퍼볼은 단순히 스포츠 결승전이 아니라 메가톤급 브랜드가 되었다. 세계 각 기업들의 팬덤 비즈니스의 각축장으로 활용하도록 다른 산업들을 경기장 안으로 초대했다.  
+  
+  
+**팬덤 비즈니스는 팬들이 모인 곳에서 시작한다  
+사람들이 모인 곳에는 기회를 잡으려는 산업들이 움직인다  
+  
+■ 음악 산업에 큰 영향력을 끼치다**  
+천문학적인 돈이 오가는 슈퍼볼이지만, 슈퍼볼에서는 하프타임쇼에 참여하는 헤드라이너 아티스트에게 출연료를 지급하지는 않는다. 유일하게 출연료를 받은 마이클잭슨도 자선 단체 기부를 위한 목적으로 받은 것으로 알려져 있다. 하지만 출연하는 순간 음원 수익이 기하급수적으로 늘어나는 등 산술조차 어려운 홍보 효과를 얻을 수 있다. 참고로 슈퍼볼에서 가장 많은 사람들이 시청한 하프타임 공연은 2015년 케이티 페리의 1억 1850만 명이다. 15분 내외로 진행되는 이 쇼는 행사 전후에도 화제지만 슈퍼볼의 역사로 영원히 회자된다. 엔터테인먼트 업계에서도 슈퍼볼 하프타임쇼는 놓칠 수 없는 영광스러운 무대다. 이에 아티스트들은 슈퍼볼 전후로 앨범이나 콘서트를 준비하기도 하는 등 음악산업 전체도 슈퍼볼 행사와 함께 파도를 탄다.  
+스포츠 팬덤에서 시작된 슈퍼볼 행사는 엔터테인먼트 업계의 팬덤 비즈니스에 영향을 미치고 이로 인해 팬덤 비즈니스의 경계가 확장된 사례라고 볼 수 있다.  
+  
+**■ 라이브 스트리밍 진출로 팬 유입/팬 참여 키웠다**  
+코로나19 당시 현장 관객 수는 대폭 줄었지만 그 관심을 줄지 않았다. 오히려 슈퍼볼을 실시간으로 볼 수 있는 채널은 더욱 늘어나 시청자 수를 유지했다.  2019년을 제외하고 슈퍼볼의 시청자는 12년 동안 1억 명 이하로 떨어지지 않았다. 전통적인 TV 시청률은 하락했지만 라이브 스트리밍 시청자(온라인 시청률)는 2020년 340만 명, 2021년  570만 명으로 증가세에 있다.   
+이는 짧은 비디오를 소비하는 Z세대의 영향, 전통적인 TV 시청의 하락과 더불어 시청자의 비디오 콘텐츠 소비가 라이브 스트리밍으로 이동한 것과도 연관성이 있다. 라이브 스트리밍 업계는 사람들의 관심이 많은 곳에 투입 돼, 팬의 유입과 화제 참여를 지속적으로 끌어내고 있다. 이 같은 추세라면 가까운 미래에 슈퍼볼의 팬덤 형성에도 라이브 스트리밍의 역할이 클 것으로 예상된다.  
+  
+이밖에도 슈퍼볼은 초대형 행사로 비즈니스의 경계를 허물고 다른 산업 분야도 들썩이게 한다. 슈퍼볼은 미국 내에서 추수감사절만큼이나 식량 소비가 높은 날이기도 하다. 모두 좋아하고 편하게 즐길 수 있는 음식, 간식, 음료를 나누며 경기를 시청한다. 그렇다. 슈퍼볼은 팬덤 비즈니스를 넘어 식음료업, 즉 다른 산업 분야에도 영향을 미친다.  
+  
+![](https://bmf-web-cdn.static.astage.in/20230206/e2f86d42-d5ac-44e3-b7bb-dae11b381e0d)  
+  
+**팬덤 비즈니스는 팬들이 모인 곳에서 시작된다**  
+  
+팬들이 모인 곳에는 이들의 참여(Fan Engagement)를 통해 비즈니스를 끌어내기 위한 업계의 노력이 뒤따른다. 그 결과 슈퍼볼의 하프타임쇼를 미식축구 팬들에게 즐거움과 놀라움을 선사하는 지상 최대의 이벤트로 만들어 냈다. 이 이벤트는 팬들의 관심과 상승 작용을 하며 엄청난 광고들을 스포츠 경기에 불러들였고, 슈퍼볼은 그 자체가 브랜드로 성장해 더 많은 팬들과 기업들의 참여를 이끌어내는 팬덤 비즈니스를 성사시키고 있다. 이는 다시 엄청난 경제효과를 불러오며 각 산업계에서 후속 콘텐츠를 생성하고 케이스 스터디를 만들어 내고 있다. 이런 모든 자취는 역사의 한 부분이 된다. 팬들의 열렬한 관심이 불러일으킨 나비효과라 할 수 있다.  
+  
+우리는 모두 누군가 혹은 무언가의 팬이다. 미식축구를 좋아하는 팬, 아티스트를 좋아하는 팬, 브랜드를 좋아하는 팬… 이들의 팬심이 힘을 만들고 팬덤을 만든다. 슈퍼볼은, 팬의 마음이 모이는 곳에서 어떻게 비즈니스가 태동하고 확대되는지 잘 보여주는 하나의 좋은 사례다.  
+  
+미식축구는 미국 시민전쟁 중 착안한 스포츠로, 상대 진영을 향한 전진만 있을 뿐 후진은 없다고 한다. 슈퍼볼은 그동안 광고계, 문화계, 사회적, 정치적 파급력을 키우며 영향력을 키웠다. 눈앞에 다가온 2023년 슈퍼볼에서는 거대한 팬덤과 함께 어떤 비즈니스가 펼쳐질지 기대해 보자.  
+  
+  
+**참고자료**  
+[美, 멈출 줄 모르는 ‘슈퍼볼’의 거대한 영향력](http://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?SITE_NO=3&MENU_ID=180&CONTENTS_NO=1&bbsGbn=243&bbsSn=243&pNttSn=193465) | KOTRA 해외시장뉴스  
+[By the numbers: Super Bowl LVI](http://www.marketingdive.com/news/by-the-numbers-super-bowl-lvi-2022/618696/) | MARKETINGDIVE  
+[지구 최고의 무대: 슈퍼볼 하프타임쇼 이모저모](http://www.melon.com/musicstory/detail.htm?mstorySeq=12114) | 멜론매거진  
+[슈퍼볼 시청률 9% 급락, 스트리밍은 65% 상승](http://www.madtimes.org/news/articleView.html?idxno=6919) | 매드타임스  
+[슈퍼 볼 LIV는 거의 100 만 TV 시청자, 44 백만 소셜 미디어 상호 작용을 그립니다](http://www.nielsen.com/ko/news-center/2020/super-bowl-liv-draws-nearly-100-million-tv-viewers-44-million-social-media-interactions/) | Nielsen  
+[올해 미국 슈퍼볼 시청자 1억 1,230만 명 돌파 기록](http://cmobile.g-enews.com/view.php?ud=2022021606501368586b49b9d1da_1) | 글로벌이코노믹

@@ -1,7 +1,7 @@
 ---
 title: "b.stage Launches Official Fan Community for Musical Actor Kai"
-date: 2025-05-20T15:00:00.000Z
-category: "ma"
+date: "2025-05-21T00:00:00.000Z"
+category: "success-stories"
 excerpt: "Expands Digital Communication in Musical Fandom... Broadens Fandom Platform Utilization into Arts&Culture Provides Integrated Fan Experience... Deeper Communication Expected with 'Gyeolmuri' Fan Club"
 image: "/uploads/news/21-kai-official-fan-community-open.jpg"
 featured: false

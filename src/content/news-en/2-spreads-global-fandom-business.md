@@ -1,7 +1,7 @@
 ---
 title: "b.stage Spreads Fandom Business Model Globally,  Strengthening Partnership with World of Dance"
-date: 2024-04-01T15:00:00.000Z
-category: "product"
+date: "2024-04-02T00:00:00.000Z"
+category: "announcements"
 excerpt: "b.stage stands out as a leading fandom business solution, serving global clients such as World of Dance, American artists, Japanese idols, and K-Culture communities. b.stage aims to “export its K-POP fandom business expertise, showcasing its successful business model to a global audience.”"
 image: "/uploads/news/2-spreads-global-fandom-business.jpg"
 featured: false

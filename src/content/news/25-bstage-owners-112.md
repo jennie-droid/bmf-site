@@ -1,29 +1,31 @@
 ---
-title: "Dplus KIA Launches Membership Platform To Enhance Brand Value"
-date: 2024-01-24T15:00:00.000Z
-category: "ma"
-excerpt: "Starting today (January 25), Dplus KIA officially launches its membership service with b.stage. Dplus KIA will leverage their b.stage to offer exclusive membership benefits, including an exclusive community, content, and merchandise. b.stage will help enhance Dplus KIA’s brand value while actively s"
-image: "/uploads/news/25-bstage-owners-112.jpg"
+title: "디플러스 기아, 비스테이지로 멤버십 팬덤 모집∙∙∙브랜드 가치 높인다"
+date: "2024-01-25T00:00:00.000Z"
+category: "success-stories"
+excerpt: "디플러스 기아, 오늘(25일)부터 비스테이지로 공식 멤버십 회원 모집 디플러스 기아, 전용 커뮤니티∙콘텐츠∙굿즈 등 멤버십 독점 혜택 제공 비스테이지 “디플러스 기아의 브랜드 가치 제고, 성공적인 팬덤 비즈니스 적극 지원할 것”"
+image: "/uploads/news/ko/25-bstage-owners-112.jpg"
 featured: false
-sourceUrl: "https://bemyfriends.com/article/bstage-owners-112-ko/"
-originalId: 516
+sourceUrl: "https://bemyfriends.com/article/bstage-owners-112-kr/"
+originalId: 515
 ---
 
-*   **Starting today (January 25), Dplus KIA officially launches its membership service with b.stage.**
-*   **Dplus KIA will leverage their b.stage to offer exclusive membership benefits, including an exclusive community, content, and merchandise.**
-*   **b.stage will help enhance Dplus KIA’s brand value while actively supporting the team in building a successful fandom business.**
+*   **디플러스 기아, 오늘(25일)부터 비스테이지로 공식 멤버십 회원 모집**
+*   **디플러스 기아, 전용 커뮤니티∙콘텐츠∙굿즈 등 멤버십 독점 혜택 제공**
+*   **비스테이지 “디플러스 기아의 브랜드 가치 제고, 성공적인 팬덤 비즈니스 적극 지원할 것”**
 
-![](https://bmf-web-cdn.astage.in/20240124/7ae5969a-c07f-41d4-af81-75c1c13042e0)  
-**SEOUL, Korea - January 25, 2024** \- Dplus KIA has opened an official membership platform for its team using the fandom business solution b.stage. The move is designed to advance the team’s fandom business in earnest.  
+![](https://bmf-web-cdn.astage.in/20240124/0c363e30-a8d4-44a1-a002-d4344162bd84)  
+**2024년 1월 25일 (목)** \- 디플러스 기아(Dplus KIA)가 팬덤 비즈니스 솔루션 ‘비스테이지(b.stage)’로 구단의 공식 멤버십 플랫폼을 오픈하고 멤버십 모집을 시작하며 본격 팬덤 비즈니스 활성화에 나섰다.  
   
-As Korea's leading esports organization, Dplus KIA operates five teams across games such as League of Legends (LoL), PUBG: Battlegrounds and Valorant. Notably, it stands as a traditional powerhouse that has won three championships, spanning from the 2020 LCK Summer Season to the 2021 LCK Spring and Summer. In a recent milestone, Dplus KIA became the first esports organization to launch its own design brand, Dplus, while also unveiling its new uniforms for the upcoming 2024 season.   
+국내 대표 e스포츠팀 디플러스 기아는 ‘리그 오브 레전드(LoL)’를 비롯해 ‘배틀그라운드’, ‘발로란트’ 등 5개의 팀을 운영하고 있다. 특히 2020년 LCK 서머 시즌부터 2021년 LCK 스프링과 서머까지 세 시즌 연속으로 우승을 차지한 전통의 강호다. 최근 e스포츠 구단 중 최초로 자체 디자인 브랜드 ‘Dplus’를 론칭하고 2024시즌 새 유니폼을 공개해 화제를 모았다.   
   
-Last January 18th, in anticipation of the team's first game of the 2024 LCK Spring season, Dplus KIA launched its dedicated fan platform (Dpluskia.bstage.in). Today, Dplus KIA will begin recruiting members in earnest. Fans who sign up will be able to interact directly with players such as Hwang "KingGen" Sung-hoon, Choi "Lucid" Yong-hyuk,  Heo "Showmaker" Su, Kim "Aiming" Haram, and Kim "Kellin" Hyung-kyu. The membership platform's community will also serve as the fandom's own communication channel, offering access to a wide range of exclusive content.   
+디플러스 기아는 지난(18일) ‘2024 LCK 스프링’ 시즌 첫 경기를 앞두고 비스테이지로 구단의 멤버십 팬덤 플랫폼([Dpluskia.bstage.in](http://Dpluskia.bstage.in))을 오픈해 팬덤 소통을 알린 데 이어, 오늘(25일) 본격적으로 멤버십 회원 모집을 시작한다. 멤버십에 가입한 팬은 ‘킹겐’ 황성훈, ‘루시드’ 최용혁, ‘쇼메이커’ 허수, ‘에이밍’ 김하람, ‘켈린’ 김형규 등 선수들과 직접 소통할 수 있게 된다. 멤버십 플랫폼의 전용 커뮤니티를 통해 팬덤 자체 소통 공간으로도 이용할 수 있으며, 다양한 독점 콘텐츠를 이용할 수 있는 혜택도 제공된다.   
   
-Fans will also get the opportunity to purchase a variety of member-exclusive merchandise on the platform and enjoy special benefits such as invitations to LCK matches and early access to online and offline events. Thanks to b.stage's global eCommerce capabilities, fans in 210 countries around the world, including South Korea, the US, China, and Japan, will be able to purchase exclusive merchandise. The membership, including direct access to the players, content, merchandise, and more, will only be available through b.stage.   
+또한 팬들은 멤버십 플랫폼에서 다채로운 멤버십 전용 굿즈를 구매할 수 있고, 실물 멤버십 카드 제공, LCK 경기 초청을 비롯한 각종 온·오프라인 이벤트 선참여 기회 등 다양한 독점 혜택까지 제공 받는다. 비스테이지의 글로벌 이커머스 기능을 통해 판매되는 디플러스 기아 멤버십 전용 굿즈는 한국을 비롯해 미국, 중국, 일본 등 전 세계 210개국의 팬들이 쉽게 구매할 수 있다. 디플러스 기아 선수들과의 직접 소통, 전용 콘텐츠, 굿즈 및 디지털 리워드 등 다양한 혜택이 제공되는 디플러스 기아의 멤버십은 비스테이지에서만 가입할 수 있다.   
+   
+디플러스 기아 이준영 부대표는 “그 동안 많은 성원을 보내준 글로벌 팬덤과 더욱 특별한 경험과 혜택을 제공하기 위한 방법을 꾸준히 고민해왔다”며 “팬덤 비즈니스에 최적화된 솔루션인 비스테이지를 적극 활용해 팬-선수 간 유대감을 높일 수 있는 팬 경험을 제공하고 구단의 브랜드 가치 제고를 위해 노력하겠다”고 밝혔다.   
   
-"We have been exploring ways to provide more special experiences and benefits to our global fans who have shown us so much support," states Lee Jun-young, Deputy CEO of Dplus KIA. "We plan to make full use of b.stage, a solution optimized for the fandom business, to deliver fan experiences that enhance the bond between fans and players and enhance the brand value of the team."   
+비마이프렌즈 이기영 공동대표는 “e스포츠 종주국인 한국 대표 리그 구단에서 팬덤의 중요성을 인지하고, 자생력을 키우기 위해 노력하는 움직임이 글로벌 e스포츠 시장에 매우 큰 의미가 있다”며 “디플러스 기아가 비스테이지를 통해 팬덤과 긴밀한 관계를 쌓고, 브랜드 가치를 높이며 지속가능한 비즈니스 모델을 구축할 수 있도록 적극 지원하겠다”고 말했다.   
   
-"It is very significant for the global esports market that a major Korean league club recognizes the importance of fandom and strives to build self-sustainability," states Kiyoung Lee, co-CEO of bemyfriends. "We will actively support Dplus KIA in building a close relationship with its fans, increasing brand value, and establishing a sustainable business model through b.stage."  
+한편, 비스테이지는 팬덤 비즈니스 솔루션으로 콘텐츠부터 멤버십, 커뮤니티, 라이브 스트리밍, 실시간 양방향 소통 기능 ‘비스테이지 팝(b.stage POP)’ 등 글로벌 팬덤 소통에 필요한 모든 기능을 갖추고 있어 K-POP 엔터테인먼트 분야 뿐만 아니라 국내외 e스포츠 구단의 멤버십 플랫폼으로 각광받고 있다. 현재 LoL 챔피언스 코리아(LCK) 프랜차이즈 팀 중 SK T1, KT 롤스터, DRX가 비스테이지로 글로벌 팬덤과 소통하고 있으며 디플러스 기아는 비스테이지와 전략적 파트너십을 체결하고 e스포츠 팬덤 비즈니스 확장을 위해 박차를 가하고 있다.   
   
-b.stage is a fandom business solution with all the features needed for global fan communication, ranging from content to membership, community, live streaming, and the real-time interactive feature known as b.stage POP. This has made it a popular membership platform, not only within K-POP and entertainment, but also for domestic and international esports teams. Currently, LCK teams SK T1, KT Rolster, and DRX are using b.stage to communicate with their global fans. Additionally, Dplus KIA has partnered with b.stage to enhance its global fandom business.
+한편, 비스테이지는 팬덤 비즈니스 솔루션으로 콘텐츠부터 멤버십, 커뮤니티, 라이브 스트리밍, 실시간 양방향 소통 기능 ‘비스테이지 팝(b.stage POP)’ 등 글로벌 팬덤 소통에 필요한 모든 기능을 갖추고 있어 K-POP 엔터테인먼트 분야 뿐만 아니라 국내외 e스포츠 구단의 멤버십 플랫폼으로 각광받고 있다. 현재 디플러스 기아를 포함해 SK T1, KT 롤스터, DRX까지 LoL 챔피언스 코리아(LCK) 프랜차이즈 10팀 중 총 네 개 구단이 비스테이지를 통해 글로벌 팬덤과 소통하고 있다.

@@ -1,7 +1,7 @@
 ---
 title: "b.stage Supports the Global Fandom Business of Jung Taek-woon, LEO of VIXX"
-date: 2024-07-14T15:00:00.000Z
-category: "ma"
+date: "2024-07-15T00:00:00.000Z"
+category: "success-stories"
 excerpt: "Jung Taek-woon launches his b.stage today, July 15, and releases a greeting video for global fans. The official membership program will soon be available on Jung Taek-woon's b.stage, offering exclusive content and priority benefits for fans."
 image: "/uploads/news/15-jungtaekwoon-vixx-leo.jpg"
 featured: false

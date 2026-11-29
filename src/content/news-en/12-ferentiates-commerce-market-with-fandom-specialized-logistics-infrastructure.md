@@ -1,7 +1,7 @@
 ---
 title: "b.stage Differentiates Commerce Market with Fandom-Specialized Logistics Infrastructure"
-date: 2026-02-11T15:00:00.000Z
-category: "product"
+date: "2026-02-12T00:00:00.000Z"
+category: "fandom-business"
 excerpt: "b.stage GMV surpasses 80 billion KRW in 2025, physical goods account for over 50% 200 commerce shops operating among 350 clients, 60% utilize logistics services Integrated system from commerce operations to global shipping... Strengthening full-cycle IP growth support"
 image: "/uploads/news/12-ferentiates-commerce-market-with-fandom-specialized-logistics-infrastructure.jpg"
 featured: false

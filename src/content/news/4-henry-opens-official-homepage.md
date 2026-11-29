@@ -1,12 +1,12 @@
 ---
 title: "비스테이지, ‘음악천재’ 헨리 팬덤 비즈니스 지원··· “공식 홈페이지 구축부터 팬덤 소통 강화까지 적극 지원할 것”"
-date: 2024-09-03T15:00:00.000Z
-category: "ma"
+date: "2024-09-04T00:00:00.000Z"
+category: "success-stories"
 excerpt: "비스테이지, 가수 ‘헨리’ 공식 홈페이지 구축 및 글로벌 팬덤 소통 강화 지원 오늘(4일) 헨리 비스테이지 오픈, 공식 스케줄·독점 콘텐츠 등 제공···멤버십도 오픈 예정 비스테이지 “팬덤과 더 긴밀한 관계 구축하고, 성공적인 비즈니스 전개 지원할 것”"
-image: "/uploads/news/4-henry-opens-official-homepage.jpg"
+image: "/uploads/news/ko/4-henry-opens-official-homepage.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/henry-opens-official-homepage-ko/"
-originalId: 650
+originalId: 651
 ---
 
 *   **비스테이지, 가수 ‘헨리’ 공식 홈페이지 구축 및 글로벌 팬덤 소통 강화 지원**

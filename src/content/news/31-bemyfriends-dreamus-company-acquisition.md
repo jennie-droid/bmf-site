@@ -1,12 +1,12 @@
 ---
 title: "비마이프렌즈, 드림어스컴퍼니 인수로 팬덤 비즈니스 생태계 밸류체인 완성"
-date: 2025-10-30T15:00:00.000Z
-category: "product"
+date: "2025-10-31T00:00:00.000Z"
+category: "fandom-business"
 excerpt: "SK스퀘어 자회사 드림어스컴퍼니 주식매매계약 체결, 팬덤 비즈니스 생태계 구축 본격화 음원 스트리밍 플랫폼 '플로'와 ‘비스테이지’ 결합, 음악 산업 전 생태계 포괄 굿워터캐피탈 210억 원 투자 유치 및 마이다스 PE 협력으로 글로벌 확장 가속화"
-image: "/uploads/news/31-bemyfriends-dreamus-company-acquisition.jpg"
+image: "/uploads/news/ko/31-bemyfriends-dreamus-company-acquisition.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bemyfriends-dreamus-company-acquisition-ko/"
-originalId: 872
+originalId: 871
 ---
 
 *   **SK스퀘어 자회사 드림어스컴퍼니 주식매매계약 체결, 팬덤 비즈니스 생태계 구축 본격화**

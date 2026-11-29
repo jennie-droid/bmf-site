@@ -1,8 +1,8 @@
 ---
 title: "Data Shows b.stage’s Global Reach"
-date: 2023-01-19T15:00:00.000Z
-category: "product"
-excerpt: "b.stage owners (i.e., users) from many different industries, including artists, creators, and corporate brands, are building their own platforms and bringing their fandom businesses to the next level.  Data collected from our own research in December confirmed that fans from more than 170 countries "
+date: "2023-01-20T00:00:00.000Z"
+category: "fandom-business"
+excerpt: "b.stage owners (i.e., users) from many different industries, including artists, creators, and corporate brands, are building their own platforms and bringing their fandom businesses to the next level. Data collected from our own research in December confirmed that fans from more than 170 countries a"
 image: "/uploads/news/20-bstage-post-37.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-post-37-en/"

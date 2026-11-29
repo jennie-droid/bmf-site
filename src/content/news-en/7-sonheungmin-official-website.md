@@ -1,7 +1,7 @@
 ---
 title: "Son&Football Limited Launches an Official Website through b.stage"
-date: 2025-02-06T15:00:00.000Z
-category: "ma"
+date: "2025-02-07T00:00:00.000Z"
+category: "success-stories"
 excerpt: "Son&Football Limited, Son Heung-min's agency, opens an official website on b.stage on February 7 Aims to centralize communication channels and deliver accurate player information b.stage: \"Many sports stars and teams utilize b.stage... Contributing not only to fan communication but also to building "
 image: "/uploads/news/7-sonheungmin-official-website.jpg"
 featured: false

@@ -1,12 +1,12 @@
 ---
 title: "비스테이지, 누적 가입자 500만 명 돌파…  SNS 간편 로그인으로 사용자 증가 가속화"
-date: 2025-11-18T15:00:00.000Z
-category: "product"
+date: "2025-11-19T00:00:00.000Z"
+category: "fandom-business"
 excerpt: "카카오톡·네이버·구글·라인·애플 등 주요 SNS 계정 연동으로 글로벌 팬덤 접근성 업그레이드 팬 경험 중심 기술 혁신으로 글로벌 팬덤 생태계 확장 가속"
-image: "/uploads/news/19-bstage-5million-total-users.jpg"
+image: "/uploads/news/ko/19-bstage-5million-total-users.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-5million-total-users-ko/"
-originalId: 886
+originalId: 885
 ---
 
 *   **카카오톡·네이버·구글·라인·애플 등 주요 SNS 계정 연동으로 글로벌 팬덤 접근성 업그레이드**

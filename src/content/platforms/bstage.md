@@ -1,7 +1,7 @@
 ---
 name: "b.stage"
 slug: "bstage"
-tagline: "Fandom Platform SaaS"
+tagline: "Global Official Fan Platform"
 heroImage: "/uploads/hero/bmf-shot001.jpg"
 heroHeadline: "팬을 만나는 가장 빠른 길."
 features:

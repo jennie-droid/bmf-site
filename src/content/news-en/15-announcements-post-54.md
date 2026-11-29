@@ -1,8 +1,8 @@
 ---
 title: "bemyfriends Unveils the Future of Live Streaming with Data Ownership and Global Fan Engagement"
-date: 2023-02-14T15:00:00.000Z
-category: "product"
-excerpt: "bemyfriends introduces a global live streaming feature to b.stage to help owners such as K-Pop artists, eSports teams, creators, and others communicate with their fans. b.stage owners will be able to interact closely with fans in live chats and maintain full ownership of the live streaming data.  In"
+date: "2023-02-15T00:00:00.000Z"
+category: "announcements"
+excerpt: "bemyfriends introduces a global live streaming feature to b.stage to help owners such as K-Pop artists, eSports teams, creators, and others communicate with their fans. b.stage owners will be able to interact closely with fans in live chats and maintain full ownership of the live streaming data. Inc"
 image: "/uploads/news/15-announcements-post-54.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-54-en/"

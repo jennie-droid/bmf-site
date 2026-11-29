@@ -1,8 +1,8 @@
 ---
 title: "bemyfriends and Dreamus Company to Strengthen Strategic Partnership with b.stage-Powered Platform for New Web Show"
-date: 2023-01-15T15:00:00.000Z
-category: "product"
-excerpt: "bemyfriends has partnered with Dreamus company to expand their content-based global fandom businesses, following Dreamus Company’s investment and the signing of an MOU.  In addition to linking services between b.stage and FLO, the partners will strengthen their strategic collaboration by creating a "
+date: "2023-01-16T00:00:00.000Z"
+category: "announcements"
+excerpt: "bemyfriends has partnered with Dreamus company to expand their content-based global fandom businesses, following Dreamus Company’s investment and the signing of an MOU. In addition to linking services between b.stage and FLO, the partners will strengthen their strategic collaboration by creating a b"
 image: "/uploads/news/16-announcements-post-34.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/announcements-post-34-en/"

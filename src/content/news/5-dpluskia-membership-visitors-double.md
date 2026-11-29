@@ -1,31 +1,28 @@
 ---
-title: "Dplus KIA Launches Summer Season Passes with Stronger Fan Benefits  as Platform Visitors Double in Four Months"
-date: 2024-06-04T15:00:00.000Z
-category: "ma"
-excerpt: "Starting today, June 5, Dplus KIA has launched the 2024 LCK Summer Season Tickets in partnership with b.stage, providing direct player-fan interactions, exclusive content, and match tickets. b.stage aims to actively support esports organizations in building sustainable business models."
-image: "/uploads/news/5-dpluskia-membership-visitors-double.jpg"
+title: "디플러스 기아, 비스테이지 오픈 4개월만 방문율 2배 증가∙∙∙ 더 강력한 팬덤 혜택 담긴 시즌권 판매 시작"
+date: "2024-06-05T00:00:00.000Z"
+category: "announcements"
+excerpt: "디플러스 기아, 오늘(5일)부터 비스테이지로 2024 LCK 서머 시즌권 판매 시작…선수-팬 직접 소통, 전용 콘텐츠에 경기 티켓도 제공 비스테이지 “e스포츠 구단의 지속가능한 비즈니스 모델 구축을 위해 적극 지원할 것”"
+image: "/uploads/news/ko/5-dpluskia-membership-visitors-double.jpg"
 featured: false
-sourceUrl: "https://bemyfriends.com/article/dpluskia-membership-visitors-double-ko/"
-originalId: 597
+sourceUrl: "https://bemyfriends.com/article/dpluskia-membership-visitors-double-kr/"
+originalId: 595
 ---
 
-*   **Starting today, June 5, Dplus KIA has launched the 2024 LCK Summer Season Tickets in partnership with b.stage, providing direct player-fan interactions, exclusive content, and match tickets.**
-*   **b.stage aims to actively support esports organizations in building sustainable business models.**
+*   **디플러스 기아, 오늘(5일)부터 비스테이지로 2024 LCK 서머 시즌권 판매 시작…선수-팬 직접 소통, 전용 콘텐츠에 경기 티켓도 제공**
+*   **비스테이지 “e스포츠 구단의 지속가능한 비즈니스 모델 구축을 위해 적극 지원할 것”**
 
-![](https://bmf-web-cdn.astage.in/20240604/74ac573e-a420-4d4d-8735-c5f5293d6fb8)  
-**SEOUL, Korea - June 5, 2024** \- The esports team Dplus KIA has announced it will begin selling membership season tickets with b.stage, a total fandom business solution, on June 5, in anticipation of the 2024 LCK Summer season. Following the success of the first official membership in the spring, which saw a more than twofold increase in global fan engagement on the platform, this season's membership will offer even greater benefits for fans.  
+![](https://bmf-web-cdn.astage.in/20240604/116f4b70-a8cc-4c7c-91dc-a255fde9bbd4)  
+**2024년 6월 5일 (수)** \- 디플러스 기아(Dplus KIA)가 ‘2024 LCK 서머’ 시즌 개막을 앞두고 5일부터 팬덤 비즈니스 토탈 솔루션 ‘비스테이지(b.stage)’로 멤버십 시즌권 판매를 시작한다. 지난 스프링 시즌 첫 공식 멤버십 운영 결과 멤버십 플랫폼에 글로벌 팬덤의 방문율을 2배 이상 높이는 성과를 달성한 만큼, 이번 시즌 멤버십 플랫폼에서는 더 강력한 팬덤 혜택이 제공될 예정이다.  
   
+디플러스 기아는 ‘2024 LCK 스프링’ 시즌 첫 경기를 앞둔 지난 1 월, 비스테이지로 구단 멤버십 팬덤 플랫폼 ([dpluskia.bstage.in](http://dpluskia.bstage.in))을 오픈한 뒤 활발한 팬덤 소통을 진행하고 있다. 비스테이지 ‘스타 스토리’ 기능을 이용해 ‘킹겐’ 황성훈, ‘루시드’ 최용혁, ‘쇼메이커’ 허수, ‘에이밍’ 김하람, ‘켈린’ 김형규 등의 인기 선수들이 글로벌 팬덤과 직접 소통할 뿐만 아니라, 멤버십 전용 콘텐츠를 통해 선수단의 다양한 매력을 선보이고 있다. 기존 타 플랫폼과는 달리 선수와 팬이 직접 소통하는 플랫폼 운영을 통해, 디플러스 기아의 비스테이지는 오픈 4개월만에 글로벌 팬덤 방문율이 2배 이상 증가했다.  
   
-Since the launch of the club's membership fandom platform ([dpluskia.bstage.in](http://dpluskia.bstage.in)) on b.stage in January, ahead of the first game of the LCK Spring 2024 season, the organization has been actively engaging with its fans. Using the b.stage Star Story feature, popular players such as Hwang Seong-hoon (Kingen), Choi Yong-hyeok (Lucid), Heo Su (Showmaker), Kim Haram (Aiming), and Kim Hyeong-gyu (Kellin) communicate directly with global fans and showcase the squad's various charms through exclusive, membership-only content. Unlike other platforms, this unique approach allows direct interaction between athletes and fans. As a result, the number of global fans visiting Dplus KIA’s b.stage has more than doubled in just four months.  
+디플러스 기아 서머 시즌권은 ‘플래티넘’ 과 ‘베이직’ 두 개 등급으로 제공된다. 시즌권에는 2024 LCK 서머 시즌 전체 경기 지정 좌석제 티켓 제공을 비롯하여, 굿즈 및 팬미팅 기회 제공 등 다양한 혜택이 담겨 있다. 시즌권과 별개로 디플러스 기아 선수들과 직접 소통하고, 전용 콘텐츠 및 굿즈, 디지털 리워드, 오프라인 이벤트 참가 등 다양한 혜택을 즐길 수 있는 디플러스 기아의 월 정기 멤버십도 그대로 운영된다.  
   
-The summer season tickets are available in two tiers: 'Platinum' and 'Basic'. These tickets offer a variety of benefits, including reserved seating for the entire 2024 LCK Summer Season. Fans who purchase the Season Ticket will also have the exclusive opportunity to meet the players during the off-season. In addition to the Season Ticket, the monthly membership will continue to operate as a way to interact directly with the players, enjoy exclusive content and merchandise, digital rewards, attend offline events, and more.  
+특히, 디플러스 기아 ‘쇼메이커’ 허수 선수는 서머 시즌 시작을 앞두고 “비스테이지는 항상 응원해주는 팬들에게 감사의 마음을 전할 수 있는 창구다. 팬들에게 보답하기 위해 비스테이지를 더 자주 찾게 된다”고 전했으며, ‘루시드’ 최용혁 선수는 “처음에는 내 이야기를 팬들에게 공유하는 것이 쑥스럽고 어색했지만, 이제는 스타 스토리를 통해 글로벌 팬들과 소통하는 것 자체가 너무 즐겁다”고 말하며, 글로벌 팬덤에게 감사함을 전했다.   
   
-Before the start of the summer season, Dplus KIA's Heo Soo (Showmaker) expressed his gratitude to fans, stating, "b.stage is a window to express my gratitude to the fans who always support me. I will visit b.stage more often to give back to my fans."  
+디플러스 기아 마케팅팀 이다혜 실장은 “그 동안 다양한 채널로 글로벌 팬덤과 소통해왔지만 팬덤 비즈니스를 이어가는 데에는 한계가 있었다. 특히 e스포츠 종목 특성 상 팬덤을 데이터화 하거나 온·오프라인을 하나의 플랫폼으로 통합하는 데 어려움이 컸다”며 “비스테이지를 통해서는 다양한 데이터를 확인할 수 있어 글로벌 팬덤의 니즈를 효과적으로 파악하고, 대응할 수 있게 됐다. 향후 글로벌 팬덤을 위한 콘텐츠, MD, 실시간 라이브 콘텐츠 등을 지속 강화해 나갈 계획이다”고 밝혔다.   
   
-Similarly, Choi Yong-hyuk (Lucid) shared, "At first, I felt embarrassed and awkward sharing my story with fans, but now I truly enjoy communicating with global fans through Star Stories," showing his appreciation for the global fandom.  
-  
-"We have been communicating with global fans through various channels, but there were limitations in sustaining our fandom business," said a representative from Dplus KIA. “Especially in esports, it was challenging to collect data on our fandom and integrate online and offline interactions into one platform. With b.stage, we can now access various data and effectively identify and respond to the needs of our global fans. Moving forward, we plan to strengthen our content, merchandise, and real-time live interactions for global fans."  
-  
-“At b.stage, we are happy to partner with domestic and overseas esports teams to help them build successful fandom businesses,” said Kiyoung Lee, co-CEO of bemyfriends. "Our aim is to actively help esports teams expand their global fandom and build sustainable business models by applying our fandom business experience and expertise from the entertainment industry to the esports industry."  
+이기영 비마이프렌즈 공동대표는 “비스테이지가 국내외 e스포츠 구단의 성공적인 팬덤 비즈니스 파트너로 자리잡게 돼 기쁘다”며 “엔터테인먼트 업계에서 성공적으로 팬덤 비즈니스를 전개한 경험과 노하우를 e스포츠 업계에 맞게 접목시켜 e스포츠 구단이 글로벌 팬덤을 확장하고 지속가능한 비즈니스 모델을 구축할 수 있도록 적극 지원하겠다”고 말했다.   
    
-b.stage has been recognized as a leading fandom business solution across various sectors, including esports, K-POP, entertainment, actors, and content. In just two years since its official launch, it has surpassed 1 million monthly active users (MAUs) in 224 countries worldwide. Going forward, b.stage plans to solidify its position as the undisputed global fandom platform by continuously upgrading its services and expanding its customer base in various fields.
+한편, 비스테이지는 e스포츠부터 K-POP, 엔터테인먼트, 배우, 콘텐츠 등 다양한 분야에서 팬덤 비즈니스를 위한 솔루션으로 각광받으며, 정식 서비스 출시 이후 2년 만에 전 세계 224개국에서 ‘월간 활성 이용자 수(MAU)’ 100만 명을 돌파했다. 비스테이지는 서비스 고도화 및 다양한 분야의 고객사를 지속적으로 확보해 나가며 명실상부한 글로벌 팬덤 플랫폼으로 입지를 강화해 나갈 계획이다.

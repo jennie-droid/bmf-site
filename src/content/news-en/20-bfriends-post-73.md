@@ -1,7 +1,7 @@
 ---
 title: "bemyfriends Talks About the Importance of Data Ownership and Community Building With Web3 Leaders"
-date: 2023-04-19T15:00:00.000Z
-category: "etc"
+date: "2023-04-20T00:00:00.000Z"
+category: "bfriends"
 excerpt: "In April, global leaders from the Web 3.0 industry gathered in New York City for the NFT NYC conference. During the conference, bemyfriends co-hosted an event with UTA and Amazon Web Services (AWS) in Nubeluz at the Ritz-Carlton hotel in New York. The event served as an occasion for bemyfriends to e"
 image: "/uploads/news/20-bfriends-post-73.jpg"
 featured: false

@@ -1,8 +1,8 @@
 ---
 title: "[How-to b.stage] Use Tickets to Host Successful Fan Events"
-date: 2023-01-26T15:00:00.000Z
-category: "product"
-excerpt: "Tickets are a must-have when hosting events with your fans.  You can use tickets as a tool to not only plan, but also improve the experience of fan events and make them more meaningful.  That is why we are excited to say we have added a ticket feature to b.stage, our all-in-one SaaS fandom platform "
+date: "2023-01-27T00:00:00.000Z"
+category: "fandom-business"
+excerpt: "Tickets are a must-have when hosting events with your fans. You can use tickets as a tool to not only plan, but also improve the experience of fan events and make them more meaningful. That is why we are excited to say we have added a ticket feature to b.stage, our all-in-one SaaS fandom platform bu"
 image: "/uploads/news/27-bstage-post-38.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-post-38-en/"

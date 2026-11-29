@@ -1,7 +1,7 @@
 ---
 title: "b.stage Launches Fan Community for Stand-up Comedy Show by Comedian Lee Sang-jun"
-date: 2025-08-10T15:00:00.000Z
-category: "ma"
+date: "2025-08-11T00:00:00.000Z"
+category: "success-stories"
 excerpt: "20-year veteran comedian takes on stand-up comedy challenge... expanding fan experience through performances, content, and merchandise b.stage expands fandom business beyond musicals, trot, and voice acting to include comedy"
 image: "/uploads/news/11-leesangjunshow-fan-community-open.jpg"
 featured: false

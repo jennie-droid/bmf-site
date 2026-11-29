@@ -1,7 +1,7 @@
 ---
 title: "bemyfriends Named a Leading Global Company in the “2025 Creator Economy Report”"
-date: 2024-10-29T15:00:00.000Z
-category: "product"
+date: "2024-10-30T00:00:00.000Z"
+category: "announcements"
 excerpt: "The global fandom business company bemyfriends announced today (October 30) that it has been recognized as a leading company in the “2025 Creator Economy” by New Economies, a media outlet dedicated to global tech and startups."
 image: "/uploads/news/30-the-creator-economy-2025-startup-landscape.jpg"
 featured: false

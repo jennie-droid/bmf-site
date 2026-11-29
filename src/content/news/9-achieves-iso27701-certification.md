@@ -1,26 +1,24 @@
 ---
-title: "b.stage Achieves ISO 27701 Certification and Passes ISO 27001 Surveillance Audit, Showcasing Top-Tier Privacy and Security Management"
-date: 2024-04-08T15:00:00.000Z
-category: "product"
-excerpt: "b.stage has been confirmed to meet with European General Data Protection Regulation (EU-GDPR) management standards, paving the way for global expansion. By obtaining the ISO 27001, ISO 27701, and ISMS-P certifications, b.stage reinforces its dedication to domestic and international security standard"
-image: "/uploads/news/9-achieves-iso27701-certification.jpg"
+title: "비스테이지, ISO 27701 신규 획득∙ISO 27001 사후심사 통과∙∙∙ 글로벌 팬덤 비즈니스를 위한 개인정보보호 역량 입증"
+date: "2024-04-09T00:00:00.000Z"
+category: "announcements"
+excerpt: "비스테이지, 유럽 개인정보보호법 관리 기준 충족…글로벌 사업 확장 발판 마련 ISO 27001∙ISO 27701∙ISMS-P까지 국내외 권위있는 정보보안 인증 모두 보유…팬덤 비즈니스 선두 주자 책임 다할 것"
+image: "/uploads/news/ko/9-achieves-iso27701-certification.jpg"
 featured: false
-sourceUrl: "https://bemyfriends.com/article/achieves-iso27701-certification-ko/"
-originalId: 565
+sourceUrl: "https://bemyfriends.com/article/achieves-iso27701-certification-kr/"
+originalId: 564
 ---
 
-*   **b.stage has been confirmed to meet with European General Data Protection Regulation (EU-GDPR) management standards, paving the way for global expansion.**
-*   **By obtaining the ISO 27001, ISO 27701, and ISMS-P certifications, b.stage reinforces its dedication to domestic and international security standards, solidifying its position as an industry leader.**
+*   ****비스테이지, 유럽 개인정보보호법 관리 기준 충족…글로벌 사업 확장 발판 마련****
+*   **ISO 27001∙ISO 27701∙ISMS-P까지 국내외 권위있는 정보보안 인증 모두 보유…팬덤 비즈니스 선두 주자 책임 다할 것**
 
-![](https://bmf-web-cdn.astage.in/20240408/d85e39d7-455c-4cd3-8c2c-f94a3376b215)  
-**SEOUL, Korea - Tuesday April 9, 2024** - b.stage, a fandom business total solution, announced today it has obtained the International Standard Privacy Management System (ISO 27701) certification from the International Organization for Standardization (ISO). Additionally, b.stage has successfully passed the surveillance audit for the International Standard Information Security Management System (ISO 27001) certification. With this, b.stage has acquired all top-tier domestic and international information security certifications, including the ISMS-P certification — Korea's most authoritative integrated information security certification — proving its capability to establish a secure IT infrastructure for the global fandom business.  
+![](https://bmf-web-cdn.astage.in/20240408/1fa346d7-caca-41b4-8fbf-1a23e58238a7)  
+**2024년 4월 9일 (화)** - 팬덤 비즈니스 토탈 솔루션 ‘비스테이지(b.stage)’가 국제표준화기구(ISO)에서 제정한 국제표준개인정보보호경영시스템(ISO 27701) 인증을 신규로 획득함과 동시에 국제표준정보보안경영시스템(ISO 27001) 인증 사후심사에 통과했다고 9일 밝혔다. 이로써 비스테이지는 국내 최고 권위 정보보호 통합 인증 제도 ‘ISMS-P’ 인증을 포함해 국내외에서 권위있는 정보보안 인증을 모두 획득하며 글로벌 팬덤 비즈니스를 위한 안정적인 IT 인프라 구축 역량을 입증했다.     
   
-b.stage's newly acquired ISO 27701 certification is the most prestigious international certification in the field of personal information protection. This certification was awarded after b.stage successfully met all 49 management criteria across eight areas mandated by the European General Data Protection Regulation (EU-GDPR). These criteria encompass the collection and processing of personal data, as well as system safety. With the ISO 27701 certification, b.stage now possesses privacy capabilities on par with major global organizations, a significant milestone that will help accelerate its global business expansion.  
+비스테이지가 새롭게 취득한 ISO 27701은 국제표준화기구(ISO)에서 제정한 ‘개인정보보호 분야’의 가장 권위있는 국제 표준 인증이다. 개인정보 수집 및 처리, 시스템 안전성 등 유럽 개인정보보호법(EU-GDPR)에서 요구하는 8개 분야의 총 49개 관리 기준을 모두 충족해야 획득할 수 있다. 이번 ISO 27701 인증으로 비스테이지는 주요 글로벌 기업과 동등한 수준의 개인정보보호 역량을 갖추게 돼, 글로벌 사업 확장에 박차를 가할 예정이다.   
   
-The company also excelled in the follow-up audit for ISO 27001, a certification it first received in April of 2023. Last month, in March 2024, BSI Korea, a leading global certification body for international standards, conducted a surveillance audit. Following the audit, b.stage successfully maintained its certification after a thorough review of its information protection management and controls, including physical and environmental security, as well as network security. Notably, b.stage was acknowledged for its world-class security capabilities by passing the certification audit on its own merit, without the aid of external consulting. This achievement underscores b.stage’s commitment to establishing a global standard in information security and privacy management from the outset of its business operations.  
+또, 지난해 4월 획득한 ISO 27001의 사후관리 심사도 우수한 점수로 통과했다. 올 3월 글로벌 국제표준 인증기관인 ‘BSI 코리아’에서 사후관리 심사를 받은 비스테이지는 물리적·환경적 보안, 네트워크 보안 등 정보보호 관리 및 통제항목에 대한 엄격한 심사를 통과하며 인증유지 적격 결과를 통보받았다. 특히, 비스테이지는 외부 컨설팅 없이 자체 역량만으로 인증심사를 통과함으로써 글로벌 수준의 보안 역량을 보유했다는 사실을 인정 받게 됐다. 비스테이지가 사업 초기 부터 글로벌 수준의 정보보안 및 개인정보보호 관리 체계를 구축해온 노력의 결과다.  
   
-Leveraging the stability and reliability of its proven IT infrastructure services, b.stage is set to further expand its global business and enhance its security capabilities to align with global trends.  
+비스테이지는 검증된 IT 인프라 서비스 안정성과 신뢰도를 바탕으로 글로벌 비즈니스를 더욱 본격화하고, 글로벌 트렌드에 맞춰 보안 역량을 지속적으로 강화해 나갈 계획이다. 비마이프렌즈 김웅정 최고정보보안책임자(CISO)는 “비스테이지는 글로벌 팬덤 비즈니스의 선두 주자이자 ‘팬덤테크(Fandom-tech)’ 시대를 이끄는 서비스로써 안정성과 신뢰도를 제고하기 위해 노력해왔다”며 “전 세계적으로 정보보안 및 개인정보보호에 대한 중요도가 더욱 커지고 있는 흐름에 맞춰 고객사가 비스테이지에서 보다 안전하게 팬덤 비즈니스를 전개할 수 있도록 보안 역량을 지속적으로 강화해 나갈 것이다”고 말했다.   
   
-"As a global fandom business leader in the era of ‘fandom tech,’ b.stage has been striving to enhance its stability and reliability,” says Kim Ung-jeong, Chief Information Security officer at bemyfriends, the company behind b.stage. “As the importance of information security and privacy continues to grow globally, we are committed to strengthening our security measures. This ensures that our customers can safely grow their fandom businesses on b.stage."  
-  
-From the start of its development, b.stage has focused on building a strong information protection system by prioritizing security and analyzing vulnerabilities through simulated hacking exercises and external security audits. Going forward, b.stage will keep enhancing its reliable service by incorporating a range of features, including fandom data analysis, marketing, and the introduction of datalabs—a new feature rolled out in February. Additionally, it will offer optimized growth tools designed to help customers to succeed in their fandom businesses.
+한편, 비스테이지는 개발 초기부터 보안을 고려해 시스템을 설계하고, 주기적인 모의 해킹 및 외부보안감사를 진행해 취약점을 분석하는 등 강도 높은 정보보호 체계 구축에 힘써왔다. 비스테이지는 지난 2월 신규 론칭한 ‘데이터랩스(datalabs)’의 팬덤 데이터 분석 및 마케팅·프로모션 등 다양한 기능을 고도화하며 고객사의 성공적인 팬덤 비즈니스에 최적화된 성장 도구로 안정적인 서비스를 지속 업데이트할 예정이다.

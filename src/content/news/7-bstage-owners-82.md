@@ -1,41 +1,27 @@
 ---
-title: "bemyfriends Supports the Fandom Business of EVERLAST KOREA, a US-based K-content Media Creator"
-date: 2023-06-06T15:00:00.000Z
-category: "ma"
-excerpt: "EVERLAST KOREA is proud to announce its official partnership with global fandom business startup, bemyfriends! Although the fandom business has been common in fields such as K-Pop, bemyfriends has emphasized the universality of fan experiences, while working to expand the fandom business beyond ente"
-image: "/uploads/news/7-bstage-owners-82.jpg"
+title: "비마이프렌즈, 美 K-콘텐츠 미디어 크리에이터 ‘에버라스트 코리아’ 팬덤 비즈니스 지원한다"
+date: "2023-06-07T00:00:00.000Z"
+category: "success-stories"
+excerpt: "미디어 크리에이터 에버라스트 코리아, 전 세계 K-콘텐츠 팬덤 한 곳에 모으는 비스테이지 신규 오픈&멤버십 서비스 운영 비마이프렌즈, 콘텐츠·이커머스·커뮤니티·멤버십 등 팬덤 비즈니스 모델로 크리에이터의 지속 가능한 비즈니스 전략 강화해 수익화 적극 지원할 것"
+image: "/uploads/news/ko/7-bstage-owners-82.jpg"
 featured: false
-sourceUrl: "https://bemyfriends.com/article/bstage-owners-82-ko/"
-originalId: 301
+sourceUrl: "https://bemyfriends.com/article/bstage-owners-82-kr/"
+originalId: 300
 ---
 
-![](https://bmf-web-cdn.astage.in/20230605/5fca3515-6fd6-41b8-ad2d-0fc7170e7f8d)  
-EVERLAST KOREA is proud to announce its official partnership with global fandom business startup, bemyfriends! Although the fandom business has been common in fields such as K-Pop, bemyfriends has emphasized the universality of fan experiences, while working to expand the fandom business beyond entertainment and into other countries and industries.   
-In 2022, bemyfriends developed b.stage, a bespoke platform builder and all-in-one SaaS solution, to provide features to help corporate, personal brands, creators, and artists run their fandom businesses and increase fan engagement. As its global usage grows, bemyfriends expects that b.stage can become a core engine of the global fandom business in various industries.   
-  
-  
-With that being said, EVERLAST KOREA recently launched its very own platform via b.stage, and is already looking forward to growing its fandom business internationally. In addition, EVERLAST KOREA looks forward to expanding the company’s presence in South Korea, while also strengthening its partnership with bemyfriends.  
- 
+*   **미디어 크리에이터 에버라스트 코리아, 전 세계 K-콘텐츠 팬덤 한 곳에 모으는 비스테이지 신규 오픈&멤버십 서비스 운영**
+*   **비마이프렌즈, 콘텐츠·이커머스·커뮤니티·멤버십 등 팬덤 비즈니스 모델로 크리에이터의 지속 가능한 비즈니스 전략 강화해 수익화 적극 지원할 것**
 
-* * *
-
+![](https://bmf-web-cdn.astage.in/20230605/33ef4663-89fb-4d80-991b-eb4a866111f9)  
+**2023년 6월 7일 (수)** - 글로벌 팬덤 비즈니스 기업 ‘비마이프렌즈(bemyfriends)’가 미국 비즈니스 확장에 박차를 가하고 있다. 미국 K-콘텐츠 전문 미디어 크리에이터 ‘에버라스트 코리아(EVERLAST KOREA)’가 비마이프렌즈를 글로벌 파트너로 선정함에 따라, 비마이프렌즈는 지속 가능한 비즈니스를 위해 고민하는 크리에이터에게 팬덤 비즈니스 토탈 솔루션을 제공하겠다고 7일 밝혔다.  
   
-**EVERLAST KOREA Establishes Global Partnership with bemyfriends**  
+에버라스트 코리아는 K-POP 열성 팬인 미국 쌍둥이 자매가 한국 문화를 전 세계로 전파하겠다는 비전을 갖고 2022년 설립한 K-콘텐츠 전문 미디어다. 그동안 K-콘텐츠를 좋아하는 마음을 토대로 글로벌 팬을 위한 한국의 엔터테인먼트 정보를 콘텐츠로 제작 및 제공해왔다. 에버라스트 코리아는 글로벌로 한국의 엔터테인먼트 팬덤의 힘을 실감하며, 장기적인 비즈니스 모델 확립을 위해 K-콘텐츠 팬덤에 양질의 정보를 전달하고 깊은 관계를 유지하는 것이 필요하다고 판단했다. 이에 팬덤 비즈니스의 전문성과 노하우를 보유한 비마이프렌즈와 함께 에버라스트 코리아 비스테이지([everlast-korea.bstage.in](http://everlast-korea.bstage.in))를 신규 오픈했다.  
   
-bemyfriends, a global fandom business builder, announced its support for EVERLAST KOREA, a media startup specializing in K-content, to enhance sustainable business strategies for creators through fandom business models.  
+제나 토키오카 (Jenna Tokioka) 에버라스트 코리아 공동 창립자는 “미디어 크리에이터로서 콘텐츠를 널리 알리고 팔로워를 모아 수익을 창출하기 위해 여러 플랫폼을 운영ㆍ관리해왔다“며 “비스테이지는 글로벌 팬들에게도 편리한 사용성을 보유하고 있을 뿐만 아니라 구독과 후원 외 멤버십ㆍ글로벌 이커머스ㆍ디지털 티켓ㆍ라이브 스트리밍 등 확대된 수익화 기능을 한 번에 활용할 수 있어 매력적이다. 이를 통해 채널 관리를 최소화하는 동시에, 수익으로 콘텐츠를 고도화할 수 있어 안정적인 비즈니스가 가능할 것으로 기대한다. 앞으로도 한국 문화에 대한 사랑을 바탕으로 글로벌 K-콘텐츠 팬덤 강화에 힘쓰겠다”고 소감을 전했다.  
   
-EVERLAST KOREA, whose mission is to further the expansion of K-content globally, has opened a new platform powered by b.stage to operate its membership service, while gathering K-content fandoms worldwide. bemyfriends will actively support the monetization of creators by strengthening their business strategies through content, e-commerce, community, and memberships within their fandom business model.  
-  
-As bemyfriends continues to expand its presence within the United States as global fandom business experts, EVERLAST KOREA has chosen bemyfriends as its global partner. bemyfriends stated on the 7th that it will provide a total solution for fandom business for creators who are seeking to create a sustainable business.  
-  
-EVERLAST KOREA, established in 2022 by twin sisters, Brianna Tokioka and Jenna Tokioka, are based in the United States, and who are passionate fans of Korean culture and entertainment decided to create a media startup specializing in K-content. They have been producing and providing content based on the love for K-content, while delivering high-quality information about Korean culture and entertainment to global fans. Recognizing the power of K-content fandoms on a global scale, and the need to establish a long-term business model, EVERLAST KOREA decided to provide quality information for K-content fandoms to maintain a deep relationship with their viewers. In partnership with bemyfriends, who possesses the expertise and know-how in the fandom business, EVERLAST KOREA launched “EVERLAST KOREA b.stage ([everlast-korea.bstage.in](http://everlast-korea.bstage.in))” to gather K-content fandoms worldwide.  
-  
-**THE STRENGTH OF b.stage**  
-  
-Jenna Tokioka, Co-Founder of EVERLAST KOREA, stated, “As media creators, we have been operating and managing various platforms to promote content widely, gather followers, and generate revenue. b.stage not only offers convenient usability for global fans, but also provides expanded monetization features such as membership-based subscriptions, sponsorships, global e-commerce, tickets, and live streaming all-in-one platform. Through this, we can minimize channel management, and enhance content through stable business expectations. We will continue to strengthen global K-content fandoms based on our love for Korean culture and entertainment.”  
-  
-Steve Seo, Co-CEO of bemyfriends, said, “With the recent development of technology, various media outlets are diversifying their business models through the production of various contents to communicate with readers, deliver information, and develop their business models. In order for media creators to secure long-term loyal viewers (fans) and develop sustainable businesses, efforts to improve content quality and provide special benefits in their own space are essential. bemyfriends presents a new business structure for fandom business with its all-in-one SaaS solution, b.stage, allowing creators to directly own their platform. We will continue to provide various feature updates and consulting services to maximize the monetization of media creators based on the formation of relationships with their fans.”  
-  
+서우석 비마이프렌즈 공동대표는 “최근 기술의 발달로 비즈니스 모델이 다각화됨에 따라, 기존 미디어들도 다양한 콘텐츠 제작을 통해 독자와 소통하고 정보를 전달하며 비즈니스 모델을 발전시키고 있다. 미디어 크리에이터가 장기적으로 충성도 높은 독자이자 팬을 확보하고 지속 가능한 비즈니스를 전개하기 위해서는, 자신만의 공간에서 콘텐츠 품질 향상 및 특별한 혜택 제공을 위한 노력이 반드시 필요하다”며 “비마이프렌즈는 팬덤 비즈니스를 위한 올인원 SaaS 솔루션 비스테이지로 크리에이터가 플랫폼을 직접 소유하는 새로운 비즈니스 구조를 제시하며, 팬과의 관계 형성을 기반으로 미디어 크리에이터의 수익화를 극대화할 수 있도록 지속적으로 다양한 기능 업데이트 및 팬덤 컨설팅 서비스를 제공할 것이다”고 말했다.   
+   
 ![](https://bmf-web-cdn.astage.in/20230605/bb0e2dc5-4014-4aad-8fc6-7c11f38e23cd)  
+에버라스트 코리아 비스테이지에서는 전 세계 K-콘텐츠 팬덤을 한 곳에 모으는 커뮤니티를 운영한다. 또한 기존 운영하던 소셜 채널과는 차별화된 전략으로 멤버십 서비스를 활용해 충성도 높은 독자 팬덤에 특별한 콘텐츠를 제공한다. 비스테이지의 글로벌 간편 결제 시스템인 페이팔을 통해 월 5달러(약 6600원)의 멤버십을 판매하며, 멤버십 가입자에게는 독점 콘텐츠와 굿즈 우선 구매권 등의 혜택이 제공된다. 이외에도 서베이 기능을 활용한 경품 증정 이벤트, 멤버십 회원 한정 서베이 등을 진행해 전 세계 K-콘텐츠 팬 참여 확대에 나선다.  
   
-EVERLAST KOREA’s b.stage operates a community that gathers K-content fandoms worldwide. It provides special content to loyal fandoms through its membership service, differentiated from its existing social channels. Through the global convenient payment system of b.stage, PayPal, it sells a $5.00 monthly membership, offering exclusive content and priority purchase rights for merchandise to fans. Additionally, they plan to expand participation from K-content fans worldwide by conducting survey-based prize giveaways and exclusive surveys for membership fans. bemyfriends, leading with its flagship solution, b.stage, continues to secure domestic and international customers in various fields such as K-pop, eSports, entertainment, content, and media. It is actively proving the global scalability of fandom business expansion.
+한편, 비마이프렌즈는 대표 솔루션 비스테이지를 필두로 K-POP 이외에도 e스포츠, 엔터테인먼트, 콘텐츠·미디어 등 다양한 분야의 국내외 고객사를 확보해 나가며 팬덤 비즈니스의 글로벌 확장성을 입증해 나가고 있다.

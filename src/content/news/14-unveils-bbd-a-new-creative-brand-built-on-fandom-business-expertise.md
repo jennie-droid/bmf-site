@@ -1,12 +1,12 @@
 ---
 title: "비마이프렌즈, 자체 크리에이티브 브랜드 '비비디(BBD)' 론칭"
-date: 2026-04-13T15:00:00.000Z
-category: "product"
+date: "2026-04-14T00:00:00.000Z"
+category: "fandom-business"
 excerpt: "비마이프렌즈, 팬덤 비즈니스 전문성 기반 자체 크리에이티브 굿즈 브랜드 ‘비비디’ 공식 론칭 ‘비비디’ 프로젝트 첫 주자는 ‘T1’… 4월 24일 홈그라운드 경기서 ‘티끌즈(T1klz)’ 라인업 최초 공개 넷플릭스·스노우맨 등 글로벌 IP 성공 방정식, ‘비비디’ 브랜드로 체계적 확장 및 가치 극대화"
-image: "/uploads/news/14-unveils-bbd-a-new-creative-brand-built-on-fandom-business-expertise.jpg"
+image: "/uploads/news/ko/14-unveils-bbd-a-new-creative-brand-built-on-fandom-business-expertise.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/unveils-bbd-a-new-creative-brand-built-on-fandom-business-expertise-ko/"
-originalId: 945
+originalId: 944
 ---
 
 *   **비마이프렌즈, 팬덤 비즈니스 전문성 기반 자체 크리에이티브 굿즈 브랜드 ‘비비디’ 공식 론칭**

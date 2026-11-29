@@ -1,7 +1,7 @@
 ---
 title: "How Rewards Influence the Fandom Business"
-date: 2023-04-05T15:00:00.000Z
-category: "product"
+date: "2023-04-06T00:00:00.000Z"
+category: "fandom-business"
 excerpt: "Rewards make customers more likely to take certain actions. \"Liking something\" can motivate action in the fandom business, but other efforts are needed to activate these tendencies further. This calls for a scenario where fans are motivated to engage in fan activities, which we may call a reward cir"
 image: "/uploads/news/6-fandom-101-post-68.jpg"
 featured: false

@@ -1,12 +1,12 @@
 ---
 title: "비스테이지, 한정판 거래 플랫폼 ‘크림’의 글로벌 팬 전용 커머스 샵 론칭…  해외 진출 발판 마련"
-date: 2025-06-22T15:00:00.000Z
-category: "ma"
+date: "2025-06-23T00:00:00.000Z"
+category: "success-stories"
 excerpt: "트리플에스·에이티즈 협업 상품 판매… 비스테이지 기반 글로벌 커머스 플랫폼 사용 사례 확장 브랜드·상품 중심 참여 설계 강화… 비스테이지, 리테일·패션 산업으로 팬덤 플랫폼 확장"
-image: "/uploads/news/23-launches-global-fan-commerce-shop-for-kream.jpg"
+image: "/uploads/news/ko/23-launches-global-fan-commerce-shop-for-kream.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/launches-global-fan-commerce-shop-for-kream-ko/"
-originalId: 800
+originalId: 799
 ---
 
 *   **트리플에스·에이티즈 협업 상품 판매… 비스테이지 기반 글로벌 커머스 플랫폼 사용 사례 확장**

@@ -1,7 +1,7 @@
 ---
 title: "Actor Kim Min-gi Launches First Official Fan Community via b.stage"
-date: 2025-09-09T15:00:00.000Z
-category: "ma"
+date: "2025-09-10T00:00:00.000Z"
+category: "success-stories"
 excerpt: "Kim Min-gi's official fan club platform launches Wednesday, September 10 at 12 PM through b.stage Actor Kim Min-gi: \"Opening my first official homepage, I will communicate more closely with fans\""
 image: "/uploads/news/10-kimmingi-bstage-open.jpg"
 featured: false

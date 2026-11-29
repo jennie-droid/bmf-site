@@ -1,7 +1,7 @@
 ---
 title: "b.stage Breaks Design Barriers with 'Brand Custom Builder' — AI-Powered Automatic Fandom Platform Setup on the Horizon"
-date: 2026-03-30T15:00:00.000Z
-category: "product"
+date: "2026-03-31T00:00:00.000Z"
+category: "announcements"
 excerpt: "Full no-code freedom for main page design — external design assets can be applied directly Community, membership, commerce, CRM, and now design — full-stack fandom business solution complete Built on a base of 350+ global clients, AI-driven IP-optimized platform auto-setup in development"
 image: "/uploads/news/31-bstage-brand-custom-builder-ai-powered-automatic-setup.jpg"
 featured: false

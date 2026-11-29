@@ -8,5 +8,5 @@ stats:
   - { value: "1,200만", label: "Monthly Traffic" }
 ctaLabel: "Advertiser Inquiry"
 ctaLink: "/contact"
-order: 30
+order: 10
 ---

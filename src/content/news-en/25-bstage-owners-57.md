@@ -1,7 +1,7 @@
 ---
 title: "Purple Kiss Connects with Global Fans on b.stage"
-date: 2022-07-24T15:00:00.000Z
-category: "ma"
+date: "2022-07-25T00:00:00.000Z"
+category: "success-stories"
 excerpt: "The K-Pop girl group Purple Kiss has opened a stage ahead of their comeback to connect with their global fandom (also known as PLORY) on a deeper level."
 image: "/uploads/news/25-bstage-owners-57.jpg"
 featured: false

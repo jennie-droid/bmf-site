@@ -16,11 +16,11 @@
 
 ## Brand architecture (business units)
 
-- b.stage — Direct-to-fan fandom platform SaaS (community, membership, content, commerce)
-- b.stage+ — Team and group fandom experience product
-- BBD (Be My Design) — In-house creative goods brand extending IP into physical objects
-- Commerce & Fulfillment — Cross-border fan commerce, logistics, and fulfillment across 208 countries
+- b.stage — Global official fan platform (community, membership, content, commerce)
+- b.stage+ — Global fan commerce platform: albums, fan events, B2C commerce, and new business partnerships (https://bstageplus.com)
 - Ads Business — Fandom-targeted advertising network with 12M monthly traffic
+- bbd (Be My Design) — In-house creative goods brand extending IP into physical objects
+- Commerce & Fulfillment — Cross-border fan commerce, logistics, and fulfillment across 208 countries
 - Dreamus Company — Music distribution affiliate (FLO streaming, Japan digital distribution), joined the group in 2025
 
 ## Core pages
@@ -32,7 +32,7 @@
 - Global Offices: https://bmf-preview.vercel.app/who/offices
 - Dreamus Story: https://bmf-preview.vercel.app/who/dreamus
 - b.stage: https://bmf-preview.vercel.app/what/bstage
-- IP Business (BBD): https://bmf-preview.vercel.app/what/bbd
+- IP Business (bbd): https://bmf-preview.vercel.app/what/bbd
 - Commerce & Fulfillment: https://bmf-preview.vercel.app/what/commerce
 - Ads Business: https://bmf-preview.vercel.app/what/ads
 - Newsroom: https://bmf-preview.vercel.app/newsroom

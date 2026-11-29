@@ -1,7 +1,7 @@
 ---
 title: "bemyfriends Redefines Fandom Business Ecosystem Value Chain with  Dreamus Company Acquisition"
-date: 2025-10-30T15:00:00.000Z
-category: "product"
+date: "2025-10-31T00:00:00.000Z"
+category: "fandom-business"
 excerpt: "Signs share purchase agreement with SK Square's subsidiary Dreamus Company, accelerating fandom business ecosystem development Integration of music streaming platform 'FLO' and 'b.stage' to encompass entire music industry ecosystem Secures $21 million investment from Goodwater Capital and partnershi"
 image: "/uploads/news/31-bemyfriends-dreamus-company-acquisition.jpg"
 featured: false

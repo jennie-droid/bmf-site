@@ -1,8 +1,8 @@
 ---
 title: "bemyfriends Secures KRW 21 Billion Global Investment from Goodwater Capital"
-date: 2025-10-21T15:00:00.000Z
-category: "product"
-excerpt: "Following a strategic investment from Japan's Mitsubishi-backed BRICKS FUND TOKYO, global investors continue to show interest, accelerating global expansion Goodwater Capital, an early investor in Korean unicorns Toss and Daangn, backs b.stage's global growth potential  Collaborations with Netflix <"
+date: "2025-10-22T00:00:00.000Z"
+category: "fandom-business"
+excerpt: "Following a strategic investment from Japan's Mitsubishi-backed BRICKS FUND TOKYO, global investors continue to show interest, accelerating global expansion Goodwater Capital, an early investor in Korean unicorns Toss and Daangn, backs b.stage's global growth potential Collaborations with Netflix <K"
 image: "/uploads/news/22-global-investment-from-goodwater-capital.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/global-investment-from-goodwater-capital-en/"

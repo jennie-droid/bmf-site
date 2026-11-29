@@ -1,28 +1,28 @@
 ---
-title: "b.stage Upgrades Custom Branding Features, Paving the Way To Create a Distinct Platform"
-date: 2023-10-30T15:00:00.000Z
-category: "product"
-excerpt: "In the latest b.stage update, fandom business owners gain enhanced flexibility to customize their Main Home sections to align with business objectives. Additionally, new social integration features strengthen b.stage's role as an integrated fandom hub. Brice Lee, co-CEO of bemyfriends, states that “"
-image: "/uploads/news/31-announcements-post-101.jpg"
+title: "비스테이지, ‘브랜드 커스텀’ 기능 업데이트∙∙∙\"나만의 차별화된 플랫폼 구축 가능\""
+date: "2023-10-31T00:00:00.000Z"
+category: "announcements"
+excerpt: "비즈니스 목적에 따라 ‘메인 홈’ 자유롭게 섹션 구성하고 소셜 연동 기능 제공…’팬덤 허브’ 역할 강화 이기영 공동대표 “비스테이지, 다양한 산업에 팬덤 비즈니스가 적용될 수 있게 하는 범용 솔루션으로 입증 받고 있다”"
+image: "/uploads/news/ko/31-announcements-post-101.jpg"
 featured: false
-sourceUrl: "https://bemyfriends.com/article/announcements-post-101-ko/"
-originalId: 466
+sourceUrl: "https://bemyfriends.com/article/announcements-post-101-kr/"
+originalId: 465
 ---
 
-*   **In the latest b.stage update, fandom business owners gain enhanced flexibility to customize their Main Home sections to align with business objectives. Additionally, new social integration features strengthen b.stage's role as an integrated fandom hub.**
-*   **Brice Lee, co-CEO of bemyfriends, states that “b.stage is demonstrating its scalability, proving that the fandom business model can be applied effectively across various industries."**
+*   **비즈니스 목적에 따라 ‘메인 홈’ 자유롭게 섹션 구성하고 소셜 연동 기능 제공…’팬덤 허브’ 역할 강화**
+*   **이기영 공동대표 “비스테이지, 다양한 산업에 팬덤 비즈니스가 적용될 수 있게 하는 범용 솔루션으로 입증 받고 있다”**
 
-![](https://bmf-web-cdn.astage.in/20231030/ec518300-f055-40a9-8db3-f0a4ae8a8b2a)  
-**SEOUL, Korea - Tuesday October 31, 2023** \- Today, the global fandom business company bemyfriends announced a major upgrade to the “Custom Branding” feature in its all-in-one fandom solution, b.stage. The new update provides brands with greater flexibility in platform management, underscoring bemyfriends' commitment to supporting owners in cultivating thriving fandom businesses.  
+![](https://bmf-web-cdn.astage.in/20231030/db669d5f-8810-41f4-9a8f-54678f43f1db)  
+**2023년 10월 31일 (화)** - 글로벌 팬덤 비즈니스 기업 ‘비마이프렌즈(bemyfriends)’가 올인원 팬덤 솔루션 ‘비스테이지(b.stage)’에 ‘브랜드 커스텀’ 기능을 대폭 업데이트해 고객사에게 더 많은 플랫폼 운영 자유를 제공하고 고객사의 성공적인 팬덤 비즈니스를 지원한다고 밝혔다.   
   
-With the latest update, customers now have the flexibility to design and manage sections on their Main Home page. Moreover, they can establish a direct integration between b.stage and X (previously known as Twitter). This enhancement aims to guarantee seamless platform operations and amplify usability for the diverse owners who build their platforms using b.stage.  
-![](https://bmf-web-cdn.astage.in/20231030/feba3425-d77d-46b1-b3da-ca1b8b6419ec)  
-Last August, b.stage empowered owners to customize the brand cover area by adjusting aspects like the video-to-text ratio and color. With the recent update, they can go a step further—b.stage owners can now freely arrange the Main Home section to highlight the latest content, products, and community updates from the SHOP. This allows them to tailor the Main Home section according to fandom preferences, elevating the fan experience and paving the way for more efficient business strategies. A testament to the benefits of this flexibility is singer DEUX ([deuxofficial.com](http://deuxofficial.com)). Seeking to boost e-commerce sales, DEUX showcased products from the SHOP prominently at the top of his Main Home page. Shortly after this adjustment, album sales skyrocketed, witnessing a surge of approximately 70% compared to the same period in the past.  
-   
-Other features have also been added to b.stage to further enhance its position as a central fandom hub. Previously, b.stage supported integration with up to 20 external social media platforms, enabling fans to seamlessly access their favorite artists' collection of social channels directly from b.stage. The latest update enables owners to directly integrate with their X accounts, going beyond a basic link connection. This enhancement, which lets global fans explore content from various channels on b.stage's Main Home without jumping to individual social media platforms, is expected to significantly boost both platform engagement and user retention.  
-   
-Currently, several clients in the entertainment industry, such as Queenz Eye ([queenzeye.bstage.in](http://queenzeye.bstage.in)) and ONEUS ([oneus.com](http://oneus.com)) are actively employing the Custom Branding feature to showcase a distinct identity and provide a special communication space for their fandom. Furthermore, b.stage is also gaining traction as the go-to corporate website solution for diverse brands like the lifestyle curation platform One&Only ([onenonly.io](http://onenonly.io)) and actor Ji Chang-wook's agency, Spring Company ([springcompany.bstage.in](http://springcompany.bstage.in)).  
-   
-"A rapidly growing number of clients are using b.stage to establish various business models such as fan communities, websites, and online stores," says Brice Lee, co-CEO of bemyfriends. "The diverse nature of the platform's Main Home is a testament to b.stage's flexibility as a fandom business solution across industries. Instead of merely registering an account on an external platform, we’re committed to ensuring that with b.stage, our clients take the lead by building their own platform. Our aim is to empower them to heighten their operational efficiency and cultivate genuine relationships with their fandom in their own distinct spaces."  
-   
-On a related note, bemyfriends has remained committed to enhancing their solutions to foster fandom business growth. Recently, this included the addition of new fan communication methods such as 1:1 TALK and ASK to the real-time fandom communication feature, b.stage POP.
+이번 업데이트로 고객사는 메인 홈에 섹션을 자유롭게 구성∙운영할 수 있으며, 비스테이지와 X(구 트위터)를 직접 연동할 수 있게 됐다. 비스테이지로 자체 플랫폼을 구축하는 다양한 고객사의 자유로운 플랫폼 운영을 보장하고 활용성을 극대화하기 위해서다.   
+![](https://bmf-web-cdn.astage.in/20231030/d7332ce1-f9a7-4f5c-865d-35faaf5f21be)  
+비스테이지는 지난 8월 브랜드 커버 영역의 영상, 텍스트 비율, 컬러 등을 설정할 수 있게 한 데 이어, 이번에는 숍(Shop)의 개별 상품, 콘텐츠, 커뮤니티 등의 최신 콘텐츠까지 메인 홈 섹션에 마음대로 배치할 수 있게 했다. 고객사는 팬덤의 선호에 따라 플랫폼의 메인 홈을 구성할 수 있어, 팬 경험을 고도화하고 더 효율적인 비즈니스를 전개할 수 있다. 실제로 가수 듀스([deuxofficial.com](http://deuxofficial.com))는 이커머스 매출 증대를 목적으로 메인 홈 최상단에 ‘샵’에서 판매 중인 상품들을 노출시켰고, 변경 직후 앨범 판매량이 이전 동일 기간 대비 약 70% 증가했다.   
+  
+‘팬덤 허브’ 역할을 강화하기 위한 기능도 추가됐다. 기존에는 비스테이지에 최대 20개까지 외부 소셜 미디어를 연결할 수 있어, 팬들은 비스테이지에서 쉽고 편리하게 아티스트의 다양한 SNS 채널로 접속이 가능했다. 이번 업데이트에서는 단순 링크를 연결하는 것을 넘어 X 계정을 연동할 수 있게 됐다. 글로벌 팬들이 소셜 미디어 채널에 접속하지 않고, 비스테이지의 메인 홈에서 한 번에 다양한 채널의 콘텐츠를 확인할 수 있어 플랫폼 체류 시간과 사용자 유지율이 더욱 증가할 것으로 기대된다.   
+  
+현재 퀸즈아이([queenzeye.bstage.in](http://queenzeye.bstage.in)),  원어스([oneus.com](http://oneus.bstage.in)) 등 다양한 엔터테인먼트 고객사가 아티스트의 아이덴티티를 효과적으로 알리고, 팬덤에 특별한 소통 공간을 선사하기 위해 ‘브랜드 커스텀’ 기능을 적극 활용하고 있다. 또한 비스테이지는 라이프스타일 큐레이션 플랫폼 원앤온리([onenonly.io](http://onenonly.io)), 배우 지창욱 소속사 스프링 컴퍼니([springcompany.bstage.in](http://springcompany.bstage.in)) 등의 기업 홈페이지 솔루션으로도 각광받고 있다.  
+  
+이기영 비마이프렌즈 공동대표는 “비스테이지 하나로 팬 커뮤니티, 홈페이지, 온라인 스토어 등  다양한 형태의 비즈니스를 통합 전개하는 고객사가 빠르게 증가하고 있다. 플랫폼의 메인 홈 역시 각양각색으로, 비스테이지가 다양한 산업에 팬덤 비즈니스를 적용할 수 있게 하는 범용 솔루션으로서 입증 받고 있다”며 “단순 어카운트로 ‘입점’하는 구조로 비즈니스를 할 때 보다, 비스테이지로 고객사가 주체적인 비즈니스를 전개하며 효율을 높이고 팬덤과 특별한 공간에서 더 깊은 관계로 발전할 수 있도록 지원을 아끼지 않겠다”고 밝혔다.   
+  
+한편, 비마이프렌즈는 고객사의 성공적인 팬덤 비즈니스를 지원하기 위해 실시간 양방향 팬덤 소통 기능 ‘비스테이지 팝(b.stage POP)’에 ‘1:1 TALK(1:1톡)’과 ‘ASK(애스크)’ 등 새로운 팬 커뮤니케이션 방식을 추가하는 등 솔루션을 지속 강화하고 있다.

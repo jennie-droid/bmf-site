@@ -3,6 +3,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import NewsCard from '../../components/NewsCard.astro';
 import { getCollection } from 'astro:content';
 import { getUI, pageLocale } from '../../lib/ui';
+import { NEWS_CATEGORIES, NEWS_CATEGORY_LABEL } from '../../lib/news';
 
 const loc = pageLocale(Astro.currentLocale);
 const ui = await getUI('newsroom', loc);
@@ -11,8 +12,8 @@ const all = (await getCollection(loc === 'en' ? 'news-en' : 'news')).sort((a, b)
 const featured = all.find((n) => n.data.featured) ?? all[0];
 const rest = all.filter((n) => n.id !== featured?.id);
 
-const categories = ['all', 'ma', 'product', 'partnership', 'global', 'investment', 'press'];
-const catLabel: Record<string, string> = ui.filterLabels;
+const categories = ['all', ...NEWS_CATEGORIES];
+const catLabel: Record<string, string> = { ...NEWS_CATEGORY_LABEL, ...ui.filterLabels };
 ---
 
 <BaseLayout title="Newsroom — bemyfriends" active="newsroom" lang={loc}>
@@ -59,6 +60,12 @@ const catLabel: Record<string, string> = ui.filterLabels;
           </div>
         ))}
       </div>
+      <div class="news-more" hidden>
+        <button type="button" class="btn-outline news-more-btn">
+          <span>{ui.moreLabel ?? (loc === 'en' ? 'Load more' : '더 보기')}</span>
+          <span class="news-more-count" aria-hidden="true"></span>
+        </button>
+      </div>
     </div>
   </section>
 </BaseLayout>
@@ -73,24 +80,48 @@ const catLabel: Record<string, string> = ui.filterLabels;
   .page-hero h1{font-family:var(--font-display);font-size:clamp(56px,8vw,120px);font-weight:700;letter-spacing:-.045em;line-height:.92;margin:0}
   .sub{color:var(--secondary);font-size:22px;margin-top:32px;max-width:56ch;line-height:1.6}
   .sec{padding:120px 0}
-  .container{max-width:1320px;margin:0 auto;padding:0 40px}
   .filter-bar{display:flex;gap:10px;margin-bottom:48px;flex-wrap:wrap}
   .filter-chip{background:var(--surf-high);border:0;padding:14px 24px;font-family:var(--font-display);font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);cursor:pointer;font-weight:500;transition:background .24s ease, color .24s ease}
   .filter-chip.active,.filter-chip:hover{background:var(--primary);color:var(--on-primary)}
   .news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px}
   @media(max-width:1024px){.news-grid{grid-template-columns:1fr}}
+  .news-more{margin-top:64px;text-align:center}
+  .news-more-count{font-weight:500;color:var(--muted);font-variant-numeric:tabular-nums;letter-spacing:.04em}
+  @media(max-width:640px){.news-more{margin-top:40px}.news-more-btn{width:100%;justify-content:center}}
 </style>
 
 <script>
-  const chips = document.querySelectorAll('.filter-chip');
-  const cells = document.querySelectorAll('.news-cell');
+  // 분류 필터 + '더 보기': 처음 12건, 누를 때마다 12건씩. 스크립트가 꺼져 있으면 전체가 그대로 보인다.
+  const PAGE = 12;
+  const chips = document.querySelectorAll<HTMLElement>('.filter-chip');
+  const cells = Array.from(document.querySelectorAll<HTMLElement>('.news-cell'));
+  const more = document.querySelector<HTMLElement>('.news-more');
+  const moreBtn = document.querySelector<HTMLButtonElement>('.news-more-btn');
+  const moreCount = document.querySelector<HTMLElement>('.news-more-count');
+  let cat = 'all';
+  let shown = PAGE;
+
+  function render(focusFrom = -1) {
+    const matched = cells.filter((c) => cat === 'all' || c.dataset.cat === cat);
+    cells.forEach((c) => { c.hidden = true; });
+    matched.slice(0, shown).forEach((c) => { c.hidden = false; });
+    const visible = Math.min(shown, matched.length);
+    if (more) more.hidden = visible >= matched.length;
+    if (moreCount) moreCount.textContent = `${visible} / ${matched.length}`;
+    if (focusFrom >= 0) matched[focusFrom]?.querySelector<HTMLElement>('a')?.focus({ preventScroll: true });
+  }
+
   chips.forEach((c) => c.addEventListener('click', () => {
     chips.forEach((x) => x.classList.remove('active'));
     c.classList.add('active');
-    const cat = c.getAttribute('data-cat');
-    cells.forEach((cell) => {
-      const cellCat = cell.getAttribute('data-cat');
-      (cell as HTMLElement).style.display = (cat === 'all' || cat === cellCat) ? '' : 'none';
-    });
+    cat = c.dataset.cat ?? 'all';
+    shown = PAGE;
+    render();
   }));
+  moreBtn?.addEventListener('click', () => {
+    const from = shown;
+    shown += PAGE;
+    render(from);
+  });
+  render();
 </script>

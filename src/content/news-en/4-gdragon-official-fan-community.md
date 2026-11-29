@@ -1,7 +1,7 @@
 ---
 title: "G-DRAGON Launches Official Fan Community with b.stage to Strengthen Global Fan Communication"
-date: 2025-02-03T15:00:00.000Z
-category: "ma"
+date: "2025-02-04T00:00:00.000Z"
+category: "success-stories"
 excerpt: "G-DRAGON Shows Special Love for Fans: Official Communication Channel Opens February 3rd, Official Membership Coming Soon From Variety Show Appearance to Fan Community Launch... Anticipation Rises for G-DRAGON's 2025 Activities"
 image: "/uploads/news/4-gdragon-official-fan-community.jpg"
 featured: false

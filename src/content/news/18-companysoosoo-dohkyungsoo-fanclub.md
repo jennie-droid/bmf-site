@@ -1,26 +1,26 @@
 ---
-title: "Company Soosoo Recruits Doh Kyungsoo’s Official Fanclub With b.stage,  Offering Membership Kits and Advance Ticket Access"
-date: 2024-03-17T15:00:00.000Z
-category: "ma"
-excerpt: "The official fanclub of singer and actor Doh Kyungsoo, managed by Company Soosoo, is open for its first round of membership applications until March 22.  b.stage will collaborate with Company Soosoo to enhance artist activities, foster fan communication, and expand business opportunities."
-image: "/uploads/news/18-companysoosoo-dohkyungsoo-fanclub.jpg"
+title: "컴퍼니수수, 비스테이지로 도경수 공식 팬클럽 모집∙∙∙ 웰컴키트∙선예매 권한 등 특전 제공"
+date: "2024-03-18T00:00:00.000Z"
+category: "success-stories"
+excerpt: "가수 겸 배우 도경수 공식 팬클럽 1기 컴퍼니수수 공식 홈페이지에서 22일까지 모집 비스테이지 “아티스트 활동부터 팬덤 소통, 비즈니스까지 다방면에서 지원 아끼지 않을 것”"
+image: "/uploads/news/ko/18-companysoosoo-dohkyungsoo-fanclub.jpg"
 featured: false
-sourceUrl: "https://bemyfriends.com/article/companysoosoo-dohkyungsoo-fanclub-ko/"
-originalId: 550
+sourceUrl: "https://bemyfriends.com/article/companysoosoo-dohkyungsoo-fanclub-kr/"
+originalId: 549
 ---
 
-*   **The official fanclub of singer and actor Doh Kyungsoo, managed by Company Soosoo, is open for its first round of membership applications until March 22.** 
-*   **b.stage will collaborate with Company Soosoo to enhance artist activities, foster fan communication, and expand business opportunities.**
+*   **가수 겸 배우 도경수 공식 팬클럽 1기 컴퍼니수수 공식 홈페이지에서 22일까지 모집**
+*   **비스테이지 “아티스트 활동부터 팬덤 소통, 비즈니스까지 다방면에서 지원 아끼지 않을 것”**
 
-![](https://bmf-web-cdn.astage.in/20240315/59eda387-796e-484a-9346-264e376ce01b)  
-**SEOUL, Korea - March 18, 2024** \- Company Soosoo, the agency of actor and EXO member Doh Kyungsoo, has announced the launch of its official website powered by b.stage, alongside recruitment for the actor’s first official fanclub. Doh Kyungsoo, who transitioned to Company Soosoo last year to embark on his solo career, is now focusing on enhancing connections with fans worldwide.  
+![](https://bmf-web-cdn.astage.in/20240315/017b97e6-1900-45ac-abea-0e630c1d342e)  
+**2024년 3월 18일 (월)** \- 그룹 엑소(EXO) 멤버 겸 배우 도경수의 소속사 ‘컴퍼니수수’가 비스테이지로 공식 홈페이지를 오픈하고, 첫 번째 글로벌 공식 팬클럽을 모집한다. 지난해 컴퍼니수수로 거취를 옮기고 솔로 아티스트로서 첫 행보에 나선 도경수가 글로벌 팬덤 소통 강화에 나선 것이다.   
   
-Fans can sign up for the first official fanclub on Company Soosoo's official website until March 22. Those who sign up will receive exclusive benefits, such as an official fanclub membership card and welcome kit, early access to tickets for domestic fan meetings and concerts, priority participation in domestic public broadcasts and events, and exclusive content.  
+도경수의 공식 팬클럽 1기는 오는 22일까지 컴퍼니수수 공식 홈페이지에서 가입할 수 있으며, 멤버십에 가입한 팬들에게는 공식 팬클럽 전용 회원 카드와 웰컴키트, 국내 팬미팅 및 콘서트 진행 시 선예매 권한, 국내 공개방송 및 이벤트 우선 참여, 멤버십 독점 콘텐츠 등 멤버십 전용 혜택이 제공된다.   
   
-On August 8, Company Soosoo opened its official website ([companysoosoo.com](http://companysoosoo.com)) using b.stage, the fandom business total solution. The official website, infused with Doh Kyungsoo's unique identity, offers global fans a hub to find information about the artist, including his schedule, singing career and acting portfolio. The community consists of an open message board where fans can freely leave fan letters to Doh Kyungsoo, and an exclusive message board accessible only to registered members.  
+지난 8일, 컴퍼니수수는 팬덤 비즈니스 토탈 솔루션 ‘비스테이지(b.stage)’로 공식 홈페이지([companysoosoo.com](http://companysoosoo.com))를 오픈했다. 글로벌 팬은 도경수만의 아이덴티티로 꾸며진 공식 홈페이지에서 스케줄부터 가수 활동 이력, 배우 필모그래피 등 아티스트에 대한 다양한 정보를 확인할 수 있다. 커뮤니티는 도경수에게 자유롭게 팬레터를 남길 수 있는 오픈 게시판과, 멤버십에 가입한 팬들만을 위한 멤버십 전용 게시판으로 운영된다.   
   
-"We have created an official fanclub in order to communicate more closely with fans who love and care about Doh Kyungsoo,” states a representative for Company Soosoo. “Our commitment extends beyond supporting his journey as a solo artist, as we also aim to strengthen our engagement with the global fandom and provide a wide range of content to delight fans worldwide."   
+컴퍼니수수 측은 “도경수를 아끼고 사랑해주는 팬들과 더욱 친밀하게 소통하고자 공식 팬클럽을 창단하게 됐다”며 “앞으로 솔로 아티스트로 활동을 이어갈 아티스트에 대한 지원 뿐만 아니라 글로벌 팬덤과의 소통을 강화하고, 전 세계 팬들이 만족할 수 있는 다양하고 알찬 콘텐츠를 제공해 나갈 것이다”고 밝혔다.   
   
-"We are thrilled to be able to support Doh Kyungsoo in strengthening his global fandom through our partnership with the newly launched Company Soosoo," stated a representative from b.stage. "We will spare no effort to support Doh Kyungsoo in various aspects, including his artistic activities, fan communication, and fandom business, to help him establish himself as a solo artist."   
+비스테이지 측은 “새롭게 시작하는 컴퍼니수수와 파트너십을 통해 도경수의 글로벌 팬덤 강화를 지원할 수 있게 돼 매우 기쁘다”며 “도경수가 솔로 아티스트로 자리매김할 수 있도록 아티스트 활동부터 팬덤 소통, 팬덤 비즈니스까지 다방면에서 지원을 아끼지 않겠다”고 말했다.   
   
-With more than 100 customers using the platform for fan engagement, b.stage has been recognized as a total solution for the global fandom business across a range of sectors, from K-POP to music, entertainment, esports, and content. Fans worldwide interested in joining Doh Kyungsoo's official fanclub can easily do so via both PC and the b.stage mobile app.
+한편, 비스테이지를 활용해 팬덤 소통을 전개하는 고객사는 100개 이상으로, K-POP부터 음악∙엔터테인먼트, e스포츠, 콘텐츠 등 다양한 분야로 글로벌 팬덤 비즈니스를 위한 토탈 솔루션으로 각광받고 있다. 도경수 공식 팬클럽 가입을 원하는 글로벌 팬들은 PC와 비스테이지 모바일 앱을 통해 손쉽게 만나볼 수 있다.

@@ -11,7 +11,7 @@ sections:
     title: "Business."
     platformKicker: "Platform"
     unitsKicker: "Business"
-    unitsTitle: "BBD · Commerce · Ads"
+    unitsTitle: "Ads · bbd · Commerce"
     ctaTitle: "350+ IPs work with us."
     ctaPrimaryLabel: "View Partners"
     ctaSecondaryLabel: "Work with us"

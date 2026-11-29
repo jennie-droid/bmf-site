@@ -1,7 +1,7 @@
 ---
 title: "DRX, Global Esports Team, Opens Membership Platform with b.stage"
-date: 2023-06-04T15:00:00.000Z
-category: "ma"
+date: "2023-06-05T00:00:00.000Z"
+category: "success-stories"
 excerpt: "The esports team DRX has launched a member-exclusive platform today (June 5), providing exclusive content and official merchandise for global fans. DRX will allow direct communication between fans and players in a membership platform. bemyfriends offers a comprehensive fandom business solution that "
 image: "/uploads/news/5-bstage-owners-81.jpg"
 featured: false

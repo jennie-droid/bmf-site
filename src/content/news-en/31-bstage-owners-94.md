@@ -1,8 +1,8 @@
 ---
 title: "Meet our b.stage owners in August "
-date: 2023-08-30T15:00:00.000Z
-category: "ma"
-excerpt: "A growing number of b.stage owners have continued to actively implement the solution for their fandom business. Owners ranging from K-POP artists such as I.M, TIOT, and Melomance  to the music distributor Pocranos successfully developed their fandom business through b.stage in August, strengthening "
+date: "2023-08-31T00:00:00.000Z"
+category: "success-stories"
+excerpt: "A growing number of b.stage owners have continued to actively implement the solution for their fandom business. Owners ranging from K-POP artists such as I.M, TIOT, and Melomance to the music distributor Pocranos successfully developed their fandom business through b.stage in August, strengthening f"
 image: "/uploads/news/31-bstage-owners-94.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-owners-94-en/"

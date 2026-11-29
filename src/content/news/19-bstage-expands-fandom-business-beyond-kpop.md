@@ -1,12 +1,12 @@
 ---
 title: "비스테이지, 1년 새 유료 사용자 5배 성장, K-POP 넘어 스포츠·브랜드 등 팬덤 비즈니스 시장 본격 확장"
-date: 2025-05-18T15:00:00.000Z
-category: "product"
-excerpt: "G-DRAGON, T1 팬덤 유입… 방문자·유료 사용자 급증하며 플랫폼 성장세 강화 스포츠·브랜드 등 비연예 IP도 팬덤 기반 커머스 가능성 확대 "
-image: "/uploads/news/19-bstage-expands-fandom-business-beyond-kpop.jpg"
+date: "2025-05-19T00:00:00.000Z"
+category: "announcements"
+excerpt: "G-DRAGON, T1 팬덤 유입… 방문자·유료 사용자 급증하며 플랫폼 성장세 강화 스포츠·브랜드 등 비연예 IP도 팬덤 기반 커머스 가능성 확대"
+image: "/uploads/news/ko/19-bstage-expands-fandom-business-beyond-kpop.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-expands-fandom-business-beyond-kpop-ko/"
-originalId: 774
+originalId: 772
 ---
 
 *   **G-DRAGON, T1 팬덤 유입… 방문자·유료 사용자 급증하며 플랫폼 성장세 강화**

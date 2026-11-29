@@ -4,7 +4,7 @@ label: "Home — Page copy (EN)"
 sections:
   hero:
     eyebrow: "Global No.1 Fandom Business Company"
-    location: "Seoul · Tokyo · Los Angeles"
+    location: ""
     headline:
       lines:
         - "Make More"

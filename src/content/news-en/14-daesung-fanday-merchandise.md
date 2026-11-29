@@ -1,7 +1,7 @@
 ---
 title: "Singer Daesung Showcases Official Merchandise with b.stage at First Solo Fan Meeting in Korea"
-date: 2024-03-13T15:00:00.000Z
-category: "ma"
+date: "2024-03-14T00:00:00.000Z"
+category: "success-stories"
 excerpt: "The South Korean singer Daesung will host a fan meeting called “'DAESUNG FAN DAY: D's ROAD in SEOUL” at Mastercard Hall in Blue Square, Seoul on March 16 and 17. The event site will feature on-site sales of official merchandise, planned and produced in collaboration with RND Company and b.stage. b.s"
 image: "/uploads/news/14-daesung-fanday-merchandise.jpg"
 featured: false

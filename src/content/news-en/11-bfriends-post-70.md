@@ -1,7 +1,7 @@
 ---
 title: "[Editorial] Why And How Creators Should Build Their Own Personalized Platforms"
-date: 2023-04-10T15:00:00.000Z
-category: "etc"
+date: "2023-04-11T00:00:00.000Z"
+category: "bfriends"
 excerpt: "Creators should consider creating their own personal platforms to unleash their ultimate fandom and reach new heights in their business. With the ability to directly monetize, authentically build a fan community and own data that can help grow their business, creators can work toward developing a po"
 image: "/uploads/news/11-bfriends-post-70.jpg"
 featured: false

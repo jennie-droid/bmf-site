@@ -1,7 +1,7 @@
 ---
 title: "b.stage Launches “Sticker Shop” Feature, Enhancing Fan Engagement and Unlocking New Revenue Streams"
-date: 2024-09-10T15:00:00.000Z
-category: "product"
+date: "2024-09-11T00:00:00.000Z"
+category: "announcements"
 excerpt: "b.stage introduces a new Sticker Shop feature to its real-time interactive communication tool, b.stage POP. The platform currently offers three free, in-house-designed character stickers, with plans to launch paid stickers in collaboration with artists. b.stage “aims to evolve into a global playgrou"
 image: "/uploads/news/11-launch-sticker-shop-feature.jpg"
 featured: false

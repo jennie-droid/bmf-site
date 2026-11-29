@@ -1,7 +1,7 @@
 ---
 title: "BIGBANG Opens Official Fan Community on b.stage in Celebration of 20th Debut Anniversary"
-date: 2026-04-21T15:00:00.000Z
-category: "product"
+date: "2026-04-22T00:00:00.000Z"
+category: "announcements"
 excerpt: "Group BIGBANG's official fan community launches — first group activity following Coachella performances G-DRAGON, TAEYANG, and DAESUNG extend their fan experience from solo to group on b.stage"
 image: "/uploads/news/0-bigbang-opens-official-fan-community-on-bstage.jpg"
 featured: false

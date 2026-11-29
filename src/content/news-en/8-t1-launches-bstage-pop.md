@@ -1,7 +1,7 @@
 ---
 title: "Global Esports Team T1 Launches b.stage POP Service, Enabling 1:1 Chat with Players"
-date: 2025-01-07T15:00:00.000Z
-category: "ma"
+date: "2025-01-08T00:00:00.000Z"
+category: "success-stories"
 excerpt: "T1 to launch b.stage POP today (8th) to strengthen global fandom communication through 1:1 TALK feature b.stage commits to providing full support to enhance esports-specialized fandom business"
 image: "/uploads/news/8-t1-launches-bstage-pop.jpg"
 featured: false

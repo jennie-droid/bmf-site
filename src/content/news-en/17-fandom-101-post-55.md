@@ -1,7 +1,7 @@
 ---
 title: "Can SaaS Help You Start a Fandom Business? | Behind the Scenes of b.stage’s Development"
-date: 2023-02-16T15:00:00.000Z
-category: "product"
+date: "2023-02-17T00:00:00.000Z"
+category: "fandom-business"
 excerpt: "b.stage has rapidly evolved into what it is today—an all-in-one, bespoke solution that takes your fandom business to the next level. Let's have a look at how b.stage has developed from the very beginning to the present day, and find out how it was possible to create such a comprehensive solution in "
 image: "/uploads/news/17-fandom-101-post-55.jpg"
 featured: false

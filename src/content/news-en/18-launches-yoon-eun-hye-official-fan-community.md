@@ -1,7 +1,7 @@
 ---
 title: "b.stage Launches Yoon Eun-hye's Official Fan Community To Enhance Global Fan Communication"
-date: 2025-06-17T15:00:00.000Z
-category: "ma"
+date: "2025-06-18T00:00:00.000Z"
+category: "success-stories"
 excerpt: "Domestic fan meet-up news to be exclusively revealed through b.stage Expected to unite global fandom through stardom spanning dramas, variety shows, and stage performances"
 image: "/uploads/news/18-launches-yoon-eun-hye-official-fan-community.jpg"
 featured: false

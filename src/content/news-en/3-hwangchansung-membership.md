@@ -1,7 +1,7 @@
 ---
 title: "Hwang Chansung Connects with Fans Worldwide on b.stage, Launches Membership Program"
-date: 2024-05-02T15:00:00.000Z
-category: "product"
+date: "2024-05-03T00:00:00.000Z"
+category: "announcements"
 excerpt: "Singer and actor Hwang Chansung has launched his official website and plans to open registrations for his official fan club using b.stage Membership. Membership will include exclusive benefits such as access to special content, membership kits, and priority ticketing. b.stage aims to be a “global co"
 image: "/uploads/news/3-hwangchansung-membership.jpg"
 featured: false

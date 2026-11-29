@@ -1,24 +1,23 @@
 ---
-title: "The All-round Entertainer Hong Eui Jin (Hezz) Opens b.stage to Enhance Communication with Superfans"
-date: 2023-03-02T15:00:00.000Z
-category: "ma"
-excerpt: "Hong Eui Jin, who will take on her first acting role in the upcoming drama \"King of Saju,\" has opened a b.stage to communicate more closely with her fans."
-image: "/uploads/news/3-bstage-owners-56.jpg"
+title: "만능 엔터테이너 홍의진(Hezz), 팬덤 소통 강화 위한 비스테이지 오픈"
+date: "2023-03-03T00:00:00.000Z"
+category: "success-stories"
+excerpt: "드라마 ‘사주왕’으로 첫 연기 도전하는 홍의진, 비스테이지 오픈해 팬 소통 강화"
+image: "/uploads/news/ko/3-bstage-owners-56.jpg"
 featured: false
-sourceUrl: "https://bemyfriends.com/article/bstage-owners-56-ko/"
-originalId: 198
+sourceUrl: "https://bemyfriends.com/article/bstage-owners-56-kr/"
+originalId: 197
 ---
 
-*   **Hong Eui Jin, who will take on her first acting role in the upcoming drama "King of Saju," has opened a b.stage to communicate more closely with her fans.**
+*   **드라마 ‘사주왕’으로 첫 연기 도전하는 홍의진, 비스테이지 오픈해 팬 소통 강화**
 
-![](https://bmf-web-cdn.static.astage.in/20230303/6e1a1bd1-4ca2-477e-98a5-a4dbbc8c6177)  
+![](https://bmf-web-cdn.static.astage.in/20230303/4f2fc983-9399-4878-8073-16af08e41a4f)  
   
-**SEOUL, Korea - March 3, 2023** \- The all-round entertainer Hong Eui Jin(also known as Hezz) has opened a b.stage to enhance communication with her superfans. b.stage is a bespoke platform builder developed by the global fandom business company bemyfriends.  
+**2023년 3월 3일** - 만능 엔터테이너 홍의진(Hezz, 헤즈)이 글로벌 팬덤 비즈니스 전문 기업 ‘비마이프렌즈(bemyfriends)’의 비스포크 플랫폼 빌더 ‘비스테이지(b.stage)’로 팬덤 소통 강화에 나섰다.   
   
-Hong Eui Jin's b.stage([hezz.bstage.in](http://hezz.bstage.in)) will go live at 3 PM on March 3rd. It will give fans around the world a place to connect in the community and enjoy content from the artist, such as behind-the-scenes videos from photo shoots. Moving forward, Hong Eui Jin plans to use her b.stage to communicate directly with fans through photos and messages.  
+3일 오후 3시 오픈하는 홍의진 비스테이지([hezz.bstage.in](http://hezz.bstage.in))에서는 프로필 촬영 비하인드 영상 등의 다양한 아티스트의 콘텐츠를 즐길 수 있을 뿐만 아니라 커뮤니티를 통해 글로벌 팬들이 소통하는 공간도 마련됐다. 앞으로 비스테이지에서는 홍의진이 팬들을 위해 사진과 메시지 등을 남기며 직접 소통을 강화할 예정이다.   
   
-b.stage, a SaaS solution developed by bemyfriends, is an all-in-one, bespoke platform builder that provides artists with everything they need to run a global fandom business. b.stage users, referred to as owners, can enjoy a wide range of features like content management and memberships to enhance engagement with fans all over the world.  
+비마이프렌즈의 대표 솔루션 ‘비스테이지(b.stage)’는 올인원 비스포크 플랫폼 빌더로 아티스트가 글로벌 팬덤을 대상으로 한 비즈니스에 필요한 서비스를 SaaS 형태로 제공한다. 비스테이지 오너는 콘텐츠 업로드, 멤버십 서비스 운영 등 팬덤 비즈니스에 필요한 다양한 기능을 활용할 수 있다.  
+홍의진의 소속사 멜로우엔터테인먼트는 그동안 팬카페, 인스타그램, 트위터, 유튜브 등 다양한 채널을 통해 홍의진과 팬덤의 소통을 펼쳐왔으나, 앞으로 팬덤 비즈니스를 위한 모든 솔루션과 서비스를 활용할 수 있는  올인원(all-in-one) 솔루션 비스테이지를 통해 팬 소통 창구를 일원화하며 팬덤과의 관계를 더욱 공고히 해 나갈 계획이다.  
   
-Hong's agency, MELLOW Entertainment, has facilitated communication between Hong Eui Jin and her fandom through different channels such as fan cafes, Instagram, Twitter, and YouTube. However, in the future, they plan to enhance their relationship with the fandom by unifying all communication channels in b.stage, which is an all-in-one solution with all the features necessary to run a fandom business in one place.  
-  
-Along with a wide range of other activities, Hong Eui Jin has recently been cast in the web novel-based OTT drama "King of Saju" in what will be her first acting challenge. Hong Eui Jin's b.stage([hezz.bstage.in](http://hezz.bstage.in)) will also feature special content commemorating the first anniversary of her solo debut.
+한편, 홍의진은 최근 웹소설 원작 OTT 드라마 ‘사주왕’에 캐스팅되며 첫 연기에 도전하는 등 다양한 활동을 펼치고 있다. ‘홍의진 비스테이지([hezz.bstage.in](http://hezz.bstage.in))’에서는 홍의진의 솔로 데뷔 1주년을 기념한 특별 콘텐츠도 확인할 수 있다.

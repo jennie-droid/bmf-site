@@ -1,12 +1,12 @@
 ---
 title: "비스테이지, 젤리피쉬엔터테인먼트와 ‘이븐(EVNNE)’ IP 사업 전개…’이브니즈(EVNNIZ)’ 캐릭터 상품 판매"
-date: 2024-06-23T15:00:00.000Z
-category: "ma"
+date: "2024-06-24T00:00:00.000Z"
+category: "success-stories"
 excerpt: "비스테이지서 이븐 미니 3집 앨범 공식 MD 상품 판매∙∙∙구매 금액별 특전도 제공 비스테이지 “이브니즈를 통해 아티스트-팬이 더욱 가까워질 수 있도록 다각화된 지원 아끼지 않을 예정”"
-image: "/uploads/news/24-evnniz-character-ip-business.jpg"
+image: "/uploads/news/ko/24-evnniz-character-ip-business.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/evnniz-character-ip-business-ko/"
-originalId: 611
+originalId: 609
 ---
 
 *   **비스테이지서 이븐 미니 3집 앨범 공식 MD 상품 판매∙∙∙구매 금액별 특전도 제공**

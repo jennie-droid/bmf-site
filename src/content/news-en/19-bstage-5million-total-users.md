@@ -1,7 +1,7 @@
 ---
 title: "b.stage Surpasses 5 Million Cumulative Users with Enhanced SNS Login Integration"
-date: 2025-11-18T15:00:00.000Z
-category: "product"
+date: "2025-11-19T00:00:00.000Z"
+category: "fandom-business"
 excerpt: "Social Login Features with KakaoTalk, Naver, Google, LINE, and Apple Drive Accelerated User Growth and Global Accessibility Fan-Centric Technology Innovation Accelerates Global Fandom Ecosystem Expansion"
 image: "/uploads/news/19-bstage-5million-total-users.jpg"
 featured: false

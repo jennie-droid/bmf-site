@@ -1,12 +1,12 @@
 ---
 title: "비스테이지, 빅뱅 공식 팬클럽 ‘V.I.P’ 6기 멤버십 오픈"
-date: 2026-05-17T15:00:00.000Z
-category: "product"
+date: "2026-05-18T00:00:00.000Z"
+category: "success-stories"
 excerpt: "오늘(18일) 오후 12시, 빅뱅 공식 팬클럽 V.I.P 6기 멤버십 판매 시작 2015년 5기 이후 약 11년 만의 팬클럽 모집, 비스테이지 내 빅뱅 공식 커뮤니티에서 진행 솔로부터 그룹 팬클럽까지 비스테이지로 통합, 멤버십·커머스·소통을 하나의 플랫폼에서 제공"
-image: "/uploads/news/0-bstage-opens-bigbang-official-fan-club-vip-6th-membership.jpg"
+image: "/uploads/news/ko/0-bstage-opens-bigbang-official-fan-club-vip-6th-membership.jpg"
 featured: false
 sourceUrl: "https://bemyfriends.com/article/bstage-opens-bigbang-official-fan-club-vip-6th-membership-ko/"
-originalId: 977
+originalId: 976
 ---
 
 *   **오늘(18일) 오후 12시, 빅뱅 공식 팬클럽 V.I.P 6기 멤버십 판매 시작**

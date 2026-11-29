@@ -1,7 +1,7 @@
 ---
 title: "b.stage+ Expands into Chinese Fandom Market Through WeChat Mini Program"
-date: 2025-05-12T15:00:00.000Z
-category: "product"
+date: "2025-05-13T00:00:00.000Z"
+category: "announcements"
 excerpt: "Launching fandom commerce targeting WeChat's 1.1 billion users... Significantly enhancing purchase accessibility for Chinese fans Targeting Chinese fandom consumption market centered on K-POP... Securing new distribution channels"
 image: "/uploads/news/13-expands-chinese-fandom-market-wechat-mini.jpg"
 featured: false

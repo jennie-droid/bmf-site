@@ -1,7 +1,7 @@
 ---
 title: "b.stage Expands Direct to Fan Platform 'b.stage+' Services"
-date: 2025-04-08T15:00:00.000Z
-category: "product"
+date: "2025-04-09T00:00:00.000Z"
+category: "announcements"
 excerpt: "b.stage+ offers fan-customized content and features, serving as a communication hub between fans Gaining popularity among fans who've nicknamed it \"b+\" 25,000 fans participated in April birthday favorite voting event... May event expected to be highly competitive"
 image: "/uploads/news/9-bstage-expands-direct-to-fan-platform.jpg"
 featured: false

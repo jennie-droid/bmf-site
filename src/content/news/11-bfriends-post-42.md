@@ -1,54 +1,59 @@
 ---
-title: "[Editorial] bemyfriends Redefines Global Fandom in 2023"
-date: 2023-01-10T15:00:00.000Z
-category: "etc"
-excerpt: "Aiming to lead the global creator economy with diversified fandom business initiatives in 2023. bemyfriends will emerge as the No. 1 global fandom business builder. We will make that possible."
-image: "/uploads/news/11-bfriends-post-42.jpg"
+title: "[기고문] 비마이프렌즈, 2023년 글로벌 팬덤을 다시 쓰다"
+date: "2023-01-11T00:00:00.000Z"
+category: "bfriends"
+excerpt: "2023년에는 글로벌 크리에이터 이코노미 시장을 선도하기 위해 3가지 전략으로 팬덤 비즈니스를 다각화했습니다. 글로벌 팬덤 비즈니스의 No.1으로 떠오를 비마이프렌즈! No.1의 가능성을 가능으로 만들겠습니다."
+image: "/uploads/news/ko/11-bfriends-post-42.jpg"
 featured: false
-sourceUrl: "https://bemyfriends.com/article/bfriends-post-42-ko/"
-originalId: 152
+sourceUrl: "https://bemyfriends.com/article/bfriends-post-42-kr/"
+originalId: 151
 ---
 
-**In 2022, b.stage had its global launch with an accumulated investment of** **approx 27 million USD (****KRW 33 billion)**  
-In 2022, despite the cold wave in the startup investment market, bemyfriends secured the foundation for the business by attracting a cumulative investment of approximately USD 27 million (KRW 33 billion). By officially launching its hero SaaS solution 'b.stage' in the global market, bemyfriends has established itself as a start-up attracting attention in the creator economy market.  
-b.stage has grown into an all-in-one solution in a short period of time by continuing follow-up function updates even after the official launch. Under the corporate slogan of 'Everyone is a fan of something', anyone with fans around the world can easily and quickly strengthen their fandom and monetize through b.stage. The b.stage app launched last December, and also received support from many fans by enhancing access to news from creators and brands (hereafter referred to as owners). We are still updating b.stage with features that can help owners' fandom businesses.  
-Thanks to these efforts, owners from different fields - including K-POP artists, actors, webtoon writers, e-Sports, corporate brands, media, and broadcast content producers - are all using b.stage to communicate with their fans.  
+**2022년, 누적 투자 330억 유치와 함께 비스테이지(b.stage) 글로벌 론칭**   
+지난 2022년, 스타트업 투자시장의 한파에도 불구하고 비마이프렌즈는 누적 투자액 330억을 유치하며 사업의 토대를 확보하는 한편, 대표 SaaS 솔루션 ‘비스테이지 (b.stage)’를 글로벌 시장에 정식 론칭하며 크리에이터 이코노미 시장에서 주목받는 스타트업으로 입지를 다졌습니다.  
+비스테이지는 공식 론칭 이후에도 후속 기능 업데이트를 이어가며 단기간에 올인원(all-in-one) 솔루션으로 성장했습니다. ‘Everyone is a fan of something(누구나 무언가의 팬이다)’ 이라는 슬로건 아래, 비스테이지를 통해 팬을 보유한 전세계 누구나 쉽고 빠르게 자신의 팬덤을 강화하고 수익활동을 할 수 있게 됐고 12월에 출시된 비스테이지 앱으로 크리에이터와 브랜드(이하 오너) 소식에 대한 접근성을 높여 많은 팬들의 응원도 받았습니다. 오너들의 팬덤 비즈니스를 도울 수 있는 비스테이지의 기능은 지금도 계속 업데이트되고 있습니다.  
+이같은 노력으로 현재 K-POP 아티스트, 배우, 웹툰 작가, e스포츠, 기업 브랜드, 미디어 및 방송 콘텐츠 등 여러 분야의 오너들이 비스테이지를 통해 팬들과 소통하고 있습니다.   
   
   
-![비마이프렌즈2023\_01\_EN](https://bmf-web-cdn.static.astage.in/20230214/a41a2bf9-1863-4bad-bace-86ffd0895920)  
+![비마이프렌즈2023\_01\_KR](https://bmf-web-cdn.static.astage.in/20230214/5a1e6185-fe1b-4bfc-9c99-12a8fe49192d)  
   
   
-**Aiming to lead the global creator economy with diversified fandom business initiatives in 2023**   
-From 2023, bemyfriends plans to expand its services and business support in various ways to help b.stage owners succeed in their fandom businesses. This will help the owners in various industries strengthen the foundation of their fandom businesses and build a sustainable business structure. We plan to step up to enter the global market as a more comprehensive fandom business company.  
+**2023년, 다각화된 팬덤 비즈니스 사업으로 글로벌 크리에이터 이코노미 시장 선도**  
+다양한 업계의 비스테이지 오너들이 팬덤을 대상으로 하는 비즈니스의 근간을 강화하고 지속가능한 사업구조를 구축할 수 있도록, 23년 비마이프렌즈는 오너의 팬덤 비즈니스 성공을 도울 수 있는 서비스와 사업 지원을 다방면으로 확대하며 글로벌 시장에서 더 종합적인 팬덤 비즈니스 전문 회사로 도약할 계획입니다.   
   
   
-**First, b.stage is strengthening its fandom consulting services**  
-The fandom operations expert group has accumulated experience and expertise from the process of onboarding owners in b.stage. Based on this, the group presents insights and roadmaps to owners in each respective industry.  
-The e-Commerce expert group is ready to assist with the planning, production, and global delivery logistics of tangible products to help b.stage owners more easily expand their fandom businesses.  
-bemyfriends will support all aspects of the owners' businesses with technical solutions, platform operation know-how, and other types of practical support. To help owners successfully monetize their platforms, we will also make b.stage more accessible.  
+**첫째, 비스테이지(b.stage), 팬덤 컨설팅 서비스 강화**  
+비스테이지 개설 초기부터 비마이프렌즈의 전문가 그룹이 포괄적인 컨설팅을 제공합니다.   
+팬덤 운영 전문가 그룹은  다양한 오너들을 온보딩 시키는 과정에서 경험과 노하우가 축적되었고, 이를 기반으로 각 업계의 오너들에게 인사이트와 로드맵을 제시합니다.  
+이커머스 전문가 그룹은 오너가 좀 더 쉽게 팬덤 비즈니스를 확장할 수 있도록 유형상품(굿즈 등)의 기획, 제작, 글로벌 배송 로지스틱스까지 도울 준비가 돼 있습니다.  
+플랫폼을 구축할 수 있는 기술 솔루션 뿐만 아니라 플랫폼 운영 노하우와 실무적인 지원까지, 비마이프렌즈가 오너의 비즈니스를 전문적으로 지원하겠습니다. 비스테이지 오너가 비스테이지 활용도를 높이고 성공적인 수익화 경험을 할 수 있도록 이끌겠습니다.  
   
   
-**Second, FLNK, the all-new platform service that connects fandom and artists**   
-In an entertainment industry dominated by K-POP, we want to provide customers with more choices that go beyond building and operating platforms on their own. That is why we are launching FLNK(FLNK, https://www.flnk.io/) , a new platform service that will help entertainment companies expand their global fandom businesses.  
-FLNK is a platform and a network that connects K-POP artists and global fandom. Built using b.stage, FLNK is an abbreviation of FANDOM + LINK. As one of bemyfriends's new service offers, it helps entertainment companies expand the reach of their global fandom businesses.   
-![비마이프렌즈2023\_03\_EN](https://bmf-web-cdn.static.astage.in/20230214/ed60d108-baa8-437a-a496-97afe76b69fb)  
-On FLNK, artists can create content about their activities while the community serves as a space for the global fandom to share news. Using FLNK's live streaming functions, artists can conduct online fan meetings quickly and easily. The e-Commerce function will also allow them to sell official merchandise and albums to their global fandom. While we are currently communicating with various clients, FLNK will be actively developing from the first half of 2023.  
+**둘째,  팬덤과 아티스트를 연결하는 신규 플랫폼 론칭**  
+K-POP를 필두로 한 엔터테인먼트 업계에서는 고객님께 플랫폼을 직접 구축하고 운영하는 것 이상으로 더 많은 선택지를 제공하겠습니다. 엔터테인먼트 기업이 더욱 확대된 글로벌 팬덤 비즈니스를 영위하도록 신규 플랫폼 서비스 플링크(FLNK, https://www.flnk.io/)를 런칭합니다.   
+비스테이지를 활용해 구축된 플링크(FLNK)는 팬덤(FANDOM) + 연결(LINK)의 약자로 글로벌 팬덤과 K-POP 아티스트를 하나로 연결하는 플랫폼이자 네트워크를 의미하며, 엔터테인먼트 기업이 더욱 확대된 글로벌 팬덤 비즈니스를 영위하도록 지원하는 비마이프렌즈의 신규 서비스입니다.   
   
   
-**Third, full-fledged support for IP-based fandom business**   
-In 2022, bemyfriends started an expert-led team dedicated to the IP (Intellectual Property) business. The team supports creators and brands that have their own IP by providing professional consulting. As a result, we have the professional capacity to assist owners in planning and developing various aspects of their businesses, including merchandising, offline spaces, and secondary content.  
-The IP Business Team leverages its professional knowledge to enable owners with IPs to develop their businesses successfully, both offline and online. To help IP holders operate their fandom businesses in various directions, bemyfriends plans to expand our IP business in earnest.  
+![비마이프렌즈2023\_03\_KR](https://bmf-web-cdn.static.astage.in/20230214/5f5fc3e8-28f0-48aa-9ae5-be8cbc6f172d)  
   
   
-![비마이프렌즈2023\_02\_EN](https://bmf-web-cdn.static.astage.in/20230214/0106c381-b2ec-4c36-80ef-f0d83dc282c6)  
+이곳에서 아티스트는 자신의 활동을 콘텐츠로 전하고, 글로벌 팬들은 커뮤니티에서 소식을 나눕니다. 아티스트는 플링크에서 제공하는 라이브 스트리밍 기능을 통해 온라인 팬미팅을 쉽고 빠르게 진행할 수 있고, 이커머스를 통해 공식 굿즈나 앨범 등을 글로벌 팬덤에게 판매할 수 있습니다. 현재 다양한 고객사와 적극적으로 소통 중인 플링크는 2023년 상반기부터 사업에 박차를 가할 예정입니다.   
   
   
-bemyfriends is ready.   
-Having prepared the solutions and services that serve as the key pillars of our global strategy, we are now taking full-fledged steps toward becoming the 'world's No. 1 fandom business builder'. Setting our sights on the US, we will expand our network by deploying a dedicated global workforce and collaborating actively with local agencies. We plan to dominate the creator economy in the US through aggressive efforts to attract customers.  
-Ever since our foundation in January 2021, bemyfriends has worked tirelessly to become a byword for a 'global fandom business builder’. Starting with b.stage, the hero SaaS solution, we have been constantly updating the service to provide the necessary conditions to run fandom businesses through consulting and new services. Now, in 2023, we are ready to go global.   
-Countries may have borders, but there are no borders when it comes to the things you like. Thus, we gaze boldly at the larger world and the global market. bemyfriends will emerge as the number one global fandom business builder. For those who keep following us with affection and interest, we will make that possible.  
+**셋째, IP 사업 기획 및 공동사업**  
+글로벌 팬덤 비즈니스의 새로운 한 축으로서, IP(지적재산) 사업자들이 IP의 팬덤과 소통하며 더욱 폭넓은 팬덤 비즈니스를 확장할 수 있도록 IP 비즈니스를 강화합니다. 비마이프렌즈는 이미 22년에 팬덤 사업 및 운영 경험이 많은 IP 전문가들로 구성된 비즈니스 전담팀을 만들었습니다. 이는 오너들과 함께 기반 머천다이징, 공간, 2차 콘텐츠 등 다양한 형태의 팬덤 비즈니스 기획을 전개할 전문 역량을 갖췄음을 의미합니다.  
+또한 고객이 지속가능한 비즈니스 모델을 구축할 수 있도록 수익화가 용이한 형태로 IP를 변주하거나, 온/오프라인 및 웹3.0을 넘나들며 IP를 소비하는 새로운 경험을 만들어 내는 과정에서 고객사가 필요한 도움을 제공할 계획입니다. 컨설팅에서부터 라이센싱, 공동사업까지 고객사의 니즈에 맞추어 유연한 방식으로 성공적인 IP 비즈니스를 함께 하겠습니다.  
+  
+  
+![비마이프렌즈2023\_02\_KR](https://bmf-web-cdn.static.astage.in/20230214/94b7ecac-dc99-4f67-bbcd-3e2f45d1bfbd)  
+  
+  
+비마이프렌즈는 준비가 됐습니다.  
+글로벌 전략의 교두보가 될 솔루션과 서비스를 마련했기에, 이제 ‘글로벌 No.1 팬덤 비즈니스 기업’을 향한 본격적인 걸음을 내딛습니다. 미국을 중심으로 한 글로벌 전담 인력을 배치하고 현지 인프라와의 적극적인 협업을 통해 네트워크를 늘려 나가는 한편, 공격적인 고객사 유치로 미국 크리에이터 이코노미 시장을 선점해 글로벌 No.1이 되겠습니다.   
+2021년 1월 창립 이래, 비마이프렌즈는 ‘글로벌 팬덤 비즈니스 기업’의 대명사가 되기 위해 쉼 없이 달려 왔습니다. 팬덤 컨설팅 기능이 강화된 비스테이지(b.stage), 아티스트의 폭넓은 팬덤 비즈니스를 지원할 신규 플랫폼 서비스 플링크(FLNK), 그리고 전문가 집단을 필두로 한 IP 비즈니스까지. 비마이프렌즈는 ‘팬을 보유한 전 세계의 누구나’ 팬덤 비즈니스에 성공할 수 있도록 A부터 Z까지 지원할 준비를 마쳤습니다.   
+나라에는 경계가 있지만 좋아하는 것엔 경계가 없기에 더 큰 세상, 세계 시장을 담대히 응시합니다. 글로벌 팬덤 비즈니스의 No.1으로 떠오를 비마이프렌즈! 애정어린 눈빛과 기대어린 관심으로 지켜봐주신다면 No.1의 가능성을 가능으로 만들겠습니다.  
   
   
   
   
-![비마이프렌즈2023\_04\_EN](https://bmf-web-cdn.static.astage.in/20230214/e8b61eca-20b0-4457-9dd5-e42169f4a65b)
+![비마이프렌즈2023-04\_KR](https://bmf-web-cdn.static.astage.in/20230214/77564e08-ceab-4582-84a0-a5a61d87fb18)

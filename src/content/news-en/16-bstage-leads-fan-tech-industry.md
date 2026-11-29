@@ -1,7 +1,7 @@
 ---
 title: "b.stage Leads the Global Fan-Tech Industry with Over Three Times Year-on-Year Growth"
-date: 2025-01-15T15:00:00.000Z
-category: "product"
+date: "2025-01-16T00:00:00.000Z"
+category: "announcements"
 excerpt: "■ Diversifies Business Portfolio Beyond K-POP into eSorts and Musical Theatre ■ Secures Series B Investment of 18.7 Billion Won(approximately 14 million USD) from Seven Institutions ■ Expands Enterprise Partnerships and Global Fandom Business"
 image: "/uploads/news/16-bstage-leads-fan-tech-industry.jpg"
 featured: false

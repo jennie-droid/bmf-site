@@ -1,7 +1,7 @@
 ---
 title: "b.stage Upgrades Custom Branding Features, Paving the Way To Create a Distinct Platform"
-date: 2023-10-30T15:00:00.000Z
-category: "product"
+date: "2023-10-31T00:00:00.000Z"
+category: "announcements"
 excerpt: "In the latest b.stage update, fandom business owners gain enhanced flexibility to customize their Main Home sections to align with business objectives. Additionally, new social integration features strengthen b.stage's role as an integrated fandom hub. Brice Lee, co-CEO of bemyfriends, states that “"
 image: "/uploads/news/31-announcements-post-101.jpg"
 featured: false

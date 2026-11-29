@@ -1,7 +1,7 @@
 ---
 title: "b.stage Launches Integrated Account Service... Leading Global Fandom Ecosystem Evolution by Enhancing Fan Convenience"
-date: 2025-09-24T15:00:00.000Z
-category: "product"
+date: "2025-09-25T00:00:00.000Z"
+category: "fandom-business"
 excerpt: "Connect all b.stage platforms with one account... Maximizing fan experience convenience and connectivity Secure fandom data management based on international security certifications including ISMS-P and ISO 27001 Creating fandom data-driven business models and accelerating global expansion"
 image: "/uploads/news/25-launches-bstage-account-service.jpg"
 featured: false
