@@ -108,19 +108,28 @@ const fmtDate = (d: Date) =>
         <h2 class="ed-h2">{ui.brands.title}</h2>
       </div>
     </div>
+    <!-- 브랜드 레벨 → 필라·엔에이블러 두 묶음 (brands 컬렉션의 tier·order) -->
     <div class="container brand-index">
-      {brands.map((b, i) => {
-        const primaryStat = b.data.stats?.[0];
-        return (
-          <a class="brand-row" href={b.id === 'bstage-plus' ? '/business#bstage-plus' : '/business'}>
-            <span class="br-idx">{String(i + 1).padStart(2, '0')}</span>
-            <h3 class="br-name">{b.data.name}</h3>
-            <span class="br-tag">{b.data.tag}</span>
-            <span class="br-stat">{primaryStat ? `${primaryStat.value} ${primaryStat.label}` : ''}</span>
-            <span class="br-arrow">→</span>
-          </a>
-        );
-      })}
+      {[
+        { key: 'brand', label: ui.brands.brandLabel },
+        { key: 'enabler', label: ui.brands.enablerLabel },
+      ].map((g) => (
+        <div class={`brand-group brand-group-${g.key}`}>
+          {g.label && <p class="br-group">{g.label}</p>}
+          {brands.filter((b) => b.data.tier === g.key).map((b, i) => {
+            const primaryStat = b.data.stats?.[0];
+            return (
+              <a class="brand-row" href={`/business#${b.id}`}>
+                <span class="br-idx">{String(i + 1).padStart(2, '0')}</span>
+                <h3 class="br-name">{b.data.name}</h3>
+                <span class="br-tag">{b.data.tag}</span>
+                <span class="br-stat">{primaryStat ? `${primaryStat.value} ${primaryStat.label}` : ''}</span>
+                <span class="br-arrow">→</span>
+              </a>
+            );
+          })}
+        </div>
+      ))}
     </div>
   </section>
 
@@ -256,7 +265,9 @@ const fmtDate = (d: Date) =>
     padding:34px 0;border-bottom:1px solid rgba(0,0,0,.18);
     color:var(--primary);transition:padding .3s ease;
   }
-  .brand-row:first-child{border-top:1px solid rgba(0,0,0,.18)}
+  .brand-group + .brand-group{margin-top:72px}
+  .br-group{font-size:14px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 16px}
+  .brand-group .brand-row:first-of-type{border-top:1px solid rgba(0,0,0,.18)}
   .brand-row:hover{padding-left:16px}
   .br-idx{font-size:16px;font-weight:600;color:var(--dim);font-variant-numeric:tabular-nums}
   .br-name{

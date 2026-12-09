@@ -6,10 +6,16 @@ import { getUI, pageLocale } from '../lib/ui';
 const loc = pageLocale(Astro.currentLocale);
 const brandsUI = await getUI('brands', loc);
 
-const platforms = (await getCollection('platforms')).sort((a, b) => a.data.order - b.data.order);
-const units = (await getCollection('business-units')).sort((a, b) => a.data.order - b.data.order);
-// 사업 단위 소개 문장은 홈과 같은 문구(brands 컬렉션)를 쓴다
-const brandDesc: Record<string, string> = Object.fromEntries((await getCollection('brands')).map((b) => [b.id, b.data.description ?? '']));
+// 브랜드 아키텍처: brands 컬렉션의 tier(brand/enabler)와 order가 묶음과 순서를 정한다.
+// 블록 내용은 platforms·business-units 컬렉션에서 가져온다(파일 이름 = brands 파일 이름).
+const brandMeta = Object.fromEntries((await getCollection('brands')).map((b) => [b.id, b.data]));
+const blocks = [...(await getCollection('platforms')), ...(await getCollection('business-units'))]
+  .map((e) => ({ ...e.data, meta: brandMeta[e.data.slug] }))
+  .sort((a, b) => (a.meta?.order ?? a.order) - (b.meta?.order ?? b.order));
+const groups = [
+  { key: 'brand', title: brandsUI.page.brandsTitle, desc: brandsUI.page.brandsDesc },
+  { key: 'enabler', title: brandsUI.page.enablersTitle, desc: brandsUI.page.enablersDesc },
+].map((g) => ({ ...g, items: blocks.filter((b) => (b.meta?.tier ?? 'enabler') === g.key) }));
 ---
 
 <BaseLayout title="Business — bemyfriends" active="business" ogImage={brandsUI.hero.image} lang={loc}>
@@ -23,74 +29,48 @@ const brandDesc: Record<string, string> = Object.fromEntries((await getCollectio
     </div>
   </section>
 
-  <!-- Platforms — alternating visual blocks -->
-  {platforms.map((p, i) => (
-    <section class={`sec ${i % 2 === 1 ? 'low' : ''}`} id={p.data.slug} style="scroll-margin-top:72px">
+  <!-- 브랜드 레벨 → 필라·엔에이블러, 두 묶음으로 나눠 보여 준다 -->
+  {groups.map((g) => (
+    <section class={`sec grp grp-${g.key}`} id={g.key === 'brand' ? 'brands' : 'enablers'}>
       <div class="container">
-        <div class={`plat-row ${i % 2 === 1 ? 'flip' : ''}`}>
-          <div class="plat-copy">
-            <span class="kicker">{brandsUI.page.platformKicker}</span>
-            <h2>{p.data.name}</h2>
-            <p class="plat-headline">{p.data.heroHeadline}</p>
-            <div class="plat-features">
-              {p.data.features.slice(0, 4).map((f) => (
-                <div class="pf"><b>{f.title}</b><span>{f.description}</span></div>
-              ))}
-            </div>
-            {p.data.stats.length > 0 && (
-              <div class="plat-stats">
-                {p.data.stats.map((s) => (
-                  <div><b>{s.value}</b><span>{s.label}</span></div>
-                ))}
-              </div>
-            )}
-            {p.data.ctaLabel && (
-              p.data.ctaLink?.startsWith('http')
-                ? <a class="btn-outline keep-case" href={p.data.ctaLink} target="_blank" rel="noopener">{p.data.ctaLabel} ↗</a>
-                : <a class="btn-outline" href="/contact">{p.data.ctaLabel}</a>
-            )}
-          </div>
-          <div class="plat-visual" style={`background-image:url('${p.data.heroImage ?? '/uploads/hero/bmf-shot00' + ((i % 5) + 1) + '.jpg'}')`}></div>
+        <div class="sec-head grp-head">
+          <h2>{g.title}</h2>
+          {g.desc && <p class="grp-desc">{g.desc}</p>}
         </div>
-      </div>
-    </section>
-  ))}
 
-  <!-- Business units — 플랫폼과 같은 형식으로 하나씩 -->
-  {units.map((u, k) => {
-    const i = platforms.length + k;
-    return (
-      <section class={`sec ${i % 2 === 1 ? 'low' : ''}`} id={u.data.slug} style="scroll-margin-top:72px">
-        <div class="container">
-          <div class={`plat-row ${i % 2 === 1 ? 'flip' : ''}`}>
+        {g.items.map((u, k) => (
+          <div class={`plat-row ${k % 2 === 1 ? 'flip' : ''}`} id={u.slug}>
             <div class="plat-copy">
-              <span class="kicker">{brandsUI.page.unitsKicker}</span>
-              <h2>{u.data.name}</h2>
-              <p class="plat-headline">{u.data.heroHeadline ?? u.data.tagline}</p>
-              {brandDesc[u.data.slug] && <p class="unit-desc">{brandDesc[u.data.slug]}</p>}
-              {u.data.features.length > 0 && (
+              <h3 class="plat-name">{u.name}</h3>
+              {u.heroHeadline && <p class="plat-headline">{u.heroHeadline}</p>}
+              {u.meta?.description && <p class="unit-desc">{u.meta.description}</p>}
+              {u.features.length > 0 && (
                 <div class="plat-features">
-                  {u.data.features.slice(0, 4).map((f) => (
+                  {u.features.slice(0, 4).map((f) => (
                     <div class="pf"><b>{f.title}</b><span>{f.description}</span></div>
                   ))}
                 </div>
               )}
-              {u.data.stats.length > 0 && (
+              {u.stats.length > 0 && (
                 <div class="plat-stats">
-                  {u.data.stats.map((s) => (
+                  {u.stats.map((s) => (
                     <div><b>{s.value}</b><span>{s.label}</span></div>
                   ))}
                 </div>
               )}
-              {u.data.ctaLabel && u.data.ctaLink?.startsWith('http') && <a class="btn-outline keep-case" href={u.data.ctaLink} target="_blank" rel="noopener">{u.data.ctaLabel} ↗</a>}
-              {u.data.ctaLabel && u.data.ctaLink === '/contact' && <a class="btn-outline" href="/contact">{u.data.ctaLabel}</a>}
+              {u.ctaLabel && (
+                u.ctaLink?.startsWith('http')
+                  ? <a class="btn-outline keep-case" href={u.ctaLink} target="_blank" rel="noopener">{u.ctaLabel} ↗</a>
+                  : <a class="btn-outline" href={u.ctaLink ?? '/contact'}>{u.ctaLabel}</a>
+              )}
             </div>
-            <div class="plat-visual" style={`background-image:url('${u.data.heroImage ?? '/uploads/hero/bmf-shot00' + (((k + 2) % 5) + 1) + '.jpg'}')`}></div>
+            <!-- 사진이 없으면 회색 자리로 둔다 -->
+            <div class="plat-visual" style={u.heroImage ? `background-image:url('${u.heroImage}')` : undefined}></div>
           </div>
-        </div>
-      </section>
-    );
-  })}
+        ))}
+      </div>
+    </section>
+  ))}
 
   <!-- Partners CTA -->
   <section class="sec biz-cta">
@@ -108,11 +88,17 @@ const brandDesc: Record<string, string> = Object.fromEntries((await getCollectio
   .sec{padding:110px 0}
   .sec-head{margin-bottom:88px}
   .sec-head h2{font-family:var(--font-display);font-size:clamp(36px,4.8vw,72px);font-weight:700;line-height:1;letter-spacing:-.04em;margin-top:20px}
+  /* 단계: 페이지 제목 > 묶음 제목(Brands / Pillars & Enablers) > 사업 이름 */
+  .grp-head h2{font-size:clamp(42px,5.2vw,76px)}
+  .grp-desc{font-size:20px;line-height:1.6;color:var(--muted);margin-top:24px;max-width:46ch;word-break:keep-all}
+  .plat-row + .plat-row{margin-top:120px;padding-top:120px;border-top:1px solid rgba(0,0,0,.1)}
+  .plat-row{scroll-margin-top:96px}
+  .grp + .grp{padding-top:160px}
   .plat-row{display:grid;grid-template-columns:1fr 1.1fr;gap:64px;align-items:center}
   .plat-row.flip{grid-template-columns:1.1fr 1fr}
   .plat-row.flip .plat-copy{order:2}
   .plat-row.flip .plat-visual{order:1}
-  .plat-copy h2{font-family:var(--font-display);font-size:clamp(40px,5vw,72px);font-weight:700;letter-spacing:-.04em;line-height:1;margin:18px 0 10px}
+  .plat-name{font-family:var(--font-display);font-size:clamp(26px,3vw,44px);font-weight:700;letter-spacing:-.03em;line-height:1.1;margin:0 0 12px}
   .plat-headline{font-size:23px;color:var(--secondary);margin-bottom:40px}
   .plat-features{display:grid;grid-template-columns:1fr 1fr;gap:18px 24px;margin-bottom:32px}
   .pf b{display:block;font-size:18px;font-weight:700;letter-spacing:-.01em;margin-bottom:5px}
@@ -126,6 +112,8 @@ const brandDesc: Record<string, string> = Object.fromEntries((await getCollectio
   /* 이미지는 모두 4:3(1600x1200), 같은 무채색 배경(--surf-highest)으로 준비한다. 자리도 4:3이라 어느 폭에서도 잘리지 않는다 */
   .plat-visual{aspect-ratio:4/3;background:var(--surf-highest) center/cover no-repeat;width:100%}
   .unit-desc{font-size:18px;line-height:1.7;color:var(--fg);max-width:46ch;margin:-16px 0 36px}
+  /* 헤드라인이 없는 블록(예: Dreamus)은 소개 문장이 제목 바로 아래로 온다 */
+  .plat-name + .unit-desc{margin-top:20px}
   .biz-cta-h{font-family:var(--font-display);font-size:clamp(40px,6vw,84px);font-weight:700;letter-spacing:-.04em;margin-bottom:56px}
   .biz-cta-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
   @media(max-width:1024px){
@@ -134,5 +122,7 @@ const brandDesc: Record<string, string> = Object.fromEntries((await getCollectio
     .plat-row.flip .plat-visual{order:2}
     .plat-row{gap:40px}
     .plat-visual{max-width:560px}
+    .plat-row + .plat-row{margin-top:72px;padding-top:72px}
+    .grp + .grp{padding-top:104px}
   }
 </style>

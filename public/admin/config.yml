@@ -141,7 +141,7 @@ collections:
           label: 타이틀
           widget: string
       - name: brands
-        label: 브랜드 (03)
+        label: 브랜드
         widget: object
         fields:
         - name: kicker
@@ -149,6 +149,12 @@ collections:
           widget: string
         - name: title
           label: 타이틀
+          widget: string
+        - name: brandLabel
+          label: 브랜드 묶음 이름
+          widget: string
+        - name: enablerLabel
+          label: 필라·엔에이블러 묶음 이름
           widget: string
       - name: newsroom
         label: 뉴스 (05)
@@ -408,14 +414,17 @@ collections:
         - name: title
           label: 페이지 타이틀
           widget: string
-        - name: platformKicker
-          label: 플랫폼 섹션명
+        - name: brandsTitle
+          label: 브랜드 묶음 - 제목
           widget: string
-        - name: unitsKicker
-          label: 사업부 섹션명
+        - name: brandsDesc
+          label: 브랜드 묶음 - 설명
           widget: string
-        - name: unitsTitle
-          label: 사업부 타이틀
+        - name: enablersTitle
+          label: 필라·엔에이블러 묶음 - 제목
+          widget: string
+        - name: enablersDesc
+          label: 필라·엔에이블러 묶음 - 설명
           widget: string
         - name: ctaTitle
           label: 하단 CTA 타이틀
@@ -860,7 +869,7 @@ collections:
           label: 타이틀
           widget: string
       - name: brands
-        label: 브랜드 (03)
+        label: 브랜드
         widget: object
         fields:
         - name: kicker
@@ -868,6 +877,12 @@ collections:
           widget: string
         - name: title
           label: 타이틀
+          widget: string
+        - name: brandLabel
+          label: 브랜드 묶음 이름
+          widget: string
+        - name: enablerLabel
+          label: 필라·엔에이블러 묶음 이름
           widget: string
       - name: newsroom
         label: 뉴스 (05)
@@ -1127,14 +1142,17 @@ collections:
         - name: title
           label: 페이지 타이틀
           widget: string
-        - name: platformKicker
-          label: 플랫폼 섹션명
+        - name: brandsTitle
+          label: 브랜드 묶음 - 제목
           widget: string
-        - name: unitsKicker
-          label: 사업부 섹션명
+        - name: brandsDesc
+          label: 브랜드 묶음 - 설명
           widget: string
-        - name: unitsTitle
-          label: 사업부 타이틀
+        - name: enablersTitle
+          label: 필라·엔에이블러 묶음 - 제목
+          widget: string
+        - name: enablersDesc
+          label: 필라·엔에이블러 묶음 - 설명
           widget: string
         - name: ctaTitle
           label: 하단 CTA 타이틀
@@ -1714,12 +1732,12 @@ collections:
     label: Korean Name
     widget: string
   - name: tier
-    label: Tier
+    label: 구분
     widget: select
+    hint: 브랜드 레벨은 홈·Business 페이지에서 앞 묶음에, 필라·엔에이블러는 뒤 묶음에 나온다. 묶음 안 순서는 Order
     options:
-    - platform
-    - business
-    - affiliate
+    - { label: "브랜드 레벨", value: brand }
+    - { label: "필라·엔에이블러", value: enabler }
   - name: tag
     label: Tag / Subtitle
     widget: string

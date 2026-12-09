@@ -1,7 +1,7 @@
 ---
 name: "b.stage"
 nameKo: "비스테이지"
-tier: platform
+tier: brand
 tag: "Global Official Fan Platform"
 description: "글로벌 450+ IP가 채택한 팬덤 커뮤니티 & 커머스 SaaS. 팬이 있는 곳에 비즈니스가 있습니다."
 launchYear: 2022
