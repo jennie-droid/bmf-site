@@ -90,7 +90,7 @@ const groups = [
   .sec-head h2{font-family:var(--font-display);font-size:clamp(36px,4.8vw,72px);font-weight:700;line-height:1;letter-spacing:-.04em;margin-top:20px}
   /* 단계: 페이지 제목 > 묶음 제목(Brands / Pillars & Enablers) > 사업 이름 */
   .grp-head h2{font-size:clamp(42px,5.2vw,76px)}
-  .grp-desc{font-size:20px;line-height:1.6;color:var(--muted);margin-top:24px;max-width:46ch;word-break:keep-all}
+  .grp-desc{font-size:20px;line-height:1.6;color:var(--muted);margin-top:24px;max-width:46ch}
   .plat-row + .plat-row{margin-top:120px;padding-top:120px;border-top:1px solid rgba(0,0,0,.1)}
   .plat-row{scroll-margin-top:96px}
   .grp + .grp{padding-top:160px}
@@ -102,8 +102,8 @@ const groups = [
   .plat-headline{font-size:23px;color:var(--secondary);margin-bottom:40px}
   .plat-features{display:grid;grid-template-columns:1fr 1fr;gap:18px 24px;margin-bottom:32px}
   .pf b{display:block;font-size:18px;font-weight:700;letter-spacing:-.01em;margin-bottom:5px}
-  .pf span{font-size:16px;color:var(--muted);line-height:1.55;word-break:keep-all}
-  .pf b,.plat-headline,.unit-desc{word-break:keep-all}
+  .pf span{display:block;font-size:16px;color:var(--muted);line-height:1.55;text-wrap:balance}
+  .plat-headline{text-wrap:balance}
   /* 브랜드 이름은 표기 그대로(bbd, b.stage+) 보이게 대문자 변환을 끈다 */
   .keep-case{text-transform:none;letter-spacing:.02em}
   .plat-stats{display:flex;gap:36px;margin-bottom:36px;padding-top:22px;border-top:1px solid rgba(0,0,0,.1)}

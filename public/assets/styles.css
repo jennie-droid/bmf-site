@@ -697,10 +697,9 @@ body{font-feature-settings:"ss01","ss02","kern","liga","calt"}
 .num .v,.numbers .v,.biz-meta span,
 .hero-index,.hero-eyebrow{font-variant-numeric:tabular-nums}
 
-/* Headline balance */
-.sec-head h2,.who-copy .lead,.plat-main h3,.biz-card h3,.cta-final h2{
-  text-wrap:balance;
-}
+/* Line breaks: 한글은 단어 단위로 끊고, 마지막 줄에 한 단어만 남지 않게 */
+body{word-break:keep-all;overflow-wrap:break-word;text-wrap:pretty}
+h1,h2,h3,h4,.who-copy .lead{text-wrap:balance}
 
 /* #8 INTERACTION POLISH — unified hover + focus-visible */
 a,button,.cta-btn,.inv-chip,.logo-chip,.btn-primary,.btn-outline,.cta-arrow,
@@ -767,7 +766,7 @@ body{top:0 !important}
 .cta-arrow{min-height:44px}
 @media(max-width:640px){
   .page-hero{padding:112px 0 48px}
-  .page-hero h1{font-size:clamp(44px,13vw,64px)}
+  .page-hero h1{font-size:clamp(36px,10.4vw,64px)}
   .page-hero .sub{font-size:17px;margin-top:24px}
   .page-hero .breadcrumb{font-size:15px;padding-bottom:16px;margin-bottom:32px}
   .sec{padding:72px 0 !important}
