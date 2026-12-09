@@ -1,4 +1,7 @@
 ---
+import { readFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+const cssVer = createHash('md5').update(readFileSync('public/assets/styles.css')).digest('hex').slice(0, 8);
 interface Props {
   title: string;
   description?: string;
@@ -128,7 +131,7 @@ const partnersLabel = navLabels.partners ?? 'Partners';
 <link rel="sitemap" type="application/xml" href="/sitemap-index.xml" />
 <link rel="stylesheet" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
 <link rel="stylesheet" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css" />
-<link rel="stylesheet" href="/assets/styles.css" />
+<link rel="stylesheet" href={`/assets/styles.css?v=${cssVer}`} />
 </head>
 <body>
 
