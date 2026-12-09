@@ -21,6 +21,8 @@ sections:
   brands:
     kicker: Brand Architecture
     title: IP 성장을 위한 비즈니스 생태계를 구축합니다.
+    brandLabel: "Our Brands"
+    enablerLabel: "360° Growth Engine"
   newsroom:
     kicker: Newsroom
     title: 최신 소식

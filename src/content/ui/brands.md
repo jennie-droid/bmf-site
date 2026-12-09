@@ -9,9 +9,10 @@ sections:
     image: "/uploads/sections/brands/hero.jpg"
   page:
     title: "Business."
-    platformKicker: "Platform"
-    unitsKicker: "Business"
-    unitsTitle: "Ads · bbd · Commerce"
+    brandsTitle: "Our Brands."
+    brandsDesc: "비마이프렌즈 그룹을 대표하는 브랜드입니다."
+    enablersTitle: "360° Growth Engine."
+    enablersDesc: "팬 커머스부터 광고, 글로벌 풀필먼트까지. IP 성장에 필요한 모든 것을 360도로 지원합니다."
     ctaTitle: "450+ IPs work with us."
     ctaPrimaryLabel: "View Partners"
     ctaSecondaryLabel: "Work with us"

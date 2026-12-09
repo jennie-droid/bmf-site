@@ -23,6 +23,7 @@ Claude Code로 이 사이트를 고칠 때 먼저 읽는 파일이다. 기획 �
 | 파트너(IP) 최신화 | `python3 -I scripts/sync_partners.py` (미리보기) → `--apply`. bstage.in/owners 목록 기준 |
 | 뉴스 분류 라벨 | `src/lib/news.ts` (운영 사이트 분류 5종) |
 | 숫자(IP 수, 아티스트 수, 누적 가입자 등) | `src/content/metrics/` (영문 표기가 다르면 `valueEn`). 홈에 나오는 4개는 `src/pages/index.astro` 의 목록 |
+| 브랜드 아키텍처 (홈 브랜드 목록·Business 페이지의 묶음과 순서) | `src/content/brands/` 의 `tier`(`brand` 브랜드 레벨 / `enabler` 필라·엔에이블러)와 `order`. Business 블록 내용은 같은 파일 이름의 `platforms|business-units` 파일 |
 | 파트너·투자사·리더·채용 | `src/content/partners|investors|leaders|jobs/` |
 | 관리화면 메뉴 | `public/admin/config.yml` (문구·숫자·뉴스·리더·투자사·오피스·브랜드·사업·채용). 프로그램 버전은 `public/admin/index.html` 에 고정 |
 | 메뉴·푸터 | `src/content/ui/global(-en).md`, 구조는 `src/layouts/BaseLayout.astro` |

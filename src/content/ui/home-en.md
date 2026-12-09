@@ -21,6 +21,8 @@ sections:
   brands:
     kicker: "Brand Architecture"
     title: "We build the business ecosystem for IP growth."
+    brandLabel: "Our Brands"
+    enablerLabel: "360° Growth Engine"
   newsroom:
     kicker: "Newsroom"
     title: "Latest News"

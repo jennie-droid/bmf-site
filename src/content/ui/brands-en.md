@@ -9,9 +9,10 @@ sections:
     image: "/uploads/sections/brands/hero.jpg"
   page:
     title: "Business."
-    platformKicker: "Platform"
-    unitsKicker: "Business"
-    unitsTitle: "Ads · bbd · Commerce"
+    brandsTitle: "Our Brands."
+    brandsDesc: "The brands of the bemyfriends group."
+    enablersTitle: "360° Growth Engine."
+    enablersDesc: "From fan commerce and ads to global fulfillment, everything an IP needs to grow, supported 360 degrees."
     ctaTitle: "450+ IPs work with us."
     ctaPrimaryLabel: "View Partners"
     ctaSecondaryLabel: "Work with us"

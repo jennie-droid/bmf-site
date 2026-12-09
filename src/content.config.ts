@@ -13,7 +13,7 @@ const brands = defineCollection({
   schema: z.object({
     name: z.string(),
     nameKo: z.string(),
-    tier: z.enum(['platform', 'business', 'affiliate']),
+    tier: z.enum(['brand', 'enabler']),   // brand = 브랜드 레벨(앞), enabler = 필라·엔에이블러(뒤)
     tag: z.string(),
     description: z.string(),
     launchYear: z.number().optional(),
