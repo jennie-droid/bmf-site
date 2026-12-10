@@ -2,7 +2,7 @@
 // 기사 상세 하단의 연관 기사 3건.
 // 기사에 지정된 related 를 먼저 쓰고, 3건이 안 되면 같은 분류의 최신 기사로 채운다.
 import type { CollectionEntry } from 'astro:content';
-import { NEWS_CATEGORY_LABEL } from '../lib/news';
+import { NEWS_CATEGORY_LABEL, clampTitle } from '../lib/news';
 
 type News = CollectionEntry<'news'> | CollectionEntry<'news-en'>;
 interface Props {
@@ -37,7 +37,7 @@ const fmt = (d: Date) => `${d.getFullYear()}.${String(d.getMonth() + 1).padStart
             <a class="related-row" href={`${prefix}/newsroom/${n.id}`}>
               <span class="rr-date">{fmt(n.data.date)}</span>
               <span class="rr-cat">{NEWS_CATEGORY_LABEL[n.data.category] ?? n.data.category}</span>
-              <span class="rr-title">{n.data.title}</span>
+              <span class="rr-title">{clampTitle(n.data.title)}</span>
               <span class="rr-arrow" aria-hidden="true">→</span>
             </a>
           </li>

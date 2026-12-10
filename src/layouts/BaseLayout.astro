@@ -1,7 +1,9 @@
 ---
 import { readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
-const cssVer = createHash('md5').update(readFileSync('public/assets/styles.css')).digest('hex').slice(0, 8);
+const fileVer = (f: string) => createHash('md5').update(readFileSync(f)).digest('hex').slice(0, 8);
+const cssVer = fileVer('public/assets/styles.css');
+const jsVer = fileVer('public/assets/scroll.js');
 interface Props {
   title: string;
   description?: string;
@@ -286,6 +288,6 @@ const partnersLabel = navLabels.partners ?? 'Partners';
     if (resetBtn) resetBtn.addEventListener('click', function () { clearCookie(); location.reload(); });
   })();
 </script>
-<script src="/assets/scroll.js" defer></script>
+<script src={`/assets/scroll.js?v=${jsVer}`} defer></script>
 </body>
 </html>
