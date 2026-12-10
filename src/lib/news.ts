@@ -17,3 +17,9 @@ export function excerptRepeatsBody(excerpt: string, body = ''): boolean {
   const head = letters(excerpt).slice(0, 60);
   return head.length > 0 && letters(body.slice(0, 2000)).includes(head);
 }
+
+// 제목 중간의 '… ' 뒤에서 줄이 끊기지 않게 붙인다.
+// 말줄임 처리된 제목이 '공개……'처럼 점이 겹쳐 보이는 것을 막는다.
+export function clampTitle(title: string): string {
+  return title.replace(/…\s+/g, '…\u00A0');
+}
