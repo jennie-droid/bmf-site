@@ -3,7 +3,7 @@ page: careers
 label: Careers — 페이지 문구
 sections:
   hero:
-    breadcrumb: Work with us [저장테스트]
+    breadcrumb: Work with us
     title: Work with us.
     subtitle: 'Join the bfriends movement: making the sustainable business with the global fandom'
     image: /uploads/sections/careers/hero.jpg
